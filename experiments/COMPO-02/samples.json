@@ -1,0 +1,150 @@
+{
+  "samples": [
+    {
+      "label": "H-alethia",
+      "png": "../VIS-01/capture/hero/H-alethia.png"
+    },
+    {
+      "label": "H-pachama",
+      "png": "../VIS-01/capture/hero/H-pachama.png"
+    },
+    {
+      "label": "H-watershed",
+      "png": "../VIS-01/capture/hero/H-watershed.png"
+    },
+    {
+      "label": "H-regrow",
+      "png": "../CORPUS-H01/capture/regrow.png"
+    },
+    {
+      "label": "H-boomitra",
+      "png": "../CORPUS-H01/capture/boomitra.png"
+    },
+    {
+      "label": "H-varaha",
+      "png": "../CORPUS-H01/capture/varaha.png"
+    },
+    {
+      "label": "H-sylvera",
+      "png": "../CORPUS-H01/capture/sylvera.png"
+    },
+    {
+      "label": "H-patch",
+      "png": "../CORPUS-H01/capture/patch.png"
+    },
+    {
+      "label": "H-cur8",
+      "png": "../CORPUS-H01/capture/cur8.png"
+    },
+    {
+      "label": "H-persefoni",
+      "png": "../CORPUS-H01/capture/persefoni.png"
+    },
+    {
+      "label": "H-sweep",
+      "png": "../CORPUS-H01/capture/sweep.png"
+    },
+    {
+      "label": "H-greenly",
+      "png": "../CORPUS-H01/capture/greenly.png"
+    },
+    {
+      "label": "H-terraformation",
+      "png": "../CORPUS-H01/capture/terraformation.png"
+    },
+    {
+      "label": "FT1",
+      "png": "../UNPIN-03/runs/FT1/render.png"
+    },
+    {
+      "label": "FT2",
+      "png": "../UNPIN-03/runs/FT2/render.png"
+    },
+    {
+      "label": "FT3",
+      "png": "../UNPIN-03/runs/FT3/render.png"
+    },
+    {
+      "label": "FT4",
+      "png": "../UNPIN-03/runs/FT4/render.png"
+    },
+    {
+      "label": "FT5",
+      "png": "../UNPIN-03/runs/FT5/render.png"
+    },
+    {
+      "label": "BT1",
+      "png": "../UNPIN-03/runs/BT1/render.png"
+    },
+    {
+      "label": "BT2",
+      "png": "../UNPIN-03/runs/BT2/render.png"
+    },
+    {
+      "label": "BT3",
+      "png": "../UNPIN-03/runs/BT3/render.png"
+    },
+    {
+      "label": "BT4",
+      "png": "../UNPIN-03/runs/BT4/render.png"
+    },
+    {
+      "label": "BT5",
+      "png": "../UNPIN-03/runs/BT5/render.png"
+    },
+    {
+      "label": "N1",
+      "png": "../BUILD-03/measure/N1.png"
+    },
+    {
+      "label": "N2",
+      "png": "../BUILD-03/measure/N2.png"
+    },
+    {
+      "label": "N3",
+      "png": "../BUILD-03/measure/N3.png"
+    },
+    {
+      "label": "N4",
+      "png": "../BUILD-03/runs/N4/render.png"
+    },
+    {
+      "label": "N5",
+      "png": "../BUILD-03/runs/N5/render.png"
+    }
+  ],
+  "groups": {
+    "H": [
+      "H-alethia",
+      "H-pachama",
+      "H-watershed",
+      "H-regrow",
+      "H-boomitra",
+      "H-varaha",
+      "H-sylvera",
+      "H-patch",
+      "H-cur8",
+      "H-persefoni",
+      "H-sweep",
+      "H-greenly",
+      "H-terraformation"
+    ],
+    "ARTEFAK": [
+      "FT1",
+      "FT2",
+      "FT3",
+      "FT4",
+      "FT5",
+      "BT1",
+      "BT2",
+      "BT3",
+      "BT4",
+      "BT5",
+      "N1",
+      "N2",
+      "N3",
+      "N4",
+      "N5"
+    ]
+  }
+}

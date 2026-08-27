@@ -1,0 +1,39 @@
+{
+ "_apa": "Kunci buta PADAT-01. DIKUNCI SEBELUM satu vonis pun masuk.",
+ "_benih": "PADAT-01-blind-20260813",
+ "_aturan": "halaman yang diulang = urut sha256(versi+\"-ulang\"+benih) ambil pertama; urutan tampil = urut sha256(versi#salinan+\"-tampil-\"+putaran+benih), putaran dinaikkan sampai jarak kedua kode ulangan >= 2; kode = urut sha256(\"kode-\"+indeks+\"-\"+putaran+benih) -> S01..S05",
+ "_putaran": 1,
+ "_diulang": "A4",
+ "kunci": {
+  "S01": {
+   "versi": "K",
+   "salinan": 1,
+   "posisi_tampil": 0,
+   "sha256": "73e25712e7f2a712a3533a0e8cef3288c9cac0ef3f87712ec138c17f5a1048c4"
+  },
+  "S02": {
+   "versi": "A4",
+   "salinan": 2,
+   "posisi_tampil": 1,
+   "sha256": "a72b5502f2f33503b6ca2cdc7f8bd15f5cb918a2370ae463eac19493e8e5a636"
+  },
+  "S03": {
+   "versi": "A2",
+   "salinan": 1,
+   "posisi_tampil": 2,
+   "sha256": "2bb15f4d6340faf7e80b4ee0a4d80aed4188563e5a9551b8091222724eb77dff"
+  },
+  "S04": {
+   "versi": "A3",
+   "salinan": 1,
+   "posisi_tampil": 3,
+   "sha256": "3643394b5881f05edcd60f0ad0276fae09bf238a5797471769e3cc7847f6dadf"
+  },
+  "S05": {
+   "versi": "A4",
+   "salinan": 1,
+   "posisi_tampil": 4,
+   "sha256": "a72b5502f2f33503b6ca2cdc7f8bd15f5cb918a2370ae463eac19493e8e5a636"
+  }
+ }
+}

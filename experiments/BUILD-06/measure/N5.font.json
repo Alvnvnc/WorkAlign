@@ -1,0 +1,27 @@
+{
+  "display": {
+    "family": "Iowan Old Style",
+    "stack": "\"Iowan Old Style\", \"Palatino Linotype\", Georgia, \"Segoe UI\", -apple-system, BlinkMacSystemFont, sans-serif",
+    "generic": "sans-serif",
+    "size": 66,
+    "widthDeclared": 0,
+    "widthGeneric": 0,
+    "deltaPx": 0,
+    "distinct": false,
+    "sample": "Ukur karbon di bawah tanah, bukan sekada"
+  },
+  "body": {
+    "family": "Helvetica Neue",
+    "stack": "\"Helvetica Neue\", Arial, sans-serif",
+    "generic": "sans-serif",
+    "size": 19,
+    "widthDeclared": 0,
+    "widthGeneric": 0,
+    "deltaPx": 0,
+    "distinct": false,
+    "sample": "Rimbun memadukan sensor tanah murah, cit"
+  },
+  "distinctAreaShare": 0,
+  "textElements": 17,
+  "label": "N5"
+}

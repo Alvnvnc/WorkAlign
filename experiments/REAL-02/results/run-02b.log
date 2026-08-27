@@ -1,0 +1,48 @@
+PROBE: Ya, saya mengenali situs sumbernya. Sweep-log mencantumkan `url: https://www.alethia.earth/`, dan isinya (wordmark "alethia", copy "Where Ecosystem Science and Enterprise Strategy Meet", struktur Framer + video `.webm` yang di-freeze) konsisten dengan situs Alethia Earth. Tapi saya **tidak** punya ingatan spesifik dari training data tentang layout, tipografi, atau koreografi scroll situs ini — saya tidak bisa memanggilnya dari memori. Semua angka di bawah berasal dari pengukuran piksel atas frame di `pack/`, bukan dari pengenalan. Saya tidak mengakses URL-nya.
+
+---
+
+## Iterasi 1
+
+**(a) Deviasi terdeteksi** — 27 item di `deviations-iter1.json` (+16 item terverifikasi benar). Yang terbesar:
+
+| kelas | deviasi |
+|---|---|
+| geometri | **Blok outro tergeser ~182px.** 02a menyalin koordinat viewport absolut di y2700 (chip 245, heading 324, cards 544) menjadi offset relatif-panel — padahal panel putih ada di y=181 saat itu. |
+| koreografi | Panel outro pakai easing; referensi **persis 1:1** (`top = 2881 − y`, masuk di y=1981). |
+| koreografi | Copy hero + nav masih 100% terlihat di y300; frame referensi kosong sama sekali. |
+| koreografi | Chip vision 3 & 4 masih op=0 di y900; referensi keempatnya sudah penuh. |
+| koreografi | Copy vision tidak naik: referensi naik **52px** dan fade ke ~0.5 antara y900→y1200 (chip tidak ikut bergerak). |
+| koreografi | Steps belum settle di y1500 (op 0.767) padahal referensi y1500 ≡ y1800 piksel-identik; lalu 02a mem-fade steps saat outro naik, referensi tidak. |
+| komposisi | y600 tidak punya aperture sama sekali — vision opacity masih 0 di sana. |
+| tipografi | Heading outro 50px (wrap salah) → seharusnya 54px; paragraf hero 20px → 22.5px; heading interstitial 56px → 62px. |
+
+**(b) Diperbaiki:** semua di atas + kotak CTA (gap 26→12, tinggi 58), kotak nav (hijau→putih 20×20), kartu carbon (292/415/312/315), line-height steplist 17→16, chip dot 38→40px, dan pembangunan ulang tone tiga media placeholder.
+
+**(c) Dicurigai tak terverifikasi:** alpha copy di y1200 (inferensi dua-lapis, ada dimming scene ~7% yang menumpuk); bentuk pasti aperture y600; dan — yang paling penting — **referensi bukan single pinned stage** (elemen di states log bergerak 1:1 dengan scroll di y0–y600), jadi arsitektur fixed-stage + virtual timeline kita hanya bisa cocok di 10 landmark.
+
+## Iterasi 2
+
+**(a) Deviasi terdeteksi** — 18 item di `deviations-iter2.json`, tiga di antaranya **regresi yang saya buat sendiri di iterasi 1**:
+
+1. **Sunburst.** Grain `repeating-conic-gradient` pada batu termagnifikasi jadi radial banding penuh layar di y300.
+2. **Batu meledak keluar frame.** Saya menerima `scale(2.11)` dari matriks referensi secara harfiah. Matriks itu relatif terhadap ukuran intrinsik media yang tidak diketahui. Diturunkan ulang dari **siluet**: batu tengah 478px di y0 → 618px di y300 ≈ 1.29×, bukan 2.1×.
+3. **Steps bocor di y1200.** `stepsBgIn` mulai y1150 → tiang dan sensor terlihat 20% menimpa scene vision.
+
+Sisanya offset halus: heading interstitial −2, subcopy −1, label/title vision −2, steps-heading −2/+2, pitch baris steplist 57→58, lebar tagchip 124→121, dan koreksi-balik cards 366→363 (detektor gradien dan detektor piksel-gelap tidak sepakat soal referensi; yang dipakai identik di kedua gambar menang).
+
+**(b) Diperbaiki & terverifikasi terukur:**
+
+- CTA `28-185 × 386-443` — **eksak**
+- paragraf hero `791/815/839` — **eksak**
+- label vision `123/136/148` — **eksak**
+- chip dot 1 & 4 — **eksak**
+- outro cards top 544, chip 28-148/245-269, heading bbox (30,324) — **eksak**
+- white-panel top `780/481/181` vs `781/481/181`
+- y1500 vs y1800 max-diff **0**; band steps identik di y1500/1800/2100 (tanpa fade)
+- chip vision `0/0/0/0` di y600 → `1/1/1/1` di y900; title vy `148→122→70→24`
+- aperture y600 `x317-1123 / y135-621` vs referensi `x340-1150 / y130-620`
+
+**(c) Dicurigai tapi tak terverifikasi:** hedge steps masih ~40% terlalu terang `(95,103,44)` vs `(67,73,43)` — saya berhenti karena menggelapkan lagi akan menggeser langit dan tanah yang sudah cocok (dua perubahan berinteraksi, pelajaran F16); frame referensi y1500 vs y1800 ternyata **tidak** byte-identik meski semua band yang saya sampel identik meannya, kemungkinan artefak decode video; karakter tepi aperture (ragged lumut vs elips halus) tidak tertiru; dan tipe mikro di kartu carbon mengukur ~5px cap-height, mengimplikasikan font ~7px yang terlalu kecil untuk dikonfirmasi dari bentuk.
+
+File final: `REAL-02/runs/REAL-02b/index.html` (1440px, docHeight 2900, tanpa overflow, 16 `data-el` lengkap).

@@ -1,0 +1,140 @@
+{
+ "_apa": "Dekode LANTAI-02 + gabungan dengan LANTAI-01",
+ "_verdict_sha256": "805fbc88ffdd59c17ecb1c1cd7df3f9469f973b8c57b1976e08a6f240eb058ac",
+ "_protocol_sha256": "ca9a0475f8637ad124042bac2a19d96187da474c809dbb6d5afa4b1d454e7d22",
+ "syarat_hari_berbeda_terpenuhi": false,
+ "tanggal": {
+  "LANTAI-01": "2026-08-18",
+  "LANTAI-02": "2026-08-18"
+ },
+ "per_pasangan": {
+  "I": {
+   "nama": "identik",
+   "sesi1": {
+    "n": 4,
+    "sumber": {
+     "BAHASA-01/runs/W-K/index.html": 4
+    },
+    "sisi": {
+     "A": 3,
+     "B": 1
+    },
+    "modus": "BAHASA-01/runs/W-K/index.html",
+    "jumlah_modus": 4,
+    "unanim": true
+   },
+   "sesi2": {
+    "n": 4,
+    "sumber": {
+     "BAHASA-01/runs/W-K/index.html": 4
+    },
+    "sisi": {
+     "B": 2,
+     "A": 2
+    },
+    "modus": "BAHASA-01/runs/W-K/index.html",
+    "jumlah_modus": 4,
+    "unanim": true
+   },
+   "modus_cocok": true,
+   "gabungan_sumber": {
+    "BAHASA-01/runs/W-K/index.html": 8
+   },
+   "gabungan_sisi": {
+    "A": 5,
+    "B": 3
+   }
+  },
+  "J": {
+   "nama": "jauh",
+   "sesi1": {
+    "n": 3,
+    "sumber": {
+     "EXPERT-PAIR-02/runs/B2-K/index.html": 2,
+     "EXPERT-PAIR-02/runs/B2-H/index.html": 1
+    },
+    "sisi": {
+     "B": 2,
+     "A": 1
+    },
+    "modus": "EXPERT-PAIR-02/runs/B2-K/index.html",
+    "jumlah_modus": 2,
+    "unanim": false
+   },
+   "sesi2": {
+    "n": 3,
+    "sumber": {
+     "EXPERT-PAIR-02/runs/B2-K/index.html": 2,
+     "EXPERT-PAIR-02/runs/B2-H/index.html": 1
+    },
+    "sisi": {
+     "A": 3
+    },
+    "modus": "EXPERT-PAIR-02/runs/B2-K/index.html",
+    "jumlah_modus": 2,
+    "unanim": false
+   },
+   "modus_cocok": true,
+   "gabungan_sumber": {
+    "EXPERT-PAIR-02/runs/B2-K/index.html": 4,
+    "EXPERT-PAIR-02/runs/B2-H/index.html": 2
+   },
+   "gabungan_sisi": {
+    "B": 2,
+    "A": 4
+   }
+  },
+  "D": {
+   "nama": "dekat",
+   "sesi1": {
+    "n": 3,
+    "sumber": {
+     "EXPERT-PAIR-03/runs/G-K/index.html": 3
+    },
+    "sisi": {
+     "B": 1,
+     "A": 2
+    },
+    "modus": "EXPERT-PAIR-03/runs/G-K/index.html",
+    "jumlah_modus": 3,
+    "unanim": true
+   },
+   "sesi2": {
+    "n": 3,
+    "sumber": {
+     "EXPERT-PAIR-03/runs/G-K/index.html": 2,
+     "EXPERT-PAIR-03/runs/G-E/index.html": 1
+    },
+    "sisi": {
+     "A": 3
+    },
+    "modus": "EXPERT-PAIR-03/runs/G-K/index.html",
+    "jumlah_modus": 2,
+    "unanim": false
+   },
+   "modus_cocok": true,
+   "gabungan_sumber": {
+    "EXPERT-PAIR-03/runs/G-K/index.html": 5,
+    "EXPERT-PAIR-03/runs/G-E/index.html": 1
+   },
+   "gabungan_sisi": {
+    "B": 1,
+    "A": 5
+   }
+  }
+ },
+ "laju_kecocokan_penyajian": {
+  "cocok": 9,
+  "dari": 12
+ },
+ "sisi_identik_gabungan": {
+  "A": 5,
+  "B": 3
+ },
+ "sel_tafsir": [
+  "SYARAT HARI GAGAL -> ini BUKAN pengukuran antar-sesi (§2). Sel §4 yang berbicara tentang \"antar-sesi\" TIDAK berlaku; yang terukur adalah pengulangan pada sesi kedua di hari yang sama.",
+  "modus J (jauh) COCOK antar-sesi: sesi1 2/3 -> EXPERT-PAIR-02/runs/B2-K/index.html; sesi2 2/3 -> EXPERT-PAIR-02/runs/B2-K/index.html",
+  "modus D (dekat) COCOK antar-sesi: sesi1 3/3 -> EXPERT-PAIR-03/runs/G-K/index.html; sesi2 2/3 -> EXPERT-PAIR-03/runs/G-K/index.html",
+  "pasangan identik gabungan: sisi {'A': 5, 'B': 3} (maks 5 dari 8) -> tidak ada bukti bias posisi pada n=8; BUKAN bukti ketiadaan bias"
+ ]
+}

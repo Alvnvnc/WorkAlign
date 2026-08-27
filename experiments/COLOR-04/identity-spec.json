@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "locked_on": "2026-08-10",
+  "note": "Lengan identitas: palet sentinel yang membuat pemetaan warna->peran tidak ambigu, sehingga graph adjacency yang diturunkan menjadi milik DOM dan bukan milik palet mana pun. Ini INSTRUMEN, bukan palet: ia tidak pernah dinilai, dibandingkan, atau dilihat sebagai desain.",
+
+  "roles_from": {
+    "file": "experiments/COLOR-03/system.json",
+    "key": "roles",
+    "note": "daftar peran TIDAK disalin ke berkas ini; deriver membacanya dari sumber"
+  },
+
+  "alpha_from": {
+    "role_alpha": "experiments/COLOR-03/role-spec-v1-resolved.json -> roles[].alpha",
+    "glass_alpha": "experiments/COLOR-03/receipt.json -> shared_specimen_structure.glass_alpha",
+    "note": "alpha specimen IDENTIK di lengan identitas dan keempat lengan nyata, supaya rintangan compositing-nya sama"
+  },
+
+  "sentinel_construction": {
+    "form": "peran R -> ambil sha256(R + '#' + salt), tiga byte pertama, tiap byte dipetakan ke 2 + (byte % 251)",
+    "salt_start": 0,
+    "salt_step": 1,
+    "salt_maximum": 512,
+    "note": "salt dinaikkan secara deterministik sampai verifikasi bebas-alias lulus; salt yang terpakai dicatat di kuitansi. Deterministik, tanpa acak, dan hasilnya tidak boleh dipilih tangan.",
+    "superseded_form": {
+      "form": "peran indeks i -> rgb((37i + salt) % 251 + 2, (61i + 2·salt) % 251 + 2, (89i + 3·salt) % 251 + 2)",
+      "why_it_failed": "Ketiga koordinat linear dalam i, jadi sentinel berurutan KOLINEAR di ruang RGB sebelum modulo membungkusnya. Campuran sentinel i dan k karena itu mendarat tepat di sentinel j di antaranya, dan verifikasi bebas-alias gagal pada seluruh 512 salt — bukan karena sial, melainkan menurut konstruksi.",
+      "when": "ditemukan pada eksekusi pertama deriver, SEBELUM satu pun pasangan atau angka hasil terlihat",
+      "status": "diganti; dicatat di sini alih-alih dihapus"
+    }
+  },
+
+  "alias_freedom": {
+    "requirement": "seluruh sentinel berbeda satu sama lain, DAN tidak ada campuran dua sentinel pada rasio p = k/255 (k = 1..254) yang sama persis dengan sentinel ketiga",
+    "why": "penurunan piksel memetakan warna eksak kembali ke peran; bila sebuah campuran antialias kebetulan sama dengan sentinel lain, pemetaan itu berbohong tanpa ketahuan",
+    "enforcement": "deriver gagal keras bila verifikasi tidak lulus pada salt mana pun sampai salt_maximum",
+    "limits": "verifikasi hanya mencakup campuran DUA sentinel. Campuran tiga lapis (mis. panel beralpha di atas scrim di atas canvas) tidak dicakup; sebagai gantinya deriver menuntut peta warna-eksak -> label bersifat INJEKTIF pada tangkapan yang benar-benar dihasilkan, dan gagal keras bila tidak."
+  },
+
+  "injection": {
+    "target_specimen": "experiments/COLOR-03/specimen.html",
+    "method": "muat dengan ?arm=c lalu tambahkan <style> setelah load; blok :root terakhir menang pada spesifisitas yang sama",
+    "why_not_a_copy": "specimen COLOR-03 TIDAK boleh disunting dan TIDAK disalin. Menimpa palet saat render membuat geometri lengan identitas dan keempat lengan nyata identik menurut KONSTRUKSI, bukan menurut kehati-hatian; menyalin berkasnya akan menghapus jaminan itu.",
+    "variables_overridden": ["--color-<setiap peran>", "--rgb-surface-high", "--rgb-text-primary", "--glass-alpha"]
+  }
+}

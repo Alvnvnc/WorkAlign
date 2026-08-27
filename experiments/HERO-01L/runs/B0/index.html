@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Workalign — Hero</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom radial gradient per spec: ellipse 520x300 at top center, indigo tint to white */
+    [data-el="section"] {
+      background-color: #ffffff;
+      background-image: radial-gradient(ellipse 520px 300px at 50% 0%, #f1f1fd 0%, #ffffff 100%);
+    }
+  </style>
+</head>
+<body class="bg-white font-sans">
+  <section data-el="section" class="w-[1440px] h-[720px] overflow-hidden">
+    <div data-el="container" class="w-[672px] mx-auto flex flex-col items-center text-center">
+
+      <div data-el="eyebrow" class="mt-[164px] inline-flex items-center gap-2 rounded-full border border-[#e2e8f0] bg-white px-4 py-[6px] text-[14px] leading-[20px]">
+        <span class="font-semibold text-[#6366f1]">New</span>
+        <span class="font-medium text-[#475569]">Workalign 2.0 is here</span>
+      </div>
+
+      <h1 data-el="heading" class="mt-8 text-[64px] leading-[68px] font-bold text-[#0f172a]">Turn scattered work<br>into clear momentum</h1>
+
+      <p data-el="description" class="mt-4 max-w-[640px] text-[18px] leading-[28px] font-normal text-[#475569]">Workalign brings your tasks, docs, and decisions into one place, so your team always knows exactly what matters next.</p>
+
+      <div data-el="button-group" class="mt-8 flex flex-row items-center gap-3">
+        <button type="button" data-el="primary-cta" class="rounded-[12px] bg-[#0f172a] px-6 py-3 text-[16px] leading-[24px] font-medium text-white">Start free</button>
+        <button type="button" data-el="secondary-cta" class="rounded-[12px] border border-[#e2e8f0] bg-white px-6 py-[11px] text-[16px] leading-[24px] font-medium text-[#0f172a]">View demo</button>
+      </div>
+
+      <p data-el="metadata" class="mt-6 text-[14px] leading-[20px] font-normal text-[#94a3b8]">No credit card required · Setup in minutes</p>
+
+    </div>
+  </section>
+</body>
+</html>

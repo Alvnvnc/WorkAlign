@@ -1,0 +1,86 @@
+{
+  "title": "Gionatan Nese — Multi-Disciplinary Designer",
+  "url": "https://www.gionatannese.com/",
+  "loadedFonts": [
+    "LayGrotesk 500 (loaded)",
+    "Teodor 300 (unloaded)",
+    "Teodor 400 (loaded)"
+  ],
+  "body": {
+    "backgroundColor": "rgb(255, 255, 255)",
+    "color": "rgb(0, 0, 0)",
+    "fontFamily": "LayGrotesk, sans-serif"
+  },
+  "h1": {
+    "tag": "H1",
+    "text": "Gionatan Nese — Multi-Disciplinary Designer",
+    "fontFamily": "LayGrotesk, sans-serif",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "color": "rgb(0, 0, 0)",
+    "box": {
+      "x": -1,
+      "y": -1,
+      "width": 1,
+      "height": 24
+    }
+  },
+  "h2": {
+    "tag": "H2",
+    "text": "Selected work",
+    "fontFamily": "LayGrotesk, sans-serif",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "color": "rgb(0, 0, 0)",
+    "box": {
+      "x": -1,
+      "y": 47,
+      "width": 1,
+      "height": 24
+    }
+  },
+  "nav": {
+    "tag": "NAV",
+    "text": "Creative Space 1 Projects 2 About 3",
+    "fontFamily": "LayGrotesk, sans-serif",
+    "fontSize": "12px",
+    "fontWeight": "400",
+    "lineHeight": "16px",
+    "letterSpacing": "normal",
+    "color": "rgb(0, 0, 0)",
+    "box": {
+      "x": 0,
+      "y": 16,
+      "width": 1440,
+      "height": 27
+    }
+  },
+  "firstParagraph": {
+    "tag": "P",
+    "text": "Multi-disciplinary designer based in Italy. Gionatan Nese crafts websites, brand identities, and visual experiences that leave an impression.",
+    "fontFamily": "LayGrotesk, sans-serif",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "color": "rgb(0, 0, 0)",
+    "box": {
+      "x": -1,
+      "y": 23,
+      "width": 1,
+      "height": 24
+    }
+  },
+  "counts": {
+    "images": 0,
+    "videos": 0,
+    "canvas": 1,
+    "svgs": 1,
+    "sections": 2
+  },
+  "docHeight": 900
+}

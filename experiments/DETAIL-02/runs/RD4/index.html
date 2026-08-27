@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah Perkebunan Rakyat</title>
+<style>
+  :root {
+    --ground: rgb(243, 240, 233);
+    --ink: rgb(28, 35, 30);
+    --muted: rgb(106, 112, 102);
+    --accent: rgb(176, 74, 30);
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--ground);
+  }
+
+  body {
+    color: var(--ink);
+    font-family: 'Adwaita Sans', sans-serif;
+  }
+
+  section[data-el="section"] {
+    width: 100%;
+    min-height: 900px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 42px 0;
+    background: var(--ground);
+  }
+
+  div[data-el="container"] {
+    width: 100%;
+    max-width: 1284px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 630px 600px;
+    column-gap: 54px;
+    align-items: stretch;
+    min-height: 816px;
+  }
+
+  .content {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  p[data-el="eyebrow"] {
+    margin: 0 0 18px 0;
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  h1[data-el="heading"] {
+    margin: 0 0 24px 0;
+    max-width: 760px;
+    font-family: 'C059', serif;
+    font-weight: 400;
+    font-size: 52px;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    color: var(--ink);
+  }
+
+  p[data-el="description"] {
+    margin: 0 0 30px 0;
+    max-width: 420px;
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 17px;
+    line-height: 1.55;
+    letter-spacing: 0;
+    color: var(--muted);
+  }
+
+  div[data-el="button-group"] {
+    margin: 0 0 42px 0;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  a[data-el="primary-cta"] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 30px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--ground);
+    text-decoration: none;
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 17px;
+    letter-spacing: 0;
+    font-weight: 600;
+    line-height: 1;
+  }
+
+  a[data-el="secondary-cta"] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 30px;
+    border-radius: 999px;
+    background: transparent;
+    border: 1px solid rgba(28, 35, 30, 0.35);
+    color: var(--ink);
+    text-decoration: none;
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 17px;
+    letter-spacing: 0;
+    font-weight: 500;
+    line-height: 1;
+  }
+
+  div[data-el="metadata"] {
+    display: flex;
+    align-items: stretch;
+  }
+
+  .metric {
+    display: flex;
+    flex-direction: column;
+    padding: 0 30px;
+  }
+
+  .metric:first-child {
+    padding-left: 0;
+  }
+
+  .metric + .metric {
+    border-left: 1px solid rgba(28, 35, 30, 0.18);
+  }
+
+  .metric-value {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 26px;
+    letter-spacing: -0.015em;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink);
+    line-height: 1;
+  }
+
+  .metric-label {
+    margin-top: 6px;
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    line-height: 1.3;
+  }
+
+  .backdrop {
+    height: 100%;
+    display: grid;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+
+  .backdrop-texture {
+    grid-area: 1 / 1;
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  .backdrop-labels {
+    grid-area: 1 / 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30px;
+  }
+
+  .backdrop-tag {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(243, 240, 233, 0.72);
+  }
+
+  .backdrop-stat-value {
+    display: block;
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 26px;
+    letter-spacing: -0.015em;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: rgb(243, 240, 233);
+  }
+
+  .backdrop-stat-label {
+    display: block;
+    margin-top: 6px;
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(243, 240, 233, 0.68);
+  }
+</style>
+</head>
+<body>
+  <section data-el="section">
+    <div data-el="container">
+      <div class="content">
+        <p data-el="eyebrow">Pemantauan Karbon Tanah</p>
+        <h1 data-el="heading">Karbon di bawah akar, terukur untuk perkebunan rakyat.</h1>
+        <p data-el="description">Rimbun memetakan cadangan karbon tanah kebun rakyat lewat sensor lapangan dan citra satelit — verifikasi yang bisa diaudit, bukan taksiran.</p>
+        <div data-el="button-group">
+          <a data-el="primary-cta" href="#">Jadwalkan Demo Lapangan</a>
+          <a data-el="secondary-cta" href="#">Lihat Metodologi Verifikasi →</a>
+        </div>
+        <div data-el="metadata">
+          <div class="metric">
+            <span class="metric-value">18.400</span>
+            <span class="metric-label">Hektar Kebun Terpantau</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">42</span>
+            <span class="metric-label">Koperasi Tani Mitra</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">&plusmn;3%</span>
+            <span class="metric-label">Margin Verifikasi Satelit</span>
+          </div>
+        </div>
+      </div>
+      <div class="backdrop">
+        <svg class="backdrop-texture" viewBox="0 0 600 816" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="rimbun-panel" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1c231e"/>
+              <stop offset="55%" stop-color="#33301f"/>
+              <stop offset="100%" stop-color="#5a2c14"/>
+            </linearGradient>
+            <pattern id="dots-sparse" width="26" height="26" patternUnits="userSpaceOnUse">
+              <circle cx="13" cy="13" r="1.4" fill="#f3f0e9" opacity="0.35"/>
+            </pattern>
+            <pattern id="dots-mid" width="18" height="18" patternUnits="userSpaceOnUse">
+              <circle cx="9" cy="9" r="2.2" fill="#f3f0e9" opacity="0.4"/>
+            </pattern>
+            <pattern id="dots-dense" width="12" height="12" patternUnits="userSpaceOnUse">
+              <circle cx="6" cy="6" r="3" fill="#f3f0e9" opacity="0.45"/>
+            </pattern>
+          </defs>
+          <rect x="0" y="0" width="600" height="816" fill="url(#rimbun-panel)"/>
+          <rect x="0" y="0" width="600" height="272" fill="url(#dots-sparse)"/>
+          <rect x="0" y="272" width="600" height="272" fill="url(#dots-mid)"/>
+          <rect x="0" y="544" width="600" height="272" fill="url(#dots-dense)"/>
+          <path d="M0,150 C90,120 180,175 270,140 C360,105 450,160 600,130" fill="none" stroke="#f3f0e9" stroke-width="1.5" opacity="0.3"/>
+          <path d="M0,260 C100,235 220,285 340,250 C440,225 520,270 600,245" fill="none" stroke="#b04a1e" stroke-width="2" opacity="0.55"/>
+          <path d="M0,390 C110,415 230,365 350,400 C450,425 530,380 600,405" fill="none" stroke="#f3f0e9" stroke-width="1.5" opacity="0.28"/>
+          <path d="M0,520 C120,545 240,495 360,530 C460,555 540,510 600,535" fill="none" stroke="#f3f0e9" stroke-width="1.5" opacity="0.32"/>
+          <path d="M0,650 C100,625 220,675 340,640 C450,615 530,655 600,630" fill="none" stroke="#b04a1e" stroke-width="2" opacity="0.6"/>
+          <path d="M0,760 C110,740 230,780 350,750 C460,730 540,765 600,745" fill="none" stroke="#f3f0e9" stroke-width="1.5" opacity="0.3"/>
+          <circle cx="80" cy="200" r="2.5" fill="#b04a1e" opacity="0.7"/>
+          <circle cx="420" cy="340" r="2" fill="#b04a1e" opacity="0.6"/>
+          <circle cx="230" cy="600" r="2.5" fill="#b04a1e" opacity="0.65"/>
+          <circle cx="510" cy="700" r="2" fill="#b04a1e" opacity="0.6"/>
+        </svg>
+        <div class="backdrop-labels">
+          <span class="backdrop-tag">Citra Satelit · Resolusi 10 M</span>
+          <div class="backdrop-stat">
+            <span class="backdrop-stat-value">1,4 Juta</span>
+            <span class="backdrop-stat-label">tCO&#8322;e Karbon Tanah Terverifikasi</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

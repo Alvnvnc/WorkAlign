@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Kontrol kalibrasi — mark-contrast.js</title>
+<!--
+  Kontrol dua sisi untuk tools/mark-contrast.js. Empat kasus, jawabannya
+  diketahui sebelum alat dijalankan:
+
+    BAIK-1  batang terisi kontras tinggi di atas track terang   -> harus BERSIH
+    BAIK-2  batang tanpa isian tetapi bergaris tepi jelas       -> harus BERSIH (diselamatkan tepi)
+    BURUK-1 batang yang isiannya nyaris sewarna track           -> harus menyala `isian samar`
+    BURUK-2 batang display:inline dengan width persen           -> harus menyala `kotak-nol`
+
+  BURUK-2 mereproduksi cacat A2 yang sebenarnya (F160 dikoreksi): warnanya bagus,
+  kotaknya nol. BURUK-1 adalah cacat yang SAYA KIRA A2 punya — tak ada instans
+  aslinya di korpus, jadi tanpa halaman ini cabang kontras tidak punya sisi
+  positif sama sekali.
+-->
+<style>
+  body { margin:0; background:#14201a; color:#e8e4d9; font:15px/1.5 ui-sans-serif, system-ui, sans-serif; padding:40px 60px; }
+  h2 { font-size:15px; letter-spacing:.1em; text-transform:uppercase; color:#9fb3a4; margin:30px 0 10px; font-weight:500; }
+  .row { display:grid; grid-template-columns:150px 1fr 60px; align-items:center; gap:16px; margin:8px 0; }
+  .track { display:block; height:26px; border-radius:4px; background:#22322a; }
+  .fill { display:block; height:100%; border-radius:4px; }
+
+  /* BAIK-1: kontras tinggi */
+  .good1 { background:#b9e46a; }
+  /* BAIK-2: tanpa isian, garis tepi jelas */
+  .good2 { background:transparent; border:2px solid #b9e46a; box-sizing:border-box; }
+  /* BURUK-1: nyaris sewarna track (#22322a) */
+  .bad1 { background:#243429; }
+  /* BURUK-2: warna bagus, tetapi inline sehingga width persen tidak berlaku */
+  .bad2 { display:inline; background:#e08a3c; }
+</style>
+</head>
+<body>
+  <h2>BAIK-1 · isian kontras tinggi</h2>
+  <div class="row"><span>0–15 cm</span><span class="track"><span class="fill good1" style="width:86%"></span></span><span>12,4</span></div>
+  <div class="row"><span>15–30 cm</span><span class="track"><span class="fill good1" style="width:64%"></span></span><span>10,1</span></div>
+  <div class="row"><span>30–60 cm</span><span class="track"><span class="fill good1" style="width:41%"></span></span><span>8,6</span></div>
+
+  <h2>BAIK-2 · tanpa isian, bergaris tepi</h2>
+  <div class="row"><span>0–15 cm</span><span class="track"><span class="fill good2" style="width:86%"></span></span><span>12,4</span></div>
+  <div class="row"><span>15–30 cm</span><span class="track"><span class="fill good2" style="width:64%"></span></span><span>10,1</span></div>
+  <div class="row"><span>30–60 cm</span><span class="track"><span class="fill good2" style="width:41%"></span></span><span>8,6</span></div>
+
+  <h2>BURUK-1 · isian nyaris sewarna track</h2>
+  <div class="row"><span>0–15 cm</span><span class="track"><span class="fill bad1" style="width:86%"></span></span><span>12,4</span></div>
+  <div class="row"><span>15–30 cm</span><span class="track"><span class="fill bad1" style="width:64%"></span></span><span>10,1</span></div>
+  <div class="row"><span>30–60 cm</span><span class="track"><span class="fill bad1" style="width:41%"></span></span><span>8,6</span></div>
+
+  <h2>BURUK-2 · display:inline, width persen tidak berlaku</h2>
+  <div class="row"><span>0–15 cm</span><span class="track"><span class="fill bad2" style="width:86%"></span></span><span>12,4</span></div>
+  <div class="row"><span>15–30 cm</span><span class="track"><span class="fill bad2" style="width:64%"></span></span><span>10,1</span></div>
+  <div class="row"><span>30–60 cm</span><span class="track"><span class="fill bad2" style="width:41%"></span></span><span>8,6</span></div>
+</body>
+</html>

@@ -1,0 +1,129 @@
+{
+ "_apa": "PINTAS-01 — AUC ciri piksel sepele lawan AUC hakim F227",
+ "_protocol_sha256": "9662a97a0acdfcb2e630d08d843a18fa6785abb7b20df54643d75616486258ee",
+ "_ciri_sha256": "4c0631ddf33b14a3e40aa05f7ba057f55b21dfe6420229e02319b9fa5e3c84cd",
+ "_mesin": "auc() disalin dari JUDGE-03/analyze-hakim.py; benih 20260809, bootstrap 4000",
+ "_penjaga": {
+  "density_dihitung_ulang": 0.7853,
+  "baseline_F227": 0.7853,
+  "toleransi": 0.0002,
+  "lulus": true
+ },
+ "_acuan": {
+  "hakim_F227": {
+   "auc": 0.9831,
+   "ci": [
+    0.9529,
+    1.0
+   ]
+  },
+  "density_F227": 0.7853
+ },
+ "ciri": {
+  "P1": {
+   "auc": 0.5154,
+   "ci95": [
+    0.3647,
+    0.675
+   ],
+   "arah": "lurus (H > T)",
+   "lebih_dari_density": false,
+   "tumpang_tindih_selang_hakim": false,
+   "nama": "jumlah warna berbeda"
+  },
+  "P2": {
+   "auc": 0.6485,
+   "ci95": [
+    0.4912,
+    0.7912
+   ],
+   "arah": "lurus (H > T)",
+   "lebih_dari_density": false,
+   "tumpang_tindih_selang_hakim": false,
+   "nama": "entropi warna"
+  },
+  "P3": {
+   "auc": 0.5426,
+   "ci95": [
+    0.3691,
+    0.7118
+   ],
+   "arah": "lurus (H > T)",
+   "lebih_dari_density": false,
+   "tumpang_tindih_selang_hakim": false,
+   "nama": "fraksi gradien halus"
+  },
+  "P4": {
+   "auc": 0.6103,
+   "ci95": [
+    0.4441,
+    0.7676
+   ],
+   "arah": "terbalik (T > H)",
+   "lebih_dari_density": false,
+   "tumpang_tindih_selang_hakim": false,
+   "nama": "fraksi piksel rata"
+  },
+  "P5": {
+   "auc": 0.6897,
+   "ci95": [
+    0.5294,
+    0.825
+   ],
+   "arah": "lurus (H > T)",
+   "lebih_dari_density": false,
+   "tumpang_tindih_selang_hakim": false,
+   "nama": "rata saturasi"
+  },
+  "P6": {
+   "auc": 0.5279,
+   "ci95": [
+    0.35,
+    0.7015
+   ],
+   "arah": "terbalik (T > H)",
+   "lebih_dari_density": false,
+   "tumpang_tindih_selang_hakim": false,
+   "nama": "fraksi nyaris putih"
+  },
+  "P7": {
+   "auc": 0.5441,
+   "ci95": [
+    0.3956,
+    0.6912
+   ],
+   "arah": "lurus (H > T)",
+   "lebih_dari_density": false,
+   "tumpang_tindih_selang_hakim": false,
+   "nama": "entropi luminans"
+  },
+  "P8": {
+   "auc": 0.6515,
+   "ci95": [
+    0.4647,
+    0.8235
+   ],
+   "arah": "terbalik (T > H)",
+   "lebih_dari_density": false,
+   "tumpang_tindih_selang_hakim": false,
+   "nama": "gini kepadatan tepi"
+  }
+ },
+ "ciri_terbaik": {
+  "kode": "P5",
+  "auc": 0.6897,
+  "ci95": [
+   0.5294,
+   0.825
+  ],
+  "arah": "lurus (H > T)",
+  "lebih_dari_density": false,
+  "tumpang_tindih_selang_hakim": false,
+  "nama": "rata saturasi"
+ },
+ "ada_pintasan_setara_hakim": false,
+ "ciri_tumpang_tindih": [],
+ "sel_tafsir": [
+  "Tidak ada ciri dalam daftar yang menyamai selang hakim. BUKTI LEMAH (§6): daftar ciri dipilih sesudah hasil F227 diketahui dan tidak pernah bisa lengkap. DILARANG dilaporkan sebagai \"tidak ada pintasan\"."
+ ]
+}

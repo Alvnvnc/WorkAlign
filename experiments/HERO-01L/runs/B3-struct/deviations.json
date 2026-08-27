@@ -1,0 +1,44 @@
+{
+  "structuralFixes": [
+    {
+      "finding": "1",
+      "element": "section / container / eyebrow",
+      "pinnedNow": "The whole content block was positioned by `mt-[163px]` on the eyebrow (first child of the container). No element in the chain performed vertical centering, so the block sat at y=163 only because the block happens to be 394px tall.",
+      "derivedInstead": "Removed `mt-[163px]` entirely. The section is now `flex items-center justify-center`, so the container is centred vertically in the 720px hero and horizontally in the 1440px canvas. The 163px offset is now computed by the layout engine as (720 - contentHeight) / 2 and follows the content block if it grows or shrinks.",
+      "valueSource": "No new value was needed - centering removes the number rather than replacing it. Verified the substitution is exact by measuring the target: the eyebrow's top border row is y=163 and its bottom border row is y=196 (height 34px), and the primary CTA occupies rows 465-512 (top 465, height 48px). Summing the box model of the current implementation gives a content height of exactly 394px (34 + 24 + 136 + 20 + 56 + 32 + 48 + 24 + 20), and (720 - 394) / 2 = 163 exactly, with no rounding residue.",
+      "pixelRisk": "None. Flex centering resolves to the identical integer 163px because 720 - 394 = 326 is even. Every child of the container is either shrink-to-fit or narrower than the container, and the container stays centred on x=720, so no horizontal metric moves either."
+    },
+    {
+      "finding": "2",
+      "element": "heading",
+      "pinnedNow": "The two-line layout was produced by a hardcoded `<br>` between 'work' and 'into'. The line count was a property of this exact string, not of a width rule.",
+      "derivedInstead": "Removed the `<br>`; the heading is now a single text run that wraps naturally against an explicit `max-w-[704px]`. Any replacement headline gets its line count from the measure, not from authored markup.",
+      "valueSource": "The target constrains the measure to an interval, and I took a value near its centre. Measured from reference.png: heading line 1 ink spans x=414..1028 and line 2 ink spans x=392..1049. Identifying the rendered face (the description's ink widths match Noto Sans Regular 18px to within 1px) let me compute exact shaped advances for Noto Sans Bold at 64px with the heading's -0.025em tracking: 'Turn scattered work' = 614.7px, 'into clear momentum' = 665.0px, 'Turn scattered work into' = 751.9px. These predict the reference ink extents to within ~0.5px, confirming the model. For the target's break to be the natural greedy break, max-width must be >= 665.0 (line 2 must fit) and < 751.9 ('into' must not fit on line 1). Midpoint of [665.0, 751.9) is 708.4; I snapped to 704px (44rem), the nearest round value, leaving 39px of headroom below and 48px above so neither failure mode is close.",
+      "pixelRisk": "None. At 704px the greedy line breaker produces exactly 'Turn scattered work' / 'into clear momentum', the same two lines and the same word order as the `<br>`. Both lines are centred inside the heading box, which is itself centred on x=720, so every glyph lands on the pixel column it occupied before."
+    },
+    {
+      "finding": "3",
+      "element": "heading",
+      "pinnedNow": "`whitespace-nowrap` made wrapping impossible, so the heading could never respond to a width rule.",
+      "derivedInstead": "Removed. The heading now uses normal wrapping so `max-w-[704px]` actually governs the line count.",
+      "valueSource": "Not a value - the class was only there to protect the `<br>`-authored lines, which no longer exist.",
+      "pixelRisk": "None with the `<br>` removed. Previously the heading box resolved to its max-content width of 665px (the longer of the two forced lines); it now resolves to 704px. Because the text is centre-aligned inside a box that is itself centred on x=720, widening the box does not move any glyph. I deliberately did not add `text-wrap: balance` or `pretty`, since the target's break is exactly the greedy break and a balancer could choose differently for other copy."
+    },
+    {
+      "finding": "4",
+      "element": "heading (and container)",
+      "pinnedNow": "The heading had no `max-width` at all; its width was whatever its container happened to be, so the container's width was silently doing the heading's job.",
+      "derivedInstead": "The heading carries its own `max-w-[704px]`. The container's measure was widened from 672px to the same 704px so it never clips the heading's own rule; the container keeps `w-full` so it is a measure, not a fixed box.",
+      "valueSource": "Same interval derivation as finding 2. The old 672px container width was itself only a guess that happened to clear the 665.0px line-2 advance by 7px - thin enough that a small metrics difference would have forced a third line. 704px is sourced from the target's own break constraints rather than from a Tailwind token.",
+      "pixelRisk": "None. Every child of the container is shrink-to-fit (eyebrow inline-flex, button group flex, metadata sized by `items-center`) or capped by its own smaller max-width (description at 640px), and the container remains centred on x=720. Widening 672 to 704 therefore changes no rendered geometry."
+    }
+  ],
+  "pixelDeviations": [],
+  "deliberatelyKept": [
+    "Section `w-[1440px] h-[720px]`: pinned on purpose. The brief specifies the hero is exactly 1440x720 desktop-only, so this is the fixed frame the centering mechanism resolves against, not a value that should adapt to content.",
+    "Description `max-w-[640px]`: kept as-is. It is already a derived construct - a width rule with natural wrapping, no `<br>`, no nowrap - and 640px sits inside the interval the target permits. Measured advances at Noto Sans Regular 18px: the first line 'Workalign brings ... so your' is 606.2px and adding the next word gives 654.5px, so any max-width in [606.2, 654.5) reproduces the target's break; 640px is comfortably inside it and I saw no reason to move a value that already works.",
+    "The vertical rhythm (`mt-6`, `mt-5`, `mt-8`, `mt-6`) and all paddings: pinned on purpose. These are content-independent spacing tokens - the gap between an eyebrow and a heading is a design decision, not something that should be computed from the copy. They already adapt correctly because they sit in normal flow above the centering mechanism.",
+    "The radial-gradient background (`ellipse 540px 300px at 50% 0%`): pinned on purpose. It is anchored to the section frame, not to the content block, so it must not track the copy.",
+    "Typography values (64px/68px heading, -0.025em tracking, 18px/28px description): pinned on purpose. These are the type scale itself; making them content-dependent (e.g. fluid clamps) would be inventing behaviour the target gives no evidence for on a fixed 1440px desktop canvas."
+  ]
+}

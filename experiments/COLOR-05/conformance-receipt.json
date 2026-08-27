@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "command": "node experiments/COLOR-05/run-conformance.js",
+  "status": "pass",
+  "development_attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-08-10T14:53:42.383Z",
+      "finished_at": "2026-08-10T14:53:43.411Z",
+      "passed": false,
+      "checks_total": 40,
+      "checks_passed": 35,
+      "failed_checks": [
+        {
+          "name": "required edge {\"kind\":\"text_pair\",\"a\":\"text-a\",\"b\":\"text-b\",\"site\":\"inline-colour-only\"}",
+          "detail": []
+        },
+        {
+          "name": "required edge {\"kind\":\"series_distinction\",\"a\":\"series-two\",\"b\":\"series-three\",\"site\":\"fixture-series\"}",
+          "detail": []
+        },
+        {
+          "name": "required edge {\"kind\":\"outline\",\"variant\":\"outer\",\"a\":\"outline-mark\",\"b\":\"fixture-bg\",\"site\":\"outline-control\"}",
+          "detail": []
+        },
+        {
+          "name": "required edge {\"kind\":\"outline\",\"variant\":\"inner\",\"a\":\"outline-mark\",\"b\":\"control-bg\",\"site\":\"outline-control\"}",
+          "detail": []
+        },
+        {
+          "name": "unexpected binding edges are reported and absent",
+          "detail": [
+            {
+              "kind": "text_pair",
+              "variant": null,
+              "a": "text-b",
+              "b": "text-a",
+              "site": "inline-colour-only",
+              "binding": true,
+              "threshold_key": "wcag.colour_only_distinction_minimum"
+            },
+            {
+              "kind": "series_distinction",
+              "variant": null,
+              "a": "series-three",
+              "b": "series-two",
+              "site": "fixture-series",
+              "binding": true,
+              "threshold_key": "wcag.colour_only_distinction_minimum"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "attempt": 2,
+      "started_at": "2026-08-10T14:54:26.366Z",
+      "finished_at": "2026-08-10T14:54:27.375Z",
+      "passed": true,
+      "checks_total": 40,
+      "checks_passed": 40,
+      "failed_checks": []
+    },
+    {
+      "attempt": 3,
+      "started_at": "2026-08-10T14:55:01.690Z",
+      "finished_at": "2026-08-10T14:55:02.718Z",
+      "passed": true,
+      "checks_total": 40,
+      "checks_passed": 40,
+      "failed_checks": []
+    },
+    {
+      "attempt": 4,
+      "started_at": "2026-08-10T15:00:55.121Z",
+      "finished_at": "2026-08-10T15:00:56.072Z",
+      "passed": false,
+      "checks_total": 56,
+      "checks_passed": 52,
+      "failed_checks": [
+        {
+          "name": "required edge {\"kind\":\"graphic_stroke\",\"a\":\"series-one\",\"b\":\"plot-bg\",\"site\":\"inherited-series-one\"}",
+          "detail": []
+        },
+        {
+          "name": "required edge {\"kind\":\"graphic_stroke\",\"a\":\"series-two\",\"b\":\"plot-bg\",\"site\":\"inherited-series-two\"}",
+          "detail": []
+        },
+        {
+          "name": "required edge {\"kind\":\"series_distinction\",\"a\":\"series-one\",\"b\":\"series-two\",\"site\":\"inherited-series\",\"binding\":false,\"reference_threshold_key\":\"engineering.series_pairwise_oklab_normal_minimum\"}",
+          "detail": []
+        },
+        {
+          "name": "nearest-ancestor series annotation is inherited",
+          "detail": []
+        }
+      ]
+    },
+    {
+      "attempt": 5,
+      "started_at": "2026-08-10T15:02:24.430Z",
+      "finished_at": "2026-08-10T15:02:25.389Z",
+      "passed": true,
+      "checks_total": 56,
+      "checks_passed": 56,
+      "failed_checks": []
+    },
+    {
+      "attempt": 6,
+      "started_at": "2026-08-10T15:02:30.387Z",
+      "finished_at": "2026-08-10T15:02:31.347Z",
+      "passed": true,
+      "checks_total": 56,
+      "checks_passed": 56,
+      "failed_checks": []
+    },
+    {
+      "attempt": 7,
+      "started_at": "2026-08-10T15:22:58.085Z",
+      "finished_at": "2026-08-10T15:22:59.206Z",
+      "passed": true,
+      "checks_total": 59,
+      "checks_passed": 59,
+      "failed_checks": []
+    },
+    {
+      "attempt": 8,
+      "started_at": "2026-08-10T15:23:03.841Z",
+      "finished_at": "2026-08-10T15:23:04.950Z",
+      "passed": true,
+      "checks_total": 59,
+      "checks_passed": 59,
+      "failed_checks": []
+    },
+    {
+      "attempt": 9,
+      "started_at": "2026-08-10T15:24:16.397Z",
+      "finished_at": "2026-08-10T15:24:17.554Z",
+      "passed": true,
+      "checks_total": 59,
+      "checks_passed": 59,
+      "failed_checks": []
+    }
+  ],
+  "consecutive_pass_runs": 5,
+  "test_counts": {
+    "checks_total": 59,
+    "checks_passed": 59,
+    "checks_failed": 0,
+    "required_edges": 23,
+    "required_exclusions": 2,
+    "forbidden_edges": 3,
+    "derived_edges": 34,
+    "derived_binding_edges": 17,
+    "semantic_edges": 6,
+    "dom_witnesses": 30,
+    "pixel_witnesses": 18
+  },
+  "unexpected_binding_edges": [],
+  "runtime": {
+    "chrome_version": "149.0.7827.102",
+    "chrome_executable_path": "/usr/bin/google-chrome-stable",
+    "chrome_executable_sha256": "04e973a4c359a87ef63871ec8726e08fabe9919c60f972d5ca6f56f80a2939ed"
+  },
+  "identity": {
+    "salt": 0,
+    "role_count": 23,
+    "unique_verified": true,
+    "two_colour_alias_free_verified": true,
+    "alpha_composite_alias_check": {
+      "method": "rounded sRGB source-over using each requested token alpha; aliases to participating layer roles are not third-role aliases",
+      "requested_alpha_by_role": {
+        "grand": 1,
+        "child": 1,
+        "flow-bg": 1,
+        "text-a": 1,
+        "text-b": 1,
+        "plot-bg": 1,
+        "series-one": 1,
+        "series-two": 1,
+        "series-three": 1,
+        "fixture-bg": 1,
+        "disabled-bg": 1,
+        "disabled-text": 1,
+        "alpha-base": 1,
+        "scrim": 0.62,
+        "inert-text": 1,
+        "svg-bg": 1,
+        "svg-fill": 1,
+        "svg-stroke": 1,
+        "alpha-panel": 0.58,
+        "alpha-text": 1,
+        "control-bg": 1,
+        "border-mark": 1,
+        "outline-mark": 1
+      },
+      "requested_alpha_values": [
+        0.58,
+        0.62,
+        1
+      ],
+      "two_layer": {
+        "combinations_checked": 529,
+        "alias_free_verified": true,
+        "aliases": []
+      },
+      "three_layer": {
+        "combinations_checked": 12167,
+        "alias_free_verified": true,
+        "aliases": []
+      }
+    },
+    "actual_exact_pixel_map_injective": true,
+    "observed_exact_roles": 20
+  },
+  "requested_css": {
+    "sha256": "b9e07d2f5028bbb8ab872eed7efad138079baf125817201b44d101943b557cf3",
+    "byte_length": 2451
+  },
+  "capture_floor": {
+    "required_replicates": 2,
+    "screenshots_byte_identical": true,
+    "screenshot_sha256": "115ae05630e83d57f2a09e63c6a3fe6721ea90aad6150f7acc0bb2a411c24ff3"
+  },
+  "inputs_sha256": {
+    "fixture_html": "7c9e5fb4cb480d98f415b5639455569f64a31631ffadae5e215f68e81f190854",
+    "derive_lib_js": "23d244db8da97c704e081ec3c2949edbf080271d3ca7d825d6d90b7e9f0e6415",
+    "conformance_policy_json": "1d4e0e2ea061395a7fd826a7fb9202ffa175f2dab72d5a183a0f233e5d4c759d",
+    "threshold_source_json": "4c3a3991f1d7272768d27e1ada3c759410dd73a820fa532558e12c7cbac995f9",
+    "runner_js": "a276520651dba12b8c4eee55ffd6e317aa25618676cd79445a7aa8c81ba450e8"
+  },
+  "evidence_shape": {
+    "dom_and_pixel_witnesses_separate": true,
+    "semantic_edges_separate": true,
+    "aggregate_score": null
+  },
+  "policy_semantics": {
+    "threshold_source": "/home/alvn/Documents/Riset/Workalign/experiments/COLOR-03/thresholds.json",
+    "pixel_support": {
+      "text_threshold_key": "instrument.text_probe_minimum_pixel_support",
+      "mark_threshold_key": "instrument.text_probe_minimum_pixel_support",
+      "shared_existing_threshold": true,
+      "decision": "COLOR-03 has no separate mark support key. Text and marks deliberately use its existing text support threshold so this layer introduces no new numeric threshold."
+    },
+    "text_pair_binding": "only_when_colour_only",
+    "series_distinction": {
+      "binding": false,
+      "measure": "oklab_distance",
+      "reference_threshold_key": "engineering.series_pairwise_oklab_normal_minimum",
+      "note": "Diagnostic normal-vision separation only. CVD simulation and redundant non-colour series cues are evaluated separately and are not inferred by this graph derivation policy."
+    }
+  },
+  "limitations": [
+    "Text-node pairing covers consecutive differently coloured nodes on the same rendered line. Non-colour cue detection is limited to rendered text-decoration line/style and font-style differences; interaction-only and author-intent cues require separate evaluation.",
+    "Series distinction requires direct or nearest-ancestor data-color-series grouping because visual proximity alone cannot establish shared data semantics.",
+    "Series distinction reports normal-vision OKLab separation as a diagnostic; CVD simulation and redundant non-colour cues require separate evaluation.",
+    "Pixel adjacency is exact-sentinel four-neighbour evidence; antialiased and composited boundary pixels remain unlabelled rather than guessed.",
+    "Large-text classification uses rendered CSS font size and weight; variable-font optical characteristics are outside the WCAG CSS-pixel rule.",
+    "The deriver handles local HTML and injected CSS at one declared viewport; responsive states require separate invocations."
+  ]
+}

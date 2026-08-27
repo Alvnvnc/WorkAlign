@@ -1,0 +1,76 @@
+{
+  "label": "alethia",
+  "source": "https://www.alethia.earth/",
+  "structure": {
+    "containerDisplay": "block",
+    "gridTemplateColumns": null,
+    "topLevelBlocks": 1,
+    "sideBySidePairs": 0,
+    "columnSplit": false,
+    "textBBox": {
+      "l": 28,
+      "r": 1412,
+      "widthShare": 0.9611
+    },
+    "textSide": "tengah",
+    "visualBlocks": 4,
+    "visualBBox": {
+      "l": -431,
+      "r": 1900,
+      "areaShare": 3.6454
+    },
+    "visualSide": "tengah",
+    "docHeightViewports": 14.97
+  },
+  "depth": {
+    "partialOverlapPairs": 719,
+    "maxOverlapFraction": 0.974,
+    "explicitZLevels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      9,
+      10
+    ],
+    "absolutePositioned": 47,
+    "transformed": 22,
+    "is3D": 0,
+    "maxNesting": 15
+  },
+  "decoration": {
+    "gradients": {
+      "count": 0,
+      "types": [],
+      "areaShare": 0
+    },
+    "textures": {
+      "count": 0
+    },
+    "shadows": {
+      "count": 0,
+      "medianBlurPx": null
+    },
+    "textShadows": 0,
+    "filters": 0,
+    "backdropFilters": 4,
+    "mixBlend": 2,
+    "svg": {
+      "count": 5,
+      "areaShare": 0.0053
+    },
+    "translucent": 12,
+    "radiusVariety": 6,
+    "radii": [
+      3,
+      4,
+      5,
+      8,
+      16,
+      53
+    ],
+    "borders": 0
+  }
+}

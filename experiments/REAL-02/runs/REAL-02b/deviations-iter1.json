@@ -1,0 +1,222 @@
+{
+  "iteration": 1,
+  "base": "REAL-02a/index.html (copied verbatim)",
+  "render": "runs/REAL-02b/iter1 (scale 0.740741, maxScroll 2000, docHeight 2900)",
+  "method": "programmatic pixel sampling of pack/frames/y*.png vs iter1/frames/y*.png + sweep-log dataEl/states diff",
+  "deviations": [
+    {
+      "element": "outro (Our Solutions block)",
+      "class": "geometri",
+      "observed": "internal offsets from the white panel top: chip 246px, heading ink 325px, cards 379px -> at y2700 (panel top 167) chip renders at abs y=413, heading ink 492, cards 546",
+      "expected": "ref panel top 181 at y2700; chip abs 245 (offset 64), heading ink abs 324 (offset 143), cards abs 544 (offset 363). Offsets identical at y2100/2400/2700 (64/143/363).",
+      "action": "02a copied the y2700 ABSOLUTE viewport coords into panel-relative offsets. Subtract the panel top: chip top 64, heading box top 135 (so 54px/53px ink lands at 143), cards top 363."
+    },
+    {
+      "element": "outro panel",
+      "class": "koreografi",
+      "observed": "white top = 782 / 475 / 167 at y2100 / 2400 / 2700 (easing curve `vh*(1-op) - 24*op`)",
+      "expected": "white top = 781 / 481 / 181 — exactly linear, oTop = vh - (y - 1981), pure 1:1 with scroll",
+      "action": "replace the eased outro ramp with oTop = vh - (vy - 1981), clamped at 0."
+    },
+    {
+      "element": "hero-title / hero-cta / hero-counter / hero paragraph",
+      "class": "koreografi",
+      "observed": "op = 1 at scrollY 300 (all hero copy still fully readable); copyOut ramp is p(y,300,620)",
+      "expected": "ref y0300 frame contains NO hero copy at all — fully faded and translated out well before y=300",
+      "action": "copyOut ramp -> p(y, 60, 260) with easeOut; opacity 0 by y=260."
+    },
+    {
+      "element": "nav",
+      "class": "koreografi",
+      "observed": "op = 0.102 at y300, reaching 0 only at y=320",
+      "expected": "nav invisible in ref y0300 frame",
+      "action": "navOut ramp -> p(y, 40, 190)."
+    },
+    {
+      "element": "hero-media (rock cluster placeholder)",
+      "class": "koreografi",
+      "observed": "scale 1.000 / rot 0deg at y300; scale 2.24 / rot -10.8deg at y600 (ramp starts at y=380)",
+      "expected": "ref transform matrices: y0 scale 0.988 rot -0.7deg; y300 scale 2.112 rot -16.1deg; y600 scale 3.032 rot -18.4deg. The macro push-in starts at y=0.",
+      "action": "scale = 1 + 2.03*(y/600)^0.75, rot = -18.4*(y/600)^0.20 over y 0..600, then hold."
+    },
+    {
+      "element": "hero-mid (OUR VISION interstitial)",
+      "class": "koreografi",
+      "observed": "op 0.925 at y300 (still easing in), scale 0.998",
+      "expected": "fully settled at y300 (ref frame is a clean, static composition), gone by y600",
+      "action": "midIn -> p(y,110,270), midOut -> p(y,400,560)."
+    },
+    {
+      "element": "iris / vision aperture (y600 macro frame)",
+      "class": "komposisi",
+      "observed": "at y600 the frame is a uniform blurred olive field; hero HUD reticles still visible; vision scene opacity = 0 (visionBgIn starts at 600)",
+      "expected": "ref y0600: near-black macro moss ring (#000200-#111702) with acid-green speckles (#a9b513,#bad516,#c1c846) framing a large neutral-gray blurred aperture (#a5a5a5) spanning roughly x340-1150 / y130-620",
+      "action": "bring visionBgIn forward to [430,700]; drive vision clip-path radius from the iris progress so it is ~34% at y600; blur+zoom the vision media while the aperture is small; iris ring opacity 1 at y600 and darker (near-black) with brighter green speckles; hero HUD/copy already gone by then."
+    },
+    {
+      "element": "vision-chip-1..4",
+      "class": "koreografi",
+      "observed": "op 0.775 / 0.355 / 0 / 0 at y900, still scaled 0.86-0.97 and offset; only settle at y1200",
+      "expected": "ref y0900: all four chips fully opaque at final position/scale (dots measured at 408,527 / 1049,527 / 46,698 / 840,749 — identical at y0900 and y1200)",
+      "action": "chip stagger -> easeOut(p(y, 520+c*40, 760+c*40)); all settled by y=880."
+    },
+    {
+      "element": "vision-title + vision label",
+      "class": "koreografi",
+      "observed": "title ink top 126 at y900 and ~124 at y1200 (moves 2px); opacity flat",
+      "expected": "ref title ink top 126 at y900 -> 74 at y1200 (rises 52px) while fading to ~0.5 alpha; the four chips do NOT move",
+      "action": "add a copy-only exit: translateY = -52 * p(y,900,1200) (continuing to -95 by y1420) and opacity 1 -> 0.5 over the same range, applied to label+title but not to the chips."
+    },
+    {
+      "element": "vision-title word reveal",
+      "class": "koreografi",
+      "observed": "word-by-word reveal still ~55% complete at y900 (later words at rgba .22-.6)",
+      "expected": "ref y0900: every one of the 5 lines reaches full paper #F5F4F2 (p99.5 luminance 244 on all lines) — reveal is COMPLETE at y900",
+      "action": "visionRead ramp -> [560,880] so the last word lands at y=880."
+    },
+    {
+      "element": "steps-heading / carbon-card / step-01..05",
+      "class": "koreografi",
+      "observed": "steps copy opacity 0.767 at y1500 and rows still translating; y1500 != y1800",
+      "expected": "ref y1500 and y1800 are pixel-identical (steps scene is fully pinned and fully settled from y1500 onward)",
+      "action": "pull all steps in-animations to complete by y=1460 (bg [1150,1400], heading [1240,1430], card [1270,1450], rows [1290+r*30, 1440+r*30])."
+    },
+    {
+      "element": "steps scene (during outro slide)",
+      "class": "koreografi",
+      "observed": "stepsCopy opacity multiplied by (1 - 0.85*p(y,2380,2760)) -> 0.79 at y2700",
+      "expected": "ref y1500 / y2100 / y2400 pixel bands are byte-identical above the outro edge (heading band p99.5 = 255.0, mean 179.5 in all three) — the steps scene never fades or blurs; the outro simply covers it",
+      "action": "remove the sOut fade entirely."
+    },
+    {
+      "element": "outro heading (Validating What the Ecosystem Does Naturally)",
+      "class": "tipografi",
+      "observed": "font-size 50px -> wraps 'Validating What the Ecosystem / Does Naturally'; ink height 42px, line1 width 685",
+      "expected": "ref wraps 'Validating What the / Ecosystem Does Naturally'; line1 ink 464px (30-494), line2 ink 624px (33-657), ink height 48, line pitch 53 -> Geist 500 @ 54px / lh 53 (measured: 54px gives 469.0 and 627.8 box width)",
+      "action": "font-size 50 -> 54px, container width 700 -> 700px keeps the break after 'the' (54px 'Validating What the Ecosystem' = 744.6 > 700)."
+    },
+    {
+      "element": "hero paragraph (Know your impact)",
+      "class": "tipografi",
+      "observed": "line widths 261 / 453 / 499, ink height 17 (font-size 20px)",
+      "expected": "ref line widths 295 / 510 / 562, ink height 21, line pitch 24 -> font-size ~22.5px (measured: 22px=291.4, 23px=304.7 for line 1)",
+      "action": "font-size 20 -> 22.5px, keep line-height 24px."
+    },
+    {
+      "element": "hero-title",
+      "class": "geometri",
+      "observed": "ink top 146 / 214 / 282 (box top 138)",
+      "expected": "ref ink top 149 / 216 / 285",
+      "action": "top 138 -> 141px (single-axis +3 shift; font-size 70 / lh 68 and all line widths already match)."
+    },
+    {
+      "element": "hero-cta",
+      "class": "geometri",
+      "observed": "box 28-204 x 386-441 (176 x 56); label-to-square gap 26px",
+      "expected": "ref box 28-185 x 386-443 (158 x 58); label ink 46-132, accent square 144-169 (26x26) -> gap 12px",
+      "action": "gap 26 -> 12px, height 56 -> 58px."
+    },
+    {
+      "element": "nav (Let's Talk square)",
+      "class": "tone",
+      "observed": "accent green #C6F19D, 24x20 at 1390-1413",
+      "expected": "ref is pure WHITE #ffffff with a dark arrow, 20x20 at 1392-1411",
+      "action": "background #fff, colour var(--deep2), size 20x20, right offset 28px."
+    },
+    {
+      "element": "carbon-card",
+      "class": "geometri",
+      "observed": "left 296 top 418 w 308 h 310; value '24' at font-size 34px",
+      "expected": "ref panel edges left 292, right 604, top 415, bottom 730 (312 x 315); '24' digit bbox 315-346 x 506-525 -> digit height 20px -> ~28px font",
+      "action": "left 292, top 415, width 312, height 315, padding 22px; '24' 34 -> 28px."
+    },
+    {
+      "element": "vision-chip-1..4 (dot + label)",
+      "class": "geometri",
+      "observed": "dot 38px at left 409/1050/47/841 top 528/528/699/750; label 10px/lh12 starting 8px after the dot",
+      "expected": "ref dot 40px at 408/1049/46/840, top 527/527/698/749; label ink starts x=459 for chip1 (11px gap) with line pitch 12 and 'REACH RECORD HIGH' ink width 100 -> ~9.5px mono",
+      "action": "dot 38 -> 40px, gap 8 -> 11px, chip font-size 10 -> 9.5px, chip positions shifted -1px."
+    },
+    {
+      "element": "steplist rows",
+      "class": "tipografi",
+      "observed": "list-mono line-height 17px",
+      "expected": "ref row-1 two lines have ink tops 325 and 341 -> pitch 16",
+      "action": "line-height 17 -> 16px (row pitch 58/59 already matches ref 58/59/58/60)."
+    },
+    {
+      "element": "steps-heading",
+      "class": "geometri",
+      "observed": "container top 160, line-height 31px",
+      "expected": "ref text ink tops 169 / 199 / 230 (pitch 30.5), arrow glyph ink 307-318 x 175-186",
+      "action": "container top 160 -> 165, line-height 31 -> 30.5px."
+    },
+    {
+      "element": "hero-mid heading + subcopy",
+      "class": "tipografi",
+      "observed": "heading 56px / lh 60, subcopy 19px / lh 24",
+      "expected": "ref heading ink 'From Data Chaos to' = 549px wide, 'Actionable Insights' = 532 -> ~62px (measured 60px gives 532.9 / 519.2); ink tops 353 / 414 / 476 -> pitch 61. Subcopy ink 485 and 252 -> ~22.3px; ink tops 562 / 586 -> pitch 24. Chip 'OUR VISION' box 672-767 x 294-317.",
+      "action": "heading 56 -> 62px / lh 61; subcopy 19 -> 22.3px / lh 24; chip font-size 11 -> 11.5px with 25px height."
+    },
+    {
+      "element": "tagchip (OUR SOLUTIONS)",
+      "class": "geometri",
+      "observed": "121 x 22 (padding 6/8/5, font 11px)",
+      "expected": "ref 28-148 x 845-869 = 121 x 25",
+      "action": "height 25px via line-height 25 + padding 0 8px, font-size 11.5px."
+    },
+    {
+      "element": "outro solution cards",
+      "class": "geometri",
+      "observed": "arrow circle 36px at right 36 / top 36; caption at left 29 / top 52",
+      "expected": "ref y2700 arrow circle ~34px, right offset 30, top offset 42; caption ink left 57 (=29 in-card), ink top 599 (=55 in-card)",
+      "action": "arrow 36 -> 34px, right 36 -> 30, top 36 -> 42."
+    },
+    {
+      "element": "vision media (sky / ridge / soil)",
+      "class": "tone",
+      "observed": "flat saturated green lobes over a light-gray sky; no earth band, no fog bank; foreground reads as one hue",
+      "expected": "ref y0900: neutral gray fog sky (#bebfbd -> #b4b4b2) down to ~y440; near-black fern silhouettes left (#1b2e19,#2f351a); a red-brown soil band across the right half at y600-680 (#928860,#482f25,#ab9382,#a08171,#695341); grass-green foreground (#949f71,#a5b36a,#84a053); white fog bank bottom-left",
+      "action": "add the brown soil band, darken the left fern mass, add a low fog bank, desaturate the mid-ground."
+    },
+    {
+      "element": "steps media",
+      "class": "tone",
+      "observed": "three oversized flat light-green ellipses, sky too light, no dark mass, mast reads as a thin bright line only",
+      "expected": "ref y1500: dense dark bush mass centre (#383c19,#687028,#7a8434) with acid highlights (#a3a84b), cool gray sky (#c4c4c5 -> #bdbdbf), dark wet rock field on the right (#5e5940,#2a2718,#43433 7), dark ground band bottom",
+      "action": "darken and shrink the foliage lobes, add a right-hand dark rock mass, add a dark ground band, raise contrast."
+    },
+    {
+      "element": "hero media (rocks)",
+      "class": "tone",
+      "observed": "very soft airbrushed olive ellipses; no silhouette definition",
+      "expected": "ref rock body #b69046/#79693f/#b9aa79/#c3af8e with green moss caps #798234/#a3ab5d/#5b730e and a hard dark silhouette against #101E10",
+      "action": "add a fine noise/speckle layer and a harder edge shadow; strengthen the moss cap on the upper-right of the main mass."
+    }
+  ],
+  "checked_and_correct": [
+    { "element": "page", "check": "width 1440, docHeight 2900, no horizontal overflow, maxScroll 2000 -> sweep scale 0.740741 lands exactly on 2000 at y=2700", "verdict": "OK" },
+    { "element": "hero background", "check": "#101E10 sampled at 4 corners of ref y0000", "verdict": "OK" },
+    { "element": "hero-title", "check": "Geist 500 70px / lh 68; measured span width 559.97 vs ref ink 551 (+bearings); line pitch 68 vs ref 67/69; left 28 (ink 30)", "verdict": "OK (only a +3px vertical shift needed)" },
+    { "element": "webfonts", "check": "document.fonts reports Geist 400/500/600 and Geist Mono 400/500 as 'loaded' in the render harness", "verdict": "OK" },
+    { "element": "nav links", "check": "SOLUTIONS 520-617, OUR TECH 639-728, COMPANY 749-811, RESOURCES 833-930; gap 22; Geist Mono 13px/.09em (measured 80.7 vs ref 80)", "verdict": "OK" },
+    { "element": "nav logo", "check": "mark+wordmark ink 35-156 x 22-48", "verdict": "OK" },
+    { "element": "hero-counter", "check": "pill 921,353 size 70x19 (ref 921-991 x 353-372); mono block ink 921-1118 starting y390 with 11px pitch", "verdict": "OK" },
+    { "element": "hero HUD pill -4.3", "check": "490,622 size 70x19 (ref 490-560 x 622-641)", "verdict": "OK" },
+    { "element": "vision-title", "check": "Geist 400 42px / lh 42 left 502 width 712; measured 619.3 vs ref line-1 ink 615; all five ref line breaks reproduced; line pitch 42", "verdict": "OK" },
+    { "element": "vision label", "check": "Geist Mono 12px/.09em: measured 140.8 vs ref 'BLOCKCHAIN-BACKED' ink 140; left 29, ink top 123", "verdict": "OK (lh 13 -> 12.5 only)" },
+    { "element": "steps-heading", "check": "Geist 500 32px: measured 289.1/301.8 vs ref ink 282/295; 3-line wrap 'Scientific Credibility / to Corporate Climate / Action'; text left 339", "verdict": "OK" },
+    { "element": "steplist", "check": "left 768, width 417 (right edge 1185 = ref 1184/1185); row pitch 58/59/59/59 vs ref 58/59/58/60; Geist Mono 16px/.08em measured 272 vs ref ink 267; number column and + glyph column align", "verdict": "OK" },
+    { "element": "outro cards", "check": "left card 28 w682, right card 729 w682 (right edge 1411 = ref 1411); top offset now 363", "verdict": "OK (only the block offset was wrong)" },
+    { "element": "outro slide rate", "check": "ref moves exactly 300px per 300 scroll; our rate was also ~1:1, only the easing tail and the entry point were off", "verdict": "OK in rate, fixed in offset" },
+    { "element": "carbon-card chart", "check": "6-point line + dashed projection + accent 2.2 tCO2e badge + JAN..JUN labels present and roughly co-located with ref", "verdict": "OK" },
+    { "element": "data-el coverage", "check": "all 16 required data-el attributes present and reported by the sweep harness at every y", "verdict": "OK" }
+  ],
+  "suspected_unverified": [
+    "Whether the vision copy at y1200 is genuinely at ~0.5 alpha or whether a media fog layer accounts for it — a global scene dimming of ~7% (bg 204->192, 107->77) is superimposed, so the copy alpha (0.51) is an inference from a two-layer composite model, not a direct read.",
+    "The reference document is far taller than 2700 (elements move 1:1 with scroll at y0-y600 in the states log, e.g. idx84 vy 852->552->252), so the reference is NOT a single pinned stage. Our fixed-stage + virtual-timeline architecture can match the 10 landmarks but not the underlying scroll model.",
+    "The exact aperture shape at y600 (ellipse vs circle, its centre) is estimated from a colour grid, not from an edge fit.",
+    "'YEARLY' and the axis labels inside the carbon card measure ~5px cap height in the reference, implying a ~7px font — suspiciously small; not acted on this iteration.",
+    "Reference rock-cluster transforms after y600 (scale 2.76 at y900, 2.57 at y1200, 3.20 from y1500) belong to elements whose parent opacity is 0; unclear whether they are still the hero rocks or a different hidden section."
+  ]
+}

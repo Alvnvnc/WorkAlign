@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "phase": "replication-locked-before-first-paired-capture",
+  "locked_at": "2026-08-12T14:27:32.768Z",
+  "command": "node experiments/THEME-TYPE-03/freeze.js",
+  "freezer_sha256": "0487d77adff37bc791e1997a5dad766522fc119cd7d15cc6aedca1de05347098",
+  "frozen_files_sha256": {
+    "experiments/THEME-TYPE-03/protocol.md": "238d4753e093063e3317e4637a43ec2323d2255a62b1d39add8aff6d8811b02a",
+    "experiments/THEME-TYPE-03/build-candidate.py": "00e409b3f9585c6ec0bb5cbbf42bad416eafb441a03fb1fc9745d449168b015f",
+    "experiments/THEME-TYPE-03/build-receipt.json": "47b7b5bd3b7e9d97ec17d1db67aa71a5006ffa605688781dc1a4633280d36ce4",
+    "experiments/THEME-TYPE-03/treatment.css": "4831fa464a4217746db59ccf7843fe65988bd7f4e283aa970674731ab988cf03",
+    "experiments/THEME-TYPE-03/candidate.html": "79ceeae63ee2e6ba40cab7890fc7f303eb0e9517a7679318d05fc692273e0762",
+    "experiments/THEME-TYPE-03/capture.js": "241f29c1c636e3af4e37d477e0b583e92b542a44c14782497a7d5b172b105753",
+    "experiments/THEME-TYPE-03/vet/vet-verdict.json": "4f0bef570bdcbe05ecdcd144eee0d05d849b92a81b806e795161adeb3ac57ba8",
+    "experiments/PROD-01/index.html": "971e08f015ac0ad533fee6bed98a6459caf942dcc8f3b6211aca8925b574a441",
+    "experiments/PROD-01/PROVENANCE.md": "b28195dc6e0b5eed880c024cfd8b324295c8a2900ac639eee1cb895594ab5436",
+    "experiments/PROD-01/vet/vet-verdict.json": "9cb6368e63503c075658c17d0e05d3d0a7aad4fd95e5b69f74338cfe558c3e72",
+    "experiments/PROD-01/responsive/check.json": "cc2acd53513040e69ea24420ee2be93631d0cd93e7aac83ec0a10dbda034e8ad",
+    "experiments/THEME-TYPE-01/themes.json": "abb668c0a166ff8ba452064df246a448652a57a07660b219fd20b03c8047e778",
+    "experiments/THEME-TYPE-02/decision.json": "86db185a9725220d6f788b4117d7a834eb58b21ba7b6d7580d208f1f333c96db",
+    "experiments/TYPE-COLOR-01/treatments.json": "1d170c69a0791bb665d7f360deffe3d6e468dd825414e6f1c304b096a748fb19",
+    "experiments/TYPE-COLOR-02/glyph-receipt.json": "8f96570120a965dd1ba6ee0699844df45f6df4256381a42418d6a93ad7185094",
+    "/usr/share/fonts/gsfonts/C059-Roman.otf": "e00cc7b88f0cf25ae43f0e48de39d0043fe042b55719a3ac32669ab3369542ec",
+    "/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf": "8381c33b9a44f066f2b99dba3d416a2342891e28c956a35dfd8d16ee2987e6d4",
+    "/usr/share/fonts/TTF/JetBrainsMono-Regular.ttf": "a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f"
+  },
+  "outputs_absent": true
+}

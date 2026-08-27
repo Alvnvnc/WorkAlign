@@ -1,0 +1,70 @@
+{
+ "url": "https://dreelio.framer.website/",
+ "rows": [
+  {
+   "tag": "div",
+   "id": "main",
+   "top": 0,
+   "bottom": 10015,
+   "h": 10015,
+   "pos": "static",
+   "struktural": false,
+   "tautan": 36,
+   "tombol": 0,
+   "judul": 12,
+   "teks": "Dreelio Features Benefits Pricing Blog Contact Us "
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "top": 0,
+   "bottom": 10015,
+   "h": 10015,
+   "pos": "relative",
+   "struktural": false,
+   "tautan": 36,
+   "tombol": 0,
+   "judul": 12,
+   "teks": "Dreelio Features Benefits Pricing Blog Contact Us "
+  },
+  {
+   "tag": "main",
+   "id": "",
+   "top": 0,
+   "bottom": 9244,
+   "h": 9244,
+   "pos": "relative",
+   "struktural": false,
+   "tautan": 15,
+   "tombol": 0,
+   "judul": 11,
+   "teks": "Run your freelance business like a pro All-in-one "
+  },
+  {
+   "tag": "section",
+   "id": "",
+   "top": 0,
+   "bottom": 1020,
+   "h": 1020,
+   "pos": "relative",
+   "struktural": false,
+   "tautan": 2,
+   "tombol": 0,
+   "judul": 1,
+   "teks": "Run your freelance business like a pro All-in-one "
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "top": 0,
+   "bottom": 10015,
+   "h": 10015,
+   "pos": "absolute",
+   "struktural": false,
+   "tautan": 0,
+   "tombol": 0,
+   "judul": 0,
+   "teks": ""
+  }
+ ]
+}

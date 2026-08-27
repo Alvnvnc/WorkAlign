@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1440, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah untuk Perkebunan Rakyat</title>
+<style>
+  /* ============================================================
+     PALET — empat warna dipilih untuk Rimbun, bukan diambil stok.
+     ground : #f2ead9 — krem hangat, meniru topsoil kering di permukaan kebun; bukan putih studio.
+     ink    : #241d15 — cokelat-hitam tak-jenuh, meniru tanah basah gelap di bawah permukaan; bukan #000 cetak.
+     muted  : #7a6d57 — taupe hangat serat-kayu-kering, cukup redup untuk teks sekunder tanpa jadi abu netral pabrikan.
+     accent : #b1502e — terakota bakar, warna lempung teroksidasi besi pada tanah tropis; sengaja BUKAN hijau-gelap+limau klise brief lingkungan.
+     ============================================================ */
+  :root{
+    --ground:#f2ead9;
+    --panel-base:#ece1cb; /* turunan ground, dasar panel ilustrasi */
+    --ink:#241d15;
+    --muted:#7a6d57;
+    --accent:#b1502e;
+
+    --fs-10:10px; --fs-11:11px; --fs-13:13px; --fs-17:17px; --fs-26:26px; --fs-52:52px;
+    --tr-10:0.14em; --tr-11:0.12em; --tr-13:0.08em; --tr-17:0em; --tr-26:-0.015em; --tr-52:-0.035em;
+
+    --font-display:'C059', serif;
+    --font-body:'Adwaita Sans', sans-serif;
+  }
+
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; width:100%; background:var(--ground); }
+  body{ font-family:var(--font-body); color:var(--ink); }
+  a{ color:inherit; }
+
+  [data-el="section"]{
+    position:relative;
+    width:100%;
+    min-height:900px;
+    background:var(--ground);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+  }
+
+  [data-el="container"]{
+    width:1332px;
+    max-width:calc(100% - 108px);
+    height:816px;
+    display:grid;
+    grid-template-columns:788px 490px;
+    column-gap:54px;
+    align-items:stretch;
+  }
+
+  .content-col{
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    min-width:0;
+  }
+
+  [data-el="eyebrow"]{
+    font-family:var(--font-body);
+    font-size:var(--fs-13);
+    letter-spacing:var(--tr-13);
+    text-transform:uppercase;
+    font-weight:600;
+    color:var(--accent);
+    margin:0 0 18px 0;
+  }
+
+  [data-el="heading"]{
+    font-family:var(--font-display);
+    font-size:var(--fs-52);
+    letter-spacing:var(--tr-52);
+    line-height:1.08;
+    font-weight:500;
+    color:var(--ink);
+    max-width:760px;
+    margin:0 0 24px 0;
+  }
+
+  [data-el="description"]{
+    font-family:var(--font-body);
+    font-size:var(--fs-17);
+    letter-spacing:var(--tr-17);
+    line-height:1.55;
+    color:var(--muted);
+    max-width:420px;
+    margin:0 0 42px 0;
+  }
+
+  [data-el="button-group"]{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:18px;
+    margin:0 0 42px 0;
+  }
+
+  .btn{
+    font-family:var(--font-body);
+    font-size:var(--fs-17);
+    letter-spacing:var(--tr-17);
+    font-weight:600;
+    text-decoration:none;
+    padding:18px 30px;
+    border-radius:999px;
+    display:inline-block;
+    line-height:1;
+  }
+
+  [data-el="primary-cta"]{
+    background:var(--accent);
+    color:var(--ground);
+    border:1px solid var(--accent);
+  }
+  [data-el="primary-cta"]:hover{ background:#96401f; border-color:#96401f; }
+
+  [data-el="secondary-cta"]{
+    background:transparent;
+    color:var(--ink);
+    border:1px solid rgba(36,29,21,0.4);
+  }
+  [data-el="secondary-cta"]:hover{ border-color:var(--ink); }
+
+  [data-el="metadata"]{
+    display:flex;
+    flex-wrap:wrap;
+    column-gap:0;
+    row-gap:18px;
+  }
+
+  .stat{ padding:0 24px; }
+  .stat:first-child{ padding-left:0; }
+  .stat:not(:first-child){ border-left:1px solid rgba(36,29,21,0.18); }
+
+  .stat-value{
+    display:block;
+    font-family:var(--font-body);
+    font-size:var(--fs-26);
+    letter-spacing:var(--tr-26);
+    font-weight:700;
+    color:var(--ink);
+    margin:0 0 6px 0;
+  }
+  .stat-label{
+    display:block;
+    font-family:var(--font-body);
+    font-size:var(--fs-11);
+    letter-spacing:var(--tr-11);
+    text-transform:uppercase;
+    font-weight:600;
+    color:var(--muted);
+    max-width:150px;
+    line-height:1.35;
+  }
+
+  .illustration-col{
+    height:100%;
+    display:flex;
+    align-items:stretch;
+    justify-content:center;
+  }
+  .plot-panel{ width:490px; height:816px; display:block; }
+
+  .panel-plate-text{
+    font-family:var(--font-body);
+    font-size:var(--fs-11);
+    letter-spacing:var(--tr-11);
+    font-weight:600;
+    fill:var(--ground);
+  }
+  .panel-caption-text{
+    font-family:var(--font-body);
+    font-size:var(--fs-10);
+    letter-spacing:var(--tr-10);
+    font-weight:600;
+    fill:var(--ground);
+  }
+  .legend-title-text{
+    font-family:var(--font-body);
+    font-size:var(--fs-10);
+    letter-spacing:var(--tr-10);
+    font-weight:700;
+    fill:var(--ground);
+  }
+  .legend-label-text{
+    font-family:var(--font-body);
+    font-size:var(--fs-10);
+    letter-spacing:var(--tr-10);
+    font-weight:600;
+    fill:var(--ground);
+  }
+</style>
+</head>
+<body>
+<section data-el="section">
+  <div data-el="container">
+    <div class="content-col">
+      <p data-el="eyebrow">Pemantauan Karbon Tanah</p>
+      <h1 data-el="heading">Karbon tanah kebun rakyat, akhirnya bisa dihitung.</h1>
+      <p data-el="description">Rimbun memantau simpanan karbon tanah pada kebun sawit dan kopi rakyat memakai sensor lapangan dan citra satelit, lalu menerbitkan laporan yang bisa diverifikasi pembeli karbon.</p>
+      <div data-el="button-group">
+        <a data-el="primary-cta" class="btn" href="#mulai">Jadwalkan pemantauan</a>
+        <a data-el="secondary-cta" class="btn" href="#metodologi">Lihat metodologi</a>
+      </div>
+      <div data-el="metadata">
+        <div class="stat">
+          <span class="stat-value">12.400 ha</span>
+          <span class="stat-label">Lahan kebun rakyat dipantau</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">3.240</span>
+          <span class="stat-label">Petani mitra terdaftar</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">±0,3 t</span>
+          <span class="stat-label">Margin akurasi per hektar</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="illustration-col">
+      <svg class="plot-panel" viewBox="0 0 490 816" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Peta plot pemantauan karbon tanah dengan grid plot dan status terverifikasi">
+        <defs>
+          <pattern id="contour" width="34" height="34" patternUnits="userSpaceOnUse" patternTransform="rotate(8)">
+            <path d="M-6 8 C2 0,10 16,18 8 S34 0,42 8" stroke="#241d15" stroke-width="1.3" fill="none" opacity="0.3"/>
+            <path d="M-6 24 C2 16,10 32,18 24 S34 16,42 24" stroke="#241d15" stroke-width="1.1" fill="none" opacity="0.2"/>
+          </pattern>
+        </defs>
+
+        <!-- D1: bidang latar besar dengan struktur garis kontur terlihat -->
+        <rect x="0" y="0" width="490" height="816" rx="5" fill="var(--panel-base)"/>
+        <rect x="0" y="0" width="490" height="816" rx="5" fill="url(#contour)"/>
+
+        <!-- Label plat atas (D3: label mikro di atas plat rata, bukan langsung di tekstur) -->
+        <rect x="24" y="24" width="200" height="30" rx="5" fill="#241d15"/>
+        <text x="36" y="44" class="panel-plate-text">PETA PLOT AKTIF</text>
+
+        <rect x="236" y="24" width="230" height="30" rx="5" fill="#241d15"/>
+        <text x="248" y="44" class="panel-plate-text">PEMBARUAN HARIAN</text>
+
+        <!-- D2: grid unit kecil berulang dengan batas terlihat — 12 sel plot -->
+        <rect x="24" y="72" width="139.3" height="147" rx="5" fill="#241d15" fill-opacity="0.18" stroke="#241d15" stroke-opacity="0.35" stroke-width="1"/>
+        <rect x="175.3" y="72" width="139.3" height="147" rx="5" fill="#241d15" fill-opacity="0.42" stroke="#241d15" stroke-opacity="0.35" stroke-width="1"/>
+        <rect x="326.7" y="72" width="139.3" height="147" rx="5" fill="#241d15" fill-opacity="0.18" stroke="#241d15" stroke-opacity="0.35" stroke-width="1"/>
+
+        <rect x="24" y="231" width="139.3" height="147" rx="5" fill="#241d15" fill-opacity="0.42" stroke="#241d15" stroke-opacity="0.35" stroke-width="1"/>
+        <rect x="175.3" y="231" width="139.3" height="147" rx="5" fill="#b1502e" fill-opacity="0.32" stroke="#b1502e" stroke-opacity="0.7" stroke-width="1.5"/>
+        <rect x="326.7" y="231" width="139.3" height="147" rx="5" fill="#241d15" fill-opacity="0.18" stroke="#241d15" stroke-opacity="0.35" stroke-width="1"/>
+
+        <rect x="24" y="390" width="139.3" height="147" rx="5" fill="#b1502e" fill-opacity="0.32" stroke="#b1502e" stroke-opacity="0.7" stroke-width="1.5"/>
+        <rect x="175.3" y="390" width="139.3" height="147" rx="5" fill="#241d15" fill-opacity="0.18" stroke="#241d15" stroke-opacity="0.35" stroke-width="1"/>
+        <rect x="326.7" y="390" width="139.3" height="147" rx="5" fill="#241d15" fill-opacity="0.42" stroke="#241d15" stroke-opacity="0.35" stroke-width="1"/>
+
+        <rect x="24" y="549" width="139.3" height="147" rx="5" fill="#241d15" fill-opacity="0.18" stroke="#241d15" stroke-opacity="0.35" stroke-width="1"/>
+        <rect x="175.3" y="549" width="139.3" height="147" rx="5" fill="#241d15" fill-opacity="0.42" stroke="#241d15" stroke-opacity="0.35" stroke-width="1"/>
+        <rect x="326.7" y="549" width="139.3" height="147" rx="5" fill="#241d15" fill-opacity="0.18" stroke="#241d15" stroke-opacity="0.35" stroke-width="1"/>
+
+        <!-- D3: label mikro pada plot terverifikasi, masing-masing di atas plat sendiri -->
+        <rect x="183.3" y="348" width="124" height="24" rx="5" fill="#241d15"/>
+        <text x="191.3" y="364" class="panel-caption-text">B-05 · −3,4 t/ha</text>
+
+        <rect x="32" y="507" width="124" height="24" rx="5" fill="#241d15"/>
+        <text x="40" y="523" class="panel-caption-text">D-11 · −2,1 t/ha</text>
+
+        <!-- Legenda: plat rata sendiri di bagian bawah panel -->
+        <rect x="24" y="714" width="442" height="78" rx="5" fill="#241d15"/>
+        <text x="40" y="738" class="legend-title-text">SIMPANAN KARBON PER PLOT</text>
+
+        <circle cx="40" cy="764" r="5" fill="#f2ead9" fill-opacity="0.28"/>
+        <text x="52" y="768" class="legend-label-text">RENDAH</text>
+
+        <circle cx="176" cy="764" r="5" fill="#f2ead9" fill-opacity="0.62"/>
+        <text x="188" y="768" class="legend-label-text">SEDANG</text>
+
+        <circle cx="312" cy="764" r="5" fill="#b1502e"/>
+        <text x="324" y="768" class="legend-label-text">TINGGI</text>
+      </svg>
+    </div>
+  </div>
+</section>
+</body>
+</html>

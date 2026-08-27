@@ -1,0 +1,1265 @@
+{
+  "sites": {
+    "alethia": {
+      "holdFloor": {
+        "rep1": {
+          "dyPx": 0.000030517578125,
+          "dxPx": 0.00006103515625,
+          "dOpacity": 0,
+          "dScale": 0.017052964809592175
+        },
+        "rep2": {
+          "dyPx": 0.000030517578125,
+          "dxPx": 0.00006103515625,
+          "dOpacity": 0,
+          "dScale": 0.01671597803274738
+        }
+      },
+      "timeDriven": {
+        "rep1": [
+          "c-div-x-6",
+          "c-div-x-4",
+          "c-div-x-3"
+        ],
+        "rep2": [
+          "c-div-x-6",
+          "c-div-x-4",
+          "c-div-x-3"
+        ]
+      },
+      "hysteresisCount": {
+        "rep1": 14,
+        "rep2": 13
+      },
+      "hysteresisMaxDy": {
+        "rep1": 74,
+        "rep2": 74
+      },
+      "replicateFloor": {
+        "tracked": [
+          24,
+          24
+        ],
+        "matched": 24,
+        "classExact": "24/24",
+        "dRatio": 0,
+        "dBpPx": 0,
+        "dOriginPx": 0,
+        "classDrift": []
+      },
+      "counts": {
+        "corpus": 24,
+        "content": 13,
+        "chrome": 10,
+        "overlay": 1,
+        "independentDecisions": 10
+      },
+      "contentBuckets": {
+        "flow": 4,
+        "affixed": 9,
+        "parallax": 0
+      },
+      "contentRatios": [
+        -1,
+        0
+      ],
+      "contentWithFade": [
+        {
+          "id": "t-where-ecosystem-science-and-",
+          "seg": [
+            [
+              0,
+              50,
+              -0.0185
+            ],
+            [
+              50,
+              100,
+              -0.0015
+            ]
+          ]
+        },
+        {
+          "id": "t-from-data-chaos-to-science-b",
+          "seg": [
+            [
+              0,
+              300,
+              0.0041
+            ],
+            [
+              300,
+              500,
+              -0.0011
+            ],
+            [
+              500,
+              600,
+              -0.0071
+            ]
+          ]
+        },
+        {
+          "id": "t-scroll-to-discover",
+          "seg": [
+            [
+              0,
+              50,
+              -0.0185
+            ],
+            [
+              50,
+              100,
+              -0.0015
+            ]
+          ]
+        },
+        {
+          "id": "t-let-s-talk-2",
+          "seg": [
+            [
+              0,
+              50,
+              -0.0185
+            ],
+            [
+              50,
+              100,
+              -0.0015
+            ]
+          ]
+        },
+        {
+          "id": "t-our-vision",
+          "seg": [
+            [
+              0,
+              300,
+              0.0042
+            ],
+            [
+              300,
+              500,
+              -0.0017
+            ],
+            [
+              500,
+              600,
+              -0.0057
+            ]
+          ]
+        },
+        {
+          "id": "m-video-scan-webm",
+          "seg": [
+            [
+              0,
+              50,
+              -0.0185
+            ],
+            [
+              50,
+              100,
+              -0.0015
+            ]
+          ]
+        },
+        {
+          "id": "m-svg-2",
+          "seg": [
+            [
+              0,
+              50,
+              -0.0185
+            ],
+            [
+              50,
+              100,
+              -0.0015
+            ]
+          ]
+        },
+        {
+          "id": "c-div-x-2",
+          "seg": [
+            [
+              0,
+              50,
+              -0.0185
+            ],
+            [
+              50,
+              100,
+              -0.0015
+            ]
+          ]
+        }
+      ],
+      "contentWithScale": [
+        {
+          "id": "c-div-x-2",
+          "seg": [
+            [
+              0,
+              50,
+              0.00185
+            ]
+          ]
+        }
+      ],
+      "contentWithRotate": [],
+      "contentWithIntermediateRatio": [
+        {
+          "id": "t-from-data-chaos-to-science-b",
+          "seg": [
+            [
+              0,
+              400,
+              -0.2
+            ],
+            [
+              400,
+              600,
+              -0.32
+            ]
+          ]
+        },
+        {
+          "id": "t-our-vision",
+          "seg": [
+            [
+              0,
+              350,
+              -0.22
+            ],
+            [
+              350,
+              550,
+              -0.25
+            ],
+            [
+              550,
+              600,
+              -0.2
+            ]
+          ]
+        },
+        {
+          "id": "m-img-sdgix7vy0jdod0rxccv40axo",
+          "seg": [
+            [
+              0,
+              250,
+              0.41
+            ],
+            [
+              250,
+              600,
+              1.4
+            ],
+            [
+              600,
+              650,
+              0.23
+            ]
+          ]
+        },
+        {
+          "id": "m-img-s8qqxboakbhqttr895qr17zl",
+          "seg": [
+            [
+              0,
+              50,
+              0.68
+            ],
+            [
+              50,
+              600,
+              0.9
+            ],
+            [
+              600,
+              650,
+              0.16
+            ]
+          ]
+        },
+        {
+          "id": "m-img-ezvhos2tsmjnztlr4qtiecbg",
+          "seg": [
+            [
+              0,
+              250,
+              -0.05
+            ],
+            [
+              250,
+              550,
+              -0.55
+            ],
+            [
+              550,
+              600,
+              -0.58
+            ]
+          ]
+        }
+      ],
+      "contentWithBoxScale": [
+        {
+          "id": "m-video-scan-webm",
+          "seg": [
+            [
+              0,
+              50,
+              0.00185
+            ]
+          ]
+        },
+        {
+          "id": "m-img-sdgix7vy0jdod0rxccv40axo",
+          "seg": [
+            [
+              0,
+              50,
+              0.00179
+            ],
+            [
+              50,
+              300,
+              0.00456
+            ],
+            [
+              300,
+              1050,
+              0.00043
+            ]
+          ]
+        },
+        {
+          "id": "m-img-s8qqxboakbhqttr895qr17zl",
+          "seg": [
+            [
+              0,
+              50,
+              0.00692
+            ],
+            [
+              50,
+              250,
+              0.01116
+            ]
+          ]
+        },
+        {
+          "id": "m-img-ezvhos2tsmjnztlr4qtiecbg",
+          "seg": [
+            [
+              0,
+              350,
+              0.00559
+            ],
+            [
+              350,
+              750,
+              0.00216
+            ]
+          ]
+        },
+        {
+          "id": "c-div-x-2",
+          "seg": [
+            [
+              0,
+              50,
+              0.00185
+            ]
+          ]
+        }
+      ],
+      "contentWithDrift": [
+        {
+          "id": "m-img-sdgix7vy0jdod0rxccv40axo",
+          "seg": [
+            [
+              0,
+              250,
+              0.64
+            ],
+            [
+              250,
+              600,
+              1.93
+            ],
+            [
+              600,
+              650,
+              0.31
+            ]
+          ]
+        },
+        {
+          "id": "m-img-s8qqxboakbhqttr895qr17zl",
+          "seg": [
+            [
+              0,
+              250,
+              -0.73
+            ],
+            [
+              250,
+              600,
+              -2.4
+            ],
+            [
+              600,
+              650,
+              -0.45
+            ]
+          ]
+        },
+        {
+          "id": "m-img-ezvhos2tsmjnztlr4qtiecbg",
+          "seg": [
+            [
+              0,
+              250,
+              0.84
+            ],
+            [
+              250,
+              650,
+              1.69
+            ]
+          ]
+        }
+      ],
+      "chromeBehaviour": [
+        {
+          "id": "t-let-s-talk",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -1.48
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "t-solutions",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -1.48
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "t-resources",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -1.48
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "t-our-tech",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -1.48
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "t-company",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -1.48
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "m-svg",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -1.48
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "m-svg-3",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -1.48
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "m-svg-4",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -1.48
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "m-svg-5",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -1.48
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "c-div-solutionsour",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -1.48
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        }
+      ],
+      "signatureGroups": [
+        [
+          "t-where-ecosystem-science-and-",
+          "t-scroll-to-discover",
+          "t-let-s-talk-2",
+          "m-svg-2"
+        ],
+        [
+          "t-from-data-chaos-to-science-b"
+        ],
+        [
+          "t-our-vision"
+        ],
+        [
+          "m-canvas"
+        ],
+        [
+          "m-video-scan-webm"
+        ],
+        [
+          "m-img-sdgix7vy0jdod0rxccv40axo"
+        ],
+        [
+          "m-img-s8qqxboakbhqttr895qr17zl"
+        ],
+        [
+          "m-img-ezvhos2tsmjnztlr4qtiecbg"
+        ],
+        [
+          "c-div-x-2"
+        ],
+        [
+          "c-div-01-gold-stan"
+        ]
+      ]
+    },
+    "pachama": {
+      "holdFloor": {
+        "rep1": {
+          "dyPx": 0,
+          "dxPx": 0,
+          "dOpacity": 0,
+          "dScale": 0
+        },
+        "rep2": {
+          "dyPx": 0,
+          "dxPx": 0,
+          "dOpacity": 0,
+          "dScale": 0
+        }
+      },
+      "timeDriven": {
+        "rep1": [],
+        "rep2": []
+      },
+      "hysteresisCount": {
+        "rep1": 0,
+        "rep2": 0
+      },
+      "hysteresisMaxDy": {
+        "rep1": 0,
+        "rep2": 0
+      },
+      "replicateFloor": {
+        "tracked": [
+          29,
+          29
+        ],
+        "matched": 29,
+        "classExact": "29/29",
+        "dRatio": 0,
+        "dBpPx": 0,
+        "dOriginPx": 0,
+        "classDrift": []
+      },
+      "counts": {
+        "corpus": 29,
+        "content": 10,
+        "chrome": 17,
+        "overlay": 2,
+        "independentDecisions": 1
+      },
+      "contentBuckets": {
+        "flow": 10,
+        "affixed": 0,
+        "parallax": 0
+      },
+      "contentRatios": [
+        -1
+      ],
+      "contentWithFade": [],
+      "contentWithScale": [],
+      "contentWithRotate": [],
+      "contentWithIntermediateRatio": [],
+      "contentWithBoxScale": [],
+      "contentWithDrift": [],
+      "chromeBehaviour": [
+        {
+          "id": "t-the-2026-state-of-the-volunt",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -3.04
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "t-why-carbon-direct",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -3.04
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "t-get-started",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -3.04
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "t-resources",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -3.04
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "t-solutions",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -3.04
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "t-platform",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -3.04
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "t-log-in",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -3.04
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "m-svg",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -3.04
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "m-svg-2",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -3.04
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "m-svg-3",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -3.04
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "c-div-framer-searc",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -3.04
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "c-div-why-carbon-d",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -3.04
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "c-div-x-2",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -3.04
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "c-div-x-4",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -3.04
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "c-div-x-5",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -3.04
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "c-div-x-6",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -3.04
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "c-div-x-7",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -3.04
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        }
+      ],
+      "signatureGroups": [
+        [
+          "t-measure-reduce-and-remove-yo",
+          "t-climate",
+          "t-action",
+          "t-get-started-2",
+          "m-img-rm23neynxc7k7xqxnyk21glb",
+          "m-svg-4",
+          "m-svg-5",
+          "c-div-x",
+          "c-div-go-from-clim",
+          "c-div-x-3"
+        ]
+      ]
+    },
+    "watershed": {
+      "holdFloor": {
+        "rep1": {
+          "dyPx": 1.235356330871582,
+          "dxPx": 0,
+          "dOpacity": 0,
+          "dScale": 0
+        },
+        "rep2": {
+          "dyPx": 0,
+          "dxPx": 0,
+          "dOpacity": 0,
+          "dScale": 0
+        }
+      },
+      "timeDriven": {
+        "rep1": [
+          "t-guide",
+          "t-ai-s-impact-on-your-corporat",
+          "t-download-now"
+        ],
+        "rep2": []
+      },
+      "hysteresisCount": {
+        "rep1": 0,
+        "rep2": 0
+      },
+      "hysteresisMaxDy": {
+        "rep1": 0,
+        "rep2": 0
+      },
+      "replicateFloor": {
+        "tracked": [
+          36,
+          36
+        ],
+        "matched": 36,
+        "classExact": "36/36",
+        "dRatio": 0,
+        "dBpPx": 0,
+        "dOriginPx": 0,
+        "classDrift": []
+      },
+      "counts": {
+        "corpus": 36,
+        "content": 23,
+        "chrome": 8,
+        "overlay": 5,
+        "independentDecisions": 1
+      },
+      "contentBuckets": {
+        "flow": 23,
+        "affixed": 0,
+        "parallax": 0
+      },
+      "contentRatios": [
+        -1
+      ],
+      "contentWithFade": [],
+      "contentWithScale": [],
+      "contentWithRotate": [],
+      "contentWithIntermediateRatio": [],
+      "contentWithBoxScale": [],
+      "contentWithDrift": [],
+      "chromeBehaviour": [
+        {
+          "id": "t-request-a-demo",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -0.8
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "t-resources",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -0.8
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "t-company",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -0.8
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "t-solutions",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -0.8
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "t-sign-in",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -0.8
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "t-platform",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -0.8
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "m-svg",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -0.8
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "c-div-x-2",
+          "ratio": 0,
+          "cy": [
+            [
+              0,
+              50,
+              -0.8
+            ],
+            [
+              50,
+              2000,
+              0
+            ]
+          ]
+        }
+      ],
+      "signatureGroups": [
+        [
+          "t-insights-today-impact-for-ge",
+          "t-watershed-is-the-trusted-pla",
+          "t-request-a-demo-2",
+          "t-take-a-tour",
+          "m-bg-linear-gradient-rgb-255-2",
+          "m-canvas",
+          "m-img-be602b0c54ef74d2d3bc7ba6",
+          "m-bg-dither-pattern-png",
+          "m-bg-dither-pattern-png-2",
+          "m-bg-dither-pattern-png-3",
+          "m-img-271e6d62b2699a1fed2270f2",
+          "m-img-653244ca4b06596b89d8c127",
+          "m-img-18cca8a28debda1b24f7873b",
+          "m-img-5635442a1f86f5ebd75b6ce2",
+          "m-img-59bb07a7f2b282074b29ab70",
+          "m-img-cba4da093605bea526ee81db",
+          "m-svg-2",
+          "c-div-x",
+          "c-div-x-3",
+          "c-div-x-4",
+          "c-div-x-5",
+          "c-div-x-6",
+          "c-div-x-7"
+        ]
+      ]
+    }
+  },
+  "convergence": {
+    "Q1 hero content ever parallax": {
+      "values": {
+        "alethia": true,
+        "pachama": false,
+        "watershed": false
+      },
+      "agreeing": 2
+    },
+    "Q2 hero content ratios observed": {
+      "values": {
+        "alethia": true,
+        "pachama": true,
+        "watershed": true
+      },
+      "agreeing": 3
+    },
+    "Q3 hero content scroll-driven scale": {
+      "values": {
+        "alethia": true,
+        "pachama": false,
+        "watershed": false
+      },
+      "agreeing": 2
+    },
+    "Q4 hero content scroll-driven rotate": {
+      "values": {
+        "alethia": false,
+        "pachama": false,
+        "watershed": false
+      },
+      "agreeing": 3
+    },
+    "Q5 hero content scroll-driven fade": {
+      "values": {
+        "alethia": true,
+        "pachama": false,
+        "watershed": false
+      },
+      "agreeing": 2
+    },
+    "Q6 chrome affixed at top": {
+      "values": {
+        "alethia": true,
+        "pachama": true,
+        "watershed": true
+      },
+      "agreeing": 3
+    },
+    "Q7 hero content horizontal drift": {
+      "values": {
+        "alethia": true,
+        "pachama": false,
+        "watershed": false
+      },
+      "agreeing": 2
+    }
+  }
+}

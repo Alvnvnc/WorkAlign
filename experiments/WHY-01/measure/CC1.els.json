@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgb(243, 240, 233)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, terukur dan bisa dipercaya. Rimbun memetakan karbon tanah pada kebun "
+  },
+  "container": {
+    "box": {
+      "x": 144,
+      "y": 25,
+      "width": 1152,
+      "height": 850
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, terukur dan bisa dipercaya. Rimbun memetakan karbon tanah pada kebun "
+  },
+  "eyebrow": {
+    "box": {
+      "x": 144,
+      "y": 247,
+      "width": 600,
+      "height": 16
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "700",
+      "lineHeight": "15.6px",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH"
+  },
+  "heading": {
+    "box": {
+      "x": 144,
+      "y": 281,
+      "width": 600,
+      "height": 172
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "400",
+      "lineHeight": "57.2px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah kebun rakyat, terukur dan bisa dipercaya."
+  },
+  "description": {
+    "box": {
+      "x": 144,
+      "y": 477,
+      "width": 420,
+      "height": 79
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgba(28, 35, 30, 0.82)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgba(28, 35, 30, 0.82)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun memetakan karbon tanah pada kebun rakyat, lalu menyusunnya jadi laporan siap-verifikasi untuk pasar karbon."
+  },
+  "button-group": {
+    "box": {
+      "x": 144,
+      "y": 598,
+      "width": 600,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan Demo Lihat Metodologi"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 144,
+      "y": 598,
+      "width": 203,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "17px",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(176, 74, 30)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(176, 74, 30)",
+      "textAlign": "center"
+    },
+    "text": "Jadwalkan Demo"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 365,
+      "y": 598,
+      "width": 200,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "17px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Lihat Metodologi"
+  },
+  "metadata": {
+    "box": {
+      "x": 811,
+      "y": 658,
+      "width": 460,
+      "height": 192
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "18.500HA Lahan terpantau 4.120PETANI Mitra terhubung ±0,4TC/HA Presisi pengukuran"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pinggan — Katering Kantor Harian</title>
+<style>
+  :root{
+    --cream: #fbf3e7;
+    --cream-2: #f4e5d0;
+    --charcoal: #2b241d;
+    --brown: #6b4a2f;
+    --terracotta: #c1622f;
+    --terracotta-dark: #9c4a1f;
+    --olive: #6f7a4a;
+    --gold: #d9a441;
+    --white: #ffffff;
+  }
+
+  *{ box-sizing: border-box; }
+
+  html, body{
+    margin: 0;
+    padding: 0;
+  }
+
+  body{
+    font-family: Georgia, 'Times New Roman', serif;
+    background: var(--cream);
+    color: var(--charcoal);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  [data-el="section"]{
+    position: relative;
+    min-height: 900px;
+    width: 100%;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 88% 12%, rgba(217,164,65,0.35) 0%, rgba(217,164,65,0) 42%),
+      radial-gradient(circle at 95% 80%, rgba(193,98,47,0.18) 0%, rgba(193,98,47,0) 45%),
+      linear-gradient(180deg, var(--cream) 0%, var(--cream-2) 100%);
+    display: flex;
+    align-items: center;
+  }
+
+  [data-el="section"]::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+      repeating-linear-gradient(45deg, rgba(107,74,47,0.025) 0, rgba(107,74,47,0.025) 2px, transparent 2px, transparent 14px);
+    pointer-events: none;
+  }
+
+  [data-el="container"]{
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 64px;
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    align-items: center;
+    gap: 48px;
+  }
+
+  .text-col{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 620px;
+  }
+
+  [data-el="eyebrow"]{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Trebuchet MS', Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--terracotta-dark);
+    background: rgba(193,98,47,0.1);
+    border: 1px solid rgba(193,98,47,0.28);
+    padding: 8px 16px 8px 12px;
+    border-radius: 999px;
+    margin-bottom: 26px;
+  }
+
+  [data-el="eyebrow"] svg{
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+  }
+
+  [data-el="heading"]{
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 58px;
+    line-height: 1.08;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--charcoal);
+    margin: 0 0 24px 0;
+  }
+
+  [data-el="heading"] em{
+    font-style: normal;
+    color: var(--terracotta-dark);
+    position: relative;
+    white-space: nowrap;
+  }
+
+  [data-el="heading"] .underline-swash{
+    position: absolute;
+    left: -2%;
+    bottom: -6px;
+    width: 104%;
+    height: 10px;
+  }
+
+  [data-el="description"]{
+    font-family: 'Trebuchet MS', Helvetica, Arial, sans-serif;
+    font-size: 19px;
+    line-height: 1.65;
+    color: var(--brown);
+    margin: 0 0 38px 0;
+    max-width: 520px;
+  }
+
+  [data-el="button-group"]{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 44px;
+    flex-wrap: wrap;
+  }
+
+  [data-el="primary-cta"]{
+    font-family: 'Trebuchet MS', Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--white);
+    background: linear-gradient(135deg, var(--terracotta) 0%, var(--terracotta-dark) 100%);
+    border: none;
+    padding: 18px 34px;
+    border-radius: 12px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 14px 28px -10px rgba(156,74,31,0.55);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  [data-el="primary-cta"]:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 18px 32px -10px rgba(156,74,31,0.62);
+  }
+
+  [data-el="primary-cta"] svg{
+    width: 18px;
+    height: 18px;
+  }
+
+  [data-el="secondary-cta"]{
+    font-family: 'Trebuchet MS', Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--charcoal);
+    background: transparent;
+    border: 2px solid rgba(43,36,29,0.18);
+    padding: 16px 30px;
+    border-radius: 12px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: border-color 0.15s ease, background 0.15s ease;
+  }
+
+  [data-el="secondary-cta"]:hover{
+    border-color: rgba(43,36,29,0.4);
+    background: rgba(43,36,29,0.03);
+  }
+
+  [data-el="metadata"]{
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+    padding-top: 30px;
+    border-top: 1px solid rgba(107,74,47,0.18);
+    width: 100%;
+    max-width: 560px;
+  }
+
+  .metric{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .metric-number{
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--terracotta-dark);
+    line-height: 1;
+  }
+
+  .metric-label{
+    font-family: 'Trebuchet MS', Helvetica, Arial, sans-serif;
+    font-size: 12.5px;
+    color: var(--brown);
+    letter-spacing: 0.02em;
+  }
+
+  .metric-divider{
+    width: 1px;
+    height: 34px;
+    background: rgba(107,74,47,0.2);
+  }
+
+  /* Visual column */
+  .visual-col{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 620px;
+  }
+
+  .plate-ring{
+    position: absolute;
+    width: 480px;
+    height: 480px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 32% 28%, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.15) 45%, rgba(0,0,0,0) 70%),
+                conic-gradient(from 200deg, var(--gold), var(--terracotta), var(--olive), var(--gold));
+    opacity: 0.16;
+    filter: blur(2px);
+  }
+
+  .floating-badge{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--white);
+    border-radius: 16px;
+    padding: 14px 18px;
+    box-shadow: 0 20px 40px -16px rgba(43,36,29,0.28);
+    font-family: 'Trebuchet MS', Helvetica, Arial, sans-serif;
+  }
+
+  .floating-badge .icon-circle{
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .badge-fresh{
+    top: 8%;
+    left: -2%;
+  }
+  .badge-fresh .icon-circle{ background: rgba(111,122,74,0.15); }
+
+  .badge-rating{
+    bottom: 12%;
+    right: -4%;
+  }
+  .badge-rating .icon-circle{ background: rgba(217,164,65,0.22); }
+
+  .badge-title{
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--charcoal);
+  }
+  .badge-sub{
+    font-size: 11.5px;
+    color: var(--brown);
+  }
+
+  .steam{
+    position: absolute;
+    opacity: 0.5;
+  }
+
+  @media (max-width: 1180px){
+    [data-el="container"]{
+      grid-template-columns: 1fr;
+      padding: 0 40px;
+    }
+    .visual-col{
+      order: -1;
+      height: 420px;
+    }
+    [data-el="heading"]{ font-size: 44px; }
+    .text-col{ max-width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<section data-el="section" aria-label="Hero Pinggan">
+  <div data-el="container">
+
+    <div class="text-col">
+      <div data-el="eyebrow">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2C12 2 7 7.5 7 12.5C7 15.5376 9.23858 18 12 18C14.7614 18 17 15.5376 17 12.5C17 7.5 12 2 12 2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M12 18V22" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        Katering Kantor Harian
+      </div>
+
+      <h1 data-el="heading">
+        Makan Siang Kantor Serasa<br>
+        <em>Masakan Rumah<svg class="underline-swash" viewBox="0 0 300 10" preserveAspectRatio="none"><path d="M2 7 C 60 2, 240 2, 298 7" stroke="#d9a441" stroke-width="5" fill="none" stroke-linecap="round"/></svg></em>,
+        Diantar Tiap Hari
+      </h1>
+
+      <p data-el="description">
+        Pinggan menyiapkan menu rumahan segar setiap pagi dan mengantarnya tepat waktu ke kantor kecil Anda — tanpa minimum pesanan besar, tanpa ribet atur katering setiap minggu.
+      </p>
+
+      <div data-el="button-group">
+        <button data-el="primary-cta" type="button">
+          Pesan Langganan Mingguan
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M13 6L19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button data-el="secondary-cta" type="button">
+          Lihat Menu Minggu Ini
+        </button>
+      </div>
+
+      <div data-el="metadata">
+        <div class="metric">
+          <span class="metric-number">120+</span>
+          <span class="metric-label">kantor berlangganan</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric">
+          <span class="metric-number">4.8/5</span>
+          <span class="metric-label">rating dari 900+ ulasan</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric">
+          <span class="metric-number">98%</span>
+          <span class="metric-label">antar tepat waktu</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric">
+          <span class="metric-number">6 thn</span>
+          <span class="metric-label">melayani Jabodetabek</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="visual-col">
+      <div class="plate-ring"></div>
+
+      <svg width="420" height="420" viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="plateShadow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#2b241d" stop-opacity="0.18"/>
+            <stop offset="100%" stop-color="#2b241d" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="plateBody" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="100%" stop-color="#f4e9da"/>
+          </linearGradient>
+          <linearGradient id="riceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fffaf0"/>
+            <stop offset="100%" stop-color="#f0e2c4"/>
+          </linearGradient>
+          <linearGradient id="chickenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#d9a441"/>
+            <stop offset="100%" stop-color="#b9791f"/>
+          </linearGradient>
+          <linearGradient id="vegGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#8a9a5b"/>
+            <stop offset="100%" stop-color="#5f6e3e"/>
+          </linearGradient>
+        </defs>
+
+        <ellipse cx="210" cy="330" rx="150" ry="24" fill="url(#plateShadow)"/>
+
+        <circle cx="210" cy="210" r="175" fill="url(#plateBody)" stroke="#e4d3b8" stroke-width="2"/>
+        <circle cx="210" cy="210" r="150" fill="none" stroke="#e6d6bb" stroke-width="1.5"/>
+        <circle cx="210" cy="210" r="128" fill="#fdf6e9"/>
+
+        <!-- rice mound -->
+        <ellipse cx="175" cy="205" rx="70" ry="58" fill="url(#riceGrad)"/>
+        <path d="M120 200 Q 175 150 235 195" stroke="#e6d6b0" stroke-width="2" fill="none" opacity="0.6"/>
+        <path d="M128 220 Q 175 185 228 218" stroke="#e6d6b0" stroke-width="2" fill="none" opacity="0.5"/>
+
+        <!-- chicken piece -->
+        <ellipse cx="262" cy="175" rx="52" ry="36" fill="url(#chickenGrad)" transform="rotate(-14 262 175)"/>
+        <ellipse cx="252" cy="168" rx="30" ry="16" fill="#e8b45c" opacity="0.55" transform="rotate(-14 252 168)"/>
+
+        <!-- vegetables -->
+        <circle cx="255" cy="248" r="16" fill="url(#vegGrad)"/>
+        <circle cx="282" cy="238" r="13" fill="url(#vegGrad)"/>
+        <circle cx="270" cy="264" r="12" fill="url(#vegGrad)"/>
+        <circle cx="150" cy="270" r="11" fill="#c1622f"/>
+        <circle cx="172" cy="284" r="9" fill="#c1622f"/>
+
+        <!-- herb sprinkle -->
+        <circle cx="200" cy="185" r="3" fill="#5f6e3e"/>
+        <circle cx="220" cy="198" r="2.4" fill="#5f6e3e"/>
+        <circle cx="188" cy="210" r="2.2" fill="#5f6e3e"/>
+        <circle cx="240" cy="150" r="2.6" fill="#5f6e3e"/>
+      </svg>
+
+      <svg class="steam" style="top:2%; left:38%;" width="60" height="90" viewBox="0 0 60 90" xmlns="http://www.w3.org/2000/svg">
+        <path d="M15 85 C 5 65, 25 60, 15 40 C 5 20, 25 15, 18 2" stroke="#c1622f" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.35"/>
+        <path d="M40 85 C 30 68, 48 58, 38 38 C 28 18, 46 12, 40 2" stroke="#d9a441" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.3"/>
+      </svg>
+
+      <div class="floating-badge badge-fresh">
+        <div class="icon-circle">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 13C4 8 8 4 13 4C13 9 9 13 4 13Z" fill="#6f7a4a"/>
+            <path d="M4 13C4 18 8.5 20 13 20C20 20 20 12 20 12C15 12 12 12 4 13Z" fill="#8a9a5b"/>
+          </svg>
+        </div>
+        <div>
+          <div class="badge-title">Dimasak Pagi Ini</div>
+          <div class="badge-sub">Bahan segar, tanpa pengawet</div>
+        </div>
+      </div>
+
+      <div class="floating-badge badge-rating">
+        <div class="icon-circle">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#d9a441" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L14.9 8.6L22 9.3L16.7 14L18.3 21L12 17.3L5.7 21L7.3 14L2 9.3L9.1 8.6L12 2Z"/>
+          </svg>
+        </div>
+        <div>
+          <div class="badge-title">4.8 / 5.0</div>
+          <div class="badge-sub">dari 900+ karyawan</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

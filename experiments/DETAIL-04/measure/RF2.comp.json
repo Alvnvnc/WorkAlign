@@ -1,0 +1,126 @@
+{
+  "label": "RF2",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/DETAIL-04/runs/RF2/index.html",
+  "boxes": {
+    "total": 16,
+    "text": 14,
+    "visual": 2
+  },
+  "frame": {
+    "left": 78,
+    "right": 1338,
+    "top": 69,
+    "bottom": 831,
+    "widthShare": 0.875,
+    "heightShare": 0.8467,
+    "marginLeft": 78,
+    "marginRight": 102,
+    "gapAbove": 69,
+    "gapBelow": 69,
+    "verticalBias": 0,
+    "sidedness": 0.0167
+  },
+  "frameCore": {
+    "left": 78,
+    "right": 1320,
+    "top": 81,
+    "bottom": 819,
+    "widthShare": 0.8625,
+    "marginLeft": 78,
+    "marginRight": 120
+  },
+  "halves": {
+    "rightAreaShare": 0.0991,
+    "rightBoxShare": 0.3125,
+    "rightAreaShareVisual": 0.7965
+  },
+  "frameInk": {
+    "left": 210,
+    "right": 1340,
+    "widthShare": 0.7847,
+    "heightShare": 0.8222,
+    "marginLeft": 210,
+    "marginRight": 100
+  },
+  "frameVisual": {
+    "left": 78,
+    "right": 1338,
+    "widthShare": 0.875,
+    "heightShare": 0.9,
+    "marginLeft": 78,
+    "marginRight": 102
+  },
+  "rows": {
+    "count": 8,
+    "gaps": [
+      72,
+      20,
+      20,
+      20,
+      28,
+      96
+    ]
+  },
+  "columns": {
+    "count": 3,
+    "gutters": [
+      {
+        "x": 820,
+        "width": 64
+      },
+      {
+        "x": 1076,
+        "width": 100
+      }
+    ],
+    "list": [
+      {
+        "xStart": 78,
+        "xEnd": 820,
+        "widthShare": 0.5153,
+        "boxes": 11,
+        "textBoxes": 11,
+        "areaShare": 0.9009
+      },
+      {
+        "xStart": 884,
+        "xEnd": 1076,
+        "widthShare": 0.1333,
+        "boxes": 2,
+        "textBoxes": 1,
+        "areaShare": 0.0409
+      },
+      {
+        "xStart": 1176,
+        "xEnd": 1338,
+        "widthShare": 0.1125,
+        "boxes": 3,
+        "textBoxes": 2,
+        "areaShare": 0.0582
+      }
+    ]
+  },
+  "alignment": {
+    "dominantLeft": 78,
+    "sharedLeftEdge": 0.375
+  },
+  "textBand": {
+    "widestTextBox": 742,
+    "bodyMaxWidth": 420,
+    "headingMaxWidth": 742
+  },
+  "visualMass": {
+    "areaShare": 0.0728,
+    "largest": 0.0076
+  },
+  "excluded": {
+    "backdropBoxes": 2,
+    "fullWidthBands": 0,
+    "contentAtoms": 16
+  },
+  "backdrop": {
+    "count": 2,
+    "largestViewportShare": 0.3125,
+    "fullBleed": false
+  }
+}

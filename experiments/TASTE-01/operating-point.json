@@ -1,0 +1,91 @@
+{
+ "_note": "Lantai density: satu tugas punya celah, satu tidak. Yang tidak punya celah disajikan sebagai kurva titik kerja.",
+ "lantaiKelayakan": {
+  "aturan": "density >= tengah celah(degenerat kosong, nyata terendah)",
+  "nilai": 0.00859,
+  "celah": [
+   7e-05,
+   0.01711
+  ],
+  "tolakH": 0,
+  "tolakT": 0
+ },
+ "lantaiKegenerikan": {
+  "adaCelah": false,
+  "tumpangTindih": 0.15644,
+  "rentang": 0.35641999999999996,
+  "bentuk": "TITIK KERJA — keputusan biaya, bukan statistik",
+  "kurva": [
+   {
+    "ambang": 0.0085,
+    "HTertolak": 0,
+    "nH": 17,
+    "TTertolak": 0,
+    "nT": 40
+   },
+   {
+    "ambang": 0.02,
+    "HTertolak": 0,
+    "nH": 17,
+    "TTertolak": 1,
+    "nT": 40
+   },
+   {
+    "ambang": 0.03,
+    "HTertolak": 0,
+    "nH": 17,
+    "TTertolak": 3,
+    "nT": 40
+   },
+   {
+    "ambang": 0.04,
+    "HTertolak": 1,
+    "nH": 17,
+    "TTertolak": 4,
+    "nT": 40
+   },
+   {
+    "ambang": 0.05,
+    "HTertolak": 1,
+    "nH": 17,
+    "TTertolak": 7,
+    "nT": 40
+   },
+   {
+    "ambang": 0.06,
+    "HTertolak": 1,
+    "nH": 17,
+    "TTertolak": 15,
+    "nT": 40
+   },
+   {
+    "ambang": 0.0759,
+    "HTertolak": 4,
+    "nH": 17,
+    "TTertolak": 27,
+    "nT": 40
+   },
+   {
+    "ambang": 0.09,
+    "HTertolak": 5,
+    "nH": 17,
+    "TTertolak": 31,
+    "nT": 40
+   },
+   {
+    "ambang": 0.1002,
+    "HTertolak": 8,
+    "nH": 17,
+    "TTertolak": 33,
+    "nT": 40
+   },
+   {
+    "ambang": 0.12,
+    "HTertolak": 11,
+    "nH": 17,
+    "TTertolak": 36,
+    "nT": 40
+   }
+  ]
+ }
+}

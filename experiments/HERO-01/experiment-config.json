@@ -1,0 +1,37 @@
+{
+  "experiment": "HERO-01: A Controlled Section-Level Diagnostic for Screenshot-to-Code Generation",
+  "date": "2026-08-06",
+  "modelUnderTest": "claude-fable-5, via Claude Code subagents (fresh context per run)",
+  "renderer": "Playwright driving system Google Chrome, headless, viewport 1440x900, deviceScaleFactor 1, screenshot clipped to 1440x900",
+  "reference": {
+    "type": "synthetic, locally rendered, never published",
+    "inspiration": "Preline centered SaaS hero pattern (structure only; no Preline code or assets used)",
+    "sectionSize": "1440x720, frozen",
+    "fonts": "system font stack only"
+  },
+  "stack": {
+    "output": "single self-contained HTML file; Tailwind CSS via Play CDN; optional <style> block for effects utilities cannot express",
+    "deviationFromPlan": "React/TypeScript deferred to HERO-02+. Rationale: the section is static, so React contributes tooling noise (build failures, config drift) without adding visual signal; the diagnostic target is visual translation, not build tooling. 'Framework check' becomes 'Tailwind used: Y/N'."
+  },
+  "conditions": {
+    "D0": "Direct reproduction: screenshot -> code. Measures end-to-end capability.",
+    "R2": "Visual extraction only: screenshot -> structured spec JSON, no code. Compared against ground-truth manifest.",
+    "D1": "Pipeline: R2's extracted spec (spec only, no screenshot) -> code. Measures information loss through the spec bottleneck.",
+    "D2": "Oracle generation: ground-truth manifest (no screenshot) -> code. Measures pure spec-to-code capability."
+  },
+  "contaminationControls": [
+    "Reference is synthetic and local; agents cannot find it online.",
+    "Agents are instructed to read only their listed input files, not to browse the experiments tree, and not to access the web.",
+    "Ground truth lives in ground-truth/; only D2 receives its content, inline in the prompt.",
+    "Each run is a fresh subagent context; no run sees another run's output (except D1 receiving R2's spec by design)."
+  ],
+  "metrics": [
+    "element completeness (of 7 taggable elements)",
+    "text accuracy (content, capitalization, line breaks)",
+    "geometry accuracy (bounding-box deltas vs measured ground truth)",
+    "style accuracy (colors, radius, borders, font size/weight/line-height)",
+    "global visual similarity (side-by-side screenshot judgment)",
+    "technical validity (renders, no horizontal overflow, no external assets, Tailwind used)"
+  ],
+  "evaluationTagging": "all runs must tag elements with data-el attributes; measured with tools/render.js"
+}

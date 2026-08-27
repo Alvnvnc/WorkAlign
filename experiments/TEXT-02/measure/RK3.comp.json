@@ -1,0 +1,107 @@
+{
+  "label": "RK3",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/TEXT-02/runs/RK3/index.html",
+  "boxes": {
+    "total": 22,
+    "text": 15,
+    "visual": 7
+  },
+  "frame": {
+    "left": 78,
+    "right": 1362,
+    "top": 179,
+    "bottom": 721,
+    "widthShare": 0.8917,
+    "heightShare": 0.6028,
+    "marginLeft": 78,
+    "marginRight": 78,
+    "gapAbove": 179,
+    "gapBelow": 179,
+    "verticalBias": 0,
+    "sidedness": 0
+  },
+  "frameCore": {
+    "left": 78,
+    "right": 1252,
+    "top": 180,
+    "bottom": 721,
+    "widthShare": 0.8153,
+    "marginLeft": 78,
+    "marginRight": 188
+  },
+  "halves": {
+    "rightAreaShare": 0.6187,
+    "rightBoxShare": 0.2273,
+    "rightAreaShareVisual": 0.6187
+  },
+  "frameInk": {
+    "left": 140,
+    "right": 1330,
+    "widthShare": 0.8264,
+    "heightShare": 0.5444,
+    "marginLeft": 140,
+    "marginRight": 110
+  },
+  "frameVisual": {
+    "left": 78,
+    "right": 1252,
+    "widthShare": 0.8153,
+    "heightShare": 0.6028,
+    "marginLeft": 78,
+    "marginRight": 188
+  },
+  "rows": {
+    "count": 1,
+    "gaps": []
+  },
+  "columns": {
+    "count": 2,
+    "gutters": [
+      {
+        "x": 828,
+        "width": 52
+      }
+    ],
+    "list": [
+      {
+        "xStart": 78,
+        "xEnd": 828,
+        "widthShare": 0.5208,
+        "boxes": 17,
+        "textBoxes": 13,
+        "areaShare": 0.3813
+      },
+      {
+        "xStart": 880,
+        "xEnd": 1362,
+        "widthShare": 0.3347,
+        "boxes": 5,
+        "textBoxes": 2,
+        "areaShare": 0.6187
+      }
+    ]
+  },
+  "alignment": {
+    "dominantLeft": 78,
+    "sharedLeftEdge": 0.3636
+  },
+  "textBand": {
+    "widestTextBox": 750,
+    "bodyMaxWidth": 420,
+    "headingMaxWidth": 750
+  },
+  "visualMass": {
+    "areaShare": 0.6017,
+    "largest": 0.2
+  },
+  "excluded": {
+    "backdropBoxes": 0,
+    "fullWidthBands": 0,
+    "contentAtoms": 22
+  },
+  "backdrop": {
+    "count": 0,
+    "largestViewportShare": 0,
+    "fullBleed": false
+  }
+}

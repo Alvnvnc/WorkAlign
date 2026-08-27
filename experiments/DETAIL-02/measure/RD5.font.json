@@ -1,0 +1,31 @@
+{
+  "display": {
+    "family": "C059",
+    "stack": "C059, serif",
+    "generic": "serif",
+    "size": 52,
+    "widthDeclared": 1479.72,
+    "widthGeneric": 1207.39,
+    "deltaPx": 272.33,
+    "distinct": true,
+    "sample": "Karbon tanah perkebunan rakyat, terukur "
+  },
+  "body": {
+    "family": "Adwaita Sans",
+    "stack": "\"Adwaita Sans\", sans-serif",
+    "generic": "sans-serif",
+    "size": 17,
+    "widthDeclared": 498.31,
+    "widthGeneric": 467.8,
+    "deltaPx": 30.52,
+    "distinct": true,
+    "sample": "Sensor tanah dan verifikasi lapangan men"
+  },
+  "displayNamed": true,
+  "displayChosen": true,
+  "bodyNamed": true,
+  "bodyChosen": true,
+  "distinctAreaShare": 0.9386,
+  "textElements": 19,
+  "label": "RD5"
+}

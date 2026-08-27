@@ -1,0 +1,70 @@
+{
+  "_blok": "detail — kepadatan detail terlihat",
+  "_versi": "v1 (6 Agustus 2026, DETAIL-01)",
+  "derivedFrom": ["alethia.earth", "pachama.com", "watershed.com"],
+  "_ukuranSumber": "hero-only 1440x900, chrome dipotong (F90); measure/detail-density.json",
+
+  "_kenapaBlokIniAda": "F88: pada sumbu kepadatan detail seluruh 22 artefak model dari tiga versi aturan dan dua brief adalah SATU klaster, dan ketiga situs manusia klaster lain ~2x lebih jauh. Pigmen (F71), huruf (F61/F81), ornamen (F73), dan komposisi (F77) semuanya sudah dibeli aturan — tak satu pun menggeser sumbu ini. F80 mensyaratkan aturan hanya bisa membeli jarak pada sumbu tempat referensi dan model TERUKUR BERBEDA. Dari tujuh besaran yang diukur, tepat satu memenuhi syarat itu.",
+
+  "agentFacing": {
+    "_catatan": "Blok ini yang diberikan ke agent. Ia berisi KEPUTUSAN, bukan metrik. Ambang pengukuran ada di `gate`, yang TIDAK diberikan ke agent — memberikannya mengubah tugas dari mendesain jadi mengoptimalkan angka.",
+
+    "prinsip": "Halaman produksi sedomain membawa detail terlihat 2–4x lebih banyak daripada seluruh artefak yang pernah kita hasilkan. Kekurangannya bukan pada DI MANA detail diletakkan — penempatan kita sudah setara referensi — melainkan pada SEBERAPA BANYAK detail yang benar-benar terlihat.",
+
+    "keputusan": [
+      {
+        "id": "D1",
+        "rule": "Bidang besar apa pun (backdrop, panel, ilustrasi) wajib membawa struktur internal yang TERLIHAT. Isian rata, gradien halus, dan wash bertekstur samar tidak memenuhi.",
+        "why": "Ketiganya melakukan ini: alethia memakai render batu berlumut bertekstur penuh, pachama kolase foto (bumi, pesawat, pohon, turbin), watershed pola halftone titik pada siluet gunung. Tak satu pun memakai bidang datar sebagai isi utama.",
+        "ujiSendiri": "Kalau bidang itu di-blur 7px lalu masih terlihat sama, ia tidak membawa struktur.",
+        "cacatYangDitiru": "R5 memasang tekstur lingkaran konsentris di seluruh latar. Ia terlihat 'berisi' bagi alat ukur mentah tetapi mata membaca halaman itu sebagai yang paling kosong di korpus. Kontrasnya di bawah ambang lihat. Ini yang TIDAK boleh dilakukan."
+      },
+      {
+        "id": "D2",
+        "rule": "Sediakan minimal satu kelompok unit kecil berulang dengan batas yang terlihat — baris logo, grid kartu, deret kapsul, kolom metrik berpembatas.",
+        "why": "watershed: grid 12 logo bersel garis. pachama: deret blok tangga. alethia: empat instans batu melayang. Semua referensi punya pengulangan pada skala kecil, bukan hanya satu blok besar."
+      },
+      {
+        "id": "D3",
+        "rule": "Lampirkan label mikro pada elemen — satuan, keterangan, nama metrik, eyebrow monospace. Bukan sebagai hiasan, melainkan sebagai keterangan yang benar-benar menjelaskan elemennya.",
+        "why": "alethia: '-8.3 tCO₂E' dan 'VERIFIED REMOVAL -1.2 tCO₂ …' menempel pada bidikan silang di atas ilustrasi. watershed: '3.3 Gt CO₂e estimated global EUM' sebagai eyebrow monospace, 'Powering sustainability programs for' pada pita bawah."
+      }
+    ],
+
+    "_batasKejujuran": "D1 berdasar pengukuran (lihat `gate`). D2 dan D3 adalah PEMBACAAN VISUAL saya atas tiga tangkapan referensi, bukan besaran yang diukur alat mana pun. Ia ditulis sebagai cara mencapai D1, bukan sebagai temuan. Kalau nanti diukur dan ternyata referensi sendiri tidak konsisten, D2/D3 gugur lebih dulu daripada D1."
+  },
+
+  "gate": {
+    "_berikanKeAgent": false,
+    "_catatan": "Ambang evaluator. Diukur `tools/detail-density.js` pada render 1440x900.",
+
+    "visibleDetailShare": {
+      "min": 0.10,
+      "maxGuard": 0.30,
+      "why": "Referensi 0,11907 (pachama) · 0,14294 (watershed) · 0,24518 (alethia). Seluruh 21 artefak model 0,03422–0,08603. Ambang 0,10 dilewati 3 dari 3 referensi dengan margin dan digagalkan 21 dari 21 artefak — pemisahan di kedua sisi, bukan hanya di satu.",
+      "maxGuardWhy": "TIDAK berbasis bukti. Tak ada sampel di atas 0,2452, jadi tidak ada data tentang kapan detail jadi terlalu ramai. 0,30 adalah penjaga, bukan pita terukur, dan harus diperlakukan begitu."
+    },
+
+    "contrastPersistence": {
+      "min": 0.50,
+      "why": "share(|gradL*|>=16) / share(>=4). Referensi 0,6854 · 0,7258 · 0,8074. Mendeteksi detail yang hanya hidup di bawah ambang lihat: R5 = 0,0776 (69,2% piksel bergradien >=4 tapi hanya 5,4% >=16), N3 = 0,1306, X1 = 0,2689.",
+      "bacaBerpasangan": "TIDAK PERNAH sendiri. Halaman R yang nyaris kosong justru 0,958–0,965 karena sedikit detailnya berkontras tinggi. Persistence tinggi + density rendah = halaman kosong yang bersih, bukan halaman baik."
+    },
+
+    "ambangDipilihPascaData": "Ambang gradien 16 dipilih SETELAH melihat sweep, bukan praregistrasi. Seluruh sweep (1/2/4/8/16/32) disimpan per sampel di measure/detail-density.json supaya kepekaan kesimpulan terhadap pilihan itu bisa diperiksa."
+  },
+
+  "notRuled": {
+    "_kenapaBlokIniAda": "Mencatat apa yang SENGAJA tidak diatur, supaya sesi berikutnya tidak menghabiskan siklus menulis aturan yang tak bisa membeli apa pun (F80).",
+    "_kriteria": "Sebuah sumbu hanya boleh jadi aturan bila rentang referensi dan rentang model TERPISAH. Dari tujuh besaran, enam tumpang tindih.",
+    "sumbu": [
+      { "key": "coverage", "H": [0.4063, 0.6042], "model": [0.2188, 0.6354], "vonis": "tumpang tindih — model sudah menjangkau seluas referensi" },
+      { "key": "gini", "H": [0.5561, 0.7377], "model": [0.4897, 0.8346], "vonis": "tumpang tindih" },
+      { "key": "top8share", "H": [0.2826, 0.4668], "model": [0.2570, 0.5937], "vonis": "tumpang tindih" },
+      { "key": "deadCells", "H": [26, 49], "model": [1, 74], "vonis": "tumpang tindih" },
+      { "key": "clusters", "H": [2, 4], "model": [1, 7], "vonis": "tumpang tindih" },
+      { "key": "regions", "H": "tanpa konsensus", "vonis": "alethia berpusat di tengah (0,345), pachama di kanan-tengah (0,461), watershed menyebar ke bawah (0,297). Tiga tim, tiga jawaban — tidak ada aturan penempatan yang bisa diturunkan dari sini" }
+    ],
+    "kesimpulan": "Model sudah MENYEBARKAN detail seperti manusia. Yang kurang jumlahnya. Ini masalah kuantitas, bukan penempatan — dan itu membatalkan dugaan awal bahwa aturan berikutnya perlu bicara soal sebaran spasial."
+  }
+}

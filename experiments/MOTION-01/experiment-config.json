@@ -1,0 +1,62 @@
+{
+  "experiment": "MOTION-01: validating the critique loop in the trajectory domain on a synthetic testbed with known motion ground truth",
+  "date": "2026-08-06",
+  "modelUnderTest": "claude-opus-5 (calibration already paid via HERO-01L A0 = 0.68%)",
+  "reference": "MOTION-01/reference.html; ground truth = window.__MOTION_TRUTH__ dumped by the harness at capture time (motion-truth-dump.json). Frozen captures: MOTION-01/capture/rep1 + rep2",
+  "rationale": "HERO-01L (F10-F15) proved the critique loop converges to the ground truth in static pixel space. Motion destroys the loop's three premises (single frozen reference; pixel diff as observable error signal; deviations visible in one frame). The generalization: freeze TRAJECTORIES not frames, excite every degree of freedom by probe design (F13's motion-domain counter-move), and compare in parameter space where the between-rep floor is stable. Synthetic first, for the same reason HERO-01L stayed off REAL-01: an unvalidated motion loop on a live site would confound loop efficacy with target difficulty.",
+  "instrumentValidation": {
+    "date": "2026-08-06",
+    "method": "2 independent captures of reference.html under the identical input script; tracker fits compared against __MOTION_TRUTH__; 60 checks",
+    "trackerAccuracy": {
+      "driftAmplitude": "<= 0.21 px",
+      "driftPeriod": "<= 200 ms (<= 3.8%)",
+      "pointerGain": "<= 0.0005 on coupled elements",
+      "parallaxRatio": "<= 0.0004",
+      "staticClassification": "100%"
+    },
+    "noiseFloor": {
+      "pixelDiffPctMax": { "idle": 0.0047, "pointer": 0.0563, "scroll": 0.0725 },
+      "paramJitterMax": { "ampPx": 0.09, "periodMs": 125, "gain": 0.0016, "ratio": 0 },
+      "interpretation": "pixel floor is dominated by drift-phase offset between reps, not raster noise; parameter space is the stable comparison layer. Re-measure per session."
+    },
+    "discriminationBound": "gain regression on uncoupled oscillators yields spurious |gain| <= 0.017 at this sampling; real coupling >= 0.03. Do not read |gain| < 0.02 as coupling.",
+    "knownLimitations": [
+      "track identity is per-phase, not cross-phase",
+      "touching ink merges into one component (observed: nav border + scroll-slow)",
+      "clipped points excluded from fits; tracks with <3 unclipped points get no fit",
+      "8 idle samples ~= 1-2 periods: period well determined, absolute phase not comparable across reps"
+    ]
+  },
+  "conditions": {
+    "M1a": { "input": "reference trajectory pack (contact sheets + raw frames + trajectory-log.json)", "loop": "k=2, HERO-01L step unchanged; deviations.json uses DYNAMIC categories (amplitude, period, phase, gain, ratio, easing)", "question": "does HERO-01L convergence generalize to trajectories? (Track-A style: fresh seed)" },
+    "M1b": { "input": "same pack; seed = artefact with deliberately wrong parameters, logged BEFORE the loop", "loop": "k=2", "question": "can the loop detect wrong motion parameters from trajectory comparison? First detected-vs-missed (F2) measurement in the dynamic domain. (Track-B style: broken seed)" },
+    "M1c": { "input": "SPEC-v4 extracted from the pack (explicit motion fields per element + confidence), generator sees spec only; then loop k=2", "question": "F13 complementarity in motion: does the spec close what the loop cannot see?" },
+    "M1d": { "input": "SPEC-v4 only, no loop (optional, cheap)", "question": "completes the triangle; F10 predicts M1d < M1a" }
+  },
+  "holdout": "holdout-pointer and holdout-scroll frames are captured but NEVER shown to the agent; scoring only. Operationalizes F13 in the motion domain: loop-only can overfit to sampled states; a correct spec forces structural generalization.",
+  "measurementDesign": {
+    "primary": "within-run convergence curve in PARAMETER space (delta amp/period/gain/ratio vs truth per iteration) + per-matched-frame pixel diff against the same-session noise floor",
+    "f2Instrument": "deviations.json scored against the true parameter errors (M1b: the deliberately broken parameters; others: harness-measured deltas)",
+    "f13Instrument": "holdout delta (position per element per holdout frame + pixel diff)",
+    "secondary": "technical validity, data-el completeness"
+  },
+  "contaminationControls": [
+    "Agents read only the reference pack, their own trajectory pack, and their own code.",
+    "Barred: files named ground-truth/truth/manifest/measurements/report/noise-floor, directory exploration, the web.",
+    "Holdout frames and holdout-* files are barred from every pack; verify by inspection before each run.",
+    "Programmatic pixel sampling allowed (standardised after HERO-01b).",
+    "No precomputed diff is given to the agent (destroys the F2 measurement).",
+    "Model column mandatory; all comparisons within-model (F14)."
+  ],
+  "outputPolicy": {
+    "format": "single self-contained HTML file with JS (rAF or CSS animation allowed); Tailwind Play CDN allowed; system fonts; no external assets",
+    "scored": "tile geometry + motion parameters",
+    "notScored": "text content",
+    "dataEl": ["nav", "drift-1", "drift-2", "drift-3", "pointer-1", "pointer-2", "static-1", "scroll-slow", "scroll-fast"]
+  },
+  "tools": {
+    "capture": "tools/capture-trajectory.js <url-or-file> <outdir> [script.json] — plays settle -> idle -> pointer grid -> scroll sweep -> holdout; logs (t, pointer, scrollY) + DOM rects per frame; dumps window.__MOTION_TRUTH__ when present",
+    "track": "tools/track-clusters.js <trajectory-dir> — pixel tracker (ImageMagick PGM, no npm deps), scroll-compensated predicted matching, per-phase fits (sinusoid / gain regression / parallax slope)",
+    "noiseFloor": "tools/trajectory-noise-floor.js <rep1dir> <rep2dir> [out.json] — per-frame AE diff of matched pairs + fitted-parameter jitter"
+  }
+}

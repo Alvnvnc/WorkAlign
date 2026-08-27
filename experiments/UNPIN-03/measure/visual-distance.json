@@ -1,0 +1,2467 @@
+{
+  "tool": "visual-distance.js",
+  "model": "Xenova/dinov2-small",
+  "grid": "12x8",
+  "viewport": "1440x900",
+  "manifest": "UNPIN-03/samples-visual.json",
+  "capturedAt": "2026-08-06T23:52:24.055Z",
+  "note": "Tanpa skor gabungan (F43). floor = ekstraksi ganda berkas yang sama, BUKAN tangkapan ulang.",
+  "channels": [
+    {
+      "key": "neural",
+      "label": "rupa global (DINOv2)",
+      "governed": null
+    },
+    {
+      "key": "ink",
+      "label": "sebaran terang spasial",
+      "governed": null
+    },
+    {
+      "key": "tone",
+      "label": "distribusi terang global",
+      "governed": null
+    },
+    {
+      "key": "chroma",
+      "label": "palet terlihat (luas)",
+      "governed": null
+    },
+    {
+      "key": "edge",
+      "label": "kepadatan detail (linear)",
+      "governed": null
+    },
+    {
+      "key": "edgeVis",
+      "label": "kepadatan detail TERLIHAT",
+      "governed": null
+    }
+  ],
+  "floor": {
+    "neural": 0,
+    "ink": 0,
+    "tone": 0,
+    "chroma": 0,
+    "edge": 0,
+    "edgeVis": 0
+  },
+  "within": {
+    "H": {
+      "n": 13,
+      "pairs": 78,
+      "channels": {
+        "neural": {
+          "median": 0.60917,
+          "min": 0.16074,
+          "max": 0.86486,
+          "n": 78
+        },
+        "ink": {
+          "median": 0.54849,
+          "min": 0.05111,
+          "max": 0.86821,
+          "n": 78
+        },
+        "tone": {
+          "median": 0.7814,
+          "min": 0.11736,
+          "max": 0.97456,
+          "n": 78
+        },
+        "chroma": {
+          "median": 0.91096,
+          "min": 0.12527,
+          "max": 0.98842,
+          "n": 78
+        },
+        "edge": {
+          "median": 0.14212,
+          "min": 0.09451,
+          "max": 0.20849,
+          "n": 78
+        },
+        "edgeVis": {
+          "median": 0.1263,
+          "min": 0.04886,
+          "max": 0.29616,
+          "n": 78
+        }
+      }
+    },
+    "Hx2": {
+      "n": 13,
+      "pairs": 78,
+      "channels": {
+        "neural": {
+          "median": 0.60749,
+          "min": 0.14999,
+          "max": 0.86284,
+          "n": 78
+        },
+        "ink": {
+          "median": 0.54849,
+          "min": 0.05104,
+          "max": 0.86794,
+          "n": 78
+        },
+        "tone": {
+          "median": 0.7815,
+          "min": 0.11503,
+          "max": 0.97474,
+          "n": 78
+        },
+        "chroma": {
+          "median": 0.9109,
+          "min": 0.12775,
+          "max": 0.98838,
+          "n": 78
+        },
+        "edge": {
+          "median": 0.14244,
+          "min": 0.09466,
+          "max": 0.20992,
+          "n": 78
+        },
+        "edgeVis": {
+          "median": 0.12615,
+          "min": 0.04971,
+          "max": 0.29675,
+          "n": 78
+        }
+      }
+    },
+    "N": {
+      "n": 5,
+      "pairs": 10,
+      "channels": {
+        "neural": {
+          "median": 0.17746,
+          "min": 0.12593,
+          "max": 0.2475,
+          "n": 10
+        },
+        "ink": {
+          "median": 0.02583,
+          "min": 0.02018,
+          "max": 0.03478,
+          "n": 10
+        },
+        "tone": {
+          "median": 0.08112,
+          "min": 0.03277,
+          "max": 0.10085,
+          "n": 10
+        },
+        "chroma": {
+          "median": 0.88581,
+          "min": 0.14684,
+          "max": 0.91429,
+          "n": 10
+        },
+        "edge": {
+          "median": 0.05888,
+          "min": 0.04072,
+          "max": 0.07567,
+          "n": 10
+        },
+        "edgeVis": {
+          "median": 0.05124,
+          "min": 0.0444,
+          "max": 0.05741,
+          "n": 10
+        }
+      }
+    },
+    "FR": {
+      "n": 5,
+      "pairs": 10,
+      "channels": {
+        "neural": {
+          "median": 0.21681,
+          "min": 0.12686,
+          "max": 0.27857,
+          "n": 10
+        },
+        "ink": {
+          "median": 0.26986,
+          "min": 0.05382,
+          "max": 0.33376,
+          "n": 10
+        },
+        "tone": {
+          "median": 0.35923,
+          "min": 0.04769,
+          "max": 0.41797,
+          "n": 10
+        },
+        "chroma": {
+          "median": 0.3171,
+          "min": 0.03311,
+          "max": 0.40983,
+          "n": 10
+        },
+        "edge": {
+          "median": 0.07825,
+          "min": 0.04224,
+          "max": 0.1035,
+          "n": 10
+        },
+        "edgeVis": {
+          "median": 0.06475,
+          "min": 0.0349,
+          "max": 0.09173,
+          "n": 10
+        }
+      }
+    },
+    "BR": {
+      "n": 5,
+      "pairs": 10,
+      "channels": {
+        "neural": {
+          "median": 0.18243,
+          "min": 0.0833,
+          "max": 0.24012,
+          "n": 10
+        },
+        "ink": {
+          "median": 0.13052,
+          "min": 0.07365,
+          "max": 0.20109,
+          "n": 10
+        },
+        "tone": {
+          "median": 0.81217,
+          "min": 0.22993,
+          "max": 0.92524,
+          "n": 10
+        },
+        "chroma": {
+          "median": 0.30553,
+          "min": 0.088,
+          "max": 0.34542,
+          "n": 10
+        },
+        "edge": {
+          "median": 0.08542,
+          "min": 0.05054,
+          "max": 0.1074,
+          "n": 10
+        },
+        "edgeVis": {
+          "median": 0.06925,
+          "min": 0.04509,
+          "max": 0.08569,
+          "n": 10
+        }
+      }
+    },
+    "FT": {
+      "n": 5,
+      "pairs": 10,
+      "channels": {
+        "neural": {
+          "median": 0.18336,
+          "min": 0.12469,
+          "max": 0.28956,
+          "n": 10
+        },
+        "ink": {
+          "median": 0.21054,
+          "min": 0.08515,
+          "max": 0.34191,
+          "n": 10
+        },
+        "tone": {
+          "median": 0.33449,
+          "min": 0.13266,
+          "max": 0.39394,
+          "n": 10
+        },
+        "chroma": {
+          "median": 0.31517,
+          "min": 0.08284,
+          "max": 0.38497,
+          "n": 10
+        },
+        "edge": {
+          "median": 0.11049,
+          "min": 0.04835,
+          "max": 0.15899,
+          "n": 10
+        },
+        "edgeVis": {
+          "median": 0.05947,
+          "min": 0.03892,
+          "max": 0.08132,
+          "n": 10
+        }
+      }
+    },
+    "BT": {
+      "n": 5,
+      "pairs": 10,
+      "channels": {
+        "neural": {
+          "median": 0.16241,
+          "min": 0.0914,
+          "max": 0.22292,
+          "n": 10
+        },
+        "ink": {
+          "median": 0.10894,
+          "min": 0.06061,
+          "max": 0.19371,
+          "n": 10
+        },
+        "tone": {
+          "median": 0.80437,
+          "min": 0.19217,
+          "max": 0.92655,
+          "n": 10
+        },
+        "chroma": {
+          "median": 0.26758,
+          "min": 0.14175,
+          "max": 0.44161,
+          "n": 10
+        },
+        "edge": {
+          "median": 0.06604,
+          "min": 0.05145,
+          "max": 0.08271,
+          "n": 10
+        },
+        "edgeVis": {
+          "median": 0.06227,
+          "min": 0.03898,
+          "max": 0.07572,
+          "n": 10
+        }
+      }
+    }
+  },
+  "between": {
+    "BT × FT": {
+      "pairs": 25,
+      "channels": {
+        "neural": {
+          "median": 0.17775,
+          "min": 0.09043,
+          "max": 0.27494,
+          "n": 25
+        },
+        "ink": {
+          "median": 0.15565,
+          "min": 0.07026,
+          "max": 0.36849,
+          "n": 25
+        },
+        "tone": {
+          "median": 0.4332,
+          "min": 0.0902,
+          "max": 0.95342,
+          "n": 25
+        },
+        "chroma": {
+          "median": 0.74996,
+          "min": 0.51236,
+          "max": 0.95488,
+          "n": 25
+        },
+        "edge": {
+          "median": 0.07158,
+          "min": 0.0473,
+          "max": 0.14626,
+          "n": 25
+        },
+        "edgeVis": {
+          "median": 0.05816,
+          "min": 0.02995,
+          "max": 0.09699,
+          "n": 25
+        }
+      }
+    },
+    "BT × H": {
+      "pairs": 65,
+      "channels": {
+        "neural": {
+          "median": 0.38952,
+          "min": 0.2028,
+          "max": 0.85152,
+          "n": 65
+        },
+        "ink": {
+          "median": 0.40254,
+          "min": 0.25665,
+          "max": 0.60254,
+          "n": 65
+        },
+        "tone": {
+          "median": 0.85427,
+          "min": 0.31147,
+          "max": 0.97265,
+          "n": 65
+        },
+        "chroma": {
+          "median": 0.92114,
+          "min": 0.41182,
+          "max": 0.99185,
+          "n": 65
+        },
+        "edge": {
+          "median": 0.13739,
+          "min": 0.06763,
+          "max": 0.19289,
+          "n": 65
+        },
+        "edgeVis": {
+          "median": 0.10136,
+          "min": 0.04231,
+          "max": 0.29715,
+          "n": 65
+        }
+      }
+    },
+    "FT × H": {
+      "pairs": 65,
+      "channels": {
+        "neural": {
+          "median": 0.39365,
+          "min": 0.2002,
+          "max": 0.86732,
+          "n": 65
+        },
+        "ink": {
+          "median": 0.41584,
+          "min": 0.06327,
+          "max": 0.76994,
+          "n": 65
+        },
+        "tone": {
+          "median": 0.86243,
+          "min": 0.55362,
+          "max": 0.97116,
+          "n": 65
+        },
+        "chroma": {
+          "median": 0.91464,
+          "min": 0.07806,
+          "max": 0.98865,
+          "n": 65
+        },
+        "edge": {
+          "median": 0.13954,
+          "min": 0.05911,
+          "max": 0.19351,
+          "n": 65
+        },
+        "edgeVis": {
+          "median": 0.09759,
+          "min": 0.04077,
+          "max": 0.29642,
+          "n": 65
+        }
+      }
+    }
+  },
+  "perPair": {
+    "H": [
+      {
+        "pair": "H-alethia×H-pachama",
+        "neural": 0.67475,
+        "ink": 0.79144,
+        "tone": 0.84541,
+        "chroma": 0.97107,
+        "edge": 0.17412,
+        "edgeVis": 0.25167
+      },
+      {
+        "pair": "H-alethia×H-watershed",
+        "neural": 0.70337,
+        "ink": 0.68068,
+        "tone": 0.7814,
+        "chroma": 0.9812,
+        "edge": 0.16337,
+        "edgeVis": 0.22521
+      },
+      {
+        "pair": "H-alethia×H-regrow",
+        "neural": 0.6875,
+        "ink": 0.07916,
+        "tone": 0.11736,
+        "chroma": 0.80817,
+        "edge": 0.15924,
+        "edgeVis": 0.2005
+      },
+      {
+        "pair": "H-alethia×H-boomitra",
+        "neural": 0.63113,
+        "ink": 0.06093,
+        "tone": 0.90628,
+        "chroma": 0.9835,
+        "edge": 0.16373,
+        "edgeVis": 0.22147
+      },
+      {
+        "pair": "H-alethia×H-varaha",
+        "neural": 0.73169,
+        "ink": 0.0565,
+        "tone": 0.19554,
+        "chroma": 0.73903,
+        "edge": 0.13254,
+        "edgeVis": 0.2022
+      },
+      {
+        "pair": "H-alethia×H-sylvera",
+        "neural": 0.71184,
+        "ink": 0.7957,
+        "tone": 0.92715,
+        "chroma": 0.83329,
+        "edge": 0.15992,
+        "edgeVis": 0.21294
+      },
+      {
+        "pair": "H-alethia×H-patch",
+        "neural": 0.8192,
+        "ink": 0.10077,
+        "tone": 0.5131,
+        "chroma": 0.98035,
+        "edge": 0.20301,
+        "edgeVis": 0.24126
+      },
+      {
+        "pair": "H-alethia×H-cur8",
+        "neural": 0.60649,
+        "ink": 0.35656,
+        "tone": 0.34421,
+        "chroma": 0.90295,
+        "edge": 0.15691,
+        "edgeVis": 0.22344
+      },
+      {
+        "pair": "H-alethia×H-persefoni",
+        "neural": 0.75404,
+        "ink": 0.85269,
+        "tone": 0.92089,
+        "chroma": 0.94232,
+        "edge": 0.1742,
+        "edgeVis": 0.2208
+      },
+      {
+        "pair": "H-alethia×H-sweep",
+        "neural": 0.76747,
+        "ink": 0.79255,
+        "tone": 0.8896,
+        "chroma": 0.9666,
+        "edge": 0.15397,
+        "edgeVis": 0.21401
+      },
+      {
+        "pair": "H-alethia×H-greenly",
+        "neural": 0.75489,
+        "ink": 0.68781,
+        "tone": 0.80728,
+        "chroma": 0.96206,
+        "edge": 0.15768,
+        "edgeVis": 0.21266
+      },
+      {
+        "pair": "H-alethia×H-terraformation",
+        "neural": 0.76034,
+        "ink": 0.20995,
+        "tone": 0.5122,
+        "chroma": 0.86137,
+        "edge": 0.15237,
+        "edgeVis": 0.25048
+      },
+      {
+        "pair": "H-pachama×H-watershed",
+        "neural": 0.57332,
+        "ink": 0.18255,
+        "tone": 0.33656,
+        "chroma": 0.29972,
+        "edge": 0.17087,
+        "edgeVis": 0.1337
+      },
+      {
+        "pair": "H-pachama×H-regrow",
+        "neural": 0.5837,
+        "ink": 0.79416,
+        "tone": 0.85756,
+        "chroma": 0.91938,
+        "edge": 0.12494,
+        "edgeVis": 0.16757
+      },
+      {
+        "pair": "H-pachama×H-boomitra",
+        "neural": 0.44809,
+        "ink": 0.78557,
+        "tone": 0.93175,
+        "chroma": 0.95267,
+        "edge": 0.1269,
+        "edgeVis": 0.10357
+      },
+      {
+        "pair": "H-pachama×H-varaha",
+        "neural": 0.68686,
+        "ink": 0.80608,
+        "tone": 0.89268,
+        "chroma": 0.94221,
+        "edge": 0.12649,
+        "edgeVis": 0.10494
+      },
+      {
+        "pair": "H-pachama×H-sylvera",
+        "neural": 0.55171,
+        "ink": 0.17325,
+        "tone": 0.92451,
+        "chroma": 0.97337,
+        "edge": 0.17774,
+        "edgeVis": 0.1421
+      },
+      {
+        "pair": "H-pachama×H-patch",
+        "neural": 0.7769,
+        "ink": 0.73991,
+        "tone": 0.83411,
+        "chroma": 0.90221,
+        "edge": 0.20849,
+        "edgeVis": 0.16052
+      },
+      {
+        "pair": "H-pachama×H-cur8",
+        "neural": 0.59828,
+        "ink": 0.55269,
+        "tone": 0.56767,
+        "chroma": 0.63828,
+        "edge": 0.17074,
+        "edgeVis": 0.13575
+      },
+      {
+        "pair": "H-pachama×H-persefoni",
+        "neural": 0.60121,
+        "ink": 0.12896,
+        "tone": 0.23856,
+        "chroma": 0.12527,
+        "edge": 0.11593,
+        "edgeVis": 0.10524
+      },
+      {
+        "pair": "H-pachama×H-sweep",
+        "neural": 0.58611,
+        "ink": 0.1283,
+        "tone": 0.55764,
+        "chroma": 0.44673,
+        "edge": 0.11342,
+        "edgeVis": 0.09516
+      },
+      {
+        "pair": "H-pachama×H-greenly",
+        "neural": 0.61185,
+        "ink": 0.22203,
+        "tone": 0.199,
+        "chroma": 0.13021,
+        "edge": 0.16957,
+        "edgeVis": 0.12648
+      },
+      {
+        "pair": "H-pachama×H-terraformation",
+        "neural": 0.79875,
+        "ink": 0.60121,
+        "tone": 0.7342,
+        "chroma": 0.725,
+        "edge": 0.15184,
+        "edgeVis": 0.27573
+      },
+      {
+        "pair": "H-watershed×H-regrow",
+        "neural": 0.35613,
+        "ink": 0.67917,
+        "tone": 0.79443,
+        "chroma": 0.95363,
+        "edge": 0.13102,
+        "edgeVis": 0.1617
+      },
+      {
+        "pair": "H-watershed×H-boomitra",
+        "neural": 0.40762,
+        "ink": 0.67343,
+        "tone": 0.90331,
+        "chroma": 0.98842,
+        "edge": 0.16847,
+        "edgeVis": 0.13792
+      },
+      {
+        "pair": "H-watershed×H-varaha",
+        "neural": 0.61452,
+        "ink": 0.6919,
+        "tone": 0.83086,
+        "chroma": 0.94589,
+        "edge": 0.14052,
+        "edgeVis": 0.11925
+      },
+      {
+        "pair": "H-watershed×H-sylvera",
+        "neural": 0.2592,
+        "ink": 0.21181,
+        "tone": 0.92922,
+        "chroma": 0.96504,
+        "edge": 0.15331,
+        "edgeVis": 0.12612
+      },
+      {
+        "pair": "H-watershed×H-patch",
+        "neural": 0.70068,
+        "ink": 0.63287,
+        "tone": 0.75725,
+        "chroma": 0.88619,
+        "edge": 0.13219,
+        "edgeVis": 0.11938
+      },
+      {
+        "pair": "H-watershed×H-cur8",
+        "neural": 0.24698,
+        "ink": 0.56313,
+        "tone": 0.52522,
+        "chroma": 0.63041,
+        "edge": 0.1498,
+        "edgeVis": 0.12209
+      },
+      {
+        "pair": "H-watershed×H-persefoni",
+        "neural": 0.21825,
+        "ink": 0.22735,
+        "tone": 0.3845,
+        "chroma": 0.27155,
+        "edge": 0.16926,
+        "edgeVis": 0.12111
+      },
+      {
+        "pair": "H-watershed×H-sweep",
+        "neural": 0.30446,
+        "ink": 0.1955,
+        "tone": 0.44651,
+        "chroma": 0.44753,
+        "edge": 0.15018,
+        "edgeVis": 0.11791
+      },
+      {
+        "pair": "H-watershed×H-greenly",
+        "neural": 0.18671,
+        "ink": 0.29648,
+        "tone": 0.29728,
+        "chroma": 0.28868,
+        "edge": 0.10308,
+        "edgeVis": 0.10374
+      },
+      {
+        "pair": "H-watershed×H-terraformation",
+        "neural": 0.79246,
+        "ink": 0.49451,
+        "tone": 0.62833,
+        "chroma": 0.72089,
+        "edge": 0.14226,
+        "edgeVis": 0.23469
+      },
+      {
+        "pair": "H-regrow×H-boomitra",
+        "neural": 0.44101,
+        "ink": 0.05999,
+        "tone": 0.83559,
+        "chroma": 0.97694,
+        "edge": 0.10194,
+        "edgeVis": 0.16664
+      },
+      {
+        "pair": "H-regrow×H-varaha",
+        "neural": 0.51452,
+        "ink": 0.06507,
+        "tone": 0.12875,
+        "chroma": 0.91177,
+        "edge": 0.10123,
+        "edgeVis": 0.14045
+      },
+      {
+        "pair": "H-regrow×H-sylvera",
+        "neural": 0.42693,
+        "ink": 0.78949,
+        "tone": 0.92333,
+        "chroma": 0.88911,
+        "edge": 0.13439,
+        "edgeVis": 0.15234
+      },
+      {
+        "pair": "H-regrow×H-patch",
+        "neural": 0.69907,
+        "ink": 0.10521,
+        "tone": 0.46401,
+        "chroma": 0.91227,
+        "edge": 0.14421,
+        "edgeVis": 0.15477
+      },
+      {
+        "pair": "H-regrow×H-cur8",
+        "neural": 0.26501,
+        "ink": 0.37491,
+        "tone": 0.34424,
+        "chroma": 0.89602,
+        "edge": 0.15614,
+        "edgeVis": 0.15293
+      },
+      {
+        "pair": "H-regrow×H-persefoni",
+        "neural": 0.32682,
+        "ink": 0.84648,
+        "tone": 0.91299,
+        "chroma": 0.93869,
+        "edge": 0.12973,
+        "edgeVis": 0.15557
+      },
+      {
+        "pair": "H-regrow×H-sweep",
+        "neural": 0.39323,
+        "ink": 0.78634,
+        "tone": 0.89066,
+        "chroma": 0.93407,
+        "edge": 0.1094,
+        "edgeVis": 0.16381
+      },
+      {
+        "pair": "H-regrow×H-greenly",
+        "neural": 0.32101,
+        "ink": 0.68674,
+        "tone": 0.82347,
+        "chroma": 0.90725,
+        "edge": 0.12514,
+        "edgeVis": 0.13883
+      },
+      {
+        "pair": "H-regrow×H-terraformation",
+        "neural": 0.77213,
+        "ink": 0.24235,
+        "tone": 0.47713,
+        "chroma": 0.75587,
+        "edge": 0.12891,
+        "edgeVis": 0.19055
+      },
+      {
+        "pair": "H-boomitra×H-varaha",
+        "neural": 0.66937,
+        "ink": 0.05111,
+        "tone": 0.76894,
+        "chroma": 0.93797,
+        "edge": 0.10584,
+        "edgeVis": 0.09176
+      },
+      {
+        "pair": "H-boomitra×H-sylvera",
+        "neural": 0.37772,
+        "ink": 0.79071,
+        "tone": 0.97456,
+        "chroma": 0.98661,
+        "edge": 0.16522,
+        "edgeVis": 0.08863
+      },
+      {
+        "pair": "H-boomitra×H-patch",
+        "neural": 0.70061,
+        "ink": 0.07819,
+        "tone": 0.7814,
+        "chroma": 0.84099,
+        "edge": 0.15405,
+        "edgeVis": 0.09341
+      },
+      {
+        "pair": "H-boomitra×H-cur8",
+        "neural": 0.42901,
+        "ink": 0.34559,
+        "tone": 0.92019,
+        "chroma": 0.98796,
+        "edge": 0.16192,
+        "edgeVis": 0.10218
+      },
+      {
+        "pair": "H-boomitra×H-persefoni",
+        "neural": 0.41618,
+        "ink": 0.8477,
+        "tone": 0.97318,
+        "chroma": 0.97949,
+        "edge": 0.1021,
+        "edgeVis": 0.04886
+      },
+      {
+        "pair": "H-boomitra×H-sweep",
+        "neural": 0.4869,
+        "ink": 0.78756,
+        "tone": 0.95683,
+        "chroma": 0.9618,
+        "edge": 0.09981,
+        "edgeVis": 0.06732
+      },
+      {
+        "pair": "H-boomitra×H-greenly",
+        "neural": 0.47311,
+        "ink": 0.68282,
+        "tone": 0.93317,
+        "chroma": 0.96416,
+        "edge": 0.14198,
+        "edgeVis": 0.07432
+      },
+      {
+        "pair": "H-boomitra×H-terraformation",
+        "neural": 0.79703,
+        "ink": 0.21862,
+        "tone": 0.7485,
+        "chroma": 0.98297,
+        "edge": 0.13171,
+        "edgeVis": 0.29616
+      },
+      {
+        "pair": "H-varaha×H-sylvera",
+        "neural": 0.62379,
+        "ink": 0.81122,
+        "tone": 0.96161,
+        "chroma": 0.96231,
+        "edge": 0.09451,
+        "edgeVis": 0.09817
+      },
+      {
+        "pair": "H-varaha×H-patch",
+        "neural": 0.79854,
+        "ink": 0.10534,
+        "tone": 0.53386,
+        "chroma": 0.76023,
+        "edge": 0.15728,
+        "edgeVis": 0.11989
+      },
+      {
+        "pair": "H-varaha×H-cur8",
+        "neural": 0.58001,
+        "ink": 0.34862,
+        "tone": 0.40305,
+        "chroma": 0.94943,
+        "edge": 0.11569,
+        "edgeVis": 0.1057
+      },
+      {
+        "pair": "H-varaha×H-persefoni",
+        "neural": 0.68113,
+        "ink": 0.86821,
+        "tone": 0.93406,
+        "chroma": 0.95054,
+        "edge": 0.13236,
+        "edgeVis": 0.09108
+      },
+      {
+        "pair": "H-varaha×H-sweep",
+        "neural": 0.64827,
+        "ink": 0.80807,
+        "tone": 0.9414,
+        "chroma": 0.94406,
+        "edge": 0.11229,
+        "edgeVis": 0.09733
+      },
+      {
+        "pair": "H-varaha×H-greenly",
+        "neural": 0.63044,
+        "ink": 0.70333,
+        "tone": 0.86113,
+        "chroma": 0.91404,
+        "edge": 0.13757,
+        "edgeVis": 0.09716
+      },
+      {
+        "pair": "H-varaha×H-terraformation",
+        "neural": 0.38776,
+        "ink": 0.21371,
+        "tone": 0.48299,
+        "chroma": 0.81617,
+        "edge": 0.09837,
+        "edgeVis": 0.24818
+      },
+      {
+        "pair": "H-sylvera×H-patch",
+        "neural": 0.81609,
+        "ink": 0.74505,
+        "tone": 0.95237,
+        "chroma": 0.95157,
+        "edge": 0.1642,
+        "edgeVis": 0.08187
+      },
+      {
+        "pair": "H-sylvera×H-cur8",
+        "neural": 0.26255,
+        "ink": 0.51426,
+        "tone": 0.89174,
+        "chroma": 0.39127,
+        "edge": 0.12091,
+        "edgeVis": 0.07693
+      },
+      {
+        "pair": "H-sylvera×H-persefoni",
+        "neural": 0.16074,
+        "ink": 0.08463,
+        "tone": 0.75548,
+        "chroma": 0.96291,
+        "edge": 0.19214,
+        "edgeVis": 0.09702
+      },
+      {
+        "pair": "H-sylvera×H-sweep",
+        "neural": 0.30212,
+        "ink": 0.10026,
+        "tone": 0.73472,
+        "chroma": 0.95757,
+        "edge": 0.17192,
+        "edgeVis": 0.10301
+      },
+      {
+        "pair": "H-sylvera×H-greenly",
+        "neural": 0.35479,
+        "ink": 0.22018,
+        "tone": 0.94349,
+        "chroma": 0.94165,
+        "edge": 0.15649,
+        "edgeVis": 0.07489
+      },
+      {
+        "pair": "H-sylvera×H-terraformation",
+        "neural": 0.75308,
+        "ink": 0.60636,
+        "tone": 0.95133,
+        "chroma": 0.83265,
+        "edge": 0.13152,
+        "edgeVis": 0.2924
+      },
+      {
+        "pair": "H-patch×H-cur8",
+        "neural": 0.75766,
+        "ink": 0.34592,
+        "tone": 0.56828,
+        "chroma": 0.95446,
+        "edge": 0.135,
+        "edgeVis": 0.09449
+      },
+      {
+        "pair": "H-patch×H-persefoni",
+        "neural": 0.80729,
+        "ink": 0.80204,
+        "tone": 0.92923,
+        "chroma": 0.9444,
+        "edge": 0.174,
+        "edgeVis": 0.09013
+      },
+      {
+        "pair": "H-patch×H-sweep",
+        "neural": 0.81775,
+        "ink": 0.7419,
+        "tone": 0.90559,
+        "chroma": 0.83304,
+        "edge": 0.16403,
+        "edgeVis": 0.11521
+      },
+      {
+        "pair": "H-patch×H-greenly",
+        "neural": 0.66746,
+        "ink": 0.63716,
+        "tone": 0.79623,
+        "chroma": 0.91014,
+        "edge": 0.13537,
+        "edgeVis": 0.07873
+      },
+      {
+        "pair": "H-patch×H-terraformation",
+        "neural": 0.8515,
+        "ink": 0.21918,
+        "tone": 0.33356,
+        "chroma": 0.95319,
+        "edge": 0.13887,
+        "edgeVis": 0.28355
+      },
+      {
+        "pair": "H-cur8×H-persefoni",
+        "neural": 0.20981,
+        "ink": 0.55585,
+        "tone": 0.62149,
+        "chroma": 0.61436,
+        "edge": 0.16844,
+        "edgeVis": 0.10288
+      },
+      {
+        "pair": "H-cur8×H-sweep",
+        "neural": 0.30689,
+        "ink": 0.5443,
+        "tone": 0.57483,
+        "chroma": 0.62589,
+        "edge": 0.13853,
+        "edgeVis": 0.10851
+      },
+      {
+        "pair": "H-cur8×H-greenly",
+        "neural": 0.22302,
+        "ink": 0.56264,
+        "tone": 0.55065,
+        "chroma": 0.63174,
+        "edge": 0.14284,
+        "edgeVis": 0.08407
+      },
+      {
+        "pair": "H-cur8×H-terraformation",
+        "neural": 0.75961,
+        "ink": 0.35562,
+        "tone": 0.49239,
+        "chroma": 0.55871,
+        "edge": 0.12031,
+        "edgeVis": 0.28424
+      },
+      {
+        "pair": "H-persefoni×H-sweep",
+        "neural": 0.25337,
+        "ink": 0.08794,
+        "tone": 0.37746,
+        "chroma": 0.44442,
+        "edge": 0.10815,
+        "edgeVis": 0.06487
+      },
+      {
+        "pair": "H-persefoni×H-greenly",
+        "neural": 0.23384,
+        "ink": 0.21635,
+        "tone": 0.27579,
+        "chroma": 0.15464,
+        "edge": 0.15777,
+        "edgeVis": 0.07038
+      },
+      {
+        "pair": "H-persefoni×H-terraformation",
+        "neural": 0.86486,
+        "ink": 0.66335,
+        "tone": 0.83415,
+        "chroma": 0.70855,
+        "edge": 0.12812,
+        "edgeVis": 0.28099
+      },
+      {
+        "pair": "H-sweep×H-greenly",
+        "neural": 0.34426,
+        "ink": 0.21441,
+        "tone": 0.56804,
+        "chroma": 0.45484,
+        "edge": 0.14454,
+        "edgeVis": 0.08003
+      },
+      {
+        "pair": "H-sweep×H-terraformation",
+        "neural": 0.78582,
+        "ink": 0.60321,
+        "tone": 0.80471,
+        "chroma": 0.72515,
+        "edge": 0.14004,
+        "edgeVis": 0.29497
+      },
+      {
+        "pair": "H-greenly×H-terraformation",
+        "neural": 0.79675,
+        "ink": 0.57073,
+        "tone": 0.69059,
+        "chroma": 0.71531,
+        "edge": 0.13216,
+        "edgeVis": 0.28058
+      }
+    ],
+    "Hx2": [
+      {
+        "pair": "H-alethia#2×H-pachama#2",
+        "neural": 0.67747,
+        "ink": 0.79052,
+        "tone": 0.8453,
+        "chroma": 0.97111,
+        "edge": 0.16962,
+        "edgeVis": 0.25082
+      },
+      {
+        "pair": "H-alethia#2×H-watershed#2",
+        "neural": 0.70668,
+        "ink": 0.67852,
+        "tone": 0.78092,
+        "chroma": 0.98123,
+        "edge": 0.16002,
+        "edgeVis": 0.22421
+      },
+      {
+        "pair": "H-alethia#2×H-regrow#2",
+        "neural": 0.68208,
+        "ink": 0.07895,
+        "tone": 0.11503,
+        "chroma": 0.80833,
+        "edge": 0.15694,
+        "edgeVis": 0.20186
+      },
+      {
+        "pair": "H-alethia#2×H-boomitra#2",
+        "neural": 0.62786,
+        "ink": 0.05984,
+        "tone": 0.90575,
+        "chroma": 0.9835,
+        "edge": 0.16159,
+        "edgeVis": 0.22006
+      },
+      {
+        "pair": "H-alethia#2×H-varaha#2",
+        "neural": 0.74211,
+        "ink": 0.05665,
+        "tone": 0.19464,
+        "chroma": 0.73894,
+        "edge": 0.13192,
+        "edgeVis": 0.20332
+      },
+      {
+        "pair": "H-alethia#2×H-sylvera#2",
+        "neural": 0.7181,
+        "ink": 0.7952,
+        "tone": 0.92727,
+        "chroma": 0.83075,
+        "edge": 0.15868,
+        "edgeVis": 0.21525
+      },
+      {
+        "pair": "H-alethia#2×H-patch#2",
+        "neural": 0.8432,
+        "ink": 0.10152,
+        "tone": 0.5097,
+        "chroma": 0.98037,
+        "edge": 0.20102,
+        "edgeVis": 0.24168
+      },
+      {
+        "pair": "H-alethia#2×H-cur8#2",
+        "neural": 0.60071,
+        "ink": 0.35699,
+        "tone": 0.34449,
+        "chroma": 0.90272,
+        "edge": 0.16062,
+        "edgeVis": 0.22353
+      },
+      {
+        "pair": "H-alethia#2×H-persefoni#2",
+        "neural": 0.75169,
+        "ink": 0.85192,
+        "tone": 0.92114,
+        "chroma": 0.94282,
+        "edge": 0.17307,
+        "edgeVis": 0.22196
+      },
+      {
+        "pair": "H-alethia#2×H-sweep#2",
+        "neural": 0.77332,
+        "ink": 0.79205,
+        "tone": 0.88968,
+        "chroma": 0.96662,
+        "edge": 0.15262,
+        "edgeVis": 0.21551
+      },
+      {
+        "pair": "H-alethia#2×H-greenly#2",
+        "neural": 0.75065,
+        "ink": 0.68729,
+        "tone": 0.80691,
+        "chroma": 0.9621,
+        "edge": 0.15781,
+        "edgeVis": 0.21441
+      },
+      {
+        "pair": "H-alethia#2×H-terraformation#2",
+        "neural": 0.7743,
+        "ink": 0.21117,
+        "tone": 0.50852,
+        "chroma": 0.86082,
+        "edge": 0.15311,
+        "edgeVis": 0.24915
+      },
+      {
+        "pair": "H-pachama#2×H-watershed#2",
+        "neural": 0.57332,
+        "ink": 0.18255,
+        "tone": 0.33656,
+        "chroma": 0.29972,
+        "edge": 0.17087,
+        "edgeVis": 0.1337
+      },
+      {
+        "pair": "H-pachama#2×H-regrow#2",
+        "neural": 0.58439,
+        "ink": 0.79415,
+        "tone": 0.85756,
+        "chroma": 0.91944,
+        "edge": 0.12491,
+        "edgeVis": 0.16758
+      },
+      {
+        "pair": "H-pachama#2×H-boomitra#2",
+        "neural": 0.41278,
+        "ink": 0.78776,
+        "tone": 0.93247,
+        "chroma": 0.95271,
+        "edge": 0.12721,
+        "edgeVis": 0.10408
+      },
+      {
+        "pair": "H-pachama#2×H-varaha#2",
+        "neural": 0.68686,
+        "ink": 0.80608,
+        "tone": 0.89268,
+        "chroma": 0.94221,
+        "edge": 0.12649,
+        "edgeVis": 0.10494
+      },
+      {
+        "pair": "H-pachama#2×H-sylvera#2",
+        "neural": 0.55318,
+        "ink": 0.17325,
+        "tone": 0.92452,
+        "chroma": 0.97324,
+        "edge": 0.1779,
+        "edgeVis": 0.14219
+      },
+      {
+        "pair": "H-pachama#2×H-patch#2",
+        "neural": 0.7769,
+        "ink": 0.73965,
+        "tone": 0.83383,
+        "chroma": 0.9021,
+        "edge": 0.20992,
+        "edgeVis": 0.16119
+      },
+      {
+        "pair": "H-pachama#2×H-cur8#2",
+        "neural": 0.59831,
+        "ink": 0.55271,
+        "tone": 0.5681,
+        "chroma": 0.63812,
+        "edge": 0.17053,
+        "edgeVis": 0.13581
+      },
+      {
+        "pair": "H-pachama#2×H-persefoni#2",
+        "neural": 0.59964,
+        "ink": 0.12936,
+        "tone": 0.24021,
+        "chroma": 0.12775,
+        "edge": 0.11601,
+        "edgeVis": 0.10542
+      },
+      {
+        "pair": "H-pachama#2×H-sweep#2",
+        "neural": 0.58611,
+        "ink": 0.1283,
+        "tone": 0.55764,
+        "chroma": 0.44673,
+        "edge": 0.11342,
+        "edgeVis": 0.09516
+      },
+      {
+        "pair": "H-pachama#2×H-greenly#2",
+        "neural": 0.61427,
+        "ink": 0.22201,
+        "tone": 0.199,
+        "chroma": 0.1302,
+        "edge": 0.16966,
+        "edgeVis": 0.12652
+      },
+      {
+        "pair": "H-pachama#2×H-terraformation#2",
+        "neural": 0.79875,
+        "ink": 0.60121,
+        "tone": 0.7342,
+        "chroma": 0.725,
+        "edge": 0.15184,
+        "edgeVis": 0.27573
+      },
+      {
+        "pair": "H-watershed#2×H-regrow#2",
+        "neural": 0.34438,
+        "ink": 0.67915,
+        "tone": 0.79433,
+        "chroma": 0.95369,
+        "edge": 0.13125,
+        "edgeVis": 0.16204
+      },
+      {
+        "pair": "H-watershed#2×H-boomitra#2",
+        "neural": 0.43657,
+        "ink": 0.67482,
+        "tone": 0.90428,
+        "chroma": 0.98838,
+        "edge": 0.16725,
+        "edgeVis": 0.13761
+      },
+      {
+        "pair": "H-watershed#2×H-varaha#2",
+        "neural": 0.61452,
+        "ink": 0.6919,
+        "tone": 0.83086,
+        "chroma": 0.94589,
+        "edge": 0.14052,
+        "edgeVis": 0.11925
+      },
+      {
+        "pair": "H-watershed#2×H-sylvera#2",
+        "neural": 0.25853,
+        "ink": 0.21178,
+        "tone": 0.9292,
+        "chroma": 0.96496,
+        "edge": 0.15328,
+        "edgeVis": 0.12578
+      },
+      {
+        "pair": "H-watershed#2×H-patch#2",
+        "neural": 0.70068,
+        "ink": 0.63261,
+        "tone": 0.757,
+        "chroma": 0.88607,
+        "edge": 0.13243,
+        "edgeVis": 0.1204
+      },
+      {
+        "pair": "H-watershed#2×H-cur8#2",
+        "neural": 0.24819,
+        "ink": 0.56318,
+        "tone": 0.52506,
+        "chroma": 0.63026,
+        "edge": 0.15029,
+        "edgeVis": 0.12271
+      },
+      {
+        "pair": "H-watershed#2×H-persefoni#2",
+        "neural": 0.21538,
+        "ink": 0.22789,
+        "tone": 0.38696,
+        "chroma": 0.27148,
+        "edge": 0.16923,
+        "edgeVis": 0.12124
+      },
+      {
+        "pair": "H-watershed#2×H-sweep#2",
+        "neural": 0.30446,
+        "ink": 0.1955,
+        "tone": 0.44651,
+        "chroma": 0.44753,
+        "edge": 0.15018,
+        "edgeVis": 0.11791
+      },
+      {
+        "pair": "H-watershed#2×H-greenly#2",
+        "neural": 0.18672,
+        "ink": 0.2965,
+        "tone": 0.29719,
+        "chroma": 0.28868,
+        "edge": 0.10263,
+        "edgeVis": 0.1038
+      },
+      {
+        "pair": "H-watershed#2×H-terraformation#2",
+        "neural": 0.79246,
+        "ink": 0.49451,
+        "tone": 0.62833,
+        "chroma": 0.72089,
+        "edge": 0.14226,
+        "edgeVis": 0.23469
+      },
+      {
+        "pair": "H-regrow#2×H-boomitra#2",
+        "neural": 0.48003,
+        "ink": 0.06008,
+        "tone": 0.83614,
+        "chroma": 0.97706,
+        "edge": 0.10251,
+        "edgeVis": 0.16736
+      },
+      {
+        "pair": "H-regrow#2×H-varaha#2",
+        "neural": 0.50916,
+        "ink": 0.06503,
+        "tone": 0.12873,
+        "chroma": 0.91177,
+        "edge": 0.10099,
+        "edgeVis": 0.14011
+      },
+      {
+        "pair": "H-regrow#2×H-sylvera#2",
+        "neural": 0.41308,
+        "ink": 0.78947,
+        "tone": 0.9238,
+        "chroma": 0.8892,
+        "edge": 0.13504,
+        "edgeVis": 0.15202
+      },
+      {
+        "pair": "H-regrow#2×H-patch#2",
+        "neural": 0.69794,
+        "ink": 0.10556,
+        "tone": 0.46378,
+        "chroma": 0.91203,
+        "edge": 0.14611,
+        "edgeVis": 0.15551
+      },
+      {
+        "pair": "H-regrow#2×H-cur8#2",
+        "neural": 0.25111,
+        "ink": 0.37494,
+        "tone": 0.34431,
+        "chroma": 0.89618,
+        "edge": 0.15553,
+        "edgeVis": 0.15311
+      },
+      {
+        "pair": "H-regrow#2×H-persefoni#2",
+        "neural": 0.32366,
+        "ink": 0.8462,
+        "tone": 0.91525,
+        "chroma": 0.93977,
+        "edge": 0.12934,
+        "edgeVis": 0.15565
+      },
+      {
+        "pair": "H-regrow#2×H-sweep#2",
+        "neural": 0.38024,
+        "ink": 0.78632,
+        "tone": 0.89064,
+        "chroma": 0.93414,
+        "edge": 0.10938,
+        "edgeVis": 0.16381
+      },
+      {
+        "pair": "H-regrow#2×H-greenly#2",
+        "neural": 0.31183,
+        "ink": 0.6867,
+        "tone": 0.82328,
+        "chroma": 0.90731,
+        "edge": 0.12524,
+        "edgeVis": 0.13895
+      },
+      {
+        "pair": "H-regrow#2×H-terraformation#2",
+        "neural": 0.76438,
+        "ink": 0.24231,
+        "tone": 0.47704,
+        "chroma": 0.75576,
+        "edge": 0.12836,
+        "edgeVis": 0.19055
+      },
+      {
+        "pair": "H-boomitra#2×H-varaha#2",
+        "neural": 0.69702,
+        "ink": 0.05104,
+        "tone": 0.76865,
+        "chroma": 0.93797,
+        "edge": 0.10629,
+        "edgeVis": 0.09232
+      },
+      {
+        "pair": "H-boomitra#2×H-sylvera#2",
+        "neural": 0.44161,
+        "ink": 0.7929,
+        "tone": 0.97474,
+        "chroma": 0.98654,
+        "edge": 0.16538,
+        "edgeVis": 0.08879
+      },
+      {
+        "pair": "H-boomitra#2×H-patch#2",
+        "neural": 0.75984,
+        "ink": 0.07879,
+        "tone": 0.78207,
+        "chroma": 0.84958,
+        "edge": 0.15498,
+        "edgeVis": 0.0935
+      },
+      {
+        "pair": "H-boomitra#2×H-cur8#2",
+        "neural": 0.47521,
+        "ink": 0.34709,
+        "tone": 0.92106,
+        "chroma": 0.98799,
+        "edge": 0.16333,
+        "edgeVis": 0.10182
+      },
+      {
+        "pair": "H-boomitra#2×H-persefoni#2",
+        "neural": 0.47633,
+        "ink": 0.84962,
+        "tone": 0.97348,
+        "chroma": 0.97941,
+        "edge": 0.10281,
+        "edgeVis": 0.04971
+      },
+      {
+        "pair": "H-boomitra#2×H-sweep#2",
+        "neural": 0.52235,
+        "ink": 0.78975,
+        "tone": 0.95776,
+        "chroma": 0.96175,
+        "edge": 0.10077,
+        "edgeVis": 0.06763
+      },
+      {
+        "pair": "H-boomitra#2×H-greenly#2",
+        "neural": 0.52398,
+        "ink": 0.68499,
+        "tone": 0.93372,
+        "chroma": 0.96426,
+        "edge": 0.14263,
+        "edgeVis": 0.07206
+      },
+      {
+        "pair": "H-boomitra#2×H-terraformation#2",
+        "neural": 0.80661,
+        "ink": 0.2182,
+        "tone": 0.74904,
+        "chroma": 0.98299,
+        "edge": 0.13183,
+        "edgeVis": 0.29675
+      },
+      {
+        "pair": "H-varaha#2×H-sylvera#2",
+        "neural": 0.6251,
+        "ink": 0.81122,
+        "tone": 0.96159,
+        "chroma": 0.96223,
+        "edge": 0.09466,
+        "edgeVis": 0.09825
+      },
+      {
+        "pair": "H-varaha#2×H-patch#2",
+        "neural": 0.79854,
+        "ink": 0.1056,
+        "tone": 0.53401,
+        "chroma": 0.76012,
+        "edge": 0.15872,
+        "edgeVis": 0.12055
+      },
+      {
+        "pair": "H-varaha#2×H-cur8#2",
+        "neural": 0.57941,
+        "ink": 0.34867,
+        "tone": 0.40284,
+        "chroma": 0.94949,
+        "edge": 0.11533,
+        "edgeVis": 0.10541
+      },
+      {
+        "pair": "H-varaha#2×H-persefoni#2",
+        "neural": 0.67912,
+        "ink": 0.86794,
+        "tone": 0.93414,
+        "chroma": 0.95157,
+        "edge": 0.13237,
+        "edgeVis": 0.09117
+      },
+      {
+        "pair": "H-varaha#2×H-sweep#2",
+        "neural": 0.64827,
+        "ink": 0.80807,
+        "tone": 0.9414,
+        "chroma": 0.94406,
+        "edge": 0.11229,
+        "edgeVis": 0.09733
+      },
+      {
+        "pair": "H-varaha#2×H-greenly#2",
+        "neural": 0.63046,
+        "ink": 0.70331,
+        "tone": 0.8611,
+        "chroma": 0.91403,
+        "edge": 0.13766,
+        "edgeVis": 0.0972
+      },
+      {
+        "pair": "H-varaha#2×H-terraformation#2",
+        "neural": 0.38776,
+        "ink": 0.21371,
+        "tone": 0.48299,
+        "chroma": 0.81617,
+        "edge": 0.09837,
+        "edgeVis": 0.24818
+      },
+      {
+        "pair": "H-sylvera#2×H-patch#2",
+        "neural": 0.81595,
+        "ink": 0.7448,
+        "tone": 0.95213,
+        "chroma": 0.95158,
+        "edge": 0.1655,
+        "edgeVis": 0.08215
+      },
+      {
+        "pair": "H-sylvera#2×H-cur8#2",
+        "neural": 0.25975,
+        "ink": 0.51423,
+        "tone": 0.89221,
+        "chroma": 0.39136,
+        "edge": 0.12104,
+        "edgeVis": 0.07655
+      },
+      {
+        "pair": "H-sylvera#2×H-persefoni#2",
+        "neural": 0.14999,
+        "ink": 0.0843,
+        "tone": 0.75379,
+        "chroma": 0.96285,
+        "edge": 0.19243,
+        "edgeVis": 0.09705
+      },
+      {
+        "pair": "H-sylvera#2×H-sweep#2",
+        "neural": 0.29703,
+        "ink": 0.10026,
+        "tone": 0.73508,
+        "chroma": 0.95738,
+        "edge": 0.17213,
+        "edgeVis": 0.10312
+      },
+      {
+        "pair": "H-sylvera#2×H-greenly#2",
+        "neural": 0.35533,
+        "ink": 0.22019,
+        "tone": 0.94343,
+        "chroma": 0.9416,
+        "edge": 0.1561,
+        "edgeVis": 0.07438
+      },
+      {
+        "pair": "H-sylvera#2×H-terraformation#2",
+        "neural": 0.75445,
+        "ink": 0.60636,
+        "tone": 0.95142,
+        "chroma": 0.83255,
+        "edge": 0.13159,
+        "edgeVis": 0.29229
+      },
+      {
+        "pair": "H-patch#2×H-cur8#2",
+        "neural": 0.75837,
+        "ink": 0.34572,
+        "tone": 0.56792,
+        "chroma": 0.95443,
+        "edge": 0.1374,
+        "edgeVis": 0.09525
+      },
+      {
+        "pair": "H-patch#2×H-persefoni#2",
+        "neural": 0.81188,
+        "ink": 0.80152,
+        "tone": 0.92903,
+        "chroma": 0.94504,
+        "edge": 0.17649,
+        "edgeVis": 0.09164
+      },
+      {
+        "pair": "H-patch#2×H-sweep#2",
+        "neural": 0.81775,
+        "ink": 0.74165,
+        "tone": 0.9053,
+        "chroma": 0.83336,
+        "edge": 0.16476,
+        "edgeVis": 0.11563
+      },
+      {
+        "pair": "H-patch#2×H-greenly#2",
+        "neural": 0.6667,
+        "ink": 0.63689,
+        "tone": 0.79601,
+        "chroma": 0.91003,
+        "edge": 0.13807,
+        "edgeVis": 0.08007
+      },
+      {
+        "pair": "H-patch#2×H-terraformation#2",
+        "neural": 0.8515,
+        "ink": 0.21892,
+        "tone": 0.33385,
+        "chroma": 0.95308,
+        "edge": 0.1403,
+        "edgeVis": 0.28598
+      },
+      {
+        "pair": "H-cur8#2×H-persefoni#2",
+        "neural": 0.20186,
+        "ink": 0.55564,
+        "tone": 0.62216,
+        "chroma": 0.61457,
+        "edge": 0.16832,
+        "edgeVis": 0.10291
+      },
+      {
+        "pair": "H-cur8#2×H-sweep#2",
+        "neural": 0.3032,
+        "ink": 0.54426,
+        "tone": 0.57457,
+        "chroma": 0.62576,
+        "edge": 0.13839,
+        "edgeVis": 0.10878
+      },
+      {
+        "pair": "H-cur8#2×H-greenly#2",
+        "neural": 0.22233,
+        "ink": 0.56251,
+        "tone": 0.55053,
+        "chroma": 0.63157,
+        "edge": 0.14296,
+        "edgeVis": 0.08479
+      },
+      {
+        "pair": "H-cur8#2×H-terraformation#2",
+        "neural": 0.76078,
+        "ink": 0.35566,
+        "tone": 0.4924,
+        "chroma": 0.55877,
+        "edge": 0.11996,
+        "edgeVis": 0.28377
+      },
+      {
+        "pair": "H-persefoni#2×H-sweep#2",
+        "neural": 0.24689,
+        "ink": 0.08837,
+        "tone": 0.37836,
+        "chroma": 0.44517,
+        "edge": 0.10802,
+        "edgeVis": 0.06481
+      },
+      {
+        "pair": "H-persefoni#2×H-greenly#2",
+        "neural": 0.2394,
+        "ink": 0.21635,
+        "tone": 0.27583,
+        "chroma": 0.15496,
+        "edge": 0.15754,
+        "edgeVis": 0.07048
+      },
+      {
+        "pair": "H-persefoni#2×H-terraformation#2",
+        "neural": 0.86284,
+        "ink": 0.66308,
+        "tone": 0.83485,
+        "chroma": 0.70881,
+        "edge": 0.12833,
+        "edgeVis": 0.28105
+      },
+      {
+        "pair": "H-sweep#2×H-greenly#2",
+        "neural": 0.34479,
+        "ink": 0.21436,
+        "tone": 0.56793,
+        "chroma": 0.45484,
+        "edge": 0.14464,
+        "edgeVis": 0.08011
+      },
+      {
+        "pair": "H-sweep#2×H-terraformation#2",
+        "neural": 0.78582,
+        "ink": 0.60321,
+        "tone": 0.80471,
+        "chroma": 0.72515,
+        "edge": 0.14004,
+        "edgeVis": 0.29497
+      },
+      {
+        "pair": "H-greenly#2×H-terraformation#2",
+        "neural": 0.79615,
+        "ink": 0.57074,
+        "tone": 0.69053,
+        "chroma": 0.71531,
+        "edge": 0.13224,
+        "edgeVis": 0.28054
+      }
+    ],
+    "N": [
+      {
+        "pair": "N1×N2",
+        "neural": 0.14551,
+        "ink": 0.02018,
+        "tone": 0.08708,
+        "chroma": 0.90606,
+        "edge": 0.05211,
+        "edgeVis": 0.04926
+      },
+      {
+        "pair": "N1×N3",
+        "neural": 0.15287,
+        "ink": 0.02733,
+        "tone": 0.07153,
+        "chroma": 0.89625,
+        "edge": 0.05498,
+        "edgeVis": 0.04634
+      },
+      {
+        "pair": "N1×N4",
+        "neural": 0.13567,
+        "ink": 0.02468,
+        "tone": 0.03957,
+        "chroma": 0.75959,
+        "edge": 0.07115,
+        "edgeVis": 0.05741
+      },
+      {
+        "pair": "N1×N5",
+        "neural": 0.12593,
+        "ink": 0.02583,
+        "tone": 0.03277,
+        "chroma": 0.8631,
+        "edge": 0.07567,
+        "edgeVis": 0.0553
+      },
+      {
+        "pair": "N2×N3",
+        "neural": 0.18935,
+        "ink": 0.02477,
+        "tone": 0.08708,
+        "chroma": 0.67839,
+        "edge": 0.04624,
+        "edgeVis": 0.0444
+      },
+      {
+        "pair": "N2×N4",
+        "neural": 0.24537,
+        "ink": 0.02582,
+        "tone": 0.10085,
+        "chroma": 0.89541,
+        "edge": 0.06398,
+        "edgeVis": 0.05002
+      },
+      {
+        "pair": "N2×N5",
+        "neural": 0.186,
+        "ink": 0.02706,
+        "tone": 0.09232,
+        "chroma": 0.91429,
+        "edge": 0.06294,
+        "edgeVis": 0.05502
+      },
+      {
+        "pair": "N3×N4",
+        "neural": 0.19866,
+        "ink": 0.03385,
+        "tone": 0.08507,
+        "chroma": 0.8762,
+        "edge": 0.06277,
+        "edgeVis": 0.05245
+      },
+      {
+        "pair": "N3×N5",
+        "neural": 0.2475,
+        "ink": 0.03478,
+        "tone": 0.07716,
+        "chroma": 0.90812,
+        "edge": 0.05466,
+        "edgeVis": 0.05419
+      },
+      {
+        "pair": "N4×N5",
+        "neural": 0.16891,
+        "ink": 0.02211,
+        "tone": 0.03638,
+        "chroma": 0.14684,
+        "edge": 0.04072,
+        "edgeVis": 0.04641
+      }
+    ],
+    "FR": [
+      {
+        "pair": "FR1×FR2",
+        "neural": 0.12686,
+        "ink": 0.05382,
+        "tone": 0.04769,
+        "chroma": 0.24045,
+        "edge": 0.04224,
+        "edgeVis": 0.04259
+      },
+      {
+        "pair": "FR1×FR3",
+        "neural": 0.18248,
+        "ink": 0.13325,
+        "tone": 0.17881,
+        "chroma": 0.31451,
+        "edge": 0.07025,
+        "edgeVis": 0.05681
+      },
+      {
+        "pair": "FR1×FR4",
+        "neural": 0.23751,
+        "ink": 0.31228,
+        "tone": 0.38611,
+        "chroma": 0.31968,
+        "edge": 0.09206,
+        "edgeVis": 0.07841
+      },
+      {
+        "pair": "FR1×FR5",
+        "neural": 0.26326,
+        "ink": 0.29468,
+        "tone": 0.37898,
+        "chroma": 0.33706,
+        "edge": 0.07717,
+        "edgeVis": 0.06035
+      },
+      {
+        "pair": "FR2×FR3",
+        "neural": 0.14158,
+        "ink": 0.10915,
+        "tone": 0.17984,
+        "chroma": 0.18281,
+        "edge": 0.06275,
+        "edgeVis": 0.0489
+      },
+      {
+        "pair": "FR2×FR4",
+        "neural": 0.20209,
+        "ink": 0.2795,
+        "tone": 0.38564,
+        "chroma": 0.3145,
+        "edge": 0.10313,
+        "edgeVis": 0.07404
+      },
+      {
+        "pair": "FR2×FR5",
+        "neural": 0.17148,
+        "ink": 0.26022,
+        "tone": 0.33948,
+        "chroma": 0.33323,
+        "edge": 0.06402,
+        "edgeVis": 0.0349
+      },
+      {
+        "pair": "FR3×FR4",
+        "neural": 0.24315,
+        "ink": 0.33376,
+        "tone": 0.41797,
+        "chroma": 0.38931,
+        "edge": 0.10078,
+        "edgeVis": 0.0795
+      },
+      {
+        "pair": "FR3×FR5",
+        "neural": 0.27857,
+        "ink": 0.32607,
+        "tone": 0.40788,
+        "chroma": 0.40983,
+        "edge": 0.07932,
+        "edgeVis": 0.06914
+      },
+      {
+        "pair": "FR4×FR5",
+        "neural": 0.23153,
+        "ink": 0.05849,
+        "tone": 0.3288,
+        "chroma": 0.03311,
+        "edge": 0.1035,
+        "edgeVis": 0.09173
+      }
+    ],
+    "BR": [
+      {
+        "pair": "BR1×BR2",
+        "neural": 0.19265,
+        "ink": 0.1484,
+        "tone": 0.91405,
+        "chroma": 0.23581,
+        "edge": 0.07135,
+        "edgeVis": 0.04509
+      },
+      {
+        "pair": "BR1×BR3",
+        "neural": 0.21029,
+        "ink": 0.13459,
+        "tone": 0.76386,
+        "chroma": 0.30071,
+        "edge": 0.08673,
+        "edgeVis": 0.06907
+      },
+      {
+        "pair": "BR1×BR4",
+        "neural": 0.0833,
+        "ink": 0.07365,
+        "tone": 0.7546,
+        "chroma": 0.31035,
+        "edge": 0.05054,
+        "edgeVis": 0.04516
+      },
+      {
+        "pair": "BR1×BR5",
+        "neural": 0.24012,
+        "ink": 0.10531,
+        "tone": 0.22993,
+        "chroma": 0.088,
+        "edge": 0.08169,
+        "edgeVis": 0.0599
+      },
+      {
+        "pair": "BR2×BR3",
+        "neural": 0.19319,
+        "ink": 0.20109,
+        "tone": 0.9178,
+        "chroma": 0.31367,
+        "edge": 0.1074,
+        "edgeVis": 0.08569
+      },
+      {
+        "pair": "BR2×BR4",
+        "neural": 0.14429,
+        "ink": 0.14586,
+        "tone": 0.92524,
+        "chroma": 0.32184,
+        "edge": 0.0841,
+        "edgeVis": 0.07993
+      },
+      {
+        "pair": "BR2×BR5",
+        "neural": 0.18408,
+        "ink": 0.12645,
+        "tone": 0.7653,
+        "chroma": 0.18748,
+        "edge": 0.08026,
+        "edgeVis": 0.06942
+      },
+      {
+        "pair": "BR3×BR4",
+        "neural": 0.18078,
+        "ink": 0.08448,
+        "tone": 0.76947,
+        "chroma": 0.15863,
+        "edge": 0.09659,
+        "edgeVis": 0.06721
+      },
+      {
+        "pair": "BR3×BR5",
+        "neural": 0.17571,
+        "ink": 0.16429,
+        "tone": 0.85487,
+        "chroma": 0.32572,
+        "edge": 0.10054,
+        "edgeVis": 0.07535
+      },
+      {
+        "pair": "BR4×BR5",
+        "neural": 0.17724,
+        "ink": 0.11285,
+        "tone": 0.87316,
+        "chroma": 0.34542,
+        "edge": 0.09122,
+        "edgeVis": 0.08251
+      }
+    ],
+    "FT": [
+      {
+        "pair": "FT1×FT2",
+        "neural": 0.15575,
+        "ink": 0.16394,
+        "tone": 0.33206,
+        "chroma": 0.08284,
+        "edge": 0.09864,
+        "edgeVis": 0.04885
+      },
+      {
+        "pair": "FT1×FT3",
+        "neural": 0.26247,
+        "ink": 0.34191,
+        "tone": 0.37541,
+        "chroma": 0.35164,
+        "edge": 0.15899,
+        "edgeVis": 0.08132
+      },
+      {
+        "pair": "FT1×FT4",
+        "neural": 0.20334,
+        "ink": 0.34043,
+        "tone": 0.39394,
+        "chroma": 0.37875,
+        "edge": 0.12233,
+        "edgeVis": 0.05953
+      },
+      {
+        "pair": "FT1×FT5",
+        "neural": 0.14577,
+        "ink": 0.32845,
+        "tone": 0.3843,
+        "chroma": 0.37143,
+        "edge": 0.09675,
+        "edgeVis": 0.05941
+      },
+      {
+        "pair": "FT2×FT3",
+        "neural": 0.23442,
+        "ink": 0.2119,
+        "tone": 0.29799,
+        "chroma": 0.28446,
+        "edge": 0.13833,
+        "edgeVis": 0.07409
+      },
+      {
+        "pair": "FT2×FT4",
+        "neural": 0.21234,
+        "ink": 0.20918,
+        "tone": 0.31518,
+        "chroma": 0.31291,
+        "edge": 0.07246,
+        "edgeVis": 0.03892
+      },
+      {
+        "pair": "FT2×FT5",
+        "neural": 0.12469,
+        "ink": 0.21357,
+        "tone": 0.34769,
+        "chroma": 0.38497,
+        "edge": 0.04835,
+        "edgeVis": 0.0427
+      },
+      {
+        "pair": "FT3×FT4",
+        "neural": 0.28956,
+        "ink": 0.08515,
+        "tone": 0.23018,
+        "chroma": 0.24422,
+        "edge": 0.136,
+        "edgeVis": 0.07093
+      },
+      {
+        "pair": "FT3×FT5",
+        "neural": 0.16337,
+        "ink": 0.16763,
+        "tone": 0.33691,
+        "chroma": 0.31742,
+        "edge": 0.13401,
+        "edgeVis": 0.07422
+      },
+      {
+        "pair": "FT4×FT5",
+        "neural": 0.12655,
+        "ink": 0.15915,
+        "tone": 0.13266,
+        "chroma": 0.10728,
+        "edge": 0.06293,
+        "edgeVis": 0.04694
+      }
+    ],
+    "BT": [
+      {
+        "pair": "BT1×BT2",
+        "neural": 0.13533,
+        "ink": 0.09628,
+        "tone": 0.8894,
+        "chroma": 0.14175,
+        "edge": 0.0739,
+        "edgeVis": 0.0714
+      },
+      {
+        "pair": "BT1×BT3",
+        "neural": 0.15985,
+        "ink": 0.10054,
+        "tone": 0.19217,
+        "chroma": 0.21803,
+        "edge": 0.06457,
+        "edgeVis": 0.05875
+      },
+      {
+        "pair": "BT1×BT4",
+        "neural": 0.0914,
+        "ink": 0.06061,
+        "tone": 0.69287,
+        "chroma": 0.34563,
+        "edge": 0.05145,
+        "edgeVis": 0.04033
+      },
+      {
+        "pair": "BT1×BT5",
+        "neural": 0.22292,
+        "ink": 0.11785,
+        "tone": 0.25857,
+        "chroma": 0.16752,
+        "edge": 0.06609,
+        "edgeVis": 0.04025
+      },
+      {
+        "pair": "BT2×BT3",
+        "neural": 0.16497,
+        "ink": 0.1116,
+        "tone": 0.88428,
+        "chroma": 0.15727,
+        "edge": 0.06773,
+        "edgeVis": 0.07572
+      },
+      {
+        "pair": "BT2×BT4",
+        "neural": 0.15211,
+        "ink": 0.10628,
+        "tone": 0.88989,
+        "chroma": 0.28487,
+        "edge": 0.06338,
+        "edgeVis": 0.06077
+      },
+      {
+        "pair": "BT2×BT5",
+        "neural": 0.2033,
+        "ink": 0.16586,
+        "tone": 0.92655,
+        "chroma": 0.30878,
+        "edge": 0.08271,
+        "edgeVis": 0.0722
+      },
+      {
+        "pair": "BT3×BT4",
+        "neural": 0.13562,
+        "ink": 0.10548,
+        "tone": 0.77408,
+        "chroma": 0.25029,
+        "edge": 0.06531,
+        "edgeVis": 0.06405
+      },
+      {
+        "pair": "BT3×BT5",
+        "neural": 0.19972,
+        "ink": 0.19371,
+        "tone": 0.44178,
+        "chroma": 0.31663,
+        "edge": 0.07847,
+        "edgeVis": 0.06376
+      },
+      {
+        "pair": "BT4×BT5",
+        "neural": 0.21036,
+        "ink": 0.15324,
+        "tone": 0.83466,
+        "chroma": 0.44161,
+        "edge": 0.06599,
+        "edgeVis": 0.03898
+      }
+    ]
+  },
+  "control": [
+    {
+      "pair": "H-alethia×H-alethia#2",
+      "neural": 0.02213,
+      "ink": 0.00267,
+      "tone": 0.00391,
+      "chroma": 0.00425,
+      "edge": 0.00806,
+      "edgeVis": 0.00494
+    },
+    {
+      "pair": "H-pachama×H-pachama#2",
+      "neural": 0,
+      "ink": 0,
+      "tone": 0,
+      "chroma": 0,
+      "edge": 0,
+      "edgeVis": 0
+    },
+    {
+      "pair": "H-watershed×H-watershed#2",
+      "neural": 0,
+      "ink": 0,
+      "tone": 0,
+      "chroma": 0,
+      "edge": 0,
+      "edgeVis": 0
+    },
+    {
+      "pair": "H-regrow×H-regrow#2",
+      "neural": 0.00254,
+      "ink": 0.00042,
+      "tone": 0.00035,
+      "chroma": 0.00029,
+      "edge": 0.00205,
+      "edgeVis": 0.0013
+    },
+    {
+      "pair": "H-boomitra×H-boomitra#2",
+      "neural": 0.05561,
+      "ink": 0.00618,
+      "tone": 0.00862,
+      "chroma": 0.00835,
+      "edge": 0.0042,
+      "edgeVis": 0.00575
+    },
+    {
+      "pair": "H-varaha×H-varaha#2",
+      "neural": 0,
+      "ink": 0,
+      "tone": 0,
+      "chroma": 0,
+      "edge": 0,
+      "edgeVis": 0
+    },
+    {
+      "pair": "H-sylvera×H-sylvera#2",
+      "neural": 0.00221,
+      "ink": 0.00012,
+      "tone": 0.00108,
+      "chroma": 0.00054,
+      "edge": 0.00054,
+      "edgeVis": 0.00061
+    },
+    {
+      "pair": "H-patch×H-patch#2",
+      "neural": 0,
+      "ink": 0.00285,
+      "tone": 0.00126,
+      "chroma": 0.00079,
+      "edge": 0.01281,
+      "edgeVis": 0.00685
+    },
+    {
+      "pair": "H-cur8×H-cur8#2",
+      "neural": 0.00218,
+      "ink": 0.0002,
+      "tone": 0.00083,
+      "chroma": 0.00026,
+      "edge": 0.00083,
+      "edgeVis": 0.00098
+    },
+    {
+      "pair": "H-persefoni×H-persefoni#2",
+      "neural": 0.00176,
+      "ink": 0.00092,
+      "tone": 0.00719,
+      "chroma": 0.00778,
+      "edge": 0.00071,
+      "edgeVis": 0.0003
+    },
+    {
+      "pair": "H-sweep×H-sweep#2",
+      "neural": 0,
+      "ink": 0,
+      "tone": 0,
+      "chroma": 0,
+      "edge": 0,
+      "edgeVis": 0
+    },
+    {
+      "pair": "H-greenly×H-greenly#2",
+      "neural": 0.00024,
+      "ink": 0.00029,
+      "tone": 0.00022,
+      "chroma": 0.00001,
+      "edge": 0.00194,
+      "edgeVis": 0.00085
+    },
+    {
+      "pair": "H-terraformation×H-terraformation#2",
+      "neural": 0,
+      "ink": 0,
+      "tone": 0,
+      "chroma": 0,
+      "edge": 0,
+      "edgeVis": 0
+    }
+  ],
+  "captureFloor": {
+    "neural": 0.00024,
+    "ink": 0.0002,
+    "tone": 0.00035,
+    "chroma": 0.00026,
+    "edge": 0.00071,
+    "edgeVis": 0.00061
+  }
+}

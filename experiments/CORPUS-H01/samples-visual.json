@@ -1,0 +1,251 @@
+{
+  "_note": "CORPUS-H01. Sasaran: sebaran dalam-H pada n=13, dibandingkan langsung dengan terbitan n=3 (neural 0,6747 / ink 0,6807 / tone 0,7814 / chroma 0,9711 / edge 0,1709 / edgeVis 0,2252). N/FR/BR dipakai ulang sebagai titik acuan; reproduksinya adalah kontrol manifest.",
+  "groups": {
+    "H": [
+      {
+        "label": "H-alethia",
+        "png": "../VIS-01/capture/hero/H-alethia.png"
+      },
+      {
+        "label": "H-pachama",
+        "png": "../VIS-01/capture/hero/H-pachama.png"
+      },
+      {
+        "label": "H-watershed",
+        "png": "../VIS-01/capture/hero/H-watershed.png"
+      },
+      {
+        "label": "H-regrow",
+        "png": "capture/regrow.png"
+      },
+      {
+        "label": "H-boomitra",
+        "png": "capture/boomitra.png"
+      },
+      {
+        "label": "H-varaha",
+        "png": "capture/varaha.png"
+      },
+      {
+        "label": "H-sylvera",
+        "png": "capture/sylvera.png"
+      },
+      {
+        "label": "H-patch",
+        "png": "capture/patch.png"
+      },
+      {
+        "label": "H-cur8",
+        "png": "capture/cur8.png"
+      },
+      {
+        "label": "H-persefoni",
+        "png": "capture/persefoni.png"
+      },
+      {
+        "label": "H-sweep",
+        "png": "capture/sweep.png"
+      },
+      {
+        "label": "H-greenly",
+        "png": "capture/greenly.png"
+      },
+      {
+        "label": "H-terraformation",
+        "png": "capture/terraformation.png"
+      }
+    ],
+    "Hx2": [
+      {
+        "label": "H-alethia#2",
+        "png": "../VIS-01/capture/hero/H-alethia-rep2.png"
+      },
+      {
+        "label": "H-pachama#2",
+        "png": "../VIS-01/capture/hero/H-pachama-rep2.png"
+      },
+      {
+        "label": "H-watershed#2",
+        "png": "../VIS-01/capture/hero/H-watershed-rep2.png"
+      },
+      {
+        "label": "H-regrow#2",
+        "png": "capture/regrow-rep2.png"
+      },
+      {
+        "label": "H-boomitra#2",
+        "png": "capture/boomitra-rep2.png"
+      },
+      {
+        "label": "H-varaha#2",
+        "png": "capture/varaha-rep2.png"
+      },
+      {
+        "label": "H-sylvera#2",
+        "png": "capture/sylvera-rep2.png"
+      },
+      {
+        "label": "H-patch#2",
+        "png": "capture/patch-rep2.png"
+      },
+      {
+        "label": "H-cur8#2",
+        "png": "capture/cur8-rep2.png"
+      },
+      {
+        "label": "H-persefoni#2",
+        "png": "capture/persefoni-rep2.png"
+      },
+      {
+        "label": "H-sweep#2",
+        "png": "capture/sweep-rep2.png"
+      },
+      {
+        "label": "H-greenly#2",
+        "png": "capture/greenly-rep2.png"
+      },
+      {
+        "label": "H-terraformation#2",
+        "png": "capture/terraformation-rep2.png"
+      }
+    ],
+    "N": [
+      {
+        "label": "N1",
+        "png": "../BUILD-03/measure/N1.png"
+      },
+      {
+        "label": "N2",
+        "png": "../BUILD-03/measure/N2.png"
+      },
+      {
+        "label": "N3",
+        "png": "../BUILD-03/measure/N3.png"
+      },
+      {
+        "label": "N4",
+        "png": "../BUILD-03/runs/N4/render.png"
+      },
+      {
+        "label": "N5",
+        "png": "../BUILD-03/runs/N5/render.png"
+      }
+    ],
+    "FR": [
+      {
+        "label": "FR1",
+        "png": "../UNPIN-02/runs/FR1/render.png"
+      },
+      {
+        "label": "FR2",
+        "png": "../UNPIN-02/runs/FR2/render.png"
+      },
+      {
+        "label": "FR3",
+        "png": "../UNPIN-02/runs/FR3/render.png"
+      },
+      {
+        "label": "FR4",
+        "png": "../UNPIN-02/runs/FR4/render.png"
+      },
+      {
+        "label": "FR5",
+        "png": "../UNPIN-02/runs/FR5/render.png"
+      }
+    ],
+    "BR": [
+      {
+        "label": "BR1",
+        "png": "../UNPIN-02/runs/BR1/render.png"
+      },
+      {
+        "label": "BR2",
+        "png": "../UNPIN-02/runs/BR2/render.png"
+      },
+      {
+        "label": "BR3",
+        "png": "../UNPIN-02/runs/BR3/render.png"
+      },
+      {
+        "label": "BR4",
+        "png": "../UNPIN-02/runs/BR4/render.png"
+      },
+      {
+        "label": "BR5",
+        "png": "../UNPIN-02/runs/BR5/render.png"
+      }
+    ]
+  },
+  "compare": [
+    [
+      "FR",
+      "H"
+    ],
+    [
+      "BR",
+      "H"
+    ],
+    [
+      "N",
+      "H"
+    ],
+    [
+      "BR",
+      "FR"
+    ]
+  ],
+  "controlPairs": [
+    [
+      "H-alethia",
+      "H-alethia#2"
+    ],
+    [
+      "H-pachama",
+      "H-pachama#2"
+    ],
+    [
+      "H-watershed",
+      "H-watershed#2"
+    ],
+    [
+      "H-regrow",
+      "H-regrow#2"
+    ],
+    [
+      "H-boomitra",
+      "H-boomitra#2"
+    ],
+    [
+      "H-varaha",
+      "H-varaha#2"
+    ],
+    [
+      "H-sylvera",
+      "H-sylvera#2"
+    ],
+    [
+      "H-patch",
+      "H-patch#2"
+    ],
+    [
+      "H-cur8",
+      "H-cur8#2"
+    ],
+    [
+      "H-persefoni",
+      "H-persefoni#2"
+    ],
+    [
+      "H-sweep",
+      "H-sweep#2"
+    ],
+    [
+      "H-greenly",
+      "H-greenly#2"
+    ],
+    [
+      "H-terraformation",
+      "H-terraformation#2"
+    ]
+  ]
+}

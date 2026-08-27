@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keropak — studio konservasi naskah lontar</title>
+<style>
+  :root{
+    --paper:#F4F1EA; --card:#FBF9F4; --ink:#191713; --ink-2:#524B3F;
+    --ink-3:#8A8072; --line:#DED7C8; --daun:#5A6438; --daun-deep:#333A20;
+    --warn:#9A4B21; --tinta:#4A3C2A;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--paper);color:var(--ink);
+       font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;
+       -webkit-font-smoothing:antialiased}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 40px}
+  a{color:inherit;text-decoration:none}
+
+  nav{border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;gap:32px;height:62px}
+  .mark{font:700 19px Georgia,"Times New Roman",serif;letter-spacing:-.02em}
+  .mark span{color:var(--daun)}
+  .nav-links{display:flex;gap:26px;font-size:13.5px;color:var(--ink-2)}
+  .nav-cta{margin-left:auto;font-size:13.5px;border:1px solid var(--line);
+           padding:8px 16px;border-radius:3px}
+
+  .hero{padding:52px 0 40px}
+  h1{font:600 40px/1.16 Georgia,"Times New Roman",serif;letter-spacing:-.015em;
+     max-width:20ch}
+  .lede{margin-top:16px;font-size:17px;line-height:1.5;color:var(--ink-2);
+        max-width:60ch}
+
+  .sheet{margin-top:34px;background:var(--card);border:1px solid var(--line);
+         border-radius:4px;overflow:hidden}
+  .sheet-head{display:flex;align-items:baseline;gap:14px;padding:16px 22px;
+              border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .sheet-title{font-weight:600;font-size:14.5px}
+  .sheet-sub{font-size:12.5px;color:var(--ink-3)}
+  .spec{margin-left:auto;font:600 10.5px/1 system-ui;letter-spacing:.09em;
+        color:var(--warn);border:1px solid var(--warn);padding:5px 8px;
+        border-radius:2px}
+  .leaves{display:block;width:100%;height:auto}
+  .tulisan{font:italic 400 14px Georgia,"Times New Roman",serif;fill:var(--tinta)}
+  .tulisan-kecil{font:italic 400 12px Georgia,"Times New Roman",serif;fill:var(--tinta)}
+
+  .legend{display:flex;gap:26px;padding:14px 22px;border-top:1px solid var(--line);
+          flex-wrap:wrap;font-size:12.5px;color:var(--ink-2)}
+  .key{display:flex;align-items:center;gap:7px}
+  .dot{width:11px;height:11px;border-radius:2px;display:inline-block}
+
+  .sheet-foot{display:flex;gap:34px;padding:15px 22px;
+              border-top:1px solid var(--line);flex-wrap:wrap}
+  .read{font-size:12.5px;color:var(--ink-2)}
+  .read b{display:block;font:600 20px/1.2 system-ui;color:var(--ink);margin-bottom:2px}
+  .read .unit{font-size:12px;font-weight:400;color:var(--ink-3)}
+  .prov{font-size:11.5px;color:var(--ink-3);line-height:1.45;margin-top:3px}
+
+  .tandatangan{display:flex;align-items:center;gap:14px;padding:13px 22px;
+               border-top:1px solid var(--line);background:#F7F5EE}
+  .tandatangan .nama{font:italic 400 16px Georgia,serif;color:var(--tinta)}
+  .tandatangan .peran{font-size:12px;color:var(--ink-3)}
+
+  .band{display:flex;margin-top:34px;border-top:1px solid var(--line)}
+  .band>div{flex:1;padding:20px 24px 0 0}
+  .band h3{font-size:13px;font-weight:600;margin-bottom:7px}
+  .band p{font-size:13.5px;color:var(--ink-2);line-height:1.5;max-width:38ch}
+
+  .friction{margin-top:44px;background:var(--daun-deep);color:#EDEEE4;
+            border-radius:4px;padding:28px 30px}
+  .friction h2{font:600 20px/1.3 Georgia,serif;margin-bottom:10px}
+  .friction p{font-size:14.5px;line-height:1.6;color:#C8CCB8;max-width:66ch}
+
+  .act{display:flex;align-items:center;gap:18px;margin:34px 0 60px}
+  .btn{background:var(--daun);color:#fff;font-size:14.5px;font-weight:500;
+       padding:12px 22px;border-radius:3px}
+  .act small{font-size:12.5px;color:var(--ink-3)}
+
+  footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:12px;
+         color:var(--ink-3);line-height:1.6}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap nav-in">
+  <div class="mark">Kero<span>pak</span></div>
+  <div class="nav-links"><a href="#">Pemeriksaan</a><a href="#">Perawatan</a><a href="#">Penyimpanan</a></div>
+  <a href="#" class="nav-cta">Titipkan naskah</a>
+</div></nav>
+
+<div class="wrap hero">
+  <h1>Pekerjaan kami yang paling sering adalah memutuskan untuk tidak menyentuh.</h1>
+  <p class="lede">Naskah ini datang dari keluarga Ida Bagus Kompiang di Karangasem,
+  dibungkus kain, dengan dua lembar sudah menempel satu sama lain. Yang kami
+  kerjakan enam hari pertama bukan melepasnya, melainkan mencatat kondisi tiap
+  lembar — karena lembar yang terlanjur dipisahkan dengan keliru tidak bisa
+  dikembalikan.</p>
+
+  <div class="sheet">
+    <div class="sheet-head">
+      <div>
+        <div class="sheet-title">Lembar kondisi — naskah masuk 2 Agustus, 40 lembar</div>
+        <div class="sheet-sub">Diperiksa satu per satu di meja kaca · tanda tangan di bawah adalah pemeriksanya</div>
+      </div>
+      <div class="spec">SPECIMEN · DATA DEMONSTRASI</div>
+    </div>
+
+    <svg class="leaves" viewBox="0 0 1040 268" role="img"
+         aria-label="Empat puluh lembar lontar berurut, satu di antaranya hilang, sisanya diwarnai menurut kondisi, dengan catatan tangan pemeriksa">
+      <g fill="#C7CDB4">
+        <rect x="16"  y="24" width="92" height="34" rx="3"/>
+        <rect x="116" y="24" width="92" height="34" rx="3"/>
+        <rect x="216" y="24" width="92" height="34" rx="3"/>
+        <rect x="316" y="24" width="92" height="34" rx="3"/>
+        <rect x="416" y="24" width="92" height="34" rx="3"/>
+        <rect x="616" y="24" width="92" height="34" rx="3"/>
+        <rect x="716" y="24" width="92" height="34" rx="3"/>
+        <rect x="916" y="24" width="92" height="34" rx="3"/>
+        <rect x="16"  y="70" width="92" height="34" rx="3"/>
+        <rect x="216" y="70" width="92" height="34" rx="3"/>
+        <rect x="316" y="70" width="92" height="34" rx="3"/>
+        <rect x="516" y="70" width="92" height="34" rx="3"/>
+        <rect x="716" y="70" width="92" height="34" rx="3"/>
+        <rect x="816" y="70" width="92" height="34" rx="3"/>
+        <rect x="116" y="116" width="92" height="34" rx="3"/>
+        <rect x="316" y="116" width="92" height="34" rx="3"/>
+        <rect x="416" y="116" width="92" height="34" rx="3"/>
+        <rect x="616" y="116" width="92" height="34" rx="3"/>
+        <rect x="816" y="116" width="92" height="34" rx="3"/>
+        <rect x="916" y="116" width="92" height="34" rx="3"/>
+        <rect x="16"  y="162" width="92" height="34" rx="3"/>
+        <rect x="216" y="162" width="92" height="34" rx="3"/>
+        <rect x="416" y="162" width="92" height="34" rx="3"/>
+      </g>
+      <g fill="#D8B98A">
+        <rect x="516" y="24" width="92" height="34" rx="3"/>
+        <rect x="816" y="24" width="92" height="34" rx="3"/>
+        <rect x="116" y="70" width="92" height="34" rx="3"/>
+        <rect x="416" y="70" width="92" height="34" rx="3"/>
+        <rect x="916" y="70" width="92" height="34" rx="3"/>
+        <rect x="16"  y="116" width="92" height="34" rx="3"/>
+        <rect x="716" y="116" width="92" height="34" rx="3"/>
+        <rect x="116" y="162" width="92" height="34" rx="3"/>
+        <rect x="316" y="162" width="92" height="34" rx="3"/>
+      </g>
+      <g fill="#B0764C">
+        <rect x="616" y="70" width="92" height="34" rx="3"/>
+        <rect x="216" y="116" width="92" height="34" rx="3"/>
+        <rect x="516" y="116" width="92" height="34" rx="3"/>
+        <rect x="516" y="162" width="92" height="34" rx="3"/>
+      </g>
+      <g fill="#8E8C7A">
+        <rect x="716" y="162" width="92" height="34" rx="3"/>
+        <rect x="816" y="162" width="92" height="34" rx="3"/>
+        <rect x="916" y="162" width="92" height="34" rx="3"/>
+      </g>
+      <g fill="#6D6A57" opacity=".5">
+        <rect x="24"  y="38" width="76" height="1.4"/><rect x="124" y="38" width="76" height="1.4"/>
+        <rect x="224" y="38" width="76" height="1.4"/><rect x="324" y="38" width="76" height="1.4"/>
+        <rect x="424" y="38" width="76" height="1.4"/><rect x="524" y="38" width="76" height="1.4"/>
+        <rect x="624" y="38" width="76" height="1.4"/><rect x="724" y="38" width="76" height="1.4"/>
+        <rect x="824" y="38" width="76" height="1.4"/><rect x="924" y="38" width="76" height="1.4"/>
+        <rect x="24"  y="84" width="76" height="1.4"/><rect x="124" y="84" width="76" height="1.4"/>
+        <rect x="224" y="84" width="76" height="1.4"/><rect x="324" y="84" width="76" height="1.4"/>
+        <rect x="424" y="84" width="76" height="1.4"/><rect x="524" y="84" width="76" height="1.4"/>
+        <rect x="624" y="84" width="76" height="1.4"/><rect x="724" y="84" width="76" height="1.4"/>
+        <rect x="824" y="84" width="76" height="1.4"/><rect x="924" y="84" width="76" height="1.4"/>
+        <rect x="24"  y="130" width="76" height="1.4"/><rect x="124" y="130" width="76" height="1.4"/>
+        <rect x="224" y="130" width="76" height="1.4"/><rect x="324" y="130" width="76" height="1.4"/>
+        <rect x="424" y="130" width="76" height="1.4"/><rect x="524" y="130" width="76" height="1.4"/>
+        <rect x="624" y="130" width="76" height="1.4"/><rect x="724" y="130" width="76" height="1.4"/>
+        <rect x="824" y="130" width="76" height="1.4"/><rect x="924" y="130" width="76" height="1.4"/>
+        <rect x="24"  y="176" width="76" height="1.4"/><rect x="124" y="176" width="76" height="1.4"/>
+        <rect x="224" y="176" width="76" height="1.4"/><rect x="324" y="176" width="76" height="1.4"/>
+        <rect x="424" y="176" width="76" height="1.4"/><rect x="524" y="176" width="76" height="1.4"/>
+        <rect x="724" y="176" width="76" height="1.4"/><rect x="824" y="176" width="76" height="1.4"/>
+        <rect x="924" y="176" width="76" height="1.4"/>
+      </g>
+      <g fill="#5C5A4A">
+        <circle cx="52" cy="41" r="2.6"/><circle cx="152" cy="41" r="2.6"/>
+        <circle cx="252" cy="41" r="2.6"/><circle cx="352" cy="41" r="2.6"/>
+        <circle cx="452" cy="41" r="2.6"/><circle cx="552" cy="41" r="2.6"/>
+        <circle cx="652" cy="41" r="2.6"/><circle cx="752" cy="41" r="2.6"/>
+        <circle cx="852" cy="41" r="2.6"/><circle cx="952" cy="41" r="2.6"/>
+        <circle cx="52" cy="87" r="2.6"/><circle cx="152" cy="87" r="2.6"/>
+        <circle cx="252" cy="87" r="2.6"/><circle cx="352" cy="87" r="2.6"/>
+        <circle cx="452" cy="87" r="2.6"/><circle cx="552" cy="87" r="2.6"/>
+        <circle cx="652" cy="87" r="2.6"/><circle cx="752" cy="87" r="2.6"/>
+        <circle cx="852" cy="87" r="2.6"/><circle cx="952" cy="87" r="2.6"/>
+      </g>
+
+      <line x1="562" y1="198" x2="562" y2="210" stroke="#4A3C2A" stroke-width="1.3"/>
+      <text class="tulisan-kecil" x="554" y="226" text-anchor="end">lembar 36 — gerek rayap, tembus dua sisi</text>
+      <line x1="662" y1="198" x2="662" y2="210" stroke="#4A3C2A" stroke-width="1.3"/>
+      <text class="tulisan-kecil" x="670" y="226">lembar 37 — tidak ada saat naskah diterima, tidak kami buatkan gantinya</text>
+      <text class="tulisan" x="16" y="254">Lembar 26 dan 27 menempel satu sama lain. Sengaja tidak dipisah.</text>
+    </svg>
+
+    <div class="legend">
+      <span class="key"><i class="dot" style="background:#C7CDB4"></i> utuh — 23 lembar</span>
+      <span class="key"><i class="dot" style="background:#D8B98A"></i> rapuh di tepi — 9 lembar</span>
+      <span class="key"><i class="dot" style="background:#B0764C"></i> berlubang serangga — 4 lembar</span>
+      <span class="key"><i class="dot" style="background:#8E8C7A"></i> tinta pudar, teks masih terbaca — 3 lembar</span>
+      <span class="key" style="color:#8A8072">1 lembar hilang sebelum masuk, tidak diganti</span>
+    </div>
+
+    <div class="sheet-foot">
+      <div class="read"><b>20–24 <span class="unit">°C</span></b>
+        suhu simpan yang dianjurkan
+        <div class="prov">Rentang anjuran literatur preservasi lontar, bukan standar nasional</div></div>
+      <div class="read"><b>40–50 <span class="unit">%</span></b>
+        kelembapan relatif
+        <div class="prov">Idem · dicatat pagi dan sore di buku ruang simpan</div></div>
+      <div class="read"><b>Keropak <span class="unit">bukan plastik</span></b>
+        wadah yang dipakai
+        <div class="prov">Plastik kedap udara memicu penguapan dan pertumbuhan bakteri</div></div>
+    </div>
+
+    <div class="tandatangan">
+      <span class="nama">I Wayan Sudarma</span>
+      <span class="peran">pemeriksa · enam hari untuk 40 lembar, dan dua lembar sengaja dibiarkan menempel</span>
+    </div>
+  </div>
+
+  <div class="band">
+    <div><h3>Enam hari memeriksa, nol hari memperbaiki</h3>
+      <p>Lembar kondisi selesai lebih dulu, dan salinan tulisan tangannya ikut
+      pulang bersama naskah ke Karangasem.</p></div>
+    <div><h3>Rayap sudah lebih dulu di sini</h3>
+      <p>Lontar benda organik dan selulosanya disukai rayap. Empat lembar sudah
+      tembus dua sisi sebelum naskah sampai ke kami.</p></div>
+    <div><h3>Pulang dalam keropak, bukan kantong</h3>
+      <p>Kain pembungkusnya kami kembalikan juga. Plastik tidak pernah kami
+      pakai — ia kedap dan justru mempercepat kerusakan.</p></div>
+  </div>
+
+  <div class="friction">
+    <h2>Dua lembar yang menempel itu akan tetap menempel saat naskah kami kembalikan.</h2>
+    <p>Pusat Preservasi Perpustakaan Nasional mencatat kesalahan teknik
+    konservasi dan penjilidan ulang di daerah karena tenaga terlatih sangat
+    sedikit. Kami termasuk yang tidak punya keahlian melepas lembar menempel
+    tanpa risiko sobek, jadi kami tidak melakukannya. Naskah pulang dengan dua
+    lembar itu utuh-tapi-lengket dan satu catatan tentang siapa yang mungkin
+    bisa mengerjakannya — dan itu kami anggap hasil yang sah.</p>
+  </div>
+
+  <div class="act">
+    <a href="#" class="btn">Titipkan naskah untuk diperiksa</a>
+    <small>Pemeriksaan kondisi dulu · tanpa tindakan sampai Anda setuju</small>
+  </div>
+</div>
+
+<footer><div class="wrap">
+  Keropak adalah entitas fiktif yang dibuat untuk percobaan desain; nama orang,
+  nama keluarga, tanggal, jumlah lembar, dan sebaran kondisi di halaman ini
+  adalah data demonstrasi.
+  Rujukan nyata: rentang suhu 20–24 °C dan kelembapan relatif 40–50 %, larangan
+  membungkus dengan plastik, serta penyimpanan dalam keropak lalu lemari kayu
+  atau kaca berasal dari literatur preservasi lontar dan bukan dari standar
+  nasional; catatan kesalahan teknik konservasi dan penjilidan ulang di daerah
+  berasal dari Pusat Preservasi Perpustakaan Nasional RI.
+</div></footer>
+
+</body>
+</html>

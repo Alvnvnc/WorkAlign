@@ -1,0 +1,47 @@
+{
+  "RT1": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": []
+    }
+  },
+  "RT2": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": []
+    }
+  },
+  "RT3": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": []
+    }
+  },
+  "RT4": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": []
+    }
+  },
+  "RT5": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": []
+    }
+  }
+}

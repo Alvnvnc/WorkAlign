@@ -1,0 +1,11 @@
+{
+  "condition": "M1b",
+  "loggedAt": "2026-08-06T06:01:30Z",
+  "deliberateCorruptions": [
+    { "element": "drift-1", "parameter": "ampX", "truth": 12, "corrupted": 25 },
+    { "element": "drift-2", "parameter": "periodY", "truth": 5300, "corrupted": 3500 },
+    { "element": "pointer-1", "parameter": "gainX", "truth": 0.045, "corrupted": 0.015 },
+    { "element": "pointer-1", "parameter": "gainY", "truth": 0.045, "corrupted": 0.015 },
+    { "element": "scroll-fast", "parameter": "ratioY", "truth": -0.20, "corrupted": -0.05 }
+  ]
+}

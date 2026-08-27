@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1440">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  :root {
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+    --font-display: 'C059', serif;
+    --font-body: 'Adwaita Sans', sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: var(--ground);
+    font-family: var(--font-body);
+    color: var(--ink);
+  }
+
+  section[data-el="section"] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    width: 100%;
+    background: var(--ground);
+    overflow: hidden;
+  }
+
+  div[data-el="container"] {
+    display: flex;
+    align-items: stretch;
+    width: 90%;
+    max-width: 1296px;
+    margin: 0 auto;
+    gap: 54px;
+  }
+
+  .col-left {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  p[data-el="eyebrow"] {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 18px 0;
+    font-family: var(--font-body);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  .eyebrow-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    background: var(--accent);
+    flex: none;
+  }
+
+  h1[data-el="heading"] {
+    margin: 0 0 24px 0;
+    max-width: 760px;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    color: var(--ink);
+  }
+
+  p[data-el="description"] {
+    margin: 0 0 42px 0;
+    max-width: 420px;
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.55;
+    letter-spacing: 0em;
+    color: var(--muted);
+  }
+
+  div[data-el="button-group"] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+    margin: 0 0 54px 0;
+  }
+
+  a[data-el="primary-cta"] {
+    display: inline-flex;
+    align-items: center;
+    padding: 18px 30px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--ground);
+    font-family: var(--font-body);
+    font-size: 17px;
+    letter-spacing: 0em;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid var(--accent);
+  }
+
+  a[data-el="secondary-cta"] {
+    display: inline-flex;
+    align-items: center;
+    padding: 18px 30px;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 17px;
+    letter-spacing: 0em;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid rgba(28,35,30,0.25);
+  }
+
+  div[data-el="metadata"] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 42px;
+  }
+
+  .metric {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .metric + .metric {
+    padding-left: 30px;
+    border-left: 1px solid rgba(28,35,30,0.18);
+  }
+
+  .metric-value {
+    display: block;
+    margin: 0 0 6px 0;
+    font-family: var(--font-body);
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+
+  .metric-label {
+    display: block;
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .visual {
+    position: relative;
+    flex: 0 0 690px;
+    height: 816px;
+    border-radius: 5px;
+    overflow: hidden;
+    background: var(--ink);
+  }
+
+  .visual-pattern, .visual-nodes {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .chip {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 5px;
+    background: rgba(20,26,22,0.92);
+  }
+
+  .chip-top { top: 54px; left: 54px; }
+  .chip-bottom { bottom: 54px; right: 54px; align-items: flex-end; text-align: right; }
+
+  .chip-value {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    color: var(--ground);
+    text-transform: uppercase;
+  }
+
+  .chip-unit {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    color: rgba(243,240,233,0.62);
+    text-transform: uppercase;
+  }
+</style>
+</head>
+<body>
+  <section data-el="section">
+    <div data-el="container">
+      <div class="col-left">
+        <p data-el="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Pemantauan karbon tanah</p>
+
+        <h1 data-el="heading">Karbon tanah perkebunan rakyat, terukur dan terverifikasi.</h1>
+
+        <p data-el="description">Rimbun mengukur simpanan karbon tanah petani langsung di lahan, lalu memverifikasinya untuk pasar karbon — tanpa mengubah cara mereka bertani.</p>
+
+        <div data-el="button-group">
+          <a data-el="primary-cta" href="#mulai">Mulai pemantauan lahan</a>
+          <a data-el="secondary-cta" href="#metodologi">Lihat metodologi →</a>
+        </div>
+
+        <div data-el="metadata">
+          <div class="metric">
+            <span class="metric-value">18.400 ha</span>
+            <span class="metric-label">Lahan terpantau</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">3.200</span>
+            <span class="metric-label">Petani terhubung</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">42.000 t</span>
+            <span class="metric-label">CO₂e terverifikasi</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="visual" aria-hidden="true">
+        <svg class="visual-pattern" viewBox="0 0 690 816" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="rimbun-contours" width="230" height="136" patternUnits="userSpaceOnUse">
+              <path d="M-20 18 C 30 -4, 70 46, 125 20 S 210 -2, 250 24" fill="none" stroke="rgba(243,240,233,0.40)" stroke-width="1.6"/>
+              <path d="M-20 58 C 34 88, 92 40, 140 70 S 216 92, 250 58" fill="none" stroke="rgba(243,240,233,0.26)" stroke-width="1.4"/>
+              <path d="M-20 98 C 40 78, 100 122, 152 96 S 224 68, 250 100" fill="none" stroke="rgba(176,74,30,0.38)" stroke-width="1.7"/>
+              <path d="M-20 122 C 44 138, 96 104, 148 128 S 220 150, 250 120" fill="none" stroke="rgba(243,240,233,0.18)" stroke-width="1.2"/>
+            </pattern>
+          </defs>
+          <rect x="0" y="0" width="690" height="816" fill="url(#rimbun-contours)"/>
+        </svg>
+        <svg class="visual-nodes" viewBox="0 0 690 816" xmlns="http://www.w3.org/2000/svg">
+          <path d="M150 210 L360 430 L470 640" fill="none" stroke="rgba(176,74,30,0.55)" stroke-width="1.5" stroke-dasharray="3 7"/>
+          <circle cx="150" cy="210" r="14" fill="none" stroke="rgba(243,240,233,0.5)" stroke-width="1"/>
+          <circle cx="150" cy="210" r="7" fill="rgb(176,74,30)"/>
+          <circle cx="360" cy="430" r="7" fill="rgb(176,74,30)"/>
+          <circle cx="470" cy="640" r="7" fill="rgb(176,74,30)"/>
+        </svg>
+        <div class="chip chip-top">
+          <span class="chip-value">+1,8 tCO₂/ha</span>
+          <span class="chip-unit">Rerata / musim tanam</span>
+        </div>
+        <div class="chip chip-bottom">
+          <span class="chip-value">Plot 04 · Lampung</span>
+          <span class="chip-unit">Terverifikasi Jul 2026</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

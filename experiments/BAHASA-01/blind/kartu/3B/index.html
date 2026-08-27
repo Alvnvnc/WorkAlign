@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rendam — pengawetan bambu untuk bahan bangunan</title>
+<!-- Lengan S · bahasa desain BENTUK-01. Geometri materi: batang bambu adalah
+     tabung panjang beruas, dan bak rendam adalah wadah panjang yang lebih
+     panjang lagi. Maka batangnya terbaring menembus kedua tepi layar, terendam
+     dalam bidang larutan, dan sumbu waktu berjalan sepanjang batang itu sendiri.
+     Copy identik dengan lengan K. -->
+<style>
+  :root{
+    --paper:#F0F2EE; --tinta:#131711; --tinta-2:#4A5347; --tinta-3:#7A8478;
+    --garis:#181D16; --bambu:#93A96A; --bambu-2:#7E9558; --ruas:#4E5D38;
+    --larut:#9FC0D6; --larut-2:#8AB0CA; --karat:#8E4A16;
+  }
+  *{box-sizing:border-box;margin:0;border-radius:0}
+  body{background:var(--paper);color:var(--tinta);
+       font:16px/1.66 "Adwaita Sans","DejaVu Sans",sans-serif;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  .mono{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace}
+  .srf{font-family:"C059","URW Bookman",Charter,serif}
+  .pad{padding-left:clamp(20px,3.6vw,58px);padding-right:clamp(20px,3.6vw,58px)}
+
+  .atas{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap;padding-top:24px}
+  .nama{font-size:11.5px;letter-spacing:.42em;text-transform:uppercase}
+  .atas nav{margin-left:auto;display:flex;gap:20px;font-size:11px;
+            letter-spacing:.12em;color:var(--tinta-3)}
+  .atas nav .cta{color:var(--tinta);border-bottom:1px solid var(--tinta);padding-bottom:3px}
+
+  h1{font-weight:400;font-size:clamp(36px,6.2vw,90px);line-height:1;
+     letter-spacing:-.034em;max-width:16ch;padding-top:clamp(24px,4vh,50px)}
+  .lede{margin-top:20px;font-size:17px;line-height:1.62;color:var(--tinta-2);
+        max-width:54ch}
+
+  .kepala{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;
+          padding:clamp(26px,4vh,48px) 0 14px}
+  .kepala h2{font-weight:400;font-size:clamp(19px,2.3vw,29px);line-height:1.12;
+             letter-spacing:-.02em}
+  .taks{margin-left:auto;display:flex;gap:16px;font-size:10.5px;
+        text-transform:uppercase;letter-spacing:.14em;color:var(--tinta-3);
+        flex-wrap:wrap}
+
+  /* --- bak: bidang larutan menembus kedua tepi, batang terbaring di dalamnya --- */
+  .bak{margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);
+       background:linear-gradient(180deg,var(--larut) 0%,var(--larut-2) 100%);
+       padding:26px 0 20px;position:relative}
+  .bak .plt{padding:0 clamp(20px,3.6vw,58px) 12px;font-size:10.5px;
+            letter-spacing:.14em;color:#2E4A5C}
+  .batang{position:relative;height:34px;margin-bottom:9px;
+          background:linear-gradient(180deg,var(--bambu) 0%,var(--bambu-2) 100%)}
+  .batang.pendek{width:74%}
+  .batang i{position:absolute;top:0;bottom:0;width:3px;background:var(--ruas);opacity:.55}
+  .tanda{display:flex;justify-content:space-between;align-items:baseline;
+         padding:10px clamp(20px,3.6vw,58px) 0;font-size:12px;color:#25404F}
+  .tanda span{white-space:nowrap}
+
+  /* --- umur pakai: dua pita menembus tepi --- */
+  .umur{margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);
+        margin-top:34px}
+  .umur .plt{padding:0 clamp(20px,3.6vw,58px) 10px;font-size:10.5px;
+             letter-spacing:.14em;color:var(--tinta-3)}
+  .u1,.u2{padding:16px clamp(20px,3.6vw,58px);display:flex;gap:18px;
+          align-items:baseline;flex-wrap:wrap}
+  .u1{background:#C9D2C6;color:#2C3A2A;width:34%}
+  .u2{background:#5E7A3C;color:#F2F6EE}
+  .u1 span,.u2 span{font-size:14.5px}
+  .u1 em,.u2 em{font-style:normal;font-size:12.5px;opacity:.85}
+
+  .ukur{display:grid;grid-template-columns:repeat(3,1fr);
+        gap:clamp(16px,2.6vw,44px);padding:30px 0;
+        border-bottom:1px solid var(--garis)}
+  .ukur b{display:block;font-weight:400;font-size:27px;letter-spacing:-.018em}
+  .ukur b i{font-style:normal;font-size:13px;color:var(--tinta-3)}
+  .ukur .lb{font-size:13px;color:var(--tinta-2);margin-top:2px}
+  .ukur .pv{font-size:11px;line-height:1.6;color:var(--tinta-3);margin-top:7px}
+
+  .tiga{display:grid;grid-template-columns:repeat(3,1fr);
+        gap:clamp(18px,3vw,52px);padding:26px 0 30px;
+        border-bottom:1px solid var(--garis)}
+  .tiga .jd{font-size:15px;margin-bottom:8px}
+  .tiga p{font-size:13.5px;line-height:1.7;color:var(--tinta-2)}
+
+  .fr{padding:26px 0 30px;display:grid;grid-template-columns:1.15fr 1.5fr;
+      gap:clamp(20px,4vw,72px);align-items:start}
+  .fr h2{font-weight:400;font-size:clamp(19px,2.2vw,28px);line-height:1.18;
+         letter-spacing:-.02em}
+  .fr p{font-size:16px;line-height:1.76;color:var(--tinta-2);max-width:56ch}
+  .ajak{display:inline-block;margin-top:16px;font-size:11.5px;letter-spacing:.18em;
+        border-bottom:1px solid var(--tinta);padding-bottom:5px}
+  .kecil{font-size:11px;letter-spacing:.1em;color:var(--tinta-3);margin-top:14px}
+
+  footer{border-top:1px solid var(--garis);padding:18px 0 70px;font-size:10.5px;
+         line-height:1.9;color:#848D82;max-width:98ch}
+</style>
+</head>
+<body>
+
+<div class="pad">
+  <div class="atas">
+    <div class="nama mono">Ren<span>dam</span></div>
+    <nav class="mono"><a href="#">Metode</a><a href="#">Tarif batang</a><a href="#">Jadwal bak</a><a href="#" class="cta">Antar bambu</a></nav>
+  </div>
+
+  <h1 class="srf">Bambu yang tidak diawetkan habis dalam tiga sampai lima tahun.</h1>
+  <p class="lede">Kami merendam batang Anda dalam larutan boraks dan asam borat
+  sampai larutannya benar-benar masuk ke serat, bukan sekadar membasahi
+  kulitnya. Yang menentukan hasilnya dua hal: konsentrasi larutan dan lama
+  batang berada di dalamnya.</p>
+
+  <div class="kepala">
+    <h2 class="srf">Jadwal bak — 8 batang bambu betung, masuk 6 Agustus</h2>
+    <div class="taks mono"><span>Lama rendam terhadap umur pakai yang literatur laporkan</span><span>SPECIMEN · JADWAL DEMONSTRASI</span></div>
+  </div>
+</div>
+
+<div class="bak" role="img"
+     aria-label="Bagan lama rendam terhadap umur pakai: tanpa pengawetan tiga sampai lima tahun, dengan pengawetan sepuluh sampai dua puluh tahun atau lebih">
+  <div class="plt mono">JADWAL BAK LOT INI</div>
+  <div class="batang"><i style="left:14%"></i><i style="left:31%"></i><i style="left:48%"></i><i style="left:66%"></i><i style="left:83%"></i></div>
+  <div class="batang pendek"><i style="left:19%"></i><i style="left:42%"></i><i style="left:64%"></i><i style="left:87%"></i></div>
+  <div class="batang"><i style="left:11%"></i><i style="left:29%"></i><i style="left:52%"></i><i style="left:71%"></i><i style="left:90%"></i></div>
+  <div class="tanda mono">
+    <span>hari 0 · masuk bak</span><span>hari 10 · angkat</span><span>hari 14 · batas atas rentang</span>
+  </div>
+</div>
+
+<div class="umur">
+  <div class="plt mono">UMUR PAKAI YANG DILAPORKAN</div>
+  <div class="u1"><span>tanpa pengawetan</span><em class="mono">3–5 tahun</em></div>
+  <div class="u2"><span>dengan pengawetan boraks dan asam borat</span><em class="mono">10–20 tahun atau lebih</em></div>
+</div>
+
+<div class="pad">
+  <div class="ukur">
+    <div><b class="mono">5 % + 3 %</b><div class="lb">boraks dan asam borat</div>
+      <div class="pv mono">Komposisi yang literatur sebut ideal · setara 50 g boraks dan 30 g asam borat per liter air</div></div>
+    <div><b class="mono">10 <i>hari</i></b><div class="lb">lama rendam lot ini</div>
+      <div class="pv mono">Di dalam rentang 7–14 hari yang praktik terbit laporkan · jadwal demonstrasi</div></div>
+    <div><b class="mono">8 <i>batang</i></b><div class="lb">bambu betung</div>
+      <div class="pv mono">Ditimbang dan ditandai satu per satu sebelum masuk bak · data demonstrasi</div></div>
+  </div>
+
+  <div class="tiga">
+    <div><div class="jd">Rendam dingin, bukan rendam panas</div>
+      <p>Rendam panas memakai larutan boraks 5–10 % selama beberapa jam. Kami
+      memakai bak dingin berhari-hari karena batang panjang tidak muat.</p></div>
+    <div><div class="jd">Batang baru tebang menyerap lebih baik</div>
+      <p>Metode VSD menuang larutan borat 10 % dari ujung atas batang yang masih
+      berdiri. Itu hanya bekerja pada bambu yang baru ditebang.</p></div>
+    <div><div class="jd">Ditandai satu per satu</div>
+      <p>Tiap batang ditimbang sebelum dan sesudah agar terlihat apakah larutan
+      benar-benar masuk, bukan sekadar menempel di kulit.</p></div>
+  </div>
+
+  <div class="fr">
+    <h2 class="srf">Angka-angka di halaman ini tidak berasal dari satu standar, dan tidak seluruhnya setara.</h2>
+    <div>
+      <p>Praktik yang terbit menyebut boraks 5–10 % untuk rendam panas, komposisi
+      5 % boraks ditambah 3 % asam borat, dan takaran 50 gram boraks ditambah 30
+      gram asam borat per liter air. Ketiganya beredar berdampingan dan tidak
+      seluruhnya menghasilkan konsentrasi yang sama. Tidak ada SNI pengawetan
+      bambu yang kami rujuk di sini, jadi kami menuliskan rentangnya apa adanya
+      alih-alih memilih satu angka dan menyebutnya standar.</p>
+      <a href="#" class="ajak mono">Antar bambu ke bak</a>
+      <div class="kecil mono">Bak dijadwalkan mingguan · kapasitas terbatas</div>
+    </div>
+  </div>
+
+  <footer class="mono">Rendam adalah entitas fiktif yang dibuat untuk percobaan
+  desain; jumlah batang, tanggal, dan jadwal bak di halaman ini adalah data
+  demonstrasi. Rujukan nyata dan batasnya: boraks 5–10 % untuk rendam panas,
+  larutan borat 10 % untuk metode VSD, komposisi 5 % boraks dengan 3 % asam
+  borat, takaran setara 50 g boraks dan 30 g asam borat per liter air, lama
+  rendam 7–14 hari, serta umur pakai 3–5 tahun tanpa pengawetan dan 10–20 tahun
+  atau lebih dengan pengawetan — seluruhnya dari literatur penelitian dan
+  penyuluhan, **bukan** dari standar nasional, dan angkanya berbeda
+  antar-sumber.</footer>
+</div>
+
+</body>
+</html>

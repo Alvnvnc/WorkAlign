@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rimbun — Pemantauan Karbon Tanah untuk Perkebunan Rakyat</title>
+<style>
+  :root{
+    --bg-0:#0a1a10;
+    --bg-1:#122a19;
+    --bg-2:#1c3a23;
+    --brown-0:#3c2a1a;
+    --cream:#f3eee0;
+    --cream-dim:rgba(243,238,224,0.72);
+    --cream-faint:rgba(243,238,224,0.46);
+    --lime:#c8e666;
+    --lime-dim:#9fbf4f;
+    --hair:rgba(243,238,224,0.16);
+    --card-bg:rgba(18,42,25,0.62);
+    --card-border:rgba(243,238,224,0.14);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html,body{
+    width:100%;
+    height:100%;
+  }
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    background:var(--bg-0);
+    color:var(--cream);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{text-decoration:none;color:inherit;}
+
+  .hero{
+    position:relative;
+    min-height:900px;
+    width:100%;
+    overflow:hidden;
+    background:
+      radial-gradient(ellipse 900px 620px at 82% 8%, rgba(200,230,102,0.10), transparent 60%),
+      radial-gradient(ellipse 1100px 800px at 8% 100%, rgba(60,42,26,0.55), transparent 65%),
+      linear-gradient(160deg, var(--bg-1) 0%, var(--bg-0) 52%, #081308 100%);
+  }
+
+  .hero-backdrop{
+    position:absolute;
+    inset:0;
+    z-index:0;
+    opacity:0.5;
+    pointer-events:none;
+  }
+  .hero-backdrop svg{width:100%;height:100%;display:block;}
+
+  .hero-grain{
+    position:absolute;
+    inset:0;
+    z-index:0;
+    background-image:repeating-linear-gradient(
+      0deg,
+      rgba(255,255,255,0.015) 0px,
+      rgba(255,255,255,0.015) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+    pointer-events:none;
+  }
+
+  .hero-container{
+    position:relative;
+    z-index:1;
+    max-width:1280px;
+    margin:0 auto;
+    padding:104px 48px 64px;
+    min-height:900px;
+    display:flex;
+    align-items:center;
+    gap:64px;
+  }
+
+  .hero-content{
+    flex:0 0 auto;
+    width:588px;
+    max-width:100%;
+  }
+
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-size:12.5px;
+    font-weight:700;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--lime);
+    margin-bottom:22px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:7px;
+    height:7px;
+    border-radius:50%;
+    background:var(--lime);
+    box-shadow:0 0 0 4px rgba(200,230,102,0.16);
+    flex:none;
+  }
+
+  .heading{
+    font-size:52px;
+    line-height:1.08;
+    font-weight:650;
+    letter-spacing:-0.015em;
+    color:var(--cream);
+    margin-bottom:22px;
+  }
+  .heading em{
+    font-style:normal;
+    color:var(--lime);
+  }
+
+  .description{
+    font-size:17.5px;
+    line-height:1.62;
+    color:var(--cream-dim);
+    max-width:520px;
+    margin-bottom:34px;
+  }
+
+  .button-group{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    margin-bottom:44px;
+    flex-wrap:wrap;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:15px 26px;
+    border-radius:9px;
+    font-size:15px;
+    font-weight:600;
+    letter-spacing:0.01em;
+    transition:transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{
+    background:var(--lime);
+    color:#122611;
+    box-shadow:0 10px 24px -8px rgba(200,230,102,0.45);
+  }
+  .btn-primary .btn-sub{
+    display:block;
+    font-weight:500;
+    font-size:11px;
+    opacity:0.7;
+  }
+  .btn-secondary{
+    background:transparent;
+    color:var(--cream);
+    border:1px solid rgba(243,238,224,0.3);
+  }
+
+  .metadata{
+    padding-top:28px;
+    border-top:1px solid var(--hair);
+  }
+  .metadata-stats{
+    display:flex;
+    gap:36px;
+    margin-bottom:16px;
+  }
+  .stat-value{
+    font-size:23px;
+    font-weight:700;
+    color:var(--cream);
+    letter-spacing:-0.01em;
+  }
+  .stat-value span{
+    color:var(--lime-dim);
+    font-size:14px;
+    font-weight:600;
+    margin-left:2px;
+  }
+  .stat-label{
+    font-size:12.5px;
+    color:var(--cream-faint);
+    margin-top:4px;
+    line-height:1.4;
+    max-width:150px;
+  }
+  .metadata-note{
+    font-size:12px;
+    color:var(--cream-faint);
+    line-height:1.6;
+  }
+  .metadata-note b{
+    color:var(--cream-dim);
+    font-weight:600;
+  }
+
+  /* Visual panel */
+  .hero-visual{
+    flex:1 1 auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-width:0;
+  }
+  .visual-card{
+    width:100%;
+    max-width:472px;
+    background:var(--card-bg);
+    border:1px solid var(--card-border);
+    border-radius:18px;
+    padding:22px;
+    backdrop-filter:blur(6px);
+    box-shadow:0 30px 70px -30px rgba(0,0,0,0.6);
+  }
+  .visual-card-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:16px;
+  }
+  .visual-card-title{
+    font-size:12.5px;
+    font-weight:600;
+    color:var(--cream-dim);
+  }
+  .visual-live{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    font-size:10.5px;
+    font-weight:700;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--lime);
+  }
+  .visual-live::before{
+    content:"";
+    width:6px;
+    height:6px;
+    border-radius:50%;
+    background:var(--lime);
+    box-shadow:0 0 0 3px rgba(200,230,102,0.2);
+  }
+
+  .plot-grid{
+    display:grid;
+    grid-template-columns:repeat(8,1fr);
+    gap:3px;
+    margin-bottom:14px;
+    border-radius:8px;
+    overflow:hidden;
+  }
+  .plot-grid div{
+    aspect-ratio:1/1;
+    border-radius:2px;
+  }
+  .lvl-1{background:#1a2e1c;}
+  .lvl-2{background:#2b4a2a;}
+  .lvl-3{background:#4a7a3d;}
+  .lvl-4{background:#7ab24f;}
+  .lvl-5{background:#c8e666;}
+
+  .plot-legend{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-size:10.5px;
+    color:var(--cream-faint);
+    margin-bottom:18px;
+  }
+  .legend-bar{
+    flex:1;
+    height:6px;
+    border-radius:4px;
+    background:linear-gradient(90deg,#1a2e1c,#2b4a2a,#4a7a3d,#7ab24f,#c8e666);
+  }
+
+  .visual-readout{
+    display:flex;
+    align-items:flex-end;
+    justify-content:space-between;
+    padding-top:16px;
+    border-top:1px solid var(--hair);
+  }
+  .readout-label{
+    font-size:11px;
+    color:var(--cream-faint);
+    margin-bottom:6px;
+  }
+  .readout-value{
+    font-size:34px;
+    font-weight:700;
+    color:var(--cream);
+    letter-spacing:-0.01em;
+  }
+  .readout-unit{
+    font-size:13px;
+    color:var(--cream-dim);
+    margin-left:6px;
+  }
+  .readout-trend{
+    font-size:12px;
+    font-weight:600;
+    color:var(--lime);
+    text-align:right;
+  }
+  .readout-trend-sub{
+    font-size:10.5px;
+    color:var(--cream-faint);
+    font-weight:400;
+    margin-top:2px;
+  }
+
+  @media (max-width:1180px){
+    .hero-container{flex-direction:column;align-items:flex-start;padding:88px 32px 64px;}
+    .hero-content{width:100%;}
+    .hero-visual{width:100%;justify-content:flex-start;}
+  }
+</style>
+</head>
+<body>
+
+  <section data-el="section" class="hero">
+    <div class="hero-backdrop" aria-hidden="true">
+      <svg viewBox="0 0 1440 900" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M-40,760 C260,700 420,830 760,770 C1060,715 1180,790 1480,730" stroke="rgba(200,230,102,0.18)" stroke-width="1.5" fill="none"/>
+        <path d="M-40,820 C280,760 460,880 800,830 C1080,790 1220,850 1480,800" stroke="rgba(200,230,102,0.12)" stroke-width="1.5" fill="none"/>
+        <path d="M-40,660 C260,610 480,720 820,660 C1100,610 1240,680 1480,630" stroke="rgba(200,230,102,0.08)" stroke-width="1.5" fill="none"/>
+        <path d="M900,-40 C960,140 860,220 940,380 C1010,520 920,620 980,760" stroke="rgba(200,230,102,0.06)" stroke-width="1.5" fill="none"/>
+      </svg>
+    </div>
+    <div class="hero-grain" aria-hidden="true"></div>
+
+    <div data-el="container" class="hero-container">
+      <div class="hero-content">
+        <p data-el="eyebrow" class="eyebrow">Pemantauan Karbon Tanah &middot; Perkebunan Rakyat</p>
+
+        <h1 data-el="heading" class="heading">Karbon di bawah kebun Anda, akhirnya bisa <em>diukur dan dijual</em></h1>
+
+        <p data-el="description" class="description">
+          Rimbun memadukan sensor tanah, citra satelit, dan sampel laboratorium untuk menghitung stok karbon organik di kebun sawit, karet, dan kopi rakyat — lalu mengubahnya menjadi kredit karbon yang bisa diverifikasi pembeli internasional.
+        </p>
+
+        <div data-el="button-group" class="button-group">
+          <a data-el="primary-cta" class="btn btn-primary" href="#daftar">Daftarkan Kebun Anda</a>
+          <a data-el="secondary-cta" class="btn btn-secondary" href="#metodologi">Lihat Metodologi Pengukuran</a>
+        </div>
+
+        <div data-el="metadata" class="metadata">
+          <div class="metadata-stats">
+            <div>
+              <div class="stat-value">18.240<span>ha</span></div>
+              <div class="stat-label">kebun rakyat terpantau</div>
+            </div>
+            <div>
+              <div class="stat-value">6.114</div>
+              <div class="stat-label">petani di 4 provinsi</div>
+            </div>
+            <div>
+              <div class="stat-value">&plusmn;0,4<span>tCO2e/ha</span></div>
+              <div class="stat-label">akurasi, 1.240 titik sampel lab</div>
+            </div>
+          </div>
+          <p class="metadata-note">Kerangka pengukuran mengacu pada <b>Verra VM0042</b> dan baseline SOC <b>SNI 8331:2018</b>, diaudit pihak ketiga tiap dua musim tanam.</p>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-card">
+          <div class="visual-card-header">
+            <span class="visual-card-title">Peta Sebaran Karbon &middot; Blok 14, Kubu Raya</span>
+            <span class="visual-live">Live</span>
+          </div>
+
+          <div class="plot-grid" aria-hidden="true">
+            <div class="lvl-2"></div><div class="lvl-3"></div><div class="lvl-1"></div><div class="lvl-4"></div><div class="lvl-3"></div><div class="lvl-2"></div><div class="lvl-3"></div><div class="lvl-1"></div>
+            <div class="lvl-3"></div><div class="lvl-4"></div><div class="lvl-3"></div><div class="lvl-5"></div><div class="lvl-4"></div><div class="lvl-3"></div><div class="lvl-2"></div><div class="lvl-3"></div>
+            <div class="lvl-1"></div><div class="lvl-3"></div><div class="lvl-4"></div><div class="lvl-4"></div><div class="lvl-5"></div><div class="lvl-4"></div><div class="lvl-3"></div><div class="lvl-2"></div>
+            <div class="lvl-2"></div><div class="lvl-2"></div><div class="lvl-3"></div><div class="lvl-4"></div><div class="lvl-4"></div><div class="lvl-3"></div><div class="lvl-2"></div><div class="lvl-1"></div>
+          </div>
+
+          <div class="plot-legend">
+            <span>Rendah</span>
+            <span class="legend-bar"></span>
+            <span>Tinggi</span>
+          </div>
+
+          <div class="visual-readout">
+            <div>
+              <div class="readout-label">Stok karbon tanah, rerata blok</div>
+              <div>
+                <span class="readout-value">42,7</span><span class="readout-unit">tCO2e/ha</span>
+              </div>
+            </div>
+            <div>
+              <div class="readout-trend">&#9650; 3,2 tCO2e/ha</div>
+              <div class="readout-trend-sub">sejak musim tanam lalu</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

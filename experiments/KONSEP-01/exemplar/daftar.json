@@ -1,0 +1,516 @@
+{
+ "_apa": "Populasi exemplar KONSEP-01 (protocol.md §3b butir 1) — apa adanya, tanpa seleksi",
+ "_tanggal_akses": "2026-08-21",
+ "_flag": {
+  "viewport": [
+   1440,
+   900
+  ],
+  "waitUntil": "domcontentloaded",
+  "settle_ms": 6000
+ },
+ "galeri": {
+  "mesh3d": {
+   "url": "https://mesh3d.gallery/websites",
+   "judul": "3D Three.js & WebGL Websites | mesh3d",
+   "anchor_total": 60,
+   "keluar_unik": 0,
+   "delapan_pertama": [
+    {
+     "href": "https://bunqlabs.com",
+     "host": "bunqlabs.com",
+     "teks": "/website/bunq-labs"
+    },
+    {
+     "href": "https://lucerra.co",
+     "host": "lucerra.co",
+     "teks": "/website/lucerra"
+    },
+    {
+     "href": "https://likova.space",
+     "host": "likova.space",
+     "teks": "/website/class-a-business-center"
+    },
+    {
+     "href": "https://stylized.cortiz.dev",
+     "host": "stylized.cortiz.dev",
+     "teks": "/website/stylized-components-real-time-webgl-demos-by-cortiz"
+    },
+    {
+     "href": "https://fine.ui8.dev",
+     "host": "fine.ui8.dev",
+     "teks": "/website/fine"
+    },
+    {
+     "href": "https://www.moto-card.com",
+     "host": "moto-card.com",
+     "teks": "/website/moto-card-homepage"
+    },
+    {
+     "href": "https://lisa.locomotive.ca",
+     "host": "lisa.locomotive.ca",
+     "teks": "/website/locomotive"
+    },
+    {
+     "href": "https://scfo.de",
+     "host": "scfo.de",
+     "teks": "/website/scale-form-webdesign-das-marken-gro-er-macht"
+    }
+   ],
+   "semua": [],
+   "catatan": "Halaman daftar tidak memuat tautan luar; situs didaftar lewat satu lompatan mekanis ke halaman detail internal. Tautan bagi-bagi (bsky dsb) disaring daftar hitam; seluruh kandidat per halaman ikut disimpan.",
+   "detail_mentah": [
+    {
+     "detail": "/website/bunq-labs",
+     "kandidat_luar": [
+      {
+       "host": "x.com",
+       "href": "https://x.com",
+       "teks": ""
+      },
+      {
+       "host": "linkedin.com",
+       "href": "https://www.linkedin.com",
+       "teks": ""
+      },
+      {
+       "host": "bsky.app",
+       "href": "https://bsky.app",
+       "teks": ""
+      },
+      {
+       "host": "bunqlabs.com",
+       "href": "https://bunqlabs.com",
+       "teks": ""
+      },
+      {
+       "host": "instagram.com",
+       "href": "https://www.instagram.com",
+       "teks": "IInnssttaaggrraamm"
+      }
+     ],
+     "situs": {
+      "host": "bunqlabs.com",
+      "href": "https://bunqlabs.com",
+      "teks": ""
+     }
+    },
+    {
+     "detail": "/website/lucerra",
+     "kandidat_luar": [
+      {
+       "host": "x.com",
+       "href": "https://x.com",
+       "teks": ""
+      },
+      {
+       "host": "linkedin.com",
+       "href": "https://www.linkedin.com",
+       "teks": ""
+      },
+      {
+       "host": "bsky.app",
+       "href": "https://bsky.app",
+       "teks": ""
+      },
+      {
+       "host": "lucerra.co",
+       "href": "https://lucerra.co",
+       "teks": ""
+      },
+      {
+       "host": "instagram.com",
+       "href": "https://www.instagram.com",
+       "teks": "IInnssttaaggrraamm"
+      }
+     ],
+     "situs": {
+      "host": "lucerra.co",
+      "href": "https://lucerra.co",
+      "teks": ""
+     }
+    },
+    {
+     "detail": "/website/class-a-business-center",
+     "kandidat_luar": [
+      {
+       "host": "x.com",
+       "href": "https://x.com",
+       "teks": ""
+      },
+      {
+       "host": "linkedin.com",
+       "href": "https://www.linkedin.com",
+       "teks": ""
+      },
+      {
+       "host": "bsky.app",
+       "href": "https://bsky.app",
+       "teks": ""
+      },
+      {
+       "host": "likova.space",
+       "href": "https://likova.space",
+       "teks": ""
+      },
+      {
+       "host": "instagram.com",
+       "href": "https://www.instagram.com",
+       "teks": "IInnssttaaggrraamm"
+      }
+     ],
+     "situs": {
+      "host": "likova.space",
+      "href": "https://likova.space",
+      "teks": ""
+     }
+    },
+    {
+     "detail": "/website/stylized-components-real-time-webgl-demos-by-cortiz",
+     "kandidat_luar": [
+      {
+       "host": "x.com",
+       "href": "https://x.com",
+       "teks": ""
+      },
+      {
+       "host": "linkedin.com",
+       "href": "https://www.linkedin.com",
+       "teks": ""
+      },
+      {
+       "host": "bsky.app",
+       "href": "https://bsky.app",
+       "teks": ""
+      },
+      {
+       "host": "stylized.cortiz.dev",
+       "href": "https://stylized.cortiz.dev",
+       "teks": ""
+      },
+      {
+       "host": "instagram.com",
+       "href": "https://www.instagram.com",
+       "teks": "IInnssttaaggrraamm"
+      }
+     ],
+     "situs": {
+      "host": "stylized.cortiz.dev",
+      "href": "https://stylized.cortiz.dev",
+      "teks": ""
+     }
+    },
+    {
+     "detail": "/website/fine",
+     "kandidat_luar": [
+      {
+       "host": "x.com",
+       "href": "https://x.com",
+       "teks": ""
+      },
+      {
+       "host": "linkedin.com",
+       "href": "https://www.linkedin.com",
+       "teks": ""
+      },
+      {
+       "host": "bsky.app",
+       "href": "https://bsky.app",
+       "teks": ""
+      },
+      {
+       "host": "fine.ui8.dev",
+       "href": "https://fine.ui8.dev",
+       "teks": ""
+      },
+      {
+       "host": "instagram.com",
+       "href": "https://www.instagram.com",
+       "teks": "IInnssttaaggrraamm"
+      }
+     ],
+     "situs": {
+      "host": "fine.ui8.dev",
+      "href": "https://fine.ui8.dev",
+      "teks": ""
+     }
+    },
+    {
+     "detail": "/website/moto-card-homepage",
+     "kandidat_luar": [
+      {
+       "host": "x.com",
+       "href": "https://x.com",
+       "teks": ""
+      },
+      {
+       "host": "linkedin.com",
+       "href": "https://www.linkedin.com",
+       "teks": ""
+      },
+      {
+       "host": "bsky.app",
+       "href": "https://bsky.app",
+       "teks": ""
+      },
+      {
+       "host": "moto-card.com",
+       "href": "https://www.moto-card.com",
+       "teks": ""
+      },
+      {
+       "host": "instagram.com",
+       "href": "https://www.instagram.com",
+       "teks": "IInnssttaaggrraamm"
+      }
+     ],
+     "situs": {
+      "host": "moto-card.com",
+      "href": "https://www.moto-card.com",
+      "teks": ""
+     }
+    },
+    {
+     "detail": "/website/locomotive",
+     "kandidat_luar": [
+      {
+       "host": "x.com",
+       "href": "https://x.com",
+       "teks": ""
+      },
+      {
+       "host": "linkedin.com",
+       "href": "https://www.linkedin.com",
+       "teks": ""
+      },
+      {
+       "host": "bsky.app",
+       "href": "https://bsky.app",
+       "teks": ""
+      },
+      {
+       "host": "lisa.locomotive.ca",
+       "href": "https://lisa.locomotive.ca",
+       "teks": ""
+      },
+      {
+       "host": "instagram.com",
+       "href": "https://www.instagram.com",
+       "teks": "IInnssttaaggrraamm"
+      }
+     ],
+     "situs": {
+      "host": "lisa.locomotive.ca",
+      "href": "https://lisa.locomotive.ca",
+      "teks": ""
+     }
+    },
+    {
+     "detail": "/website/scale-form-webdesign-das-marken-gro-er-macht",
+     "kandidat_luar": [
+      {
+       "host": "x.com",
+       "href": "https://x.com",
+       "teks": ""
+      },
+      {
+       "host": "linkedin.com",
+       "href": "https://www.linkedin.com",
+       "teks": ""
+      },
+      {
+       "host": "bsky.app",
+       "href": "https://bsky.app",
+       "teks": ""
+      },
+      {
+       "host": "scfo.de",
+       "href": "https://scfo.de",
+       "teks": ""
+      },
+      {
+       "host": "instagram.com",
+       "href": "https://www.instagram.com",
+       "teks": "IInnssttaaggrraamm"
+      }
+     ],
+     "situs": {
+      "host": "scfo.de",
+      "href": "https://scfo.de",
+      "teks": ""
+     }
+    }
+   ]
+  },
+  "godly": {
+   "url": "https://godly.design/sites",
+   "judul": "Godly — Best Website Design Inspiration",
+   "anchor_total": 90,
+   "keluar_unik": 24,
+   "delapan_pertama": [
+    {
+     "href": "https://www.auxia.io",
+     "host": "auxia.io",
+     "teks": ""
+    },
+    {
+     "href": "https://serro.ai",
+     "host": "serro.ai",
+     "teks": ""
+    },
+    {
+     "href": "https://www.coderabbit.ai",
+     "host": "coderabbit.ai",
+     "teks": ""
+    },
+    {
+     "href": "https://www.arrakis.tech",
+     "host": "arrakis.tech",
+     "teks": ""
+    },
+    {
+     "href": "https://weav.com",
+     "host": "weav.com",
+     "teks": ""
+    },
+    {
+     "href": "https://vessa.design",
+     "host": "vessa.design",
+     "teks": ""
+    },
+    {
+     "href": "https://www.lightspark.com",
+     "host": "lightspark.com",
+     "teks": ""
+    },
+    {
+     "href": "https://pryzm.design",
+     "host": "pryzm.design",
+     "teks": ""
+    }
+   ],
+   "semua": [
+    {
+     "href": "https://www.auxia.io",
+     "host": "auxia.io",
+     "teks": ""
+    },
+    {
+     "href": "https://serro.ai",
+     "host": "serro.ai",
+     "teks": ""
+    },
+    {
+     "href": "https://www.coderabbit.ai",
+     "host": "coderabbit.ai",
+     "teks": ""
+    },
+    {
+     "href": "https://www.arrakis.tech",
+     "host": "arrakis.tech",
+     "teks": ""
+    },
+    {
+     "href": "https://weav.com",
+     "host": "weav.com",
+     "teks": ""
+    },
+    {
+     "href": "https://vessa.design",
+     "host": "vessa.design",
+     "teks": ""
+    },
+    {
+     "href": "https://www.lightspark.com",
+     "host": "lightspark.com",
+     "teks": ""
+    },
+    {
+     "href": "https://pryzm.design",
+     "host": "pryzm.design",
+     "teks": ""
+    },
+    {
+     "href": "https://set.space",
+     "host": "set.space",
+     "teks": ""
+    },
+    {
+     "href": "https://www.clears.ai",
+     "host": "clears.ai",
+     "teks": ""
+    },
+    {
+     "href": "https://spade.com",
+     "host": "spade.com",
+     "teks": ""
+    },
+    {
+     "href": "https://www.round.ai",
+     "host": "round.ai",
+     "teks": ""
+    },
+    {
+     "href": "https://solidroad.com",
+     "host": "solidroad.com",
+     "teks": ""
+    },
+    {
+     "href": "https://deck.co",
+     "host": "deck.co",
+     "teks": ""
+    },
+    {
+     "href": "https://rerun.io",
+     "host": "rerun.io",
+     "teks": ""
+    },
+    {
+     "href": "https://rulebase.co",
+     "host": "rulebase.co",
+     "teks": ""
+    },
+    {
+     "href": "https://teak.io",
+     "host": "teak.io",
+     "teks": ""
+    },
+    {
+     "href": "https://www.melius.com",
+     "host": "melius.com",
+     "teks": ""
+    },
+    {
+     "href": "https://v0.app",
+     "host": "v0.app",
+     "teks": "Open in v0"
+    },
+    {
+     "href": "https://chatgpt.com",
+     "host": "chatgpt.com",
+     "teks": "Open in ChatGPT"
+    },
+    {
+     "href": "https://claude.ai/new",
+     "host": "claude.ai",
+     "teks": "Open in Claude"
+    },
+    {
+     "href": "https://t3.chat/new",
+     "host": "t3.chat",
+     "teks": "Open in T3 Chat"
+    },
+    {
+     "href": "https://scira.ai",
+     "host": "scira.ai",
+     "teks": "Open in Scira"
+    },
+    {
+     "href": "https://cursor.com/link/prompt",
+     "host": "cursor.com",
+     "teks": "Open in Cursor"
+    }
+   ]
+  }
+ }
+}

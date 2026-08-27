@@ -1,0 +1,54 @@
+{
+ "_apa": "Decode dan keputusan EXPERT-PAIR-02, ditulis setelah verdict.json tersimpan.",
+ "_verdict_sha256": "bda1df9fbd2e171ae98372ec2363b7f85dd9e538e391861c138c33e4c158cd1e",
+ "_protocol_sha256": "df318408458645008bd1c02e0e43524f6140ab6f51518e6c7d37d0f130021b54",
+ "_briefs_sha256": "449732d850303f013ebfe361ea400168dbbe69b9376714b5eefa8eea7cca4418",
+
+ "decode": {
+  "A": {"brief": "B2", "domain": "pencelupan batik warna alam",
+        "authored": ["M", "K", "H"], "kirim": ["M", "K", "H"]},
+  "B": {"brief": "B1", "domain": "mutu rantai dingin ikan tangkap",
+        "authored": ["K", "M", "H"], "kirim": ["K", "M", "H"]},
+  "C": {"brief": "B3", "domain": "konservasi naskah lontar",
+        "authored": ["K", "M", "H"], "kirim": ["K", "M", "H"]}
+ },
+
+ "primer_peringkat_1": {"K": 2, "M": 1, "H": 0},
+ "sekunder_peringkat_1": {"K": 2, "M": 1, "H": 0},
+ "primer_sama_dengan_sekunder": {"A": true, "B": true, "C": true},
+
+ "sel_tafsir_terpicu": {
+  "sel": "K peringkat 1 pada >=2 dari 3 brief",
+  "tafsir": "v2 DITOLAK",
+  "kekuatan": "kuat — protocol.md §8 menyatakan di muka bahwa ketiga bias (pengarang tahu hipotesis, lengan mendapat usaha lebih, v2 ditulis sebagai perbaikan) seluruhnya menguntungkan H dan M, sehingga kemenangan control melawan arah bias"
+ },
+ "sel_tafsir_tidak_terpicu": [
+  "H >=2/3 peringkat 1 dan M <=1/3",
+  "M >=2/3 peringkat 1 dan H <=1/3",
+  "H dan M keduanya di atas K pada >=2/3",
+  "tiga brief memberi pemenang berbeda",
+  "primer dan sekunder berlawanan"
+ ],
+
+ "keputusan": {
+  "candidate_rules_v2": "tidak dipromosikan",
+  "R1_R3_hierarki_readability": "ditolak sebagai paket pada tiga brief ini",
+  "R4_R6_material_copy": "tidak dipromosikan; menang 1 dari 3 dan menang itu pun dinyatakan nyaris seri oleh penilai",
+  "R5_disclosure": "tidak diuji — berlaku sebagai kewajiban pada ketiga versi, bukan treatment"
+ },
+
+ "deskriptif_bukan_terpraregistrasi": {
+  "H_peringkat_terakhir": "3 dari 3 brief, pada kedua pertanyaan",
+  "catatan": "Pola ini TIDAK termasuk sel tafsir mana pun yang dikunci di §7, jadi ia dilaporkan sebagai deskriptif, bukan sebagai temuan terpraregistrasi. Yang membuatnya layak dicatat adalah isolasi sumbunya: manipulation-receipt.json membuktikan teks H identik dengan K sebagai urutan maupun multiset, dan geometri bentuknya identik, sehingga satu-satunya yang berbeda adalah hierarki, ukuran, ruang, dan kontras.",
+  "A_nyaris_seri": "Pada kelompok A penilai menyatakan M dan K sama-sama paling sedikit terasa AI sebelum memilih M, jadi satu-satunya kemenangan lengan berjarak tipis menurut kata penilainya sendiri."
+ },
+
+ "batas": [
+  "satu penilai",
+  "tiga brief, studi kasus, bukan uji statistik; tanpa p dan tanpa CI",
+  "pengarang kesembilan halaman sama dengan pengukur",
+  "brief 3 sumber primernya HTTP 403 sehingga angkanya berstatus anjuran literatur",
+  "ketiga brief baru bagi penilai, jadi hasil ini dilarang dibandingkan dengan EXPERT-PAIR-01 maupun JUDGE-02",
+  "tanpa foto, sehingga R4 diuji dalam bentuk yang lebih sempit"
+ ]
+}

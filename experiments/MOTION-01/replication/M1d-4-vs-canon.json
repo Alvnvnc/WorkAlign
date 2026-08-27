@@ -1,0 +1,230 @@
+{
+  "reps": [
+    "../MOTION-01/capture/rep1",
+    "../MOTION-01/replication/M1d-4"
+  ],
+  "pixelDiffPct": {
+    "overall": {
+      "n": 28,
+      "mean": 0.0044,
+      "p95": 0.0161,
+      "max": 0.0184
+    },
+    "perPhase": {
+      "idle": {
+        "n": 8,
+        "mean": 0.0025,
+        "p95": 0.0032,
+        "max": 0.0032
+      },
+      "pointer": {
+        "n": 9,
+        "mean": 0.0034,
+        "p95": 0.0052,
+        "max": 0.0052
+      },
+      "scroll": {
+        "n": 5,
+        "mean": 0.0018,
+        "p95": 0.0062,
+        "max": 0.0062
+      },
+      "holdout-pointer": {
+        "n": 4,
+        "mean": 0.0111,
+        "p95": 0.0161,
+        "max": 0.0161
+      },
+      "holdout-scroll": {
+        "n": 2,
+        "mean": 0.0092,
+        "p95": 0.0184,
+        "max": 0.0184
+      }
+    }
+  },
+  "paramJitter": [
+    {
+      "phase": "idle",
+      "track": "idle-trk-0",
+      "anchorDist": 0,
+      "dAmpX": 0.01,
+      "dPeriodX": 0,
+      "dAmpY": 0,
+      "dPeriodY": -25
+    },
+    {
+      "phase": "idle",
+      "track": "idle-trk-1",
+      "anchorDist": 0,
+      "dAmpX": 0.02,
+      "dPeriodX": 0,
+      "dAmpY": 0.01,
+      "dPeriodY": 25
+    },
+    {
+      "phase": "idle",
+      "track": "idle-trk-2",
+      "anchorDist": 0,
+      "dAmpX": 0.03,
+      "dPeriodX": 75,
+      "dAmpY": 0,
+      "dPeriodY": -25
+    },
+    {
+      "phase": "idle",
+      "track": "idle-trk-3",
+      "anchorDist": 0,
+      "dAmpX": 0,
+      "dPeriodX": 0,
+      "dAmpY": 0,
+      "dPeriodY": 0
+    },
+    {
+      "phase": "idle",
+      "track": "idle-trk-4",
+      "anchorDist": 0,
+      "dAmpX": 0,
+      "dPeriodX": 0,
+      "dAmpY": 0,
+      "dPeriodY": 0
+    },
+    {
+      "phase": "idle",
+      "track": "idle-trk-5",
+      "anchorDist": 0,
+      "dAmpX": 0,
+      "dPeriodX": 0,
+      "dAmpY": 0,
+      "dPeriodY": 0
+    },
+    {
+      "phase": "idle",
+      "track": "idle-trk-6",
+      "anchorDist": 0,
+      "dAmpX": 0,
+      "dPeriodX": 0,
+      "dAmpY": 0,
+      "dPeriodY": 0
+    },
+    {
+      "phase": "pointer",
+      "track": "pointer-trk-0",
+      "anchorDist": 0,
+      "dGainX": -0.0002,
+      "dGainY": 0.0002
+    },
+    {
+      "phase": "pointer",
+      "track": "pointer-trk-1",
+      "anchorDist": 0.5,
+      "dGainX": 0.0001,
+      "dGainY": 0.0002
+    },
+    {
+      "phase": "pointer",
+      "track": "pointer-trk-2",
+      "anchorDist": 0.5,
+      "dGainX": 0,
+      "dGainY": 0.0002
+    },
+    {
+      "phase": "pointer",
+      "track": "pointer-trk-3",
+      "anchorDist": 0,
+      "dGainX": 0,
+      "dGainY": 0
+    },
+    {
+      "phase": "pointer",
+      "track": "pointer-trk-4",
+      "anchorDist": 0,
+      "dGainX": 0,
+      "dGainY": 0
+    },
+    {
+      "phase": "pointer",
+      "track": "pointer-trk-5",
+      "anchorDist": 0,
+      "dGainX": 0,
+      "dGainY": 0
+    },
+    {
+      "phase": "pointer",
+      "track": "pointer-trk-6",
+      "anchorDist": 0,
+      "dGainX": 0,
+      "dGainY": 0
+    },
+    {
+      "phase": "scroll",
+      "track": "scroll-trk-2",
+      "anchorDist": 0.5
+    },
+    {
+      "phase": "scroll",
+      "track": "scroll-trk-3",
+      "anchorDist": 0,
+      "dRatioY": 0
+    },
+    {
+      "phase": "scroll",
+      "track": "scroll-trk-4",
+      "anchorDist": 0,
+      "dRatioY": 0
+    },
+    {
+      "phase": "scroll",
+      "track": "scroll-trk-5",
+      "anchorDist": 0,
+      "dRatioY": 0
+    },
+    {
+      "phase": "scroll",
+      "track": "scroll-trk-6",
+      "anchorDist": 0,
+      "dRatioY": 0
+    },
+    {
+      "phase": "scroll",
+      "track": "scroll-trk-8",
+      "anchorDist": 0,
+      "dRatioY": 0
+    },
+    {
+      "phase": "holdout-pointer",
+      "track": "holdout-pointer-trk-0",
+      "anchorDist": 0
+    },
+    {
+      "phase": "holdout-pointer",
+      "track": "holdout-pointer-trk-1",
+      "anchorDist": 0.7
+    },
+    {
+      "phase": "holdout-pointer",
+      "track": "holdout-pointer-trk-2",
+      "anchorDist": 1
+    },
+    {
+      "phase": "holdout-pointer",
+      "track": "holdout-pointer-trk-3",
+      "anchorDist": 0
+    },
+    {
+      "phase": "holdout-pointer",
+      "track": "holdout-pointer-trk-4",
+      "anchorDist": 0
+    },
+    {
+      "phase": "holdout-pointer",
+      "track": "holdout-pointer-trk-5",
+      "anchorDist": 0
+    },
+    {
+      "phase": "holdout-pointer",
+      "track": "holdout-pointer-trk-6",
+      "anchorDist": 0
+    }
+  ]
+}

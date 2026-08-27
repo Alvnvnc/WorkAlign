@@ -1,0 +1,22 @@
+# Dependensi — dipasang ulang dengan `npm i`
+node_modules/
+.cache/
+**/.cache/
+
+# Sampah runtime
+__pycache__/
+*.pyc
+npm-debug.log*
+.DS_Store
+*.swp
+*.kate-swp
+.scripts/sync.log
+.scripts/.sync.lock
+
+# Media turunan & tangkapan pihak ketiga — lihat "Yang SENGAJA tidak ada" di README
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+!**/pratinjau.png

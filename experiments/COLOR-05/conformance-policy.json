@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "threshold_source": "../COLOR-03/thresholds.json",
+  "note": "This policy names dotted keys only. Numeric threshold values are read from threshold_source at runtime and are never copied here.",
+  "pixel_support": {
+    "text_threshold_key": "instrument.text_probe_minimum_pixel_support",
+    "mark_threshold_key": "instrument.text_probe_minimum_pixel_support",
+    "decision": "COLOR-03 has no separate mark support key. Text and marks deliberately use its existing text support threshold so this layer introduces no new numeric threshold."
+  },
+  "large_text_rule": "wcag_2_2_css_pixel_equivalent_per_site",
+  "control_rule": "native_or_aria_control_or_control_role",
+  "kinds": {
+    "text": {
+      "binding": true,
+      "measure": "contrast",
+      "threshold_key": "wcag.text_normal_minimum",
+      "large_threshold_key": "wcag.text_large_minimum"
+    },
+    "text_pair": {
+      "binding": "only_when_colour_only",
+      "measure": "contrast",
+      "threshold_key": "wcag.colour_only_distinction_minimum",
+      "basis": "G183 applies when surrounding text is distinguished by colour alone; the deriver records rendered decoration and font-style cues per pair."
+    },
+    "graphic_fill": {
+      "binding": true,
+      "measure": "contrast",
+      "threshold_key": "wcag.non_text_minimum"
+    },
+    "graphic_stroke": {
+      "binding": true,
+      "measure": "contrast",
+      "threshold_key": "wcag.non_text_minimum"
+    },
+    "border": {
+      "binding": "only_on_control",
+      "measure": "contrast",
+      "threshold_key": "wcag.non_text_minimum"
+    },
+    "outline": {
+      "binding": "only_on_control",
+      "measure": "contrast",
+      "threshold_key": "wcag.non_text_minimum"
+    },
+    "series_distinction": {
+      "binding": false,
+      "measure": "oklab_distance",
+      "reference_threshold_key": "engineering.series_pairwise_oklab_normal_minimum",
+      "note": "Diagnostic normal-vision separation only. CVD simulation and redundant non-colour series cues are evaluated separately and are not inferred by this graph derivation policy."
+    },
+    "containment": {
+      "binding": false,
+      "measure": "lightness_separation",
+      "reference_threshold_key": "engineering.depth_separation_minimum_L"
+    },
+    "sibling": {
+      "binding": false,
+      "measure": "lightness_separation",
+      "reference_threshold_key": "engineering.depth_separation_minimum_L"
+    }
+  },
+  "exclusions": {
+    "disabled": "A site inside a genuinely disabled native control is recorded before policy and is not classified.",
+    "inert": "A site inside an inert subtree is recorded before policy and is not classified."
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "locked_on": "2026-08-10",
+  "note": "Primitive tonal ramps COLOR-02. Dibaca build-system.py. Setiap nilai menyatakan asal-usulnya; 'turunan COLOR-01' berarti dihitung dari token mineral-1 v3 di experiments/COLOR-01/themes.json, 'pilihan' berarti keputusan proyek yang tidak boleh disamarkan sebagai temuan data (F49).",
+
+  "anchor_source": {
+    "file": "experiments/COLOR-01/themes.json",
+    "theme": "mineral",
+    "palette": "mineral-1",
+    "note": "Generator membaca token ini dan menghitung ulang OKLCH-nya; angka jangkar TIDAK disalin ke berkas ini."
+  },
+
+  "lightness_schedule": {
+    "steps": 12,
+    "anchors_from_color01": {
+      "2": "ground",
+      "4": "surface",
+      "10": "muted",
+      "12": "ink"
+    },
+    "step_1": {
+      "value": 0.985,
+      "provenance": "pilihan",
+      "note": "kertas terangkat di atas ground; tidak ada padanannya di COLOR-01"
+    },
+    "interpolation": {
+      "method": "linear_between_anchors",
+      "provenance": "pilihan",
+      "note": "langkah 3 dan 5-9 dan 11 diisi interpolasi linear di L antara jangkar tetangganya; monotonisitas diverifikasi generator"
+    }
+  },
+
+  "chroma_envelope": {
+    "form": "Cmax * (4*L*(1-L))^gamma",
+    "gamma": 0.8,
+    "provenance": "pilihan",
+    "note": "bentuk amplop adalah pilihan; ia meredam chroma dekat hitam/putih sesuai praktik yang dicatat F242. gamma tidak diturunkan dari data mana pun."
+  },
+
+  "families": {
+    "neutral": {
+      "kind": "neutral_drift",
+      "hue_light_end_from": "ground",
+      "hue_dark_end_from": "ink",
+      "chroma_maximum_from": "max_chroma_of(ground,surface,muted,ink)",
+      "interpolation_space": "oklab_ab",
+      "chroma_envelope_applies": false,
+      "provenance": "turunan COLOR-01",
+      "note": "a/b diinterpolasi linear terhadap L antara ujung terang dan ujung gelap COLOR-01; chroma adalah HASIL interpolasi itu, dibatasi chroma_maximum sebagai plafon datar. Amplop chroma SENGAJA tidak dipakai di keluarga netral: amplop meredam ujung terang/gelap, sementara jangkar COLOR-01 justru memakai chroma penuh di kedua ujung, jadi memakainya akan membuang jangkarnya sendiri. Koreksi definisi ini dibuat sebelum generator pertama kali dijalankan, sebelum satu pun warna hasil terlihat. Interpolasi di a/b (bukan polar) membuat tengah ramp jatuh mendekati sumbu netral, sehingga drift 168 derajat tidak melewati cast hijau pada chroma penuh; hue route polar karena itu tidak berlaku dan tidak dideklarasikan."
+    },
+    "primary": {
+      "kind": "fixed_hue",
+      "hue_from": "accent",
+      "chroma_maximum_calibrated_from": "accent",
+      "hue_drift_degrees": 0.0,
+      "provenance": "turunan COLOR-01",
+      "note": "hue_drift nol disengaja: COLOR-01 tidak punya data arah drift, dan menambah kanal yang referensinya nol tanpa keputusan manusia dilarang (ATURAN-HARNESS.md 5)."
+    },
+    "counterpoint": {
+      "kind": "fixed_hue",
+      "hue_from": "support",
+      "chroma_maximum_calibrated_from": "support",
+      "hue_drift_degrees": 0.0,
+      "provenance": "turunan COLOR-01"
+    },
+    "success": {
+      "kind": "fixed_hue",
+      "hue_degrees": 148.0,
+      "chroma_maximum_shared_with": "primary",
+      "hue_drift_degrees": 0.0,
+      "provenance": "pilihan",
+      "note": "COLOR-01 tidak punya seed semantik; hue ini keputusan proyek"
+    },
+    "warning": {
+      "kind": "fixed_hue",
+      "hue_degrees": 82.0,
+      "chroma_maximum_shared_with": "primary",
+      "hue_drift_degrees": 0.0,
+      "provenance": "pilihan"
+    },
+    "danger": {
+      "kind": "fixed_hue",
+      "hue_degrees": 12.0,
+      "chroma_maximum_shared_with": "primary",
+      "hue_drift_degrees": 0.0,
+      "provenance": "pilihan",
+      "note": "12 derajat dipilih agar jarak hue ke primary (hue accent COLOR-01) tetap di atas minimum pemisahan; generator memverifikasi dan gagal keras bila tidak"
+    }
+  },
+
+  "family_hue_separation_minimum_degrees": {
+    "value": 20.0,
+    "provenance": "pilihan",
+    "note": "diverifikasi generator atas seluruh pasangan keluarga berwarna; bukan standar"
+  },
+
+  "gamut_mapping": {
+    "method": "chroma_reduction_binary_search",
+    "iterations": 64,
+    "hold": ["lightness", "hue"],
+    "provenance": "pilihan",
+    "note": "channel clipping bukan generator palet (F242); chroma dikurangi sampai masuk gamut sRGB sambil L dan h ditahan"
+  },
+
+  "quantization": {
+    "target": "srgb_8bit",
+    "note": "resolusi token 1/255 per kanal, sama seperti COLOR-01; angka turunan disimpan 1e-12"
+  }
+}

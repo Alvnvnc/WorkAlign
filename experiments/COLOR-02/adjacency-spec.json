@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "locked_on": "2026-08-10",
+  "note": "Graph adjacency audit COLOR-02. Dibaca HANYA oleh audit-adjacency.js dan analyze-audit.py. build-system.py DILARANG membaca berkas ini; larangan itu diverifikasi mekanis oleh analyze-audit.py yang memindai sumber generator.",
+
+  "classification": {
+    "method": "otomatis, bukan label tangan",
+    "optimized_target": "pasangan peran + ukuran yang PERSIS dicari generator sebagai sasaran di role-spec.json",
+    "named_weaker": "pasangan perannya disebut role-spec.json tetapi di bawah ukuran lain atau ukuran yang lebih lemah (mis. hanya wajib berbeda byte, sementara di sini diukur kontras)",
+    "holdout": "pasangan perannya tidak muncul sama sekali di role-spec.json — inilah yang dipakai sebagai vonis utama (klausul asimetri F58)"
+  },
+
+  "probes": [
+    { "id": "m-canvas",              "kind": "mode", "selector": "[data-probe=\"canvas\"]" },
+    { "id": "m-surface",             "kind": "mode", "selector": "[data-probe=\"surface\"]" },
+    { "id": "m-surface-low",         "kind": "mode", "selector": "[data-probe=\"surface-low\"]" },
+    { "id": "m-surface-high",        "kind": "mode", "selector": "[data-probe=\"surface-high\"]" },
+    { "id": "m-plot-bg",             "kind": "mode", "selector": "[data-probe=\"plot-bg\"]" },
+
+    { "id": "t-primary-canvas",      "kind": "text", "selector": "[data-probe=\"t-primary-canvas\"]" },
+    { "id": "t-primary-surface",     "kind": "text", "selector": "[data-probe=\"t-primary-surface\"]" },
+    { "id": "t-primary-surface-low", "kind": "text", "selector": "[data-probe=\"t-primary-surface-low\"]" },
+    { "id": "t-primary-surface-high","kind": "text", "selector": "[data-probe=\"t-primary-surface-high\"]" },
+    { "id": "t-secondary-canvas",    "kind": "text", "selector": "[data-probe=\"t-secondary-canvas\"]" },
+    { "id": "t-secondary-surface",   "kind": "text", "selector": "[data-probe=\"t-secondary-surface\"]" },
+    { "id": "t-secondary-surface-low","kind": "text","selector": "[data-probe=\"t-secondary-surface-low\"]" },
+    { "id": "t-secondary-surface-high","kind":"text", "selector": "[data-probe=\"t-secondary-surface-high\"]" },
+
+    { "id": "m-action-rest",         "kind": "mode", "selector": "[data-probe=\"action-rest\"]" },
+    { "id": "m-action-hover",        "kind": "mode", "selector": "[data-probe=\"action-hover\"]" },
+    { "id": "m-action-pressed",      "kind": "mode", "selector": "[data-probe=\"action-pressed\"]" },
+    { "id": "m-action-disabled",     "kind": "mode", "selector": "[data-probe=\"action-disabled\"]" },
+    { "id": "t-on-action-rest",      "kind": "text", "selector": "[data-probe=\"t-on-action-rest\"]" },
+    { "id": "t-on-action-hover",     "kind": "text", "selector": "[data-probe=\"t-on-action-hover\"]" },
+    { "id": "t-on-action-pressed",   "kind": "text", "selector": "[data-probe=\"t-on-action-pressed\"]" },
+    { "id": "t-on-action-disabled",  "kind": "text", "selector": "[data-probe=\"t-on-action-disabled\"]" },
+
+    { "id": "m-focus-ring",          "kind": "mode", "selector": "[data-probe=\"focus-ring\"]" },
+    { "id": "m-focus-inside",        "kind": "mode", "selector": "[data-probe=\"focus-inside\"]" },
+
+    { "id": "m-border-strong",       "kind": "mode", "selector": "[data-probe=\"border-strong\"]" },
+    { "id": "m-border-strong-out",   "kind": "mode", "selector": "[data-probe=\"border-strong-out\"]" },
+    { "id": "m-border-strong-in",    "kind": "mode", "selector": "[data-probe=\"border-strong-in\"]" },
+    { "id": "m-divider-subtle",      "kind": "mode", "selector": "[data-probe=\"divider-subtle\"]" },
+    { "id": "m-divider-side-a",      "kind": "mode", "selector": "[data-probe=\"divider-side-a\"]" },
+    { "id": "m-divider-side-b",      "kind": "mode", "selector": "[data-probe=\"divider-side-b\"]" },
+
+    { "id": "m-success-surface",     "kind": "mode", "selector": "[data-probe=\"success-surface\"]" },
+    { "id": "m-warning-surface",     "kind": "mode", "selector": "[data-probe=\"warning-surface\"]" },
+    { "id": "m-danger-surface",      "kind": "mode", "selector": "[data-probe=\"danger-surface\"]" },
+    { "id": "t-success",             "kind": "text", "selector": "[data-probe=\"t-success\"]" },
+    { "id": "t-warning",             "kind": "text", "selector": "[data-probe=\"t-warning\"]" },
+    { "id": "t-danger",              "kind": "text", "selector": "[data-probe=\"t-danger\"]" },
+
+    { "id": "m-series-1",            "kind": "mode", "selector": "[data-probe=\"series-1\"]" },
+    { "id": "m-series-2",            "kind": "mode", "selector": "[data-probe=\"series-2\"]" },
+    { "id": "m-series-3",            "kind": "mode", "selector": "[data-probe=\"series-3\"]" },
+
+    { "id": "m-glass-bg",            "kind": "mode", "selector": "[data-probe=\"glass-bg\"]" },
+    { "id": "t-primary-glass",       "kind": "text", "selector": "[data-probe=\"t-primary-glass\"]" },
+    { "id": "m-scrim-canvas",        "kind": "mode", "selector": "[data-probe=\"scrim-canvas\"]" },
+    { "id": "t-secondary-scrim",     "kind": "text", "selector": "[data-probe=\"t-secondary-scrim\"]" }
+  ],
+
+  "pairs": [
+    { "id": "text-primary_on_surface",      "type": "text", "probe": "t-primary-surface",      "roles": ["text-primary", "surface"],      "measure": "contrast", "threshold_key": "project.text_primary_target", "requirement": "binding" },
+    { "id": "text-secondary_on_surface",    "type": "text", "probe": "t-secondary-surface",    "roles": ["text-secondary", "surface"],    "measure": "contrast", "threshold_key": "wcag.text_normal_minimum", "requirement": "binding" },
+    { "id": "text-on-action_on_rest",       "type": "text", "probe": "t-on-action-rest",       "roles": ["text-on-action", "action-rest"],"measure": "contrast", "threshold_key": "wcag.text_normal_minimum", "requirement": "binding" },
+    { "id": "success-text_on_surface",      "type": "text", "probe": "t-success",              "roles": ["success-text", "success-surface"], "measure": "contrast", "threshold_key": "wcag.text_normal_minimum", "requirement": "binding" },
+    { "id": "warning-text_on_surface",      "type": "text", "probe": "t-warning",              "roles": ["warning-text", "warning-surface"], "measure": "contrast", "threshold_key": "wcag.text_normal_minimum", "requirement": "binding" },
+    { "id": "danger-text_on_surface",       "type": "text", "probe": "t-danger",               "roles": ["danger-text", "danger-surface"],   "measure": "contrast", "threshold_key": "wcag.text_normal_minimum", "requirement": "binding" },
+
+    { "id": "action-rest_vs_surface",       "type": "pair", "a": "m-action-rest",   "b": "m-surface",   "roles": ["action-rest", "surface"],   "measure": "contrast", "threshold_key": "wcag.non_text_minimum", "requirement": "binding" },
+    { "id": "border-strong_vs_surface",     "type": "pair", "a": "m-border-strong", "b": "m-border-strong-out", "roles": ["border-strong", "surface"], "measure": "contrast", "threshold_key": "wcag.non_text_minimum", "requirement": "binding" },
+    { "id": "focus_vs_surface",             "type": "pair", "a": "m-focus-ring",    "b": "m-surface",   "roles": ["focus", "surface"],         "measure": "contrast", "threshold_key": "wcag.non_text_minimum", "requirement": "binding" },
+    { "id": "series-1_vs_plot-bg",          "type": "pair", "a": "m-series-1",      "b": "m-plot-bg",   "roles": ["series-1", "plot-bg"],      "measure": "contrast", "threshold_key": "wcag.non_text_minimum", "requirement": "binding" },
+    { "id": "series-2_vs_plot-bg",          "type": "pair", "a": "m-series-2",      "b": "m-plot-bg",   "roles": ["series-2", "plot-bg"],      "measure": "contrast", "threshold_key": "wcag.non_text_minimum", "requirement": "binding" },
+    { "id": "series-3_vs_plot-bg",          "type": "pair", "a": "m-series-3",      "b": "m-plot-bg",   "roles": ["series-3", "plot-bg"],      "measure": "contrast", "threshold_key": "wcag.non_text_minimum", "requirement": "binding" },
+
+    { "id": "series-1_vs_series-2",         "type": "pair", "a": "m-series-1", "b": "m-series-2", "roles": ["series-1", "series-2"], "measure": "oklab_distance", "threshold_key": "engineering.series_pairwise_oklab_normal_minimum", "requirement": "binding" },
+    { "id": "series-2_vs_series-3",         "type": "pair", "a": "m-series-2", "b": "m-series-3", "roles": ["series-2", "series-3"], "measure": "oklab_distance", "threshold_key": "engineering.series_pairwise_oklab_normal_minimum", "requirement": "binding" },
+    { "id": "series-1_vs_series-3",         "type": "pair", "a": "m-series-1", "b": "m-series-3", "roles": ["series-1", "series-3"], "measure": "oklab_distance", "threshold_key": "engineering.series_pairwise_oklab_normal_minimum", "requirement": "binding" },
+
+    { "id": "text-primary_on_canvas",       "type": "text", "probe": "t-primary-canvas",       "roles": ["text-primary", "canvas"],       "measure": "contrast", "threshold_key": "project.text_primary_target", "requirement": "binding" },
+    { "id": "text-primary_on_surface-low",  "type": "text", "probe": "t-primary-surface-low",  "roles": ["text-primary", "surface-low"],  "measure": "contrast", "threshold_key": "project.text_primary_target", "requirement": "binding" },
+    { "id": "text-primary_on_surface-high", "type": "text", "probe": "t-primary-surface-high", "roles": ["text-primary", "surface-high"], "measure": "contrast", "threshold_key": "project.text_primary_target", "requirement": "binding" },
+    { "id": "text-secondary_on_canvas",     "type": "text", "probe": "t-secondary-canvas",     "roles": ["text-secondary", "canvas"],     "measure": "contrast", "threshold_key": "wcag.text_normal_minimum", "requirement": "binding" },
+    { "id": "text-secondary_on_surface-low","type": "text", "probe": "t-secondary-surface-low","roles": ["text-secondary", "surface-low"],"measure": "contrast", "threshold_key": "wcag.text_normal_minimum", "requirement": "binding" },
+    { "id": "text-secondary_on_surface-high","type":"text", "probe": "t-secondary-surface-high","roles": ["text-secondary","surface-high"],"measure": "contrast", "threshold_key": "wcag.text_normal_minimum", "requirement": "binding" },
+
+    { "id": "text-on-action_on_hover",      "type": "text", "probe": "t-on-action-hover",   "roles": ["text-on-action", "action-hover"],   "measure": "contrast", "threshold_key": "wcag.text_normal_minimum", "requirement": "binding" },
+    { "id": "text-on-action_on_pressed",    "type": "text", "probe": "t-on-action-pressed", "roles": ["text-on-action", "action-pressed"], "measure": "contrast", "threshold_key": "wcag.text_normal_minimum", "requirement": "binding" },
+    { "id": "action-hover_vs_surface",      "type": "pair", "a": "m-action-hover",   "b": "m-surface", "roles": ["action-hover", "surface"],   "measure": "contrast", "threshold_key": "wcag.non_text_minimum", "requirement": "binding" },
+    { "id": "action-pressed_vs_surface",    "type": "pair", "a": "m-action-pressed", "b": "m-surface", "roles": ["action-pressed", "surface"], "measure": "contrast", "threshold_key": "wcag.non_text_minimum", "requirement": "binding" },
+
+    { "id": "focus_vs_action-rest",         "type": "pair", "a": "m-focus-ring",    "b": "m-focus-inside",     "roles": ["focus", "action-rest"],        "measure": "contrast", "threshold_key": "wcag.non_text_minimum", "requirement": "binding", "note": "WCAG 1.4.11 menuntut indikator fokus kontras terhadap warna BERDAMPINGAN, termasuk komponen yang dilingkarinya" },
+    { "id": "border-strong_vs_surface-high","type": "pair", "a": "m-border-strong", "b": "m-border-strong-in", "roles": ["border-strong", "surface-high"], "measure": "contrast", "threshold_key": "wcag.non_text_minimum", "requirement": "binding", "note": "sisi DALAM dari garis yang sama; generator hanya melihat sisi luar" },
+    { "id": "divider-subtle_vs_side-a",     "type": "pair", "a": "m-divider-subtle", "b": "m-divider-side-a",  "roles": ["border-subtle", "surface"],     "measure": "lightness_separation", "threshold_key": "engineering.border_subtle_separation_minimum_L", "requirement": "binding" },
+    { "id": "divider-subtle_vs_side-b",     "type": "pair", "a": "m-divider-subtle", "b": "m-divider-side-b",  "roles": ["border-subtle", "surface-high"],"measure": "lightness_separation", "threshold_key": "engineering.border_subtle_separation_minimum_L", "requirement": "binding" },
+
+    { "id": "success-surface_vs_surface",   "type": "pair", "a": "m-success-surface", "b": "m-surface", "roles": ["success-surface", "surface"], "measure": "contrast", "threshold_key": "wcag.non_text_minimum", "requirement": "binding" },
+    { "id": "warning-surface_vs_surface",   "type": "pair", "a": "m-warning-surface", "b": "m-surface", "roles": ["warning-surface", "surface"], "measure": "contrast", "threshold_key": "wcag.non_text_minimum", "requirement": "binding" },
+    { "id": "danger-surface_vs_surface",    "type": "pair", "a": "m-danger-surface",  "b": "m-surface", "roles": ["danger-surface", "surface"],  "measure": "contrast", "threshold_key": "wcag.non_text_minimum", "requirement": "binding" },
+    { "id": "warning-surface_vs_danger-surface", "type": "pair", "a": "m-warning-surface", "b": "m-danger-surface", "roles": ["warning-surface", "danger-surface"], "measure": "oklab_distance", "threshold_key": "engineering.series_pairwise_oklab_normal_minimum", "requirement": "binding", "note": "dua status berbeda tidak boleh tampil sama" },
+    { "id": "success-surface_vs_warning-surface", "type": "pair", "a": "m-success-surface", "b": "m-warning-surface", "roles": ["success-surface", "warning-surface"], "measure": "oklab_distance", "threshold_key": "engineering.series_pairwise_oklab_normal_minimum", "requirement": "binding" },
+
+    { "id": "text-primary_on_glass",        "type": "text", "probe": "t-primary-glass", "roles": ["text-primary", "glass-composite"], "measure": "contrast", "threshold_key": "project.text_primary_target", "requirement": "binding", "note": "PROBE COMPOSITING: panel surface-high dengan alpha di atas bidang action-rest. Warna final tidak ada di berkas token mana pun dan hanya muncul setelah compositing." },
+
+    { "id": "text-secondary_under_scrim",   "type": "text", "probe": "t-secondary-scrim", "roles": ["text-secondary", "scrim-composite"], "measure": "contrast", "threshold_key": "wcag.text_normal_minimum", "requirement": "informational", "note": "Konten di balik scrim modal bersifat inert (aria-hidden), jadi kegagalan di sini TIDAK dihitung sebagai pelanggaran. Diukur untuk menunjukkan besar efek compositing." },
+    { "id": "text-disabled_on_action-disabled", "type": "text", "probe": "t-on-action-disabled", "roles": ["text-disabled", "action-disabled"], "measure": "contrast", "threshold_key": "wcag.text_normal_minimum", "requirement": "informational", "note": "WCAG mengecualikan kontrol nonaktif" }
+  ],
+
+  "derived_checks": {
+    "depth_ladder": {
+      "probes_light_to_dark": ["m-surface-high", "m-canvas", "m-surface", "m-surface-low"],
+      "roles": ["surface-high", "canvas", "surface", "surface-low"],
+      "measure": "monotone_lightness_and_minimum_separation",
+      "threshold_key": "engineering.depth_separation_minimum_L"
+    },
+    "state_ladder": {
+      "probes": ["m-action-rest", "m-action-hover", "m-action-pressed"],
+      "roles": ["action-rest", "action-hover", "action-pressed"],
+      "measure": "step_evenness_ratio",
+      "threshold_key": "engineering.state_ladder_evenness_maximum_ratio"
+    },
+    "series_cvd": {
+      "probes": ["m-series-1", "m-series-2", "m-series-3"],
+      "measure": "machado_minimum_pairwise_oklab_distance",
+      "threshold_key": "engineering.series_pairwise_oklab_cvd_minimum",
+      "note": "30 simulasi (3 defisiensi x severity 0,1..1,0) + 3 identitas, sama seperti COLOR-01"
+    }
+  },
+
+  "diagnostics": {
+    "area_share": {
+      "measure": "pangsa piksel netral vs berwarna pada seluruh tangkapan",
+      "neutral_threshold_key": "engineering.neutral_chroma_maximum_for_area_share",
+      "gate": false,
+      "note": "DIAGNOSTIC SAJA. Tidak ditemukan dasar empiris kuat untuk 60-30-10 sebagai hukum UI (F242); dilarang dipakai memvonis mutu."
+    }
+  }
+}

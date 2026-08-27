@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgb(243, 240, 233)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "PLOT 04 · JAMBI −2,4 tCO₂e / ha / th SENSOR TANAH · AKTIF RIMBUN · PEMANTAUAN KARBON TANAH Karbon tanah yang akhirnya bi"
+  },
+  "container": {
+    "box": {
+      "x": 96,
+      "y": 226,
+      "width": 760,
+      "height": 447
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH Karbon tanah yang akhirnya bisa dibuktikan. Rimbun memadukan citra satelit dan sensor t"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 96,
+      "y": 231,
+      "width": 315,
+      "height": 16
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH"
+  },
+  "heading": {
+    "box": {
+      "x": 96,
+      "y": 265,
+      "width": 760,
+      "height": 112
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "700",
+      "lineHeight": "56.16px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah yang akhirnya bisa dibuktikan."
+  },
+  "description": {
+    "box": {
+      "x": 96,
+      "y": 402,
+      "width": 420,
+      "height": 79
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun memadukan citra satelit dan sensor tanah untuk mengukur simpanan karbon di kebun rakyat—akurat, terverifikasi, da"
+  },
+  "button-group": {
+    "box": {
+      "x": 96,
+      "y": 511,
+      "width": 760,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Mulai pemantauan Lihat cara kerja"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 96,
+      "y": 511,
+      "width": 214,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(176, 74, 30)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(176, 74, 30)",
+      "textAlign": "start"
+    },
+    "text": "Mulai pemantauan"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 328,
+      "y": 511,
+      "width": 185,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "Lihat cara kerja"
+  },
+  "metadata": {
+    "box": {
+      "x": 96,
+      "y": 623,
+      "width": 760,
+      "height": 51
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "2,4 juta TCO₂E TERVERIFIKASI 1.840 KEBUN RAKYAT TERDAFTAR 18 PROVINSI TERCAKUP"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

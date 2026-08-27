@@ -1,0 +1,11 @@
+{
+  "target": "https://www.21hrs.space/",
+  "step": 50,
+  "band": 900,
+  "maxScroll": 4,
+  "carrierProbe": {
+    "found": 41,
+    "resolved": 41
+  },
+  "elements": []
+}

@@ -1,0 +1,27 @@
+{
+ "url": "https://www.patch.io/",
+ "overlay": [
+  {
+   "tag": "button",
+   "id": "",
+   "cls": "osano-cm-dialog__close",
+   "w": 24,
+   "h": 24,
+   "x": 1392,
+   "y": 634,
+   "href": "",
+   "teks": ""
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "button-arrow-2",
+   "w": 17,
+   "h": 17,
+   "x": 1072,
+   "y": 738,
+   "href": "",
+   "teks": ""
+  }
+ ]
+}

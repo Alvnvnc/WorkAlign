@@ -1,0 +1,128 @@
+{
+  "_note": "WHY-01. Kriteria TERPUSAT (F186): split<=0,0106 DAN |textX-0,5|<=0,03.",
+  "samples": [
+    {
+      "label": "H-alethia",
+      "png": "../VIS-01/capture/hero/H-alethia.png"
+    },
+    {
+      "label": "H-pachama",
+      "png": "../VIS-01/capture/hero/H-pachama.png"
+    },
+    {
+      "label": "H-watershed",
+      "png": "../VIS-01/capture/hero/H-watershed.png"
+    },
+    {
+      "label": "H-regrow",
+      "png": "../CORPUS-H01/capture/regrow.png"
+    },
+    {
+      "label": "H-boomitra",
+      "png": "../CORPUS-H01/capture/boomitra.png"
+    },
+    {
+      "label": "H-varaha",
+      "png": "../CORPUS-H01/capture/varaha.png"
+    },
+    {
+      "label": "H-sylvera",
+      "png": "../CORPUS-H01/capture/sylvera.png"
+    },
+    {
+      "label": "H-patch",
+      "png": "../CORPUS-H01/capture/patch.png"
+    },
+    {
+      "label": "H-cur8",
+      "png": "../CORPUS-H01/capture/cur8.png"
+    },
+    {
+      "label": "H-persefoni",
+      "png": "../CORPUS-H01/capture/persefoni.png"
+    },
+    {
+      "label": "H-sweep",
+      "png": "../CORPUS-H01/capture/sweep.png"
+    },
+    {
+      "label": "H-greenly",
+      "png": "../CORPUS-H01/capture/greenly.png"
+    },
+    {
+      "label": "H-terraformation",
+      "png": "../CORPUS-H01/capture/terraformation.png"
+    },
+    {
+      "label": "CC1",
+      "png": "runs/CC1/render.png"
+    },
+    {
+      "label": "CC2",
+      "png": "runs/CC2/render.png"
+    },
+    {
+      "label": "CC3",
+      "png": "runs/CC3/render.png"
+    },
+    {
+      "label": "CC4",
+      "png": "runs/CC4/render.png"
+    },
+    {
+      "label": "CC5",
+      "png": "runs/CC5/render.png"
+    },
+    {
+      "label": "CW1",
+      "png": "runs/CW1/render.png"
+    },
+    {
+      "label": "CW2",
+      "png": "runs/CW2/render.png"
+    },
+    {
+      "label": "CW3",
+      "png": "runs/CW3/render.png"
+    },
+    {
+      "label": "CW4",
+      "png": "runs/CW4/render.png"
+    },
+    {
+      "label": "CW5",
+      "png": "runs/CW5/render.png"
+    }
+  ],
+  "groups": {
+    "H": [
+      "H-alethia",
+      "H-pachama",
+      "H-watershed",
+      "H-regrow",
+      "H-boomitra",
+      "H-varaha",
+      "H-sylvera",
+      "H-patch",
+      "H-cur8",
+      "H-persefoni",
+      "H-sweep",
+      "H-greenly",
+      "H-terraformation"
+    ],
+    "CC": [
+      "CC1",
+      "CC2",
+      "CC3",
+      "CC4",
+      "CC5"
+    ],
+    "CW": [
+      "CW1",
+      "CW2",
+      "CW3",
+      "CW4",
+      "CW5"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "_apa": "Vonis LANTAI-03, disimpan SEBELUM board-key.json dibaca.",
+ "_mentah": "LANTAI-03 — 1: 1A · 2: 2A · 3: 3B · 4: 4B · 5: 5A · 6: 6B · 7: 7A · 8: 8B · 9: 9B · 10: 10A | diisi 2026-08-20T23:15:59+07:00",
+ "_penilai": "Alvn",
+ "_stempel_peramban": "2026-08-20T23:15:59+07:00",
+ "_tanggal_simpan_mesin": "2026-08-20T23:16:28",
+ "_tanggal_hari1": "2026-08-18",
+ "_catatan": "Stempel peramban ditulis papan sendiri saat jawaban disalin. Syarat hari kalender berbeda TIDAK dibaca dari berkas ini — analyze-lantai3.py menghitungnya ulang. Kode belum didekode saat berkas ini ditulis.",
+ "pilihan": {
+  "1": "1A",
+  "2": "2A",
+  "3": "3B",
+  "4": "4B",
+  "5": "5A",
+  "6": "6B",
+  "7": "7A",
+  "8": "8B",
+  "9": "9B",
+  "10": "10A"
+ }
+}

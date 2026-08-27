@@ -1,0 +1,122 @@
+{
+ "_apa": "Probe kelayakan: bisakah label Awwwards dipakai sebagai kriterium taste eksternal untuk korpus kita? Ini PROBE, bukan percobaan — tidak ada praregistrasi, tidak ada penangkapan baru, tidak ada klaim konfirmatori.",
+ "_tanggal": "8 Agustus 2026",
+ "_caraAmbil": "WebFetch/WebSearch ke awwwards.com. Tidak ada scraping massal; halaman publik, satu per satu. Tidak ada situs yang ditangkap ulang untuk probe ini.",
+
+ "aturanPenilaian": {
+  "sumber": "https://www.awwwards.com/about-evaluation/",
+  "bobot": {"design": 0.40, "usability": 0.30, "creativity": 0.20, "content": 0.10},
+  "juri": {"minimum": 18, "aturanOutlier": "3 skor terjauh dari rata-rata dibuang otomatis",
+           "artinya": "rata-rata TERPANGKAS — memilih konsensus, menghukum karya yang memecah pendapat"},
+  "ambang": {"honorableMention": "skor juri >= 6,5",
+             "siteOfTheDay": "skor juri TERTINGGI pada hari itu — peringkat harian, bukan tingkat mutu absolut",
+             "developerAward": "pemenang SOTD dengan skor trek dev > 7"},
+  "suaraPublik": "hanya pengguna Professional tervalidasi",
+  "klaimPihakKetigaYangSALAH": {
+   "klaim": "SOTD butuh rata-rata >= 8,0 (beredar di beberapa blog)",
+   "bantahan": "alethia menang SOTD dengan skor juri 7,34 pada 5 Agustus 2026 — lihat perSitus di bawah"}
+ },
+
+ "perSitus": {
+  "alethia": {
+   "diKorpusKita": "H", "url": "https://www.alethia.earth/",
+   "sumber": "https://www.awwwards.com/sites/alethia",
+   "penghargaan": "Site of the Day", "tanggal": "2026-08-05",
+   "juriDesain": {"design": 7.47, "usability": 7.18, "creativity": 7.34, "content": 7.29, "overall": 7.34},
+   "juriDev": {"semantikSEO": 6.80, "animasiTransisi": 7.80, "aksesibilitas": 6.20, "wpo": 7.00,
+               "responsif": 7.00, "markupMetadata": 6.20, "overall": 6.88},
+   "komunitas": {"overall": 9.24},
+   "catatan": "SATU-SATUNYA situs di korpus kita dengan skor JURI. Jurang juri-komunitas 1,90 poin."},
+
+  "pachama": {
+   "diKorpusKita": "H", "url": "https://pachama.com/",
+   "sumber": "https://www.awwwards.com/sites/pachama",
+   "penghargaan": "Honorable Mention menurut pengambilan pertama — BELUM TERKONFIRMASI",
+   "tanggal": "2024-05-31",
+   "juri": null,
+   "komunitas": {"nPemilih": 10, "overallRerata": 7.5,
+                 "rentangOverall": [6.90, 9.00]},
+   "catatan": "Pengambilan kedua dengan prompt yang membedakan juri/komunitas menunjukkan HANYA suara komunitas, 10 pemilih. Tidak ada blok juri. Angka 7,5 BUKAN skor juri."},
+
+  "greenly": {
+   "diKorpusKita": "H", "url": "https://greenly.earth/",
+   "sumber": "https://www.awwwards.com/sites/greenly",
+   "penghargaan": "Nominee", "tanggal": "2026-02-15",
+   "juri": null,
+   "komunitas": {"nPemilih": "15/35", "rentangOverall": [6.00, 9.80]},
+   "catatan": "Nominee = diajukan dan terdaftar, bukan diberi penghargaan."},
+
+  "sylvera": {"diKorpusKita": "H", "hasilPencarian": "NO MATCH",
+              "sumber": "https://www.awwwards.com/websites/?text=sylvera"},
+  "watershed": {"diKorpusKita": "H", "hasilPencarian": "tidak ada; yang muncul entitas lain (Rice Creek Watershed District, Tualatin Watershed Navigator)",
+                "sumber": "https://www.awwwards.com/websites/?text=watershed"},
+
+  "_belumDiperiksa": {
+   "situs": ["agreena", "boomitra", "charm", "cur8", "isometric", "patch", "perennial",
+             "persefoni", "regrow", "sweep", "terraformation", "varaha"],
+   "catatan": "charm-industrial dan terraformation memberi HTTP 404 pada tebakan slug langsung. 404 pada slug TEBAKAN bukan bukti ketiadaan entri — belum dicari lewat pencarian."}
+ },
+
+ "cakupanKorpus": {
+  "nH": 17,
+  "denganSkorJuri": 1,
+  "denganSuaraKomunitasSaja": 2,
+  "terkonfirmasiTidakAda": 2,
+  "belumDiperiksa": 12,
+  "kesimpulan": "Bahkan bila kedua belas sisanya semuanya punya entri, hanya alethia yang sejauh ini terbukti punya skor JURI. n=1 bukan kriterium."
+ },
+
+ "populasiSOTD": {
+  "sumber": "https://www.awwwards.com/websites/sites_of_the_day/",
+  "nDiambil": 31,
+  "_peringatan": "Penggolongan genre di bawah ini PENILAIAN SAYA dari nama+URL, bukan tag terbit Awwwards. Perlakukan sebagai indikatif, bukan terukur.",
+  "portofolioAgensiAtauPersonal": 15,
+  "kampanyeAtauPengalamanBrand": 9,
+  "kulturMusikFilmTypeFoundry": 2,
+  "situsProdukAtauPerusahaan": 5,
+  "landingPageB2BSepertiKorpusKita": ["alethia"],
+  "anomaliYangRelevan": {
+   "Longbow": "https://db-longbow.webflow.io/ — pemenang SOTD di subdomain staging Webflow, bukan domain sendiri"}
+ },
+
+ "kategoriSaaS": {
+  "sumber": "https://www.awwwards.com/websites/saas/",
+  "temuan": "Kategori yang paling dekat dengan genre kita berisi Honorable Mention, dan beberapa entrinya adalah demo templat / URL staging builder — bukan halaman produk terkirim.",
+  "contoh": [
+   {"nama": "Catalyze AI - SaaS website", "url": "https://catalyzeai.webflow.io/",
+    "jenis": "subdomain staging Webflow", "penghargaan": "Honorable Mention 2023-03-17"},
+   {"nama": "Vexel SAAS", "url": "https://tranquil-495tmg.peachworlds.com/",
+    "jenis": "subdomain staging bersiput acak"},
+   {"nama": "Deva - Saas Landing", "url": "https://n.foxdsgn.com/deva/",
+    "jenis": "pola rak demo templat (host mati saat diperiksa: ENOTFOUND)",
+    "penghargaan": "Honorable Mention 2021-03-10"},
+   {"nama": "Isoft - SaaS and Software", "url": "https://n.foxdsgn.com/isoft/",
+    "jenis": "pola rak demo templat, host sama"}],
+  "_kehatiHatian": "n.foxdsgn.com tidak resolve saat diperiksa, jadi 'demo templat' untuk Deva/Isoft adalah INFERENSI dari pola URL+penamaan, bukan diverifikasi lewat provenance.js. Dua contoh pertama TIDAK butuh inferensi: keduanya URL staging builder terang-terangan."
+ },
+
+ "ujiSilangDenganInstrumenKita": {
+  "sumberAngka": "TASTE-01/measure/density-v3.json",
+  "alethia": {"density": 0.0987, "gini": 0.8674,
+              "peringkatDensityDiH": "10 dari 17",
+              "medianDensityH": 0.1002,
+              "peringkatGiniDiH": "1 dari 17 — TERTINGGI"},
+  "templatDenganDensityDiAtasAlethia": {"n": 7, "dari": 40},
+  "artinya": [
+   "Satu-satunya situs berstempel juri di korpus kita duduk TEPAT DI MEDIAN saluran primer kita, sedikit di bawahnya.",
+   "Tujuh templat pasar punya density LEBIH TINGGI daripada pemenang Site of the Day.",
+   "Pada gini, alethia adalah yang TERBURUK dari 17 menurut arah yang dipraregistrasi JUDGE-01 (arah '-', gini tinggi = detail ditimbun). Arah itu dikunci sebelum data ini ada."
+  ]
+ },
+
+ "vonisProbe": {
+  "sebagaiLabelPositif": "TIDAK BISA untuk genre kita — tiga sebab terpisah, masing-masing cukup sendirian.",
+  "sebab": [
+   "GENRE: populasi SOTD didominasi portofolio agensi dan kampanye brand; landing page B2B seperti korpus kita praktis tidak ada di sana.",
+   "TABRAKAN KUTUB: di kategori yang paling dekat dengan genre kita, label positifnya diberikan kepada demo templat dan URL staging builder — yaitu kutub NEGATIF kita. Label award tidak ortogonal terhadap kutub T; ia MEMOTONGNYA.",
+   "CAKUPAN: 1 dari 17 situs korpus punya skor juri."],
+  "yangMASIHBerguna": [
+   "Dekomposisi kriteria yang sudah divalidasi manusia (4 saluran desain + 6 saluran dev) sebagai daftar KANDIDAT saluran kedua — kita cuma punya satu saluran, dan daftar ini bukan karangan kita.",
+   "alethia sebagai SATU titik kalibrasi eksternal — sudah terpakai di atas, dan hasilnya negatif untuk density."]
+ }
+}

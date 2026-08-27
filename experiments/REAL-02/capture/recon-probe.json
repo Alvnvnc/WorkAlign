@@ -1,0 +1,337 @@
+{
+  "title": "Alethia",
+  "url": "https://www.alethia.earth/",
+  "docHeight": 13472,
+  "loadedFonts": [
+    "Geist 400 (unloaded)",
+    "Geist 400 (loaded)",
+    "Fragment Mono 400 (unloaded)",
+    "Geist Mono 400 (unloaded)",
+    "Geist Mono 400 (loaded)",
+    "Geist Mono 600 (unloaded)",
+    "Geist Mono 600 (loaded)",
+    "Geist Mono 900 (unloaded)",
+    "Geist 600 (loaded)",
+    "Geist 500 (loaded)",
+    "Geist 700 (unloaded)",
+    "Geist Mono 500 (loaded)",
+    "Geist Mono 700 (unloaded)",
+    "Geist Medium 500 (loaded)",
+    "Geist Regular 400 (loaded)",
+    "Geist SemiBold 600 (loaded)",
+    "Geist Regular normal (loaded)",
+    "Geist SemiBold normal (unloaded)",
+    "Inter 400 (unloaded)",
+    "Geist Placeholder normal (error)",
+    "Geist Medium Placeholder normal (error)",
+    "Geist Regular Placeholder normal (error)",
+    "Geist SemiBold Placeholder normal (error)",
+    "Inter Placeholder normal (unloaded)"
+  ],
+  "body": {
+    "backgroundColor": "rgb(15, 31, 16)",
+    "color": "rgb(0, 0, 0)",
+    "fontFamily": "sans-serif"
+  },
+  "counts": {
+    "appear": 1,
+    "videos": 5,
+    "canvases": 1,
+    "svgs": 35,
+    "sections": 0,
+    "images": 40
+  },
+  "appear": [
+    {
+      "id": "tom9kt",
+      "tag": "A",
+      "text": "LET’S TALK",
+      "box": {
+        "x": 28,
+        "y": 386,
+        "w": 158,
+        "h": 58
+      }
+    }
+  ],
+  "videos": [
+    {
+      "src": "https://r2-assets.alethia.earth/framer/videos/scan.webm",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "duration": 7,
+      "box": {
+        "x": 50,
+        "y": 78,
+        "w": 1339,
+        "h": 744
+      }
+    },
+    {
+      "src": "https://r2-assets.alethia.earth/framer/videos/loop1.webm",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "duration": 10.067,
+      "box": {
+        "x": -360,
+        "y": -145,
+        "w": 2160,
+        "h": 1350
+      }
+    },
+    {
+      "src": "https://r2-assets.alethia.earth/framer/videos/loop2.webm",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "duration": 10.066,
+      "box": {
+        "x": -360,
+        "y": -145,
+        "w": 2160,
+        "h": 1350
+      }
+    },
+    {
+      "src": "https://axtvqad8id6e.objectstorage.sa-santiago-1.oci.customer-oci.com/p/gnTJf-AfCGKPaYKV4WFqHx40Xy1v69-Fcmxeug9Lgj10XnKaTpRcviJWvU97GpSG/n/a",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "duration": 15,
+      "box": {
+        "x": -432,
+        "y": -270,
+        "w": 2304,
+        "h": 1440
+      }
+    },
+    {
+      "src": "https://framerusercontent.com/assets/Nv9KLH1oQf2N4kwYx94DiQnhI.mp4",
+      "autoplay": false,
+      "loop": true,
+      "muted": true,
+      "duration": null,
+      "box": {
+        "x": 0,
+        "y": 11843,
+        "w": 1440,
+        "h": 1629
+      }
+    }
+  ],
+  "canvases": [
+    {
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 900
+      },
+      "cls": ""
+    }
+  ],
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "Where Ecosystem Science and Enterprise Strategy Meet",
+      "y": 141
+    },
+    {
+      "tag": "H4",
+      "text": "Know your impact—precisely. End-to-end environmental intelligence powered by science, blockchain, and transparent data y",
+      "y": 788
+    },
+    {
+      "tag": "H3",
+      "text": "OUR VISION",
+      "y": 359
+    },
+    {
+      "tag": "H2",
+      "text": "From Data Chaos to Science-Backed, Actionable Insights",
+      "y": 407
+    },
+    {
+      "tag": "H5",
+      "text": "Scientific Credibility to Corporate Climate Action",
+      "y": 207
+    },
+    {
+      "tag": "H3",
+      "text": "OUR SOLUTIONS",
+      "y": 2951
+    },
+    {
+      "tag": "H2",
+      "text": "Validating What the Ecosystem Does Naturally",
+      "y": 3018
+    },
+    {
+      "tag": "H4",
+      "text": "Carbon Markets Built on Truth, Not Estimates",
+      "y": 3819
+    },
+    {
+      "tag": "H4",
+      "text": "Real-World Emissions Data. Enterprise-Wide Climate Clarity.",
+      "y": 3822
+    },
+    {
+      "tag": "H3",
+      "text": "OUR TECHNOLOGY",
+      "y": 4233
+    },
+    {
+      "tag": "H2",
+      "text": "Scientific Rigor. Commercial Precision. Unmatched Trust.",
+      "y": 4283
+    },
+    {
+      "tag": "H4",
+      "text": "The first to bring Atmospheric-Based Digital MRV",
+      "y": 4528
+    },
+    {
+      "tag": "H4",
+      "text": "to corporate climate action—turning emissions",
+      "y": 4552
+    },
+    {
+      "tag": "H4",
+      "text": "data into verified insight.",
+      "y": 4576
+    },
+    {
+      "tag": "H3",
+      "text": "ATMOSPHERIC-BASED MRV",
+      "y": 5190
+    },
+    {
+      "tag": "H2",
+      "text": "We’re the first to bring Atmospheric-Based Digital MRV—trusted by top climate institutions— to corporate climate account",
+      "y": 5240
+    },
+    {
+      "tag": "H3",
+      "text": "BLOCKCHAIN TECHNOLOGY",
+      "y": 6109
+    },
+    {
+      "tag": "H2",
+      "text": "Built on blockchain, our system makes every data point fully traceable, tamper-proof, and verifiable.",
+      "y": 6159
+    },
+    {
+      "tag": "H3",
+      "text": "NO SPREADSHEETS",
+      "y": 7061
+    },
+    {
+      "tag": "H3",
+      "text": "NO GUESSWORK",
+      "y": 7061
+    },
+    {
+      "tag": "H2",
+      "text": "Just Real, Measured Insight Delivered with Integrity.",
+      "y": 7112
+    },
+    {
+      "tag": "H3",
+      "text": "ALETHIA SOLVES",
+      "y": 8032
+    },
+    {
+      "tag": "H3",
+      "text": "The Biggest Problem in Climate Action: Trust",
+      "y": 8083
+    },
+    {
+      "tag": "H4",
+      "text": "Quantify your impact, prove your progress, and earn the trust of regulators, stakeholders, and the communities you serve",
+      "y": 8183
+    },
+    {
+      "tag": "H2",
+      "text": "We’re Not Just Evolving the System.",
+      "y": 8975
+    },
+    {
+      "tag": "H2",
+      "text": "We’re Redefining It.",
+      "y": 9036
+    },
+    {
+      "tag": "H3",
+      "text": "Bring WMO-grade atmospheric monitoring to commercial use",
+      "y": 9241
+    },
+    {
+      "tag": "H3",
+      "text": "Integrate real-time sensors, GHG flux tracking, & satellite imaging into one platform",
+      "y": 9237
+    },
+    {
+      "tag": "H3",
+      "text": "Apply algorithmic processing at every stage of data collection",
+      "y": 9373
+    },
+    {
+      "tag": "H3",
+      "text": "Secure every metric with blockchain for complete traceability and auditability",
+      "y": 9373
+    },
+    {
+      "tag": "H3",
+      "text": "CASE STUDIES",
+      "y": 9771
+    },
+    {
+      "tag": "H2",
+      "text": "Explore how leading organizations are using alethia to measure emissions, verify progress, and lead with integrity.",
+      "y": 9837
+    },
+    {
+      "tag": "H3",
+      "text": "SUCCESS STORY",
+      "y": 10219
+    },
+    {
+      "tag": "H4",
+      "text": "Scaling Alethia’s Intelligence with AI",
+      "y": 10258
+    },
+    {
+      "tag": "H3",
+      "text": "SUCCESS STORY",
+      "y": 10219
+    },
+    {
+      "tag": "H4",
+      "text": "Case Study: Adecoagro: From Regenerative Agriculture to Verified Climate Performance",
+      "y": 10258
+    },
+    {
+      "tag": "H3",
+      "text": "LATEST NEWS & INSIGHTS",
+      "y": 10873
+    },
+    {
+      "tag": "H2",
+      "text": "Insights that Move the Market.",
+      "y": 10939
+    },
+    {
+      "tag": "H2",
+      "text": "Turn Climate Data Into",
+      "y": 12043
+    },
+    {
+      "tag": "H2",
+      "text": "Business Results",
+      "y": 12111
+    }
+  ]
+}

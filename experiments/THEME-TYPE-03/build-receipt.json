@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "method": "insert exactly one treatment.css link immediately before the sole closing head tag",
+  "control_unchanged": true,
+  "candidate_diff_is_single_link_injection": true,
+  "project_choice": {
+    "theme": "grove",
+    "display": "C059",
+    "body_ui": "Adwaita Sans",
+    "data_code": "JetBrains Mono"
+  },
+  "tokens": {
+    "ground": "#eff5df",
+    "surface": "#d6dac4",
+    "ink": "#020202",
+    "muted": "#536253",
+    "accent": "#298c01",
+    "support": "#c265b0"
+  },
+  "theme_validation_passed": true,
+  "inputs_sha256": {
+    "control": "971e08f015ac0ad533fee6bed98a6459caf942dcc8f3b6211aca8925b574a441",
+    "themes": "abb668c0a166ff8ba452064df246a448652a57a07660b219fd20b03c8047e778",
+    "decision": "86db185a9725220d6f788b4117d7a834eb58b21ba7b6d7580d208f1f333c96db",
+    "builder": "00e409b3f9585c6ec0bb5cbbf42bad416eafb441a03fb1fc9745d449168b015f"
+  },
+  "outputs_sha256": {
+    "candidate": "79ceeae63ee2e6ba40cab7890fc7f303eb0e9517a7679318d05fc692273e0762",
+    "stylesheet": "4831fa464a4217746db59ccf7843fe65988bd7f4e283aa970674731ab988cf03"
+  }
+}

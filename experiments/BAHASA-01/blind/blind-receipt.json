@@ -1,0 +1,27 @@
+{
+ "_apa": "kuitansi board buta — sengaja TANPA pemetaan kode ke lengan",
+ "_benih": "BAHASA-01-blind-20260813",
+ "jumlah_perbandingan": 4,
+ "kode": [
+  [
+   "1A",
+   "1B"
+  ],
+  [
+   "2A",
+   "2B"
+  ],
+  [
+   "3A",
+   "3B"
+  ],
+  [
+   "4A",
+   "4B"
+  ]
+ ],
+ "ada_satu_pasangan_diulang_dengan_sisi_tertukar": true,
+ "protocol_sha256": "86fda9f763fe710cf2d75953f8a9af79ac7cc2185d44ef0f92dd62658d536a13",
+ "board_sha256": "dc9e59af4f3ca53fc6fa65c52d38510fe65697316614760e4821aaea49d2d86c",
+ "_catatan": "Perbandingan mana yang merupakan ulangan DISENGAJA tidak ada di berkas ini. Menyebutkannya akan menghancurkan justru lantai yang hendak diukur."
+}

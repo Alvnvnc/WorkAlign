@@ -1,0 +1,71 @@
+{
+  "realDeviationCount": 7,
+  "claimCount": 2,
+  "detected": 1,
+  "missed": 6,
+  "unverifiedClaims": 1,
+  "recall": 0.14,
+  "naiveRecall": 0.14,
+  "cascadeClaimed": false,
+  "detectedList": [
+    {
+      "element": "heading",
+      "channel": "width",
+      "magnitude": 6,
+      "detail": "width 659 vs 665 (-6px)",
+      "matchedBy": "letterSpacing"
+    }
+  ],
+  "missedList": [
+    {
+      "element": "eyebrow",
+      "channel": "fontWeight",
+      "magnitude": null,
+      "detail": "fontWeight 400 vs 500"
+    },
+    {
+      "element": "eyebrow",
+      "channel": "color",
+      "magnitude": null,
+      "detail": "color rgb(0, 0, 0) vs rgb(71, 85, 105)"
+    },
+    {
+      "element": "heading",
+      "channel": "x",
+      "magnitude": 4,
+      "detail": "x 391 vs 387 (+4px)"
+    },
+    {
+      "element": "description",
+      "channel": "x",
+      "magnitude": 10,
+      "detail": "x 400 vs 410 (-10px)"
+    },
+    {
+      "element": "description",
+      "channel": "width",
+      "magnitude": 20,
+      "detail": "width 640 vs 620 (+20px)"
+    },
+    {
+      "element": "button-group",
+      "channel": "lineHeight",
+      "magnitude": null,
+      "detail": "lineHeight 24px vs normal"
+    }
+  ],
+  "unverifiedClaimList": [
+    {
+      "element": "heading",
+      "channel": "y",
+      "rawProperty": "verticalOffset (block position, via surrounding margins)",
+      "impact": 1,
+      "confidence": "high"
+    }
+  ],
+  "notes": [
+    "unverifiedClaims are not necessarily wrong: they may target sub-element styles the harness measures on the wrapper (known tagging artefact), or properties with no ground-truth channel.",
+    "naiveRecall is the pre-fix matcher (exact element+channel, no comma-splitting, no cascade credit), kept for transparency: the matcher was corrected after inspecting HERO-01L B1 output.",
+    "A missed style deviation on an element whose pixels already match is a harness tagging artefact, not a real miss — check the pixel diff before treating it as one."
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "_note": "UNPIN-01. Sasaran utama: sebaran `chroma` dalam-A dan dalam-B lawan dalam-RF (0,2911), dengan dalam-N (0,8858) dan dalam-H (0,9711) sebagai dua titik acuan lain. H, N, dan RF dipakai ulang tanpa tangkapan baru — reproduksinya adalah kontrol manifest.",
+  "groups": {
+    "H": [
+      {
+        "label": "H-alethia",
+        "png": "../VIS-01/capture/hero/H-alethia.png"
+      },
+      {
+        "label": "H-pachama",
+        "png": "../VIS-01/capture/hero/H-pachama.png"
+      },
+      {
+        "label": "H-watershed",
+        "png": "../VIS-01/capture/hero/H-watershed.png"
+      }
+    ],
+    "Hx2": [
+      {
+        "label": "H-alethia#2",
+        "png": "../VIS-01/capture/hero/H-alethia-rep2.png"
+      },
+      {
+        "label": "H-pachama#2",
+        "png": "../VIS-01/capture/hero/H-pachama-rep2.png"
+      },
+      {
+        "label": "H-watershed#2",
+        "png": "../VIS-01/capture/hero/H-watershed-rep2.png"
+      }
+    ],
+    "N": [
+      {
+        "label": "N1",
+        "png": "../BUILD-03/measure/N1.png"
+      },
+      {
+        "label": "N2",
+        "png": "../BUILD-03/measure/N2.png"
+      },
+      {
+        "label": "N3",
+        "png": "../BUILD-03/measure/N3.png"
+      },
+      {
+        "label": "N4",
+        "png": "../BUILD-03/runs/N4/render.png"
+      },
+      {
+        "label": "N5",
+        "png": "../BUILD-03/runs/N5/render.png"
+      }
+    ],
+    "RF": [
+      {
+        "label": "RF1",
+        "png": "../DETAIL-04/runs/RF1/render.png"
+      },
+      {
+        "label": "RF2",
+        "png": "../DETAIL-04/runs/RF2/render.png"
+      },
+      {
+        "label": "RF3",
+        "png": "../DETAIL-04/runs/RF3/render.png"
+      },
+      {
+        "label": "RF4",
+        "png": "../DETAIL-04/runs/RF4/render.png"
+      },
+      {
+        "label": "RF5",
+        "png": "../DETAIL-04/runs/RF5/render.png"
+      }
+    ],
+    "A": [
+      {
+        "label": "A1",
+        "png": "runs/A1/render.png"
+      },
+      {
+        "label": "A2",
+        "png": "runs/A2/render.png"
+      },
+      {
+        "label": "A3",
+        "png": "runs/A3/render.png"
+      },
+      {
+        "label": "A4",
+        "png": "runs/A4/render.png"
+      },
+      {
+        "label": "A5",
+        "png": "runs/A5/render.png"
+      }
+    ],
+    "B": [
+      {
+        "label": "B1",
+        "png": "runs/B1/render.png"
+      },
+      {
+        "label": "B2",
+        "png": "runs/B2/render.png"
+      },
+      {
+        "label": "B3",
+        "png": "runs/B3/render.png"
+      },
+      {
+        "label": "B4",
+        "png": "runs/B4/render.png"
+      },
+      {
+        "label": "B5",
+        "png": "runs/B5/render.png"
+      }
+    ]
+  },
+  "compare": [
+    [
+      "A",
+      "RF"
+    ],
+    [
+      "B",
+      "RF"
+    ],
+    [
+      "A",
+      "B"
+    ],
+    [
+      "A",
+      "H"
+    ],
+    [
+      "B",
+      "H"
+    ],
+    [
+      "RF",
+      "H"
+    ],
+    [
+      "A",
+      "N"
+    ],
+    [
+      "B",
+      "N"
+    ]
+  ],
+  "controlPairs": [
+    [
+      "H-alethia",
+      "H-alethia#2"
+    ],
+    [
+      "H-pachama",
+      "H-pachama#2"
+    ],
+    [
+      "H-watershed",
+      "H-watershed#2"
+    ]
+  ]
+}

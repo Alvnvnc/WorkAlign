@@ -1,0 +1,201 @@
+{
+ "_apa": "Kunci KONSEP-01 sesi 2. JANGAN DIBUKA sebelum verdict-s2.json tersimpan.",
+ "_lengan_identik": "E",
+ "_benih": "9b5332f7b9af1ea15a70b136a73c280384ab582fa31b5e2602fadbe69203a34e",
+ "_susunan": [
+  [
+   "KP",
+   2
+  ],
+  [
+   "I",
+   0
+  ],
+  [
+   "KE",
+   2
+  ],
+  [
+   "I",
+   2
+  ],
+  [
+   "KP",
+   0
+  ],
+  [
+   "PE",
+   1
+  ],
+  [
+   "KP",
+   1
+  ],
+  [
+   "PE",
+   0
+  ],
+  [
+   "KE",
+   0
+  ],
+  [
+   "PE",
+   2
+  ],
+  [
+   "KE",
+   1
+  ],
+  [
+   "I",
+   1
+  ]
+ ],
+ "kunci": {
+  "1A": {
+   "pasangan": "KP",
+   "penyajian": 3,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/K/index.html",
+   "sha256_sumber": "1f07d9a4dd79d212c03777bb28c746cd7ba780366adf8dfed35bfd9f4a266ac6"
+  },
+  "1B": {
+   "pasangan": "KP",
+   "penyajian": 3,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/P/index.html",
+   "sha256_sumber": "7a6e6a613c4463a62e5603744e2a5e397e2ad1f0e69533891a824248198cff5e"
+  },
+  "2A": {
+   "pasangan": "I",
+   "penyajian": 1,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/E/index.html",
+   "sha256_sumber": "e7e29911a5d4466dce776b910321e75fe15cb94542616c8e74d85fe609f59bda"
+  },
+  "2B": {
+   "pasangan": "I",
+   "penyajian": 1,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/E/index.html",
+   "sha256_sumber": "e7e29911a5d4466dce776b910321e75fe15cb94542616c8e74d85fe609f59bda"
+  },
+  "3A": {
+   "pasangan": "KE",
+   "penyajian": 3,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/K/index.html",
+   "sha256_sumber": "1f07d9a4dd79d212c03777bb28c746cd7ba780366adf8dfed35bfd9f4a266ac6"
+  },
+  "3B": {
+   "pasangan": "KE",
+   "penyajian": 3,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/E/index.html",
+   "sha256_sumber": "e7e29911a5d4466dce776b910321e75fe15cb94542616c8e74d85fe609f59bda"
+  },
+  "4A": {
+   "pasangan": "I",
+   "penyajian": 3,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/E/index.html",
+   "sha256_sumber": "e7e29911a5d4466dce776b910321e75fe15cb94542616c8e74d85fe609f59bda"
+  },
+  "4B": {
+   "pasangan": "I",
+   "penyajian": 3,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/E/index.html",
+   "sha256_sumber": "e7e29911a5d4466dce776b910321e75fe15cb94542616c8e74d85fe609f59bda"
+  },
+  "5A": {
+   "pasangan": "KP",
+   "penyajian": 1,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/K/index.html",
+   "sha256_sumber": "1f07d9a4dd79d212c03777bb28c746cd7ba780366adf8dfed35bfd9f4a266ac6"
+  },
+  "5B": {
+   "pasangan": "KP",
+   "penyajian": 1,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/P/index.html",
+   "sha256_sumber": "7a6e6a613c4463a62e5603744e2a5e397e2ad1f0e69533891a824248198cff5e"
+  },
+  "6A": {
+   "pasangan": "PE",
+   "penyajian": 2,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/E/index.html",
+   "sha256_sumber": "e7e29911a5d4466dce776b910321e75fe15cb94542616c8e74d85fe609f59bda"
+  },
+  "6B": {
+   "pasangan": "PE",
+   "penyajian": 2,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/P/index.html",
+   "sha256_sumber": "7a6e6a613c4463a62e5603744e2a5e397e2ad1f0e69533891a824248198cff5e"
+  },
+  "7A": {
+   "pasangan": "KP",
+   "penyajian": 2,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/P/index.html",
+   "sha256_sumber": "7a6e6a613c4463a62e5603744e2a5e397e2ad1f0e69533891a824248198cff5e"
+  },
+  "7B": {
+   "pasangan": "KP",
+   "penyajian": 2,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/K/index.html",
+   "sha256_sumber": "1f07d9a4dd79d212c03777bb28c746cd7ba780366adf8dfed35bfd9f4a266ac6"
+  },
+  "8A": {
+   "pasangan": "PE",
+   "penyajian": 1,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/P/index.html",
+   "sha256_sumber": "7a6e6a613c4463a62e5603744e2a5e397e2ad1f0e69533891a824248198cff5e"
+  },
+  "8B": {
+   "pasangan": "PE",
+   "penyajian": 1,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/E/index.html",
+   "sha256_sumber": "e7e29911a5d4466dce776b910321e75fe15cb94542616c8e74d85fe609f59bda"
+  },
+  "9A": {
+   "pasangan": "KE",
+   "penyajian": 1,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/K/index.html",
+   "sha256_sumber": "1f07d9a4dd79d212c03777bb28c746cd7ba780366adf8dfed35bfd9f4a266ac6"
+  },
+  "9B": {
+   "pasangan": "KE",
+   "penyajian": 1,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/E/index.html",
+   "sha256_sumber": "e7e29911a5d4466dce776b910321e75fe15cb94542616c8e74d85fe609f59bda"
+  },
+  "10A": {
+   "pasangan": "PE",
+   "penyajian": 3,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/P/index.html",
+   "sha256_sumber": "7a6e6a613c4463a62e5603744e2a5e397e2ad1f0e69533891a824248198cff5e"
+  },
+  "10B": {
+   "pasangan": "PE",
+   "penyajian": 3,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/E/index.html",
+   "sha256_sumber": "e7e29911a5d4466dce776b910321e75fe15cb94542616c8e74d85fe609f59bda"
+  },
+  "11A": {
+   "pasangan": "KE",
+   "penyajian": 2,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/E/index.html",
+   "sha256_sumber": "e7e29911a5d4466dce776b910321e75fe15cb94542616c8e74d85fe609f59bda"
+  },
+  "11B": {
+   "pasangan": "KE",
+   "penyajian": 2,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/K/index.html",
+   "sha256_sumber": "1f07d9a4dd79d212c03777bb28c746cd7ba780366adf8dfed35bfd9f4a266ac6"
+  },
+  "12A": {
+   "pasangan": "I",
+   "penyajian": 2,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/E/index.html",
+   "sha256_sumber": "e7e29911a5d4466dce776b910321e75fe15cb94542616c8e74d85fe609f59bda"
+  },
+  "12B": {
+   "pasangan": "I",
+   "penyajian": 2,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/KONSEP-01/runs/E/index.html",
+   "sha256_sumber": "e7e29911a5d4466dce776b910321e75fe15cb94542616c8e74d85fe609f59bda"
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "_apa": "Vonis buta Alvn, PADAT-01. Ditulis SEBELUM blind-key.json dibaca.",
+ "_tanggal": "2026-08-13",
+ "_penilai": "Alvn (satu penilai)",
+ "_kutipan_mentah": "untuk yang pada ini say aakan pilih s02, s03, s01, s04 lalu s05 ini rank fix",
+
+ "primer_authored": ["S02", "S03", "S01", "S04", "S05"],
+ "primer_catatan": "Dinyatakan sebagai peringkat final (\"rank fix\").",
+
+ "sekunder_kirim": ["S02", "S03", "S01", "S04", "S05"],
+ "sekunder_catatan": "Ditanyakan terpisah sebelum kunci dibaca, dan dijawab berlaku sama untuk kedua pertanyaan. Bukan disalin diam-diam dari primer.",
+
+ "_kunci_dibaca": false
+}

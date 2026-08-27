@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgb(243, 240, 233)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, terukur sampai ke akar Rimbun memetakan cadangan karbon tanah dari ci"
+  },
+  "container": {
+    "box": {
+      "x": 0,
+      "y": 42,
+      "width": 1440,
+      "height": 816
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, terukur sampai ke akar Rimbun memetakan cadangan karbon tanah dari ci"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 78,
+      "y": 224,
+      "width": 603,
+      "height": 16
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 258,
+      "width": 603,
+      "height": 172
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "400",
+      "lineHeight": "57.2px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah kebun rakyat, terukur sampai ke akar"
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 454,
+      "width": 420,
+      "height": 79
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun memetakan cadangan karbon tanah dari citra satelit dan sensor lapangan, sehingga koperasi dan pembeli karbon meme"
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 563,
+      "width": 603,
+      "height": 57
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Mulai Pemantauan Kebun Lihat Metodologi MRV"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 563,
+      "width": 293,
+      "height": 56
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "20.4px",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(176, 74, 30)",
+      "borderRadius": "999px",
+      "border": "0px none rgb(243, 240, 233)",
+      "textAlign": "start"
+    },
+    "text": "Mulai Pemantauan Kebun"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 389,
+      "y": 563,
+      "width": 193,
+      "height": 57
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "20.4px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "Lihat Metodologi MRV"
+  },
+  "metadata": {
+    "box": {
+      "x": 78,
+      "y": 644,
+      "width": 420,
+      "height": 32
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "Terverifikasi standar Verra VM0042 · dipakai 3.200+ petani di 6 provinsi"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

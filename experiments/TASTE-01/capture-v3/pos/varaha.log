@@ -1,0 +1,2 @@
+disembunyikan: cmp-dikenal: div.cookie-banner
+hero3: chrome 72px -> 72px, potong y=72 | header 0-72 w1440 ; div 0-72 w1152 ; ul 16-57 w493

@@ -1,0 +1,103 @@
+{
+  "schema_version": 2,
+  "checker": {
+    "path": "experiments/COLOR-05/check-page-b.js",
+    "sha256": "617cf92347100ab64504816adb51c90737ba4891f059f2eb12469497955efe14"
+  },
+  "source": "experiments/COLOR-05/page-b.html",
+  "source_sha256": "0a280b8c692519eb59de919a9618245ebae38a8b5d7d60a3d62e3cd1c0c48845",
+  "browser": {
+    "chrome_version": "149.0.7827.102",
+    "executable_path": "/usr/bin/google-chrome-stable",
+    "executable_sha256": "04e973a4c359a87ef63871ec8726e08fabe9919c60f972d5ca6f56f80a2939ed"
+  },
+  "checked_at": "2026-08-10T15:25:06.995Z",
+  "css_mode": "fallback only; file URL without css query parameter",
+  "passed": true,
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "screenshot": "experiments/COLOR-05/dev-render-b/page-b-1440x900.png",
+      "checks": {
+        "noPageErrors": true,
+        "noConsoleErrors": true,
+        "noHorizontalOverflow": true,
+        "all37RoleVariablesResolve": true,
+        "exactlyThreeCommonSeriesMarks": true,
+        "nativeDisabledExists": true,
+        "nativeInertExists": true,
+        "fallbackCssOnly": true,
+        "noNetworkRequests": true
+      },
+      "details": {
+        "locationSearch": "",
+        "activeCss": "default",
+        "externalStylesheets": 0,
+        "roleCount": 37,
+        "resolvedRoleCount": 37,
+        "unresolvedRoles": [],
+        "documentClientWidth": 1440,
+        "documentScrollWidth": 1440,
+        "bodyClientWidth": 1440,
+        "bodyScrollWidth": 1440,
+        "commonSeriesMarkCount": 3,
+        "totalPolylineCount": 3,
+        "commonSeriesValues": [
+          "regional-latency"
+        ],
+        "nativeDisabledCount": 1,
+        "allDisabledNative": true,
+        "nativeInertCount": 1,
+        "allInertNative": true,
+        "pageErrors": [],
+        "consoleErrors": [],
+        "nonLocalRequests": []
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screenshot": "experiments/COLOR-05/dev-render-b/page-b-390x844.png",
+      "checks": {
+        "noPageErrors": true,
+        "noConsoleErrors": true,
+        "noHorizontalOverflow": true,
+        "all37RoleVariablesResolve": true,
+        "exactlyThreeCommonSeriesMarks": true,
+        "nativeDisabledExists": true,
+        "nativeInertExists": true,
+        "fallbackCssOnly": true,
+        "noNetworkRequests": true
+      },
+      "details": {
+        "locationSearch": "",
+        "activeCss": "default",
+        "externalStylesheets": 0,
+        "roleCount": 37,
+        "resolvedRoleCount": 37,
+        "unresolvedRoles": [],
+        "documentClientWidth": 390,
+        "documentScrollWidth": 390,
+        "bodyClientWidth": 390,
+        "bodyScrollWidth": 390,
+        "commonSeriesMarkCount": 3,
+        "totalPolylineCount": 3,
+        "commonSeriesValues": [
+          "regional-latency"
+        ],
+        "nativeDisabledCount": 1,
+        "allDisabledNative": true,
+        "nativeInertCount": 1,
+        "allInertNative": true,
+        "pageErrors": [],
+        "consoleErrors": [],
+        "nonLocalRequests": []
+      }
+    }
+  ]
+}

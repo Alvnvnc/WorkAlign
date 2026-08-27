@@ -1,0 +1,23 @@
+{
+ "_apa": "Vonis KONSEP-01 SESI 1, disimpan SEBELUM board-key-s1.json dibaca.",
+ "_mentah": "KONSEP-01 s1 — 1: 1B · 2: 2A · 3: 3B · 4: 4A · 5: 5A · 6: 6A · 7: 7A · 8: 8A · 9: 9A · 10: 10A · 11: 11A · 12: 12B | diisi 2026-08-27T22:19:56+07:00",
+ "_penilai": "Alvn",
+ "_sesi": 1,
+ "_stempel_peramban": "2026-08-27T22:19:56+07:00",
+ "_tanggal_simpan_mesin": "2026-08-27T22:20:20",
+ "_catatan": "Sesi 2 diisi lebih dulu (21 Agustus); sesi 1 menyusul 27 Agustus. Urutan pengisian tidak diatur protokol — yang diatur §8 adalah kedua sesi jatuh pada HARI KALENDER BERBEDA, dan syarat itu dihitung ulang analisis.py dari stempel peramban kedua vonis, bukan diklaim di sini. Kunci belum dibuka saat berkas ini ditulis.",
+ "pilihan": {
+  "1": "1B",
+  "2": "2A",
+  "3": "3B",
+  "4": "4A",
+  "5": "5A",
+  "6": "6A",
+  "7": "7A",
+  "8": "8A",
+  "9": "9A",
+  "10": "10A",
+  "11": "11A",
+  "12": "12B"
+ }
+}

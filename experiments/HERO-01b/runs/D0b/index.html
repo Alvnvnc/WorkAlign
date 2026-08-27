@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Workalign — Turn scattered work into clear momentum</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      fontFamily: {
+        sans: ['system-ui', '-apple-system', '"Segoe UI"', 'Roboto', '"Helvetica Neue"', 'Arial', 'sans-serif'],
+      },
+    },
+  };
+</script>
+<style>
+  .hero-bg {
+    background-color: #ffffff;
+    background-image: radial-gradient(ellipse 640px 320px at 50% 0%, rgba(99, 102, 241, 0.15), rgba(255, 255, 255, 0) 100%);
+  }
+</style>
+</head>
+<body class="w-[1440px] h-[900px] bg-white font-sans antialiased">
+
+  <section data-el="section" class="hero-bg relative flex h-[720px] w-[1440px] items-center justify-center overflow-hidden">
+    <div data-el="container" class="flex flex-col items-center text-center">
+
+      <div data-el="eyebrow" class="inline-flex h-8 items-center gap-2 rounded-full border border-slate-200 bg-white px-4">
+        <span class="text-sm font-semibold text-indigo-500">New</span>
+        <span class="text-sm text-slate-600">Workalign 2.0 is here</span>
+      </div>
+
+      <h1 data-el="heading" class="mt-[18px] text-[68px] font-bold leading-none tracking-tight text-slate-900">Turn scattered work<br>into clear momentum</h1>
+
+      <p data-el="description" class="mt-7 max-w-[620px] text-xl leading-7 text-slate-600">Workalign brings your tasks, docs, and decisions into one place, so your team always knows exactly what matters next.</p>
+
+      <div data-el="button-group" class="mt-8 flex items-center gap-3">
+        <a href="#" data-el="primary-cta" class="inline-flex h-12 items-center justify-center rounded-lg bg-slate-900 px-6 text-base font-medium text-white">Start free</a>
+        <a href="#" data-el="secondary-cta" class="inline-flex h-12 items-center justify-center rounded-lg border border-slate-200 bg-white px-6 text-base font-medium text-slate-900">View demo</a>
+      </div>
+
+      <p data-el="metadata" class="mt-6 text-sm text-slate-400">No credit card required · Setup in minutes</p>
+
+    </div>
+  </section>
+
+</body>
+</html>

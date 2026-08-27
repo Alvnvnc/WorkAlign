@@ -1,0 +1,43 @@
+{
+ "_note": "Penjaga anti-curang dikalibrasi ke kasus degenerat, bukan kuantil korpus.",
+ "_bentuk": "ATURAN: ambang = titik tengah celah antara degenerat tertinggi dan halaman nyata terendah pada gini. Hitung ulang bila korpus atau kasus degenerat berubah.",
+ "penjagaLama": {
+  "aturan": "persistence >= min(H)",
+  "nilai": 0.1484,
+  "ci95": [
+   0.1484,
+   0.543
+  ],
+  "menangkap": "tekstur samar berkontras rendah",
+  "melewatkan": [
+   "derau-seragam (persistence 0,9771)",
+   "garam-merica (1,0000)",
+   "derau-samar-10 (0,4059)"
+  ]
+ },
+ "penjagaBaru": {
+  "aturan": "gini >= tengah celah(degenerat, nyata)",
+  "nilai": 0.18865,
+  "ci95": [
+   0.18865,
+   0.2546
+  ],
+  "celah": [
+   0.0408,
+   0.3365
+  ],
+  "marginDegenerat": 0.14785,
+  "marginNyata": 0.14785
+ },
+ "degeneratLolosLantai": [
+  "D-catur-40px",
+  "D-derau-samar-10",
+  "D-derau-samar-6",
+  "D-derau-seragam",
+  "D-garam-merica"
+ ],
+ "ditolakPenjagaBaru": {
+  "H": [],
+  "T": []
+ }
+}

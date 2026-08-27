@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  :root {
+    --ground: rgb(243, 240, 233);
+    --ink: rgb(28, 35, 30);
+    --muted: rgb(106, 112, 102);
+    --accent: rgb(176, 74, 30);
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--ground);
+    color: var(--ink);
+  }
+
+  body {
+    font-family: "Adwaita Sans", sans-serif;
+  }
+
+  .fs-13 { font-size: 13px; letter-spacing: 0.08em; }
+  .fs-17 { font-size: 17px; letter-spacing: 0em; }
+  .fs-26 { font-size: 26px; letter-spacing: -0.015em; }
+  .fs-52 { font-size: 52px; letter-spacing: -0.035em; }
+
+  section[data-el="section"] {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-height: 900px;
+    width: 100%;
+    padding: 30px 78px;
+    background:
+      radial-gradient(circle at 88% 14%, rgba(28,35,30,0.055), transparent 55%),
+      var(--ground);
+  }
+
+  div[data-el="container"] {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 54px;
+    width: 100%;
+  }
+
+  .lede {
+    flex: 1.4 1 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 0;
+  }
+
+  .lede-top {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  p[data-el="eyebrow"] {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--muted);
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+
+  .mark-eyebrow { flex: none; }
+
+  h1[data-el="heading"] {
+    margin: 0;
+    max-width: 760px;
+    font-family: "C059", serif;
+    font-weight: 700;
+    line-height: 1.08;
+    color: var(--ink);
+  }
+
+  .heading-rule {
+    margin: 0 0 0 0;
+    display: block;
+  }
+
+  p[data-el="description"] {
+    margin: 0;
+    max-width: 420px;
+    line-height: 1.55;
+    color: var(--ink);
+  }
+
+  div[data-el="button-group"] {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  a[data-el="primary-cta"] {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 30px;
+    background: var(--accent);
+    color: var(--ground);
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 999px;
+    box-shadow: 0 1px 2px rgba(28,35,30,0.22);
+  }
+
+  a[data-el="secondary-cta"] {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 30px;
+    background: transparent;
+    color: var(--ink);
+    text-decoration: none;
+    font-weight: 600;
+    border: 1px solid var(--ink);
+    border-radius: 999px;
+  }
+
+  p[data-el="metadata"] {
+    margin: 0;
+    color: var(--muted);
+  }
+
+  .panel {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+    padding: 30px;
+    background: rgb(233, 229, 218);
+    border-radius: 5px;
+    box-shadow: 0 1px 2px rgba(28,35,30,0.14);
+    min-width: 0;
+  }
+
+  .panel-head {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .panel-title {
+    margin: 0;
+    color: var(--muted);
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+
+  .metric-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .metric {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 18px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(28,35,30,0.12);
+  }
+
+  .metric:first-child {
+    padding-top: 0;
+    border-top: none;
+  }
+
+  .metric-icon { flex: none; }
+
+  .metric-text {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+  }
+
+  .metric-value {
+    margin: 0;
+    color: var(--ink);
+    font-weight: 700;
+  }
+
+  .metric-label {
+    margin: 0;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+<section data-el="section">
+  <div data-el="container">
+
+    <div class="lede">
+      <div class="lede-top">
+        <p data-el="eyebrow" class="fs-13">
+          <svg class="mark-eyebrow" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 20C4 12 9 5 20 4C19 15 12 20 4 20Z" stroke="rgb(176,74,30)" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M6 18C10 14 14 10 18 6" stroke="rgb(176,74,30)" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          Rimbun · Pemantauan Karbon Tanah
+        </p>
+
+        <svg class="heading-rule" width="42" height="4" viewBox="0 0 42 4" aria-hidden="true">
+          <line x1="0" y1="2" x2="42" y2="2" stroke="rgb(176,74,30)" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+
+        <h1 data-el="heading" class="fs-52">Karbon tanah kebun rakyat, terukur dan tepercaya</h1>
+
+        <p data-el="description" class="fs-17">Sampel inti tanah diambil di titik acak berstrata, diuji di laboratorium terakreditasi, dengan kunjungan lapangan tiap kuartal.</p>
+
+        <div data-el="button-group">
+          <a data-el="primary-cta" class="fs-17" href="#daftar">
+            Daftarkan Kebun Anda
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12H19" stroke="rgb(243,240,233)" stroke-width="2" stroke-linecap="round"/>
+              <path d="M13 6L19 12L13 18" stroke="rgb(243,240,233)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a data-el="secondary-cta" class="fs-17" href="#metodologi">Lihat Metodologi</a>
+        </div>
+      </div>
+
+      <p data-el="metadata" class="fs-13">Beroperasi sejak 2019 di Jambi dan Sumatra Selatan.</p>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <p class="panel-title fs-13">Ringkasan Lapangan</p>
+        <svg width="120" height="12" viewBox="0 0 120 12" aria-hidden="true">
+          <line x1="0" y1="6" x2="120" y2="6" stroke="rgb(106,112,102)" stroke-width="1"/>
+          <line x1="0" y1="1" x2="0" y2="11" stroke="rgb(106,112,102)" stroke-width="1"/>
+          <line x1="30" y1="3" x2="30" y2="9" stroke="rgb(106,112,102)" stroke-width="1"/>
+          <line x1="60" y1="1" x2="60" y2="11" stroke="rgb(106,112,102)" stroke-width="1"/>
+          <line x1="90" y1="3" x2="90" y2="9" stroke="rgb(106,112,102)" stroke-width="1"/>
+          <line x1="120" y1="1" x2="120" y2="11" stroke="rgb(106,112,102)" stroke-width="1"/>
+        </svg>
+      </div>
+
+      <div class="metric-list">
+        <div class="metric">
+          <svg class="metric-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2" stroke="rgb(176,74,30)" stroke-width="1.6" stroke-dasharray="3 3"/>
+          </svg>
+          <div class="metric-text">
+            <p class="metric-value fs-26">9.320 ha</p>
+            <p class="metric-label fs-13">lahan kebun rakyat terpantau</p>
+          </div>
+        </div>
+
+        <div class="metric">
+          <svg class="metric-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 3C12 3 6 8 6 13C6 16.3 8.7 19 12 19C15.3 19 18 16.3 18 13C18 8 12 3 12 3Z" stroke="rgb(176,74,30)" stroke-width="1.6" stroke-linejoin="round"/>
+            <line x1="12" y1="19" x2="12" y2="22" stroke="rgb(176,74,30)" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <div class="metric-text">
+            <p class="metric-value fs-26">1.106</p>
+            <p class="metric-label fs-13">kebun terdaftar</p>
+          </div>
+        </div>
+
+        <div class="metric">
+          <svg class="metric-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="8" stroke="rgb(176,74,30)" stroke-width="1.6"/>
+            <circle cx="12" cy="12" r="2.4" stroke="rgb(176,74,30)" stroke-width="1.6"/>
+            <line x1="12" y1="2" x2="12" y2="5" stroke="rgb(176,74,30)" stroke-width="1.6"/>
+            <line x1="12" y1="19" x2="12" y2="22" stroke="rgb(176,74,30)" stroke-width="1.6"/>
+          </svg>
+          <div class="metric-text">
+            <p class="metric-value fs-26">±3,1%</p>
+            <p class="metric-label fs-13">margin galat pengukuran</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+</body>
+</html>

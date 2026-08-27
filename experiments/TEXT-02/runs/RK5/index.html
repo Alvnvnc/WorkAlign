@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rimbun — Pemantauan karbon tanah</title>
+<style>
+  :root{
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--ground);
+  }
+
+  body {
+    font-family: 'Adwaita Sans', sans-serif;
+    color: var(--ink);
+  }
+
+  a { text-decoration: none; color: inherit; }
+
+  [data-el="section"] {
+    position: relative;
+    width: 100%;
+    min-height: 900px;
+    background: var(--ground);
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    padding: 42px 78px;
+    overflow: hidden;
+  }
+
+  /* ---------- backdrop (the single permitted gradient lives here) ---------- */
+  .backdrop {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 650px;
+    max-width: 46%;
+    border-radius: 5px 0 0 5px;
+    overflow: hidden;
+    background:
+      radial-gradient(135% 135% at 24% 16%,
+        rgba(28,35,30,0.03) 0%,
+        rgba(106,112,102,0.14) 55%,
+        rgba(28,35,30,0.22) 100%),
+      var(--ground);
+    border-left: 1px solid rgba(28,35,30,0.10);
+    z-index: 0;
+  }
+
+  .backdrop svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  /* ---------- container ---------- */
+  [data-el="container"] {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1284px;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 54px;
+  }
+
+  .left {
+    width: 690px;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+  }
+
+  /* ---------- eyebrow ---------- */
+  [data-el="eyebrow"] {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 13px;
+    line-height: 1.4;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  .mark-leaf { flex-shrink: 0; }
+
+  /* ---------- headline group ---------- */
+  .headline-group {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  [data-el="heading"] {
+    margin: 0;
+    max-width: 760px;
+    font-family: 'C059', serif;
+    font-weight: 400;
+    font-size: 52px;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    color: var(--ink);
+  }
+
+  [data-el="description"] {
+    margin: 0;
+    max-width: 420px;
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 17px;
+    line-height: 1.55;
+    letter-spacing: 0em;
+    color: var(--ink);
+  }
+
+  /* ---------- button group ---------- */
+  [data-el="button-group"] {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    border-radius: 999px;
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 17px;
+    letter-spacing: 0em;
+    font-weight: 500;
+    white-space: normal;
+  }
+
+  [data-el="primary-cta"] {
+    padding: 18px 30px;
+    background: var(--accent);
+    color: var(--ground);
+    box-shadow: 0 2px 2px rgba(28,35,30,0.28);
+  }
+
+  [data-el="secondary-cta"] {
+    padding: 18px 24px;
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid rgba(28,35,30,0.25);
+  }
+
+  /* ---------- metadata (right column) ---------- */
+  [data-el="metadata"] {
+    width: 540px;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+  }
+
+  .stat-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 24px;
+    background: rgba(243,240,233,0.45);
+    border-radius: 5px;
+    box-shadow: 0 1px 2px rgba(28,35,30,0.12);
+  }
+
+  .stat {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(28,35,30,0.16);
+  }
+
+  .stat-value {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 26px;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  .stat-label {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 13px;
+    line-height: 1.4;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .mark-divider {
+    display: block;
+    width: 100%;
+    height: 2px;
+    opacity: 0.5;
+  }
+
+  .coverage {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .mark-pin { flex-shrink: 0; }
+
+  @media (max-width: 1180px) {
+    [data-el="section"] { padding: 42px 30px; }
+    [data-el="container"] { flex-direction: column; gap: 42px; }
+    .left, [data-el="metadata"] { width: 100%; height: auto; }
+    .backdrop { width: 100%; left: 0; border-radius: 5px; }
+  }
+</style>
+</head>
+<body>
+
+<section data-el="section">
+
+  <div class="backdrop" aria-hidden="true">
+    <svg viewBox="0 0 650 900" preserveAspectRatio="none">
+      <ellipse cx="520" cy="470" rx="520" ry="380" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.08" stroke-width="1.5"/>
+      <ellipse cx="480" cy="490" rx="400" ry="300" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.10" stroke-width="1.5"/>
+      <ellipse cx="440" cy="510" rx="290" ry="220" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.13" stroke-width="1.5"/>
+      <ellipse cx="400" cy="530" rx="180" ry="140" fill="none" stroke="rgb(176,74,30)" stroke-opacity="0.30" stroke-width="1.2"/>
+    </svg>
+  </div>
+
+  <div data-el="container">
+
+    <div class="left">
+
+      <p data-el="eyebrow">
+        <svg class="mark-leaf" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 20c8 0 16-6 16-16C10 4 4 12 4 20Z" fill="none" stroke="rgb(176,74,30)" stroke-width="1.6"/>
+          <path d="M4 20c4-4 8-8 16-16" fill="none" stroke="rgb(176,74,30)" stroke-width="1.2"/>
+        </svg>
+        <span>Rimbun — pemantauan karbon tanah</span>
+      </p>
+
+      <div class="headline-group">
+        <h1 data-el="heading">Karbon tanah kebun rakyat, terukur dan tercatat.</h1>
+        <p data-el="description">Rimbun mengukur karbon tanah kebun rakyat lewat pengambilan sampel inti tanah di titik acak berstrata, diuji di laboratorium terakreditasi, dengan kunjungan lapangan tiap kuartal.</p>
+      </div>
+
+      <div data-el="button-group">
+        <a data-el="primary-cta" class="btn" href="#">
+          <span>Jadwalkan audit lahan</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 12h16M14 6l6 6-6 6" fill="none" stroke="rgb(243,240,233)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a data-el="secondary-cta" class="btn" href="#">
+          <svg width="8" height="8" viewBox="0 0 8 8" aria-hidden="true">
+            <circle cx="4" cy="4" r="4" fill="rgb(176,74,30)"/>
+          </svg>
+          <span>Lihat metodologi</span>
+        </a>
+      </div>
+
+    </div>
+
+    <div data-el="metadata">
+
+      <div class="stat-grid">
+        <div class="stat">
+          <span class="stat-value">9.320 ha</span>
+          <span class="stat-label">lahan kebun rakyat terpantau</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">1.106</span>
+          <span class="stat-label">kebun terdaftar</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">±3,1%</span>
+          <span class="stat-label">margin galat pengukuran</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">2019</span>
+          <span class="stat-label">tahun mulai beroperasi</span>
+        </div>
+      </div>
+
+      <svg class="mark-divider" viewBox="0 0 100 2" preserveAspectRatio="none" aria-hidden="true">
+        <line x1="0" y1="1" x2="100" y2="1" stroke="rgb(106,112,102)" stroke-width="1"/>
+      </svg>
+
+      <p class="coverage">
+        <svg class="mark-pin" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7Z" fill="none" stroke="rgb(176,74,30)" stroke-width="1.6"/>
+          <circle cx="12" cy="9" r="2.2" fill="rgb(176,74,30)"/>
+        </svg>
+        <span>Cakupan pemantauan: Jambi dan Sumatra Selatan</span>
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+</body>
+</html>

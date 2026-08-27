@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { margin: 0; background: #101e10; }
+  #track { height: 4000px; }
+  .blk { position: absolute; left: 200px; width: 200px; height: 100px; background: #c6f19d; color: #101e10; font: 14px monospace; }
+  #flow1 { top: 200px; }
+  #pinned { position: fixed; top: 100px; left: 900px; }
+  #parallax { top: 600px; }
+  #fade { top: 200px; left: 600px; }
+  #pushin { top: 500px; left: 600px; }
+  #rotator { top: 800px; left: 600px; }
+  #combo { top: 1100px; left: 600px; }
+</style>
+</head>
+<body>
+<div id="track"></div>
+<div class="blk" id="flow1" data-el="flow1">flow 1:1</div>
+<div class="blk" id="pinned" data-el="pinned">pinned</div>
+<div class="blk" id="parallax" data-el="parallax">parallax .4</div>
+<div class="blk" id="fade" data-el="fade">fade 300-600</div>
+<div class="blk" id="pushin" data-el="pushin">push-in</div>
+<div class="blk" id="rotator" data-el="rotator">rotator</div>
+<div class="blk" id="combo" data-el="combo">combo</div>
+<script>
+window.__SCROLL_TRUTH__ = {
+  flow1:   { ratio: -1, cls: ['flow'] },
+  pinned:  { ratio: 0, cls: ['pinned'] },
+  parallax:{ ratio: -0.4, cls: ['parallax'] },
+  fade:    { ratio: -1, ramp: [300, 600, 1, 0], cls: ['flow', 'fade'] },
+  pushin:  { ratio: -1, scale: [1, 1.6, 0, 1000], originPct: [30, 70], cls: ['flow', 'scale'] },
+  rotator: { ratio: -1, rot: [-8, 8, 0, 2000], originPct: [50, 50], cls: ['flow', 'rotate'] },
+  combo:   { ratio: -0.5, ramp: [800, 1200, 1, 0], cls: ['parallax', 'fade'] }
+};
+const cl = (v, a, b) => Math.max(a, Math.min(b, v));
+const ramp = (y, y0, y1) => cl((y - y0) / (y1 - y0), 0, 1);
+function apply() {
+  const y = window.scrollY;
+  const t = window.__SCROLL_TRUTH__;
+  document.getElementById('parallax').style.transform = 'translateY(' + (1 - 0.4) * y + 'px)';
+  document.getElementById('fade').style.opacity = 1 - ramp(y, 300, 600);
+  const p = document.getElementById('pushin');
+  p.style.transformOrigin = '30% 70%';
+  p.style.transform = 'scale(' + (1 + 0.6 * ramp(y, 0, 1000)) + ')';
+  const r = document.getElementById('rotator');
+  r.style.transformOrigin = '50% 50%';
+  r.style.transform = 'rotate(' + (-8 + 16 * ramp(y, 0, 2000)) + 'deg)';
+  const c = document.getElementById('combo');
+  c.style.transform = 'translateY(' + (1 - 0.5) * y + 'px)';
+  c.style.opacity = 1 - ramp(y, 800, 1200);
+}
+addEventListener('scroll', apply, { passive: true });
+apply();
+</script>
+</body>
+</html>

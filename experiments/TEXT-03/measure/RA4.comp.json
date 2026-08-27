@@ -1,0 +1,107 @@
+{
+  "label": "RA4",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/TEXT-03/runs/RA4/index.html",
+  "boxes": {
+    "total": 26,
+    "text": 19,
+    "visual": 7
+  },
+  "frame": {
+    "left": 138,
+    "right": 1302,
+    "top": 216,
+    "bottom": 684,
+    "widthShare": 0.8083,
+    "heightShare": 0.5189,
+    "marginLeft": 138,
+    "marginRight": 138,
+    "gapAbove": 216,
+    "gapBelow": 217,
+    "verticalBias": 0,
+    "sidedness": 0
+  },
+  "frameCore": {
+    "left": 138,
+    "right": 1271,
+    "top": 219,
+    "bottom": 666,
+    "widthShare": 0.7868,
+    "marginLeft": 138,
+    "marginRight": 169
+  },
+  "halves": {
+    "rightAreaShare": 0.6017,
+    "rightBoxShare": 0.6923,
+    "rightAreaShareVisual": 0.6017
+  },
+  "frameInk": {
+    "left": 190,
+    "right": 1270,
+    "widthShare": 0.75,
+    "heightShare": 0.4444,
+    "marginLeft": 190,
+    "marginRight": 170
+  },
+  "frameVisual": {
+    "left": 138,
+    "right": 1271,
+    "widthShare": 0.7868,
+    "heightShare": 0.5189,
+    "marginLeft": 138,
+    "marginRight": 169
+  },
+  "rows": {
+    "count": 1,
+    "gaps": []
+  },
+  "columns": {
+    "count": 2,
+    "gutters": [
+      {
+        "x": 768,
+        "width": 52
+      }
+    ],
+    "list": [
+      {
+        "xStart": 138,
+        "xEnd": 768,
+        "widthShare": 0.4375,
+        "boxes": 8,
+        "textBoxes": 6,
+        "areaShare": 0.3983
+      },
+      {
+        "xStart": 820,
+        "xEnd": 1302,
+        "widthShare": 0.3347,
+        "boxes": 18,
+        "textBoxes": 13,
+        "areaShare": 0.6017
+      }
+    ]
+  },
+  "alignment": {
+    "dominantLeft": 853,
+    "sharedLeftEdge": 0.5
+  },
+  "textBand": {
+    "widestTextBox": 630,
+    "bodyMaxWidth": 420,
+    "headingMaxWidth": 630
+  },
+  "visualMass": {
+    "areaShare": 0.4296,
+    "largest": 0.1599
+  },
+  "excluded": {
+    "backdropBoxes": 0,
+    "fullWidthBands": 0,
+    "contentAtoms": 26
+  },
+  "backdrop": {
+    "count": 0,
+    "largestViewportShare": 0,
+    "fullBleed": false
+  }
+}

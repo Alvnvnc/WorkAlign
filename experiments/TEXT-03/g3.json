@@ -1,0 +1,73 @@
+{
+  "RA1": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [
+        {
+          "kind": "wrap",
+          "parent": "metadata",
+          "rows": [
+            3,
+            1
+          ],
+          "items": [
+            "div",
+            "div",
+            "div",
+            "div"
+          ],
+          "text": "9.320 ha\n          lahan kebun rakyat terpantau\n"
+        }
+      ],
+      "belowFoldScope": "hero"
+    }
+  },
+  "RA2": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "RA3": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "RA4": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "RA5": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  }
+}

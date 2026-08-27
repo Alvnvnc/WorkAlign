@@ -1,0 +1,367 @@
+{
+  "label": "pachama",
+  "source": "https://www.pachama.com/",
+  "capturedAt": null,
+  "scopeViewport": null,
+  "rules": {
+    "typeScale": {
+      "sizes": [
+        12,
+        14,
+        16,
+        18,
+        19,
+        20,
+        30,
+        36,
+        48,
+        56,
+        72
+      ],
+      "ratios": [
+        1.167,
+        1.143,
+        1.125,
+        1.056,
+        1.053,
+        1.5,
+        1.2,
+        1.333,
+        1.167,
+        1.286
+      ],
+      "ratioSpread": 0.447,
+      "scaleFit": {
+        "ratio": 1.15,
+        "fit": 0.818,
+        "residual": 0.0226,
+        "identified": null,
+        "alsoFit": []
+      },
+      "areaShareBySize": {
+        "12": 0.0002,
+        "14": 0.0026,
+        "16": 0.0066,
+        "18": 0.0097,
+        "19": 0.0001,
+        "20": 0.0009,
+        "30": 0.0011,
+        "36": 0.0182,
+        "48": 0.0035,
+        "56": 0.0076,
+        "72": 0.0046
+      }
+    },
+    "spacing": {
+      "baseUnit": null,
+      "uniqueValues": [
+        1,
+        4,
+        5,
+        6,
+        8,
+        10,
+        11,
+        12,
+        14,
+        16,
+        20,
+        24,
+        40,
+        44,
+        48,
+        56
+      ],
+      "histogram": {
+        "1": 2,
+        "4": 5,
+        "5": 8,
+        "6": 3,
+        "8": 22,
+        "10": 27,
+        "11": 28,
+        "12": 1,
+        "14": 3,
+        "16": 14,
+        "20": 7,
+        "24": 47,
+        "40": 9,
+        "44": 1,
+        "48": 4,
+        "56": 1
+      }
+    },
+    "colour": {
+      "bodyBg": "rgb(255, 255, 255)",
+      "palette": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "areaShare": 0.8355
+        },
+        {
+          "color": "rgba(255, 255, 255, 0)",
+          "areaShare": 0.0555
+        },
+        {
+          "color": "rgb(8, 41, 47)",
+          "areaShare": 0.0496
+        },
+        {
+          "color": "rgb(249, 249, 249)",
+          "areaShare": 0.0271
+        },
+        {
+          "color": "rgb(0, 56, 44)",
+          "areaShare": 0.017
+        },
+        {
+          "color": "rgba(8, 41, 47, 0.04)",
+          "areaShare": 0.011
+        },
+        {
+          "color": "rgb(147, 233, 240)",
+          "areaShare": 0.003
+        },
+        {
+          "color": "rgb(38, 71, 77)",
+          "areaShare": 0.0006
+        },
+        {
+          "color": "rgb(212, 240, 133)",
+          "areaShare": 0.0002
+        },
+        {
+          "color": "rgb(227, 227, 227)",
+          "areaShare": 0.0002
+        }
+      ],
+      "inkPalette": [
+        {
+          "color": "rgb(8, 41, 47)",
+          "areaShare": 0.7102
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "areaShare": 0.2382
+        },
+        {
+          "color": "rgb(26, 26, 26)",
+          "areaShare": 0.0204
+        },
+        {
+          "color": "rgb(0, 168, 67)",
+          "areaShare": 0.0158
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.8)",
+          "areaShare": 0.0068
+        },
+        {
+          "color": "rgb(249, 246, 237)",
+          "areaShare": 0.0035
+        },
+        {
+          "color": "rgb(227, 227, 227)",
+          "areaShare": 0.0033
+        },
+        {
+          "color": "rgb(4, 46, 34)",
+          "areaShare": 0.0013
+        },
+        {
+          "color": "rgb(12, 112, 64)",
+          "areaShare": 0.0007
+        }
+      ],
+      "gradientPalette": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "areaShare": 1
+        }
+      ],
+      "accentAreaShare": 0.0165,
+      "accentChannel": "teks"
+    },
+    "radius": [
+      8,
+      10,
+      29,
+      64,
+      80,
+      800
+    ],
+    "tracking": [
+      {
+        "size": 12,
+        "emTracking": 0
+      },
+      {
+        "size": 14,
+        "emTracking": 0
+      },
+      {
+        "size": 16,
+        "emTracking": 0.0004
+      },
+      {
+        "size": 18,
+        "emTracking": 0.003
+      },
+      {
+        "size": 19,
+        "emTracking": 0
+      },
+      {
+        "size": 20,
+        "emTracking": 0
+      },
+      {
+        "size": 30,
+        "emTracking": 0.008
+      },
+      {
+        "size": 36,
+        "emTracking": 0
+      },
+      {
+        "size": 48,
+        "emTracking": 0
+      },
+      {
+        "size": 56,
+        "emTracking": 0
+      },
+      {
+        "size": 72,
+        "emTracking": -0.01
+      }
+    ],
+    "typeface": {
+      "families": [
+        {
+          "name": "Telegraf Bold",
+          "areaShare": 0.3861
+        },
+        {
+          "name": "Inter",
+          "areaShare": 0.332
+        },
+        {
+          "name": "Telegraf UltraBold",
+          "areaShare": 0.2176
+        },
+        {
+          "name": "Telegraf Regular",
+          "areaShare": 0.0643
+        }
+      ],
+      "displayFamily": "Telegraf Bold",
+      "displayStack": "\"Telegraf Bold\", \"Telegraf Bold Placeholder\", sans-serif",
+      "bodyFamily": "Inter",
+      "bodyStack": "Inter, sans-serif",
+      "paired": true,
+      "displayBase": "Telegraf",
+      "bodyBase": "Inter",
+      "systemStackAreaShare": 0,
+      "verdict": "huruf bernama"
+    },
+    "measureCharsPerLine": 41
+  },
+  "validity": {
+    "textElements": 109,
+    "textAreaShare": 1.6636,
+    "distinctSizes": 11,
+    "checks": [
+      {
+        "name": "halaman tidak kosong",
+        "ok": true,
+        "detail": "109 elemen teks (min 5)"
+      },
+      {
+        "name": "cukup area teks",
+        "ok": true,
+        "detail": "166.36% viewport (min 1.50%)"
+      },
+      {
+        "name": "cukup ragam ukuran",
+        "ok": true,
+        "detail": "11 ukuran (min 3)"
+      }
+    ],
+    "valid": true
+  },
+  "axes": {
+    "bespoke": {
+      "score": 3,
+      "max": 5,
+      "signals": [
+        {
+          "name": "font non-stok",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "82% ukuran font = default Tailwind"
+        },
+        {
+          "name": "spasi non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "50% nilai spasi unik = default Tailwind"
+        },
+        {
+          "name": "radius non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "radius: 8, 10, 29, 64, 80, 800px"
+        },
+        {
+          "name": "tracking optis",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "teks besar lebih rapat (Δ 0.0034 em)"
+        },
+        {
+          "name": "huruf bernama",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "Telegraf Bold + Inter"
+        }
+      ]
+    },
+    "coherent": {
+      "score": 3,
+      "max": 4,
+      "signals": [
+        {
+          "name": "skala geometrik",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "82% ukuran pada skala rasio 1.15"
+        },
+        {
+          "name": "ritme spasi",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "tidak ada unit dasar konsisten"
+        },
+        {
+          "name": "kehematan aksen",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "aksen (teks) menutupi 1.65% area"
+        },
+        {
+          "name": "measure terkendali",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "median ±41 karakter/baris"
+        }
+      ]
+    },
+    "verdict": "berisistem tapi memakai nilai stok (generik rapi)",
+    "stockShares": {
+      "font": 0.818,
+      "spacing": 0.5,
+      "radius": 0.167
+    }
+  }
+}

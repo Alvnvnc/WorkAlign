@@ -1,0 +1,129 @@
+{
+  "label": "N1",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/BUILD-02/runs/N1/index.html",
+  "page": {
+    "docHeightViewports": 1,
+    "sceneCount": 1,
+    "wrapperTag": null
+  },
+  "scenes": [
+    {
+      "index": 0,
+      "tag": "section",
+      "top": 0,
+      "height": 900,
+      "heightViewports": 1,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": "rgba(38, 42, 28, 0.95)",
+      "sizes": [
+        11,
+        13,
+        14,
+        16,
+        18,
+        19,
+        26,
+        44,
+        54
+      ],
+      "spacingUnique": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        15,
+        18,
+        20,
+        22,
+        24,
+        26,
+        30,
+        38,
+        46,
+        72,
+        190
+      ],
+      "textCount": 30,
+      "mediaBlocks": 1,
+      "textSide": "tengah",
+      "textWidthShare": 0.85
+    }
+  ],
+  "crossScene": {
+    "allSizes": [
+      11,
+      13,
+      14,
+      16,
+      18,
+      19,
+      26,
+      44,
+      54
+    ],
+    "consecutiveTypeJaccard": [],
+    "medianConsecutiveJaccard": null,
+    "distinctBackgrounds": 1,
+    "backgrounds": [
+      "rgba(38, 42, 28, 0.95)"
+    ],
+    "sideSequence": [
+      "tengah"
+    ],
+    "alternations": 0,
+    "sceneHeights": [
+      1
+    ],
+    "heightSpread": 0
+  },
+  "components": {
+    "candidates": 27,
+    "distinctSignatures": 20,
+    "repeatedComponents": 5,
+    "repeatedInstances": 12,
+    "reuseRate": 0.444,
+    "spanningMultipleScenes": 0,
+    "top": [
+      {
+        "signature": "div|dt>dd|16|0|0|0|nobg|nb|ns|flex",
+        "instances": 3,
+        "scenes": [
+          0
+        ]
+      },
+      {
+        "signature": "div|span>span>span|16|12|0|0|nobg|b|ns|flex",
+        "instances": 3,
+        "scenes": [
+          0
+        ]
+      },
+      {
+        "signature": "dd|span|26|0|0|0|nobg|nb|ns|block",
+        "instances": 2,
+        "scenes": [
+          0
+        ]
+      },
+      {
+        "signature": "div|span>span|13|12|18|13|bg|b|sh|flex",
+        "instances": 2,
+        "scenes": [
+          0
+        ]
+      },
+      {
+        "signature": "span|span|13|0|0|0|nobg|nb|ns|block",
+        "instances": 2,
+        "scenes": [
+          0
+        ]
+      }
+    ]
+  }
+}

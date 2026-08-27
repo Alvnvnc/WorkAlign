@@ -1,0 +1,66 @@
+{
+  "label": "RT5",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/BUILD-06/runs/RT5/index.html",
+  "structure": {
+    "containerDisplay": "grid",
+    "gridTemplateColumns": "600.125px 521.859px",
+    "topLevelBlocks": 2,
+    "sideBySidePairs": 1,
+    "columnSplit": true,
+    "textBBox": {
+      "l": 120,
+      "r": 1229,
+      "widthShare": 0.7703
+    },
+    "textSide": "tengah",
+    "visualBlocks": 3,
+    "visualBBox": {
+      "l": 0,
+      "r": 1440,
+      "areaShare": 1.5999
+    },
+    "visualSide": "tengah",
+    "docHeightViewports": 1.01
+  },
+  "depth": {
+    "partialOverlapPairs": 10,
+    "maxOverlapFraction": 0.626,
+    "explicitZLevels": [],
+    "absolutePositioned": 0,
+    "transformed": 0,
+    "is3D": 0,
+    "maxNesting": 7
+  },
+  "decoration": {
+    "gradients": {
+      "count": 2,
+      "types": [
+        "radial-gradient",
+        "linear-gradient"
+      ],
+      "areaShare": 1.3027
+    },
+    "textures": {
+      "count": 0
+    },
+    "shadows": {
+      "count": 0,
+      "medianBlurPx": null
+    },
+    "textShadows": 0,
+    "filters": 0,
+    "backdropFilters": 0,
+    "mixBlend": 0,
+    "svg": {
+      "count": 1,
+      "areaShare": 0.2972
+    },
+    "translucent": 12,
+    "radiusVariety": 2,
+    "radii": [
+      5,
+      999
+    ],
+    "borders": 2
+  }
+}

@@ -1,0 +1,232 @@
+{
+ "samples": [
+  {
+   "label": "G01",
+   "png": "../../TASTE-01/capture-v3/neg/fintechx-wbs.png"
+  },
+  {
+   "label": "G02",
+   "png": "../../TASTE-01/capture-v3/neg/strand.png"
+  },
+  {
+   "label": "G03",
+   "png": "../../TASTE-01/capture-v3/neg/scaleflow.png"
+  },
+  {
+   "label": "G04",
+   "png": "../../TASTE-01/capture-v3/neg/antaris.png"
+  },
+  {
+   "label": "G05",
+   "png": "../../TASTE-01/capture-v3/neg/lateral.png"
+  },
+  {
+   "label": "G06",
+   "png": "../../TASTE-01/capture-v3/pos/pachama.png"
+  },
+  {
+   "label": "G07",
+   "png": "../../TASTE-01/capture-v3/neg/jet.png"
+  },
+  {
+   "label": "G08",
+   "png": "../../TASTE-01/capture-v3/pos/patch.png"
+  },
+  {
+   "label": "G09",
+   "png": "../../TASTE-01/capture-v3/neg/appminimal.png"
+  },
+  {
+   "label": "G10",
+   "png": "../../TASTE-01/capture-v3/neg/sunbeam.png"
+  },
+  {
+   "label": "G11",
+   "png": "../../TASTE-01/capture-v3/pos/isometric.png"
+  },
+  {
+   "label": "G12",
+   "png": "../../TASTE-01/capture-v3/neg/reson.png"
+  },
+  {
+   "label": "G13",
+   "png": "../../TASTE-01/capture-v3/neg/salix.png"
+  },
+  {
+   "label": "G14",
+   "png": "../../TASTE-01/capture-v3/pos/varaha.png"
+  },
+  {
+   "label": "G15",
+   "png": "../../TASTE-01/capture-v3/pos/sylvera.png"
+  },
+  {
+   "label": "G16",
+   "png": "../../TASTE-01/capture-v3/neg/planar-saas-software-template.png"
+  },
+  {
+   "label": "G17",
+   "png": "../../TASTE-01/capture-v3/neg/hypersonic.png"
+  },
+  {
+   "label": "G18",
+   "png": "../../TASTE-01/capture-v3/pos/alethia.png"
+  },
+  {
+   "label": "G19",
+   "png": "../../TASTE-01/capture-v3/pos/persefoni.png"
+  },
+  {
+   "label": "G20",
+   "png": "../../TASTE-01/capture-v3/neg/perpetualx.png"
+  },
+  {
+   "label": "G21",
+   "png": "../../TASTE-01/capture-v3/pos/regrow.png"
+  },
+  {
+   "label": "G22",
+   "png": "../../TASTE-01/capture-v3/pos/watershed.png"
+  },
+  {
+   "label": "G23",
+   "png": "../../TASTE-01/capture-v3/neg/swiper-fintech.png"
+  },
+  {
+   "label": "G24",
+   "png": "../../TASTE-01/capture-v3/neg/makro.png"
+  },
+  {
+   "label": "G25",
+   "png": "../../TASTE-01/capture-v3/pos/sweep.png"
+  },
+  {
+   "label": "G26",
+   "png": "../../TASTE-01/capture-v3/neg/zenvix.png"
+  },
+  {
+   "label": "G27",
+   "png": "../../TASTE-01/capture-v3/neg/slate-template.png"
+  },
+  {
+   "label": "G28",
+   "png": "../../TASTE-01/capture-v3/neg/openlist.png"
+  },
+  {
+   "label": "G29",
+   "png": "../../TASTE-01/capture-v3/neg/calories.png"
+  },
+  {
+   "label": "G30",
+   "png": "../../TASTE-01/capture-v3/pos/charm.png"
+  },
+  {
+   "label": "G31",
+   "png": "../../TASTE-01/capture-v3/neg/drospecta.png"
+  },
+  {
+   "label": "G32",
+   "png": "../../TASTE-01/capture-v3/neg/verseo.png"
+  },
+  {
+   "label": "G33",
+   "png": "../../TASTE-01/capture-v3/neg/corekits.png"
+  },
+  {
+   "label": "G34",
+   "png": "../../TASTE-01/capture-v3/neg/agenio.png"
+  },
+  {
+   "label": "G35",
+   "png": "../../TASTE-01/capture-v3/neg/saazai.png"
+  },
+  {
+   "label": "G36",
+   "png": "../../TASTE-01/capture-v3/neg/qarin.png"
+  },
+  {
+   "label": "G37",
+   "png": "../../TASTE-01/capture-v3/pos/perennial.png"
+  },
+  {
+   "label": "G38",
+   "png": "../../TASTE-01/capture-v3/neg/kero-ai.png"
+  },
+  {
+   "label": "G39",
+   "png": "../../TASTE-01/capture-v3/neg/mobiapp.png"
+  },
+  {
+   "label": "G40",
+   "png": "../../TASTE-01/capture-v3/neg/spenth.png"
+  },
+  {
+   "label": "G41",
+   "png": "../../TASTE-01/capture-v3/neg/payer.png"
+  },
+  {
+   "label": "G42",
+   "png": "../../TASTE-01/capture-v3/pos/boomitra.png"
+  },
+  {
+   "label": "G43",
+   "png": "../../TASTE-01/capture-v3/neg/agen-ai.png"
+  },
+  {
+   "label": "G44",
+   "png": "../../TASTE-01/capture-v3/pos/agreena.png"
+  },
+  {
+   "label": "G45",
+   "png": "../../TASTE-01/capture-v3/neg/monoshift.png"
+  },
+  {
+   "label": "G46",
+   "png": "../../TASTE-01/capture-v3/neg/qorvia.png"
+  },
+  {
+   "label": "G47",
+   "png": "../../TASTE-01/capture-v3/neg/lynai.png"
+  },
+  {
+   "label": "G48",
+   "png": "../../TASTE-01/capture-v3/pos/cur8.png"
+  },
+  {
+   "label": "G49",
+   "png": "../../TASTE-01/capture-v3/neg/orchestrix.png"
+  },
+  {
+   "label": "G50",
+   "png": "../../TASTE-01/capture-v3/pos/terraformation.png"
+  },
+  {
+   "label": "G51",
+   "png": "../../TASTE-01/capture-v3/neg/vslelevate.png"
+  },
+  {
+   "label": "G52",
+   "png": "../../TASTE-01/capture-v3/neg/astracon.png"
+  },
+  {
+   "label": "G53",
+   "png": "../../TASTE-01/capture-v3/neg/dreelio.png"
+  },
+  {
+   "label": "G54",
+   "png": "../../TASTE-01/capture-v3/pos/greenly.png"
+  },
+  {
+   "label": "G55",
+   "png": "../../TASTE-01/capture-v3/neg/payflowio.png"
+  },
+  {
+   "label": "G56",
+   "png": "../../TASTE-01/capture-v3/neg/waitlistkit.png"
+  },
+  {
+   "label": "G57",
+   "png": "../../TASTE-01/capture-v3/neg/finsaro.png"
+  }
+ ]
+}

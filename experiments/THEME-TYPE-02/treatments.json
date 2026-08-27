@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "phase": "B",
+  "themes": {
+    "g": {
+      "id": "grove",
+      "selection_rank": 1,
+      "source": "experiments/THEME-TYPE-01/decision.json"
+    },
+    "n": {
+      "id": "nocturne",
+      "selection_rank": 2,
+      "source": "experiments/THEME-TYPE-01/decision.json"
+    }
+  },
+  "type": {
+    "t0": {
+      "label": "UI sans",
+      "display": "Adwaita Sans",
+      "body": "Adwaita Sans",
+      "mono": "JetBrains Mono"
+    },
+    "t1": {
+      "label": "editorial display",
+      "display": "C059",
+      "body": "Adwaita Sans",
+      "mono": "JetBrains Mono"
+    }
+  },
+  "font_source": "experiments/TYPE-COLOR-01/treatments.json",
+  "arms": [
+    { "id": "t0g", "type": "t0", "theme": "g" },
+    { "id": "t1g", "type": "t1", "theme": "g" },
+    { "id": "t0n", "type": "t0", "theme": "n" },
+    { "id": "t1n", "type": "t1", "theme": "n" }
+  ],
+  "selector": {
+    "primary": "human coherence ranking",
+    "secondary": "human readability/hierarchy ranking",
+    "aggregate_score": null
+  }
+}

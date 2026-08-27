@@ -1,0 +1,143 @@
+{
+  "label": "gionatannese.com",
+  "source": "https://www.gionatannese.com/",
+  "capturedAt": null,
+  "rules": {
+    "typeScale": {
+      "sizes": [
+        14,
+        15,
+        16
+      ],
+      "ratios": [
+        1.071,
+        1.067
+      ],
+      "ratioSpread": 0.004,
+      "scaleFit": {
+        "ratio": 1.125,
+        "fit": 0.667
+      },
+      "areaShareBySize": {
+        "14": 0.0002,
+        "15": 0.0008,
+        "16": 0.0032
+      }
+    },
+    "spacing": {
+      "baseUnit": null,
+      "uniqueValues": [
+        4,
+        6,
+        14
+      ],
+      "histogram": {
+        "4": 3,
+        "6": 6,
+        "14": 1
+      }
+    },
+    "colour": {
+      "bodyBg": "rgb(255, 255, 255)",
+      "palette": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "areaShare": 0.9988
+        },
+        {
+          "color": "rgba(237, 237, 237, 0.5)",
+          "areaShare": 0.0012
+        }
+      ],
+      "accentAreaShare": 0,
+      "accentChannel": "latar"
+    },
+    "radius": [
+      4,
+      33554400
+    ],
+    "tracking": [
+      {
+        "size": 14,
+        "emTracking": 0
+      },
+      {
+        "size": 15,
+        "emTracking": 0
+      },
+      {
+        "size": 16,
+        "emTracking": 0
+      }
+    ],
+    "measureCharsPerLine": 0
+  },
+  "axes": {
+    "bespoke": {
+      "score": 3,
+      "max": 4,
+      "signals": [
+        {
+          "name": "font non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "67% ukuran font = default Tailwind"
+        },
+        {
+          "name": "spasi non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "33% nilai spasi unik = default Tailwind"
+        },
+        {
+          "name": "radius non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "radius: 4, 33554400px"
+        },
+        {
+          "name": "tracking optis",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "tak terukur"
+        }
+      ]
+    },
+    "coherent": {
+      "score": 0,
+      "max": 4,
+      "signals": [
+        {
+          "name": "skala geometrik",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "67% ukuran pada skala rasio 1.125"
+        },
+        {
+          "name": "ritme spasi",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "tidak ada unit dasar konsisten"
+        },
+        {
+          "name": "kehematan aksen",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "aksen (latar) menutupi 0% area"
+        },
+        {
+          "name": "measure terkendali",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "median ±0 karakter/baris"
+        }
+      ]
+    },
+    "verdict": "khas tapi kurang berisistem",
+    "stockShares": {
+      "font": 0.667,
+      "spacing": 0.333,
+      "radius": 0.5
+    }
+  }
+}

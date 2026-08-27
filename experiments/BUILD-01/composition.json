@@ -1,0 +1,47 @@
+{
+  "Rimbun v1 (kosong kanan)": {
+    "innerWidth": 972,
+    "contentHeight": 554,
+    "bands": 89,
+    "declaredSpan": 0.8025,
+    "fill": 0.7454,
+    "sidedness": 0.3907,
+    "occupancy": 0.3444
+  },
+  "Rimbun v2 (selesai)": {
+    "innerWidth": 972,
+    "contentHeight": 554,
+    "bands": 106,
+    "declaredSpan": 1,
+    "fill": 0.7737,
+    "sidedness": 0.2263,
+    "occupancy": 0.4806
+  },
+  "kontrol: HERO-01 ref": {
+    "innerWidth": 768,
+    "contentHeight": 394,
+    "bands": 78,
+    "declaredSpan": 0.8659,
+    "fill": 0.7639,
+    "sidedness": 0,
+    "occupancy": 0.5869
+  },
+  "kontrol: B3-struct": {
+    "innerWidth": 704,
+    "contentHeight": 394,
+    "bands": 78,
+    "declaredSpan": 1,
+    "fill": 0.7519,
+    "sidedness": 0,
+    "occupancy": 0.5804
+  },
+  "kontrol: D2": {
+    "innerWidth": 768,
+    "contentHeight": 394,
+    "bands": 78,
+    "declaredSpan": 0.8659,
+    "fill": 0.7634,
+    "sidedness": 0,
+    "occupancy": 0.5869
+  }
+}

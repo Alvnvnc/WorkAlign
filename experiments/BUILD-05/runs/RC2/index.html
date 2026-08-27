@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rimbun — Pemantauan Karbon Tanah untuk Perkebunan Rakyat</title>
+<style>
+  :root{
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+
+    --fs-13: 13px;
+    --fs-17: 17px;
+    --fs-26: 26px;
+    --fs-52: 52px;
+
+    --tr-13: 0.08em;
+    --tr-17: 0em;
+    --tr-26: -0.015em;
+    --tr-52: -0.035em;
+  }
+
+  *{ box-sizing: border-box; }
+
+  html, body{
+    margin: 0;
+    padding: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: -apple-system, "Segoe UI", "Helvetica Neue", ui-sans-serif, system-ui, Roboto, Arial, sans-serif;
+  }
+
+  h1, p, span, button{
+    margin: 0;
+    font-family: inherit;
+  }
+
+  /* ---------- section / backdrop ---------- */
+
+  .hero{
+    position: relative;
+    min-height: 900px;
+    display: flex;
+    padding: 30px 78px;
+    overflow: hidden;
+    background: var(--ground);
+  }
+
+  .backdrop{
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  .backdrop svg{
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  /* ---------- container / columns ---------- */
+
+  .container{
+    position: relative;
+    z-index: 1;
+    flex: 1 1 auto;
+    min-height: 0;
+    display: flex;
+    align-items: stretch;
+    gap: 54px;
+    width: 100%;
+  }
+
+  .col-left{
+    flex: 0 0 580px;
+    max-width: 580px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .col-right{
+    flex: 1 1 auto;
+    display: flex;
+  }
+
+  /* ---------- eyebrow ---------- */
+
+  .eyebrow-row{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .eyebrow-dot{
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background: var(--accent);
+    flex: none;
+  }
+
+  [data-el="eyebrow"]{
+    font-size: var(--fs-13);
+    letter-spacing: var(--tr-13);
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* ---------- hero main (heading + description + ctas) ---------- */
+
+  .hero-main{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  [data-el="heading"]{
+    font-size: var(--fs-52);
+    letter-spacing: var(--tr-52);
+    line-height: 1.08;
+    font-weight: 700;
+    color: var(--ink);
+    max-width: 760px;
+  }
+
+  [data-el="description"]{
+    font-size: var(--fs-17);
+    letter-spacing: var(--tr-17);
+    line-height: 1.55;
+    font-weight: 400;
+    color: var(--muted);
+    max-width: 420px;
+  }
+
+  [data-el="button-group"]{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 18px;
+    margin-top: 6px;
+  }
+
+  [data-el="primary-cta"],
+  [data-el="secondary-cta"]{
+    font-size: var(--fs-17);
+    letter-spacing: var(--tr-17);
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-family: inherit;
+  }
+
+  [data-el="primary-cta"]{
+    background: var(--accent);
+    color: var(--ground);
+    border: 1.5px solid var(--accent);
+  }
+
+  [data-el="secondary-cta"]{
+    background: transparent;
+    color: var(--ink);
+    border: 1.5px solid rgba(28,35,30,0.32);
+  }
+
+  /* ---------- metadata / credibility stats ---------- */
+
+  [data-el="metadata"]{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(28,35,30,0.14);
+  }
+
+  .stat{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1 1 140px;
+  }
+
+  .stat-value{
+    font-size: var(--fs-26);
+    letter-spacing: var(--tr-26);
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .stat-label{
+    font-size: var(--fs-13);
+    letter-spacing: var(--tr-13);
+    font-weight: 500;
+    color: var(--muted);
+  }
+
+  /* ---------- visual card (right column illustration) ---------- */
+
+  .visual-card{
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 30px;
+    background: rgb(249,247,241);
+    border: 1px solid rgba(28,35,30,0.12);
+    border-radius: 5px;
+    box-shadow: 0 30px 54px -30px rgba(28,35,30,0.28);
+  }
+
+  .visual-card-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .visual-tag{
+    font-size: var(--fs-13);
+    letter-spacing: var(--tr-13);
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .visual-badge{
+    font-size: var(--fs-13);
+    letter-spacing: var(--tr-13);
+    font-weight: 600;
+    color: var(--accent);
+    border: 1px solid rgba(176,74,30,0.4);
+    border-radius: 999px;
+    padding: 6px 12px;
+  }
+
+  .strata{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1 1 auto;
+  }
+
+  .stratum{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 18px;
+    border-radius: 5px;
+    background: rgba(28,35,30,0.05);
+  }
+
+  .stratum.is-highlight{
+    background: rgba(176,74,30,0.12);
+  }
+
+  .stratum-depth{
+    font-size: var(--fs-13);
+    letter-spacing: var(--tr-13);
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .stratum-value{
+    font-size: var(--fs-13);
+    letter-spacing: var(--tr-13);
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  .stratum.is-highlight .stratum-value{
+    color: var(--accent);
+  }
+
+  .trend{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .trend svg{
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .visual-caption{
+    font-size: var(--fs-13);
+    letter-spacing: var(--tr-13);
+    font-weight: 500;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+
+  <section class="hero" data-el="section">
+
+    <div class="backdrop" aria-hidden="true">
+      <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="bgGlow" cx="74%" cy="36%" r="62%">
+            <stop offset="0%" stop-color="rgb(201,197,178)" stop-opacity="0.55"/>
+            <stop offset="55%" stop-color="rgb(216,211,194)" stop-opacity="0.22"/>
+            <stop offset="100%" stop-color="rgb(243,240,233)" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect width="1440" height="900" fill="url(#bgGlow)"/>
+        <g stroke="rgb(28,35,30)" stroke-opacity="0.07" fill="none" stroke-width="1.5">
+          <ellipse cx="1090" cy="360" rx="640" ry="430"/>
+          <ellipse cx="1090" cy="360" rx="520" ry="345"/>
+          <ellipse cx="1090" cy="360" rx="400" ry="260"/>
+          <ellipse cx="1090" cy="360" rx="280" ry="180"/>
+          <ellipse cx="1090" cy="360" rx="160" ry="105"/>
+        </g>
+        <g stroke="rgb(28,35,30)" stroke-opacity="0.05" fill="none" stroke-width="1.5">
+          <ellipse cx="120" cy="820" rx="420" ry="260"/>
+          <ellipse cx="120" cy="820" rx="300" ry="180"/>
+          <ellipse cx="120" cy="820" rx="180" ry="105"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="container" data-el="container">
+
+      <div class="col-left">
+
+        <div class="eyebrow-row">
+          <span class="eyebrow-dot"></span>
+          <span data-el="eyebrow">Pemantauan Karbon Tanah &middot; Perkebunan Rakyat</span>
+        </div>
+
+        <div class="hero-main">
+          <h1 data-el="heading">Karbon tanah kebun rakyat, terukur dan teruji lapangan.</h1>
+          <p data-el="description">Rimbun memetakan dan mengukur karbon organik tanah di kebun rakyat, menghasilkan data lapangan yang siap diverifikasi untuk pasar karbon.</p>
+          <div data-el="button-group">
+            <button data-el="primary-cta" type="button">Mulai Pemantauan</button>
+            <button data-el="secondary-cta" type="button">Lihat Metodologi</button>
+          </div>
+        </div>
+
+        <div data-el="metadata">
+          <div class="stat">
+            <span class="stat-value">22.400 ha</span>
+            <span class="stat-label">lahan kebun rakyat terpantau</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">3.100+</span>
+            <span class="stat-label">petani mitra di 5 provinsi</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">&plusmn;4%</span>
+            <span class="stat-label">margin galat, audit pihak ketiga</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-right" aria-hidden="true">
+        <div class="visual-card">
+
+          <div class="visual-card-header">
+            <span class="visual-tag">Blok 14 &middot; Kebun Sawit Rakyat</span>
+            <span class="visual-badge">Terverifikasi</span>
+          </div>
+
+          <div class="strata">
+            <div class="stratum">
+              <span class="stratum-depth">0&ndash;10 cm</span>
+              <span class="stratum-value">18,2 tC/ha</span>
+            </div>
+            <div class="stratum is-highlight">
+              <span class="stratum-depth">10&ndash;30 cm</span>
+              <span class="stratum-value">24,6 tC/ha</span>
+            </div>
+            <div class="stratum">
+              <span class="stratum-depth">30&ndash;60 cm</span>
+              <span class="stratum-value">15,4 tC/ha</span>
+            </div>
+          </div>
+
+          <div class="trend">
+            <svg viewBox="0 0 460 140" xmlns="http://www.w3.org/2000/svg">
+              <polyline points="10,118 110,96 210,80 310,52 450,18" fill="none" stroke="rgb(106,112,102)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="10" cy="118" r="4" fill="rgb(106,112,102)"/>
+              <circle cx="110" cy="96" r="4" fill="rgb(106,112,102)"/>
+              <circle cx="210" cy="80" r="4" fill="rgb(106,112,102)"/>
+              <circle cx="310" cy="52" r="4" fill="rgb(106,112,102)"/>
+              <circle cx="450" cy="18" r="5.5" fill="rgb(176,74,30)"/>
+            </svg>
+            <span class="visual-caption">Kadar karbon organik tanah, diukur tiap 6 bulan &middot; 2023&ndash;2026</span>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>

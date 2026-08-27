@@ -1,0 +1,171 @@
+{
+ "_apa": "Dekode LANTAI-03 + gabungan dengan LANTAI-01 dan LANTAI-02",
+ "_verdict_sha256": "eb69a37a93d506ba5a6673b27df8e2b3443de446f778169e69c368b8b63bdb8e",
+ "_protocol_sha256": "8416bfb4e785af2a6c1f293cf2b24504458139cb3421945d81c40af40458e37d",
+ "_analyzer_sha256_saat_jalan": "f3d31fb02b1c012317836e0f680e745e95166c637b862125e6c839840cc2f9a8",
+ "tanggal": {
+  "hari1": [
+   "2026-08-18",
+   "2026-08-18"
+  ],
+  "LANTAI-03": "2026-08-20",
+  "asal_tanggal_L03": "stempel peramban"
+ },
+ "syarat_hari_berbeda_terpenuhi": true,
+ "jarak_hari_terkecil": 2,
+ "per_pasangan": {
+  "I": {
+   "nama": "identik",
+   "hari1_gabungan": {
+    "n": 8,
+    "sumber": {
+     "BAHASA-01/runs/W-K/index.html": 8
+    },
+    "sisi": {
+     "A": 5,
+     "B": 3
+    },
+    "modus": "BAHASA-01/runs/W-K/index.html",
+    "jumlah_modus": 8,
+    "unanim": true
+   },
+   "LANTAI-03": {
+    "n": 4,
+    "sumber": {
+     "BAHASA-01/runs/W-K/index.html": 4
+    },
+    "sisi": {
+     "A": 1,
+     "B": 3
+    },
+    "modus": "BAHASA-01/runs/W-K/index.html",
+    "jumlah_modus": 4,
+    "unanim": true
+   }
+  },
+  "J": {
+   "nama": "jauh",
+   "hari1_gabungan": {
+    "n": 6,
+    "sumber": {
+     "EXPERT-PAIR-02/runs/B2-K/index.html": 4,
+     "EXPERT-PAIR-02/runs/B2-H/index.html": 2
+    },
+    "sisi": {
+     "B": 2,
+     "A": 4
+    },
+    "modus": "EXPERT-PAIR-02/runs/B2-K/index.html",
+    "jumlah_modus": 4,
+    "unanim": false
+   },
+   "LANTAI-03": {
+    "n": 3,
+    "sumber": {
+     "EXPERT-PAIR-02/runs/B2-K/index.html": 3
+    },
+    "sisi": {
+     "A": 2,
+     "B": 1
+    },
+    "modus": "EXPERT-PAIR-02/runs/B2-K/index.html",
+    "jumlah_modus": 3,
+    "unanim": true
+   },
+   "modus_cocok_dengan_hari1": true,
+   "per_sesi": {
+    "LANTAI-01": {
+     "modus": "EXPERT-PAIR-02/runs/B2-K/index.html",
+     "jumlah": "2/3",
+     "cocok_dengan_L03": true
+    },
+    "LANTAI-02": {
+     "modus": "EXPERT-PAIR-02/runs/B2-K/index.html",
+     "jumlah": "2/3",
+     "cocok_dengan_L03": true
+    }
+   }
+  },
+  "D": {
+   "nama": "dekat",
+   "hari1_gabungan": {
+    "n": 6,
+    "sumber": {
+     "EXPERT-PAIR-03/runs/G-K/index.html": 5,
+     "EXPERT-PAIR-03/runs/G-E/index.html": 1
+    },
+    "sisi": {
+     "B": 1,
+     "A": 5
+    },
+    "modus": "EXPERT-PAIR-03/runs/G-K/index.html",
+    "jumlah_modus": 5,
+    "unanim": false
+   },
+   "LANTAI-03": {
+    "n": 3,
+    "sumber": {
+     "EXPERT-PAIR-03/runs/G-E/index.html": 2,
+     "EXPERT-PAIR-03/runs/G-K/index.html": 1
+    },
+    "sisi": {
+     "B": 1,
+     "A": 2
+    },
+    "modus": "EXPERT-PAIR-03/runs/G-E/index.html",
+    "jumlah_modus": 2,
+    "unanim": false
+   },
+   "modus_cocok_dengan_hari1": false,
+   "per_sesi": {
+    "LANTAI-01": {
+     "modus": "EXPERT-PAIR-03/runs/G-K/index.html",
+     "jumlah": "3/3",
+     "cocok_dengan_L03": false
+    },
+    "LANTAI-02": {
+     "modus": "EXPERT-PAIR-03/runs/G-K/index.html",
+     "jumlah": "2/3",
+     "cocok_dengan_L03": false
+    }
+   }
+  }
+ },
+ "laju_kecocokan_penyajian": {
+  "cocok": 13,
+  "dari": 18,
+  "modus_gabungan": {
+   "J": "EXPERT-PAIR-02/runs/B2-K/index.html",
+   "D": "EXPERT-PAIR-03/runs/G-K/index.html"
+  }
+ },
+ "sisi_identik_gabungan": {
+  "sisi": {
+   "A": 6,
+   "B": 6
+  },
+  "n": 12,
+  "maks": 6,
+  "p_dua_sisi_bila_koin_adil": 1.0
+ },
+ "riwayat_D_termasuk_EXPERT_PAIR_03": {
+  "EXPERT-PAIR-03": {
+   "EXPERT-PAIR-03/runs/G-K/index.html": 1,
+   "EXPERT-PAIR-03/runs/G-E/index.html": 1
+  },
+  "total": {
+   "EXPERT-PAIR-03/runs/G-K/index.html": 7,
+   "EXPERT-PAIR-03/runs/G-E/index.html": 4
+  },
+  "_catatan": "DESKRIPTIF SAJA. Board EXPERT-PAIR-03 menanyakan DUA pertanyaan (authored + kelayakan kirim dengan opsi \"sama\"); hanya pertanyaan authored yang sebanding. Ia bukan bagian dari perbandingan §4."
+ },
+ "sel_tafsir": [
+  "syarat hari terpenuhi: hari1 ['2026-08-18'] vs LANTAI-03 2026-08-20 (jarak 2 hari; tanggal L03 dari stempel peramban).",
+  "modus D BERBALIK, J cocok -> pasangan berselisih kecil wajib dilaporkan SERI. Alat hanya boleh dipakai untuk pasangan berselisih besar, dan \"besar\" wajib didefinisikan sebelum run.",
+  "modus J (jauh) COCOK: hari1 4/6 -> EXPERT-PAIR-02/runs/B2-K/index.html; LANTAI-03 3/3 -> EXPERT-PAIR-02/runs/B2-K/index.html",
+  "modus D (dekat) BERBALIK: hari1 5/6 -> EXPERT-PAIR-03/runs/G-K/index.html; LANTAI-03 2/3 -> EXPERT-PAIR-03/runs/G-E/index.html",
+  "J unanim 3/3 pada sesi ini -> DICATAT, TIDAK DIPAKAI (peluang 0,25 pada koin).",
+  "pasangan identik gabungan: sisi {'A': 6, 'B': 6} (maks 6 dari 12, p dua-sisi bila koin adil 1.0) -> tidak ada bukti bias posisi pada n=12; BUKAN bukti ketiadaan bias.",
+  "Kekuatan bukti: satu penilai, tiga sesi. Studi kasus, tanpa p, tanpa CI. Kesepakatan modus tiga sesi berpeluang 0,25 pada lemparan koin, dan ingatan penilai menguntungkan kestabilan (§5)."
+ ]
+}

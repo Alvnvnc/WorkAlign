@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="id" data-arm="c">
+<head>
+<meta charset="utf-8">
+<title>COLOR-06 — specimen kedua, halaman artikel</title>
+<style>
+  /* Halaman KEDUA. Strukturnya sengaja berbeda dari specimen COLOR-03: berat
+     prosa, bukan dasbor. Ia memakai 37 peran yang sama dan BERKAS PALET yang
+     sama (../COLOR-03/arm-<arm>.css, dirujuk bukan disalin), sehingga satu-
+     satunya yang berubah antara kedua halaman adalah geometri.
+
+     Aturan yang mengikat berkas ini, dari protocol.md:
+       - NOL literal warna. Setiap warna datang dari var(--color-...).
+         Deriver memindai berkas ini dan gagal keras bila menemukan notasi
+         warna literal apa pun (heksadesimal, fungsional, atau nama warna CSS)
+         di luar bentuk var() dan bentuk beralpha var(--rgb-...).
+       - Hanya peran yang ada di COLOR-03/system.json -> roles.
+       - Tidak ada animasi, transisi, atau sumber daya eksternal; dua render
+         berturut-turut harus identik byte.
+
+     Inventaris bagian 1-13 dideklarasikan di protocol.md SEBELUM berkas ini
+     ditulis, dan alasannya cakupan aturan, bukan hasil warna. */
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--color-canvas);
+    color: var(--color-text-primary);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page { width: 1440px; }
+
+  h1 { font-size: 42px; line-height: 1.14; margin: 0 0 14px; font-weight: 650; letter-spacing: -0.018em; }
+  h2 { font-size: 25px; line-height: 1.24; margin: 0 0 14px; font-weight: 620; letter-spacing: -0.01em; }
+  h3 { font-size: 19px; line-height: 1.3; margin: 0 0 10px; font-weight: 620; }
+  p  { margin: 0; }
+  .text-primary   { color: var(--color-text-primary); }
+  .text-secondary { color: var(--color-text-secondary); }
+
+  /* ---------------------------------------------- 1. kop artikel (canvas) */
+
+  .masthead { position: relative; background: var(--color-canvas); padding: 56px 120px 8px; }
+  .kicker { font-size: 15px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-text-secondary); margin: 0 0 14px; }
+  .byline { display: flex; align-items: center; gap: 18px; margin: 26px 0 0; }
+  /* Chip inisial 22 px bobot 700 = TEKS BESAR menurut WCAG 1.4.3. Kelas inilah
+     yang mengoreksi vonis Q4 COLOR-03 di COLOR-04; ia diulang di sini pada
+     geometri lain supaya koreksinya bisa direplikasi, bukan cuma dikutip. */
+  .avatar {
+    width: 60px; height: 60px; border-radius: 30px;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--color-avatar-chip); color: var(--color-text-on-action);
+    font-size: 22px; font-weight: 700; letter-spacing: 0.04em;
+  }
+  .avatar > span { padding: 0 10px; }
+  .byline-name { font-size: 16px; font-weight: 600; color: var(--color-text-primary); }
+  .byline-meta { font-size: 15px; color: var(--color-text-secondary); }
+
+  /* Meter kemajuan baca: satu-satunya pemakaian control-track di halaman ini. */
+  .progress { position: relative; width: 1200px; height: 10px; margin: 30px 0 0; background: var(--color-control-track); border-radius: 5px; }
+  .progress-fill { position: absolute; left: 0; top: 0; width: 384px; height: 10px; background: var(--color-action-rest); border-radius: 5px; }
+
+  /* ------------------------------------------- 2. badan prosa + 3. callout */
+
+  .body-band { position: relative; background: var(--color-canvas); padding: 40px 120px 48px; }
+  .measure { width: 760px; }
+  .prose { font-size: 17px; margin: 0 0 22px; color: var(--color-text-primary); }
+  /* Tautan yang dibedakan WARNA SAJA: bobot, ukuran, gaya, dan keluarga font
+     identik dengan teks sekitarnya, dan garis bawah dimatikan. Inilah bentuk
+     yang teknik G183 bicarakan. */
+  .link-plain { color: var(--color-link); text-decoration: none; }
+  /* Kontrol negatif: tautan yang sama warnanya tetapi diberi isyarat non-warna. */
+  .link-cued  { color: var(--color-link); text-decoration: underline; text-underline-offset: 3px; }
+  /* Kontrol negatif kedua: bobot berbeda, warna SAMA. */
+  .lede strong { font-weight: 700; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 15px; background: var(--color-code-surface); color: var(--color-text-primary);
+    padding: 2px 6px; border-radius: 4px;
+  }
+
+  /* Callout RATA PENUH dengan tepi dalam induknya: pembungkusnya tidak punya
+     padding, jadi keempat tepinya berimpit. Inilah yang menyalakan aturan
+     containment_flush. */
+  .callout-wrap { width: 760px; margin: 30px 0; background: var(--color-surface-low); }
+  .callout { position: relative; background: var(--color-surface); padding: 26px 32px 28px 40px; }
+  .callout-accent { position: absolute; left: 0; top: 0; width: 4px; height: 100%; background: var(--color-tab-active-indicator); }
+  .callout p { font-size: 16px; color: var(--color-text-secondary); }
+
+  /* ------------------------------------------------------ 4. blockquote */
+
+  .quote {
+    width: 760px; margin: 30px 0; padding: 6px 0 6px 28px;
+    border-left: 4px solid var(--color-border-strong);
+    font-size: 20px; line-height: 1.5; color: var(--color-text-secondary);
+  }
+
+  /* ------------------------------------------------ 5. figur tiga seri */
+
+  .figure { position: relative; width: 760px; margin: 34px 0 0; }
+  .plot { position: relative; width: 760px; height: 300px; background: var(--color-plot-bg); border-radius: 10px; }
+  .plot svg { position: absolute; left: 0; top: 0; }
+  .legend { position: absolute; left: 24px; top: 18px; display: flex; gap: 0; font-size: 15px; font-weight: 600; }
+  .legend-item { display: flex; align-items: center; gap: 10px; width: 236px; height: 24px; }
+  .legend-swatch { display: block; width: 56px; height: 14px; }
+  .sw-1 { background: var(--color-series-1); }
+  .sw-2 { background: var(--color-series-2); }
+  .sw-3 { background: var(--color-series-3); }
+  .s1 { stroke: var(--color-series-1); }
+  .s2 { stroke: var(--color-series-2); }
+  .s3 { stroke: var(--color-series-3); }
+  .figcaption { font-size: 14px; color: var(--color-text-secondary); margin: 12px 0 0; }
+
+  /* --------------------------------------------------- 6. tabel referensi */
+
+  .table-band { position: relative; background: var(--color-canvas); padding: 8px 120px 44px; }
+  .table { position: relative; width: 1200px; height: 285px; background: var(--color-surface); border-radius: 12px; overflow: hidden; }
+  .thead { position: absolute; left: 0; top: 0; width: 1200px; height: 46px; background: var(--color-table-header); }
+  .rule  { position: absolute; left: 0; width: 1200px; height: 1px; background: var(--color-border-subtle); }
+  .trow  { position: absolute; left: 0; width: 1200px; height: 52px; }
+  .row-zebra    { background: var(--color-row-zebra); }
+  .row-selected { background: var(--color-row-selected); }
+  .tcell { position: absolute; display: flex; align-items: center; height: 100%; font-size: 15px; }
+  .tc-1 { left: 26px; }
+  .tc-2 { left: 520px; }
+  .tc-3 { left: 900px; }
+  .thead .tcell { font-size: 14px; font-weight: 700; letter-spacing: 0.03em; }
+
+  /* ------------------------------------ 7. badge status, stripe di ATAS */
+
+  .status-band { position: relative; background: var(--color-canvas); padding: 0 120px 44px; }
+  .status-row { display: flex; gap: 20px; }
+  .s-badge {
+    position: relative; width: 386px; height: 92px; border-radius: 10px; overflow: hidden;
+    padding: 22px 24px 0;
+  }
+  /* Stripe RATA dengan tepi atas, kiri, dan kanan induknya. Orientasi sengaja
+     berbeda dari stripe kiri di specimen COLOR-03. */
+  .s-stripe { position: absolute; left: 0; top: 0; width: 386px; height: 6px; }
+  .s-badge-success { background: var(--color-success-surface); }
+  .s-badge-warning { background: var(--color-warning-surface); }
+  .s-badge-danger  { background: var(--color-danger-surface); }
+  .s-badge-success .s-stripe { background: var(--color-success-solid); }
+  .s-badge-warning .s-stripe { background: var(--color-warning-solid); }
+  .s-badge-danger  .s-stripe { background: var(--color-danger-solid); }
+  .s-badge-success .s-label { color: var(--color-success-text); }
+  .s-badge-warning .s-label { color: var(--color-warning-text); }
+  .s-badge-danger  .s-label { color: var(--color-danger-text); }
+  .s-label { font-size: 16px; font-weight: 600; }
+  .s-note { font-size: 14px; color: var(--color-text-secondary); margin: 4px 0 0; }
+
+  /* --------------------------------------------------- 8. blok kode */
+
+  .code-band { position: relative; background: var(--color-canvas); padding: 0 120px 44px; }
+  .codeblock {
+    position: relative; width: 760px; background: var(--color-code-surface); border-radius: 10px;
+    padding: 18px 0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 14px; line-height: 1.7; overflow: hidden;
+  }
+  .codeline { display: block; padding: 0 22px; color: var(--color-text-primary); }
+  /* Baris tersorot: dua permukaan gelap bersarang, dan ia RATA kiri-kanan
+     dengan blok kodenya. */
+  .codeline-hit { background: var(--color-row-selected); }
+
+  /* ------------------------------------------------ 9. formulir langganan */
+
+  .form-band { position: relative; background: var(--color-surface); padding: 36px 120px 40px; }
+  .form-row { display: flex; align-items: flex-start; gap: 20px; margin: 20px 0 0; }
+  .field-input {
+    display: block; width: 440px; height: 52px; border-radius: 8px;
+    border: 2px solid var(--color-border-strong);
+    background: var(--color-surface-high);
+    color: var(--color-text-primary);
+    font-family: inherit; font-size: 17px; padding: 0 16px;
+  }
+  .btn {
+    position: relative; width: 200px; height: 52px; border: 0; border-radius: 9px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 17px; font-weight: 600; font-family: inherit;
+    background: var(--color-action-rest); color: var(--color-text-on-action);
+  }
+  .btn-hover    { background: var(--color-action-hover); }
+  .btn-pressed  { background: var(--color-action-pressed); }
+  .btn-disabled { background: var(--color-action-disabled); color: var(--color-text-disabled); }
+  .btn-focused  { outline: 4px solid var(--color-focus); outline-offset: 0; }
+  .form-help { font-size: 14px; color: var(--color-text-secondary); margin: 16px 0 0; }
+
+  /* ------------------------------------------------ 10. kartu terkait */
+
+  /* padding-bawah NOL: ketiga kartu rata dengan tepi bawah pitanya, jadi
+     containment_flush menelusuri dua tingkat ke luar. */
+  .rel-band { position: relative; background: var(--color-surface); padding: 8px 120px 0; }
+  .rel-grid { display: flex; gap: 20px; }
+  .rel-card { width: 386px; background: var(--color-surface-high); padding: 24px 26px 26px; border-radius: 12px 12px 0 0; }
+  .rel-card p { font-size: 15px; color: var(--color-text-secondary); margin: 8px 0 0; }
+
+  /* ------------------------------------------------------- 11. pita glass */
+
+  .glass-band { position: relative; height: 260px; background: var(--color-action-rest); }
+  .glass-panel {
+    position: absolute; left: 120px; top: 40px; width: 620px; height: 180px;
+    border-radius: 14px; padding: 28px 32px;
+    background: rgba(var(--rgb-surface-high), var(--glass-alpha));
+  }
+
+  /* --------------------------------------------------- 12. dialog + scrim */
+
+  .scrim-band { position: relative; height: 280px; background: var(--color-canvas); padding: 40px 120px; }
+  .scrim-layer { position: absolute; left: 0; top: 0; width: 1440px; height: 280px; background: var(--color-scrim); }
+  .dialog {
+    position: absolute; left: 120px; top: 60px; width: 600px; height: 160px;
+    border-radius: 14px; padding: 26px 30px;
+    background: rgba(var(--rgb-surface-high), var(--glass-alpha));
+  }
+
+  /* ------------------------------------------------------------ 13. footer */
+
+  .footer { position: relative; background: var(--color-surface-low); padding: 34px 120px 48px; }
+  .footer p { font-size: 15px; color: var(--color-text-primary); margin: 0 0 10px; }
+  .footer .fine { font-size: 14px; color: var(--color-text-secondary); margin: 0; }
+</style>
+<script>
+  (function () {
+    var allowed = { a0: 1, a1: 1, b: 1, c: 1 };
+    var requested = new URLSearchParams(location.search).get('arm');
+    var arm = Object.prototype.hasOwnProperty.call(allowed, requested) ? requested : 'c';
+    document.documentElement.setAttribute('data-arm', arm);
+    var link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = '../COLOR-03/arm-' + arm + '.css';
+    document.head.appendChild(link);
+  })();
+</script>
+</head>
+<body>
+<div class="page">
+
+  <!-- 1 -->
+  <header class="masthead">
+    <p class="kicker">Panduan lapangan · edisi kedelapan</p>
+    <h1 class="text-primary">Cara membaca jadwal pemeliharaan sebelum ia membaca Anda</h1>
+    <p class="text-secondary" style="font-size: 19px; width: 900px;">Empat tahun catatan wilayah menunjukkan satu pola yang berulang: jadwal yang gagal hampir selalu gagal di tempat yang sama, dan hampir selalu terlihat dari jauh hari.</p>
+    <div class="byline">
+      <div class="avatar"><span>RN</span></div>
+      <div>
+        <p class="byline-name">Rina Nurhaliza</p>
+        <p class="byline-meta">Penyelia wilayah 7 · diperbarui 11 Agustus 2026 · 14 menit baca</p>
+      </div>
+    </div>
+    <div class="progress"><div class="progress-fill"></div></div>
+  </header>
+
+  <!-- 2 + 3 + 4 + 5 -->
+  <div class="body-band">
+    <div class="measure">
+
+      <p class="prose lede">Setiap penyelia wilayah mewarisi jadwal yang ditulis orang lain. Yang jarang diwariskan bersamanya adalah alasannya. Dokumen ini menjelaskan cara <a class="link-plain" href="/panduan/membaca-antrean">membaca antrean tertunda</a> tanpa harus membuka riwayat penuh, dan cara memisahkan penundaan yang wajar dari penundaan yang menumpuk. <strong>Bagian pertama saja sudah cukup</strong> untuk pekerjaan harian.</p>
+
+      <p class="prose">Mulailah dari kolom konfirmasi. Selama teknisi belum menekan konfirmasi, tugas tetap berada di bidang tenggelam dan tidak menghitung mundur. Perintah <code>armada status --wilayah=7</code> memperlihatkan kolom itu apa adanya. Bila angkanya tidak cocok dengan papan, yang salah hampir selalu zona waktu, dan <a class="link-cued" href="/panduan/zona-waktu">catatan zona waktu</a> menjelaskan sebabnya sampai tuntas.</p>
+
+      <p class="prose">Tiga wilayah pertama memakai penomoran lama. Bila Anda melihat nomor tugas berawalan huruf, itu bukan galat: ia hanya belum dipindahkan. Jadwal semacam itu tetap sah, tetap dihitung, dan tetap muncul di ringkasan mingguan yang dikirim tiap Senin pagi.</p>
+
+      <!-- 3 -->
+      <div class="callout-wrap">
+        <div class="callout">
+          <span class="callout-accent"></span>
+          <h3 class="text-primary">Yang paling sering terlewat</h3>
+          <p>Penundaan yang menumpuk hampir tidak pernah muncul sebagai satu tugas yang sangat terlambat. Ia muncul sebagai enam tugas yang masing-masing terlambat sedikit, dan papan tidak menandai satu pun di antaranya.</p>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <blockquote class="quote">Jadwal bukan janji tentang masa depan. Ia catatan tentang apa yang sudah kita putuskan untuk tidak kerjakan lebih dulu.</blockquote>
+
+      <p class="prose">Bagian berikut memakai data enam wilayah selama dua puluh delapan minggu. Tiga garis di bawah dibedakan oleh label langsung dan oleh pola garis penuh, putus, dan titik — bukan oleh warna saja.</p>
+
+      <!-- 5 -->
+      <figure class="figure">
+        <div class="plot">
+          <svg width="760" height="300" viewBox="0 0 760 300" role="img" aria-label="Tiga wilayah, kesiapan mingguan">
+            <polyline class="s1" fill="none" stroke-width="4" stroke-linejoin="round" stroke-dasharray="none"
+                      points="70,236 180,200 290,176 400,152 510,128 620,102 700,84"></polyline>
+            <polyline class="s2" fill="none" stroke-width="4" stroke-linejoin="round" stroke-dasharray="14 10"
+                      points="70,250 180,242 290,218 400,208 510,190 620,180 700,160"></polyline>
+            <polyline class="s3" fill="none" stroke-width="4" stroke-linejoin="round" stroke-dasharray="2 8" stroke-linecap="round"
+                      points="70,266 180,260 290,254 400,244 510,238 620,228 700,216"></polyline>
+          </svg>
+          <div class="legend">
+            <span class="legend-item"><span class="legend-swatch sw-1"></span><span class="text-primary">Utara · penuh</span></span>
+            <span class="legend-item"><span class="legend-swatch sw-2"></span><span class="text-primary">Barat · putus</span></span>
+            <span class="legend-item"><span class="legend-swatch sw-3"></span><span class="text-primary">Timur · titik</span></span>
+          </div>
+        </div>
+        <p class="figcaption">Kesiapan mingguan tiga wilayah, minggu 1 sampai 28. Sumber: catatan konfirmasi teknisi.</p>
+      </figure>
+
+    </div>
+  </div>
+
+  <!-- 6 -->
+  <div class="table-band">
+    <div class="table">
+      <div class="thead">
+        <span class="tcell tc-1 text-primary">WILAYAH</span>
+        <span class="tcell tc-2 text-primary">JENDELA BERIKUTNYA</span>
+        <span class="tcell tc-3 text-primary">KONFIRMASI</span>
+      </div>
+      <div class="rule" style="top: 46px;"></div>
+      <div class="trow" style="top: 47px;">
+        <span class="tcell tc-1 text-primary">Sela utara</span>
+        <span class="tcell tc-2 text-secondary">Rabu, 02.00 sampai 05.00</span>
+        <span class="tcell tc-3 text-secondary">Lengkap</span>
+      </div>
+      <div class="rule" style="top: 99px;"></div>
+      <div class="trow row-zebra" style="top: 100px;">
+        <span class="tcell tc-1 text-primary">Sela barat</span>
+        <span class="tcell tc-2 text-secondary">Kamis, 01.00 sampai 03.30</span>
+        <span class="tcell tc-3 text-secondary">Menunggu dua teknisi</span>
+      </div>
+      <div class="rule" style="top: 152px;"></div>
+      <div class="trow row-selected" style="top: 153px;">
+        <span class="tcell tc-1 text-primary">Sela timur</span>
+        <span class="tcell tc-2 text-secondary">Sabtu, 23.00 sampai 02.00</span>
+        <span class="tcell tc-3 text-secondary">Belum dijadwalkan ulang</span>
+      </div>
+      <div class="rule" style="top: 205px;"></div>
+      <div class="trow" style="top: 206px;">
+        <span class="tcell tc-1 text-primary">Sela selatan</span>
+        <span class="tcell tc-2 text-secondary">Senin, 04.00 sampai 06.00</span>
+        <span class="tcell tc-3 text-secondary">Lengkap</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7 -->
+  <div class="status-band">
+    <div class="status-row">
+      <div class="s-badge s-badge-success">
+        <span class="s-stripe"></span>
+        <p class="s-label">✓ Wilayah utara siap</p>
+        <p class="s-note">Empat dari empat teknisi mengonfirmasi.</p>
+      </div>
+      <div class="s-badge s-badge-warning">
+        <span class="s-stripe"></span>
+        <p class="s-label">! Wilayah barat tertunda</p>
+        <p class="s-note">Dua konfirmasi belum masuk sejak Jumat.</p>
+      </div>
+      <div class="s-badge s-badge-danger">
+        <span class="s-stripe"></span>
+        <p class="s-label">× Wilayah timur gagal</p>
+        <p class="s-note">Jendela terlewat, penjadwalan ulang belum ada.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 8 -->
+  <div class="code-band">
+    <div class="codeblock">
+      <span class="codeline">armada status --wilayah=7 --format=ringkas</span>
+      <span class="codeline codeline-hit">armada antrean --tertunda --sejak=2026-08-04</span>
+      <span class="codeline">armada kunci --jadwal --konfirmasi-penuh</span>
+      <span class="codeline">armada ekspor --mingguan &gt; laporan.csv</span>
+    </div>
+  </div>
+
+  <!-- 9 -->
+  <div class="form-band">
+    <h2 class="text-primary">Terima ringkasan mingguan</h2>
+    <p class="text-secondary" style="font-size: 16px; width: 700px;">Satu surel tiap Senin pagi, berisi antrean tertunda wilayah Anda dan jendela pemeliharaan tujuh hari ke depan.</p>
+    <div class="form-row">
+      <input class="field-input" type="text" value="rina.nurhaliza@armada.contoh" readonly>
+      <button type="button" class="btn">Berlangganan</button>
+      <button type="button" class="btn btn-hover">Berlangganan</button>
+    </div>
+    <div class="form-row">
+      <button type="button" class="btn btn-pressed">Berlangganan</button>
+      <button type="button" class="btn btn-focused">Tinjau pilihan</button>
+      <button type="button" class="btn btn-disabled" disabled>Kirim ulang</button>
+    </div>
+    <p class="form-help">Kami tidak mengirim apa pun di luar Senin pagi, dan berhenti berlangganan berlaku seketika.</p>
+  </div>
+
+  <!-- 10 -->
+  <div class="rel-band">
+    <div class="rel-grid">
+      <div class="rel-card">
+        <h3 class="text-primary">Menutup jendela lebih awal</h3>
+        <p>Kapan menutup jendela sebelum waktunya habis, dan apa yang hilang bila Anda melakukannya dua minggu berturut-turut.</p>
+      </div>
+      <div class="rel-card">
+        <h3 class="text-primary">Konfirmasi yang tidak pernah datang</h3>
+        <p>Tiga sebab paling umum konfirmasi teknisi tersangkut, dan cara memeriksanya tanpa menelepon siapa pun.</p>
+      </div>
+      <div class="rel-card">
+        <h3 class="text-primary">Penomoran lama</h3>
+        <p>Mengapa tiga wilayah pertama masih memakai awalan huruf, dan kapan pemindahannya dijadwalkan.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 11 -->
+  <div class="glass-band">
+    <div class="glass-panel">
+      <h3 class="text-primary">Lapisan beralpha di atas bidang aksi</h3>
+      <p class="text-secondary" style="font-size: 16px;">Warna panel ini tidak ada di berkas token mana pun: ia hasil compositing permukaan terangkat beralpha di atas warna aksi.</p>
+    </div>
+  </div>
+
+  <!-- 12 -->
+  <div class="scrim-band">
+    <p class="text-primary" style="font-size: 18px; width: 900px;">Teks ini berada di bawah lapisan gelap dan sengaja dibiarkan inert; ia ada supaya rantai compositing tiga lapis terukur pada geometri kedua.</p>
+    <div class="scrim-layer"></div>
+    <div class="dialog">
+      <h3 class="text-primary">Tutup jendela pemeliharaan?</h3>
+      <p class="text-secondary" style="font-size: 16px;">Tugas yang belum dikonfirmasi akan kembali ke antrean tertunda dan dijadwalkan ulang minggu depan.</p>
+    </div>
+  </div>
+
+  <!-- 13 -->
+  <div class="footer">
+    <p>Panduan lapangan diterbitkan tiap kuartal. Arsip edisi sebelumnya tersedia di <a class="link-plain" href="/arsip/panduan-lapangan">arsip panduan lapangan</a>, lengkap dengan catatan perubahan tiap edisi.</p>
+    <p class="fine">Specimen kedua COLOR-06 · lengan dipilih lewat parameter ?arm=a0|a1|b|c · palet dirujuk dari ../COLOR-03/arm-&lt;arm&gt;.css, tidak disalin · seri dibedakan label langsung dan pola garis, status dibedakan tanda ✓ ! × dan stripe padat, bukan warna saja · tautan pertama tiap paragraf sengaja dibedakan warna saja karena pasangan itulah yang sedang diukur.</p>
+  </div>
+
+</div>
+</body>
+</html>

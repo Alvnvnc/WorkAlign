@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN — PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, terpantau titik demi titik. Rimbun mengukur karbon tanah keb"
+  },
+  "container": {
+    "box": {
+      "x": 78,
+      "y": 30,
+      "width": 1284,
+      "height": 840
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN — PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, terpantau titik demi titik. Rimbun mengukur karbon tanah keb"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 102,
+      "y": 180,
+      "width": 306,
+      "height": 16
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(176, 74, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(176, 74, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN — PEMANTAUAN KARBON TANAH"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 251,
+      "width": 750,
+      "height": 116
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "700",
+      "lineHeight": "58.24px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah kebun rakyat, terpantau titik demi titik."
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 391,
+      "width": 420,
+      "height": 102
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "25.5px",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun mengukur karbon tanah kebun rakyat di Jambi dan Sumatra Selatan: sampel inti tanah di titik acak berstrata, diuji"
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 517,
+      "width": 750,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Daftarkan Kebun Anda Lihat Metodologi"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 518,
+      "width": 265,
+      "height": 56
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(176, 74, 30)",
+      "borderRadius": "999px",
+      "border": "0px none rgb(243, 240, 233)",
+      "textAlign": "start"
+    },
+    "text": "Daftarkan Kebun Anda"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 361,
+      "y": 517,
+      "width": 200,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "5px",
+      "border": "1px solid rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Lihat Metodologi"
+  },
+  "metadata": {
+    "box": {
+      "x": 78,
+      "y": 599,
+      "width": 750,
+      "height": 122
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "9.320 ha lahan kebun rakyat terpantau 1.106 kebun terdaftar ±3,1% margin galat pengukuran 2019 tahun mulai beroperasi"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  :root {
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    width: 100%;
+    height: 100%;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: 'Adwaita Sans', sans-serif;
+  }
+
+  .fs-52 { font-size: 52px; letter-spacing: -0.035em; }
+  .fs-26 { font-size: 26px; letter-spacing: -0.015em; }
+  .fs-17 { font-size: 17px; letter-spacing: 0em; }
+  .fs-13 { font-size: 13px; letter-spacing: 0.08em; }
+  .fs-11 { font-size: 11px; letter-spacing: 0.12em; }
+  .fs-10 { font-size: 10px; letter-spacing: 0.14em; }
+
+  section[data-el="section"] {
+    width: 1440px;
+    height: 900px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--ground);
+  }
+
+  div[data-el="container"] {
+    width: 1200px;
+    display: grid;
+    grid-template-columns: 573px 573px;
+    column-gap: 54px;
+    align-items: stretch;
+  }
+
+  .left-col {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 42px;
+  }
+
+  .text-block {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  p[data-el="eyebrow"] {
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  p[data-el="eyebrow"]::before {
+    content: "";
+    display: inline-block;
+    width: 24px;
+    height: 3px;
+    background: var(--accent);
+    border-radius: 5px;
+  }
+
+  h1[data-el="heading"] {
+    font-family: 'C059', serif;
+    font-weight: 700;
+    color: var(--ink);
+    max-width: 760px;
+    line-height: 1.12;
+  }
+
+  p[data-el="description"] {
+    font-weight: 400;
+    color: var(--muted);
+    max-width: 420px;
+    line-height: 1.55;
+  }
+
+  div[data-el="button-group"] {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+
+  a[data-el="primary-cta"] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--accent);
+    color: var(--ground);
+    font-weight: 600;
+    padding: 18px 30px;
+    border-radius: 999px;
+    text-decoration: none;
+    border: none;
+  }
+
+  a[data-el="secondary-cta"] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    color: var(--ink);
+    font-weight: 600;
+    padding: 18px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    border: 1px solid var(--ink);
+  }
+
+  div[data-el="metadata"] {
+    display: flex;
+    align-items: stretch;
+    gap: 30px;
+  }
+
+  .stat {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-left: 18px;
+    border-left: 1px solid rgba(28,35,30,0.25);
+  }
+
+  .stat:first-child {
+    padding-left: 0;
+    border-left: none;
+  }
+
+  .stat-value {
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .stat-label {
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* right panel: plot monitoring grid — doubles as backdrop, D1 texture, D2 repetition */
+  .plot-panel {
+    height: 100%;
+    width: 100%;
+    border: 1px solid rgba(28,35,30,0.3);
+    border-radius: 5px;
+    padding: 18px;
+    background: var(--ground);
+  }
+
+  .plot-grid {
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    grid-auto-flow: row dense;
+    gap: 6px;
+  }
+
+  .cell {
+    border: 1px solid rgba(28,35,30,0.22);
+    border-radius: 5px;
+  }
+
+  .cell-a { background: rgba(28,35,30,0.05); }
+  .cell-b { background: rgba(106,112,102,0.16); }
+  .cell-c { background: rgba(28,35,30,0.10); }
+  .cell-d { background: rgba(106,112,102,0.08); }
+
+  .cell-accent {
+    background: var(--accent);
+    border: 1px solid rgba(28,35,30,0.3);
+  }
+
+  .plate {
+    background: var(--ground);
+    border: 1px solid rgba(28,35,30,0.3);
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    padding: 12px 18px;
+    color: var(--ink);
+  }
+
+  .plate-label {
+    grid-column: 1 / 3;
+    grid-row: 1;
+  }
+
+  .plate-metric {
+    grid-column: 3 / 5;
+    grid-row: 4;
+  }
+
+  .plate .stat-label { color: var(--muted); }
+  .plate .metric-value {
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .plate .metric-unit {
+    font-weight: 600;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+  <section data-el="section">
+    <div data-el="container">
+      <div class="left-col">
+        <div class="text-block">
+          <p data-el="eyebrow" class="fs-13">Pemantauan Karbon Tanah</p>
+          <h1 data-el="heading" class="fs-52">Karbon tanah kebun rakyat, terpantau dan terbukti.</h1>
+          <p data-el="description" class="fs-17">Rimbun memetakan cadangan karbon tanah di perkebunan rakyat memakai sensor lapangan dan citra satelit, menghasilkan data yang siap diverifikasi pasar karbon.</p>
+        </div>
+        <div data-el="button-group">
+          <a href="#" data-el="primary-cta" class="fs-17">Daftarkan Kebun Anda</a>
+          <a href="#" data-el="secondary-cta" class="fs-17">Lihat Cara Kerja</a>
+        </div>
+        <div data-el="metadata">
+          <div class="stat">
+            <span class="stat-value fs-26">12.400</span>
+            <span class="stat-label fs-11">Ha dipantau</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value fs-26">340</span>
+            <span class="stat-label fs-11">Kebun mitra</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value fs-26">±1,8%</span>
+            <span class="stat-label fs-11">Margin galat ukur</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="plot-panel">
+        <div class="plot-grid">
+          <div class="plate plate-label">
+            <span class="stat-label fs-10">Aktivitas Plot</span>
+            <span class="stat-label fs-10">90 Hari Terakhir</span>
+          </div>
+          <div class="cell cell-b"></div>
+          <div class="cell cell-accent"></div>
+          <div class="cell cell-a"></div>
+          <div class="cell cell-c"></div>
+          <div class="cell cell-d"></div>
+          <div class="cell cell-accent"></div>
+          <div class="cell cell-a"></div>
+          <div class="cell cell-b"></div>
+          <div class="cell cell-c"></div>
+          <div class="plate plate-metric">
+            <span class="metric-value fs-11">+2,1 tC/ha</span>
+            <span class="metric-unit fs-10">Terverifikasi</span>
+          </div>
+          <div class="cell cell-accent"></div>
+          <div class="cell cell-d"></div>
+          <div class="cell cell-a"></div>
+          <div class="cell cell-b"></div>
+          <div class="cell cell-accent"></div>
+          <div class="cell cell-c"></div>
+          <div class="cell cell-a"></div>
+          <div class="cell cell-d"></div>
+          <div class="cell cell-b"></div>
+          <div class="cell cell-c"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wedelan — rumah celup warna alam untuk kain batik</title>
+<style>
+  :root{
+    --paper:#F6F2EA; --card:#FCFAF5; --ink:#1E1913; --ink-2:#574C3D;
+    --ink-3:#8B7F6E; --line:#E0D7C7; --nila:#2F4A6B; --nila-deep:#1D2F45;
+    --warn:#9C5420; --tinta:#3A4A63;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--paper);color:var(--ink);
+       font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;
+       -webkit-font-smoothing:antialiased}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 40px}
+  a{color:inherit;text-decoration:none}
+
+  nav{border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;gap:32px;height:62px}
+  .mark{font:700 19px Georgia,"Times New Roman",serif;letter-spacing:-.02em}
+  .mark span{color:var(--nila)}
+  .nav-links{display:flex;gap:26px;font-size:13.5px;color:var(--ink-2)}
+  .nav-cta{margin-left:auto;font-size:13.5px;border:1px solid var(--line);
+           padding:8px 16px;border-radius:3px}
+
+  .hero{padding:52px 0 40px}
+  h1{font:600 40px/1.16 Georgia,"Times New Roman",serif;letter-spacing:-.015em;
+     max-width:20ch}
+  .lede{margin-top:16px;font-size:17px;line-height:1.5;color:var(--ink-2);
+        max-width:60ch}
+
+  .sheet{margin-top:34px;background:var(--card);border:1px solid var(--line);
+         border-radius:4px;overflow:hidden}
+  .sheet-head{display:flex;align-items:baseline;gap:14px;padding:16px 22px;
+              border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .sheet-title{font-weight:600;font-size:14.5px}
+  .sheet-sub{font-size:12.5px;color:var(--ink-3)}
+  .spec{margin-left:auto;font:600 10.5px/1 system-ui;letter-spacing:.09em;
+        color:var(--warn);border:1px solid var(--warn);padding:5px 8px;
+        border-radius:2px}
+
+  table{width:100%;border-collapse:collapse}
+  th,td{text-align:left;padding:0;vertical-align:top}
+  thead th{font-size:12px;font-weight:600;color:var(--ink-2);
+           padding:13px 16px;border-bottom:1px solid var(--line)}
+  thead th:first-child{width:150px}
+  tbody th{font-size:13.5px;font-weight:600;padding:14px 16px;
+           border-bottom:1px solid var(--line);white-space:nowrap}
+  tbody th em{display:block;font:400 11.5px/1.35 Georgia,serif;
+              color:var(--ink-3);font-style:italic;margin-top:2px}
+  tbody td{border-bottom:1px solid var(--line);padding:14px 16px}
+  .swatch{height:52px;border-radius:2px;border:1px solid rgba(0,0,0,.10);
+          position:relative}
+  .kode{position:absolute;left:7px;bottom:5px;
+        font:italic 400 12.5px Georgia,serif;color:#FBFAF6;
+        text-shadow:0 1px 2px rgba(0,0,0,.45)}
+  .cell-note{margin-top:7px;font-size:11.5px;color:var(--ink-3);line-height:1.4}
+  .luntur{display:inline-block;font:600 11px/1 system-ui;letter-spacing:.04em;
+          padding:4px 7px;border-radius:2px;margin-top:6px}
+  .baik{background:#E2ECE0;color:#2C5230}
+  .sedang{background:#F2E7D6;color:#7A5520}
+
+  .tandatangan{display:flex;align-items:center;gap:14px;padding:13px 22px;
+               border-top:1px solid var(--line);background:#F8F5EE}
+  .tandatangan .nama{font:italic 400 16px Georgia,serif;color:var(--tinta)}
+  .tandatangan .peran{font-size:12px;color:var(--ink-3)}
+
+  .band{display:flex;margin-top:34px;border-top:1px solid var(--line)}
+  .band>div{flex:1;padding:20px 24px 0 0}
+  .band h3{font-size:13px;font-weight:600;margin-bottom:7px}
+  .band p{font-size:13.5px;color:var(--ink-2);line-height:1.5;max-width:38ch}
+
+  .friction{margin-top:44px;background:var(--nila-deep);color:#E9EEF4;
+            border-radius:4px;padding:28px 30px}
+  .friction h2{font:600 20px/1.3 Georgia,serif;margin-bottom:10px}
+  .friction p{font-size:14.5px;line-height:1.6;color:#BFCDDC;max-width:66ch}
+
+  .act{display:flex;align-items:center;gap:18px;margin:34px 0 60px}
+  .btn{background:var(--nila);color:#fff;font-size:14.5px;font-weight:500;
+       padding:12px 22px;border-radius:3px}
+  .act small{font-size:12.5px;color:var(--ink-3)}
+
+  footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:12px;
+         color:var(--ink-3);line-height:1.6}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap nav-in">
+  <div class="mark">Wede<span>lan</span></div>
+  <div class="nav-links"><a href="#">Warna</a><a href="#">Fiksasi</a><a href="#">Kirim kain</a></div>
+  <a href="#" class="nav-cta">Minta contoh celup</a>
+</div></nav>
+
+<div class="wrap hero">
+  <h1>Tumbuhannya sama. Yang memutuskan warnanya adalah ember terakhir.</h1>
+  <p class="lede">Satu ikat daun nila bisa keluar sebagai biru muda, biru tua,
+  atau biru kehijauan — tergantung ia dicelup ke tawas, tunjung, atau kapur.
+  Bu Ngatinem mengangkat kain dari ember ketiga itu setiap pagi, dan di situlah
+  warna yang Anda terima benar-benar ditentukan.</p>
+
+  <div class="sheet">
+    <div class="sheet-head">
+      <div>
+        <div class="sheet-title">Bagan celup — satu baris, satu tumbuhan, tiga ember fiksasi</div>
+        <div class="sheet-sub">Contoh dari celupan 6–9 Agustus · kode di sudut kain mengikuti buku celup</div>
+      </div>
+      <div class="spec">SPECIMEN · WARNA PENDEKATAN</div>
+    </div>
+
+    <table>
+      <thead><tr>
+        <th>Sumber warna</th>
+        <th>Ember 1 — tawas</th>
+        <th>Ember 2 — tunjung</th>
+        <th>Ember 3 — kapur</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <th>Indigofera <em>daun nila, panen 4 Agu, kebun belakang</em></th>
+          <td><div class="swatch" style="background:#5A7BA6"><span class="kode">N-12 · 6 celup</span></div>
+              <div class="cell-note">Biru, ke arah muda</div>
+              <span class="luntur sedang">luntur sedang</span></td>
+          <td><div class="swatch" style="background:#23364F"><span class="kode">N-13 · 6 celup</span></div>
+              <div class="cell-note">Biru tua</div>
+              <span class="luntur baik">luntur baik</span></td>
+          <td><div class="swatch" style="background:#3D6B6B"><span class="kode">N-14 · 6 celup</span></div>
+              <div class="cell-note">Biru kehijauan</div>
+              <span class="luntur baik">luntur baik</span></td>
+        </tr>
+        <tr>
+          <th>Tingi <em>Ceriops tagal, kulit kering, stok Juni</em></th>
+          <td><div class="swatch" style="background:#B08968"><span class="kode">T-07 · 4 celup</span></div>
+              <div class="cell-note">Cokelat muda</div>
+              <span class="luntur sedang">luntur sedang</span></td>
+          <td><div class="swatch" style="background:#3B2F2A"><span class="kode">T-08 · 4 celup</span></div>
+              <div class="cell-note">Cokelat sangat tua</div>
+              <span class="luntur baik">luntur baik</span></td>
+          <td><div class="swatch" style="background:#8A5A43"><span class="kode">T-09 · 4 celup</span></div>
+              <div class="cell-note">Cokelat kemerahan</div>
+              <span class="luntur baik">luntur baik</span></td>
+        </tr>
+        <tr>
+          <th>Jalawe <em>buah, kulit luar, dijemur 5 hari</em></th>
+          <td><div class="swatch" style="background:#C4A87A"><span class="kode">J-03 · 3 celup</span></div>
+              <div class="cell-note">Krem kekuningan</div>
+              <span class="luntur sedang">luntur sedang</span></td>
+          <td><div class="swatch" style="background:#4A4636"><span class="kode">J-04 · 3 celup</span></div>
+              <div class="cell-note">Zaitun tua</div>
+              <span class="luntur baik">luntur baik</span></td>
+          <td><div class="swatch" style="background:#94794E"><span class="kode">J-05 · 3 celup</span></div>
+              <div class="cell-note">Kuning tanah</div>
+              <span class="luntur baik">luntur baik</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="tandatangan">
+      <span class="nama">Ngatinem</span>
+      <span class="peran">pencelup, 31 tahun di bak yang sama · menakar tunjung dengan tangan, bukan sendok</span>
+    </div>
+  </div>
+
+  <div class="band">
+    <div><h3>Ember pertama membeli cerah</h3>
+      <p>Tawas menarik warna ke arah muda, dan ketahanan lunturnya sedang. Bu
+      Ngatinem menyebutnya warna untuk kain yang jarang dicuci.</p></div>
+    <div><h3>Ember kedua dan ketiga menua warna</h3>
+      <p>Tunjung dan kapur memberi ketahanan luntur terbaik. Tunjung menuakan;
+      kapur menggeser ke hijau dan tetap lebih tua dari asalnya.</p></div>
+    <div><h3>Daun jambu dulu, baru celup</h3>
+      <p>Pramordan tanin dari daun jambu biji, terukur 1.151,5 µg/mL, dengan
+      pascamordan tawas memberi ketuaan warna optimum 15,52.</p></div>
+  </div>
+
+  <div class="friction">
+    <h2>Celupan Juli lalu meleset, dan kain itu kami tebus sendiri.</h2>
+    <p>Daun nila panen musim hujan memberi biru yang lebih pucat dari contoh yang
+    sudah disetujui pelanggan. Panen, umur daun, dan air celup berubah
+    antar-tanggal, jadi kami tidak pernah menjanjikan dua kain sama persis. Yang
+    kami janjikan: contoh kain fisik lebih dulu, dan bila hasil produksi
+    menyimpang dari contoh yang Anda pegang, itu tanggungan kami.</p>
+  </div>
+
+  <div class="act">
+    <a href="#" class="btn">Minta contoh celup</a>
+    <small>Kain Anda sendiri diterima · katun dan sutra</small>
+  </div>
+</div>
+
+<footer><div class="wrap">
+  Wedelan adalah entitas fiktif yang dibuat untuk percobaan desain; nama orang,
+  tanggal celupan, kode kain, dan jumlah celup adalah data demonstrasi, dan warna
+  pada layar adalah pendekatan, bukan hasil ukur.
+  Rujukan nyata: arah warna dan fiksasi tawas, tunjung, serta kapur pada
+  Indigofera, tingi (<i>Ceriops tagal</i>), dan jalawe, Balai Besar Kerajinan dan
+  Batik; ketahanan luntur terbaik pada tunjung dan kapur tohor dan sedang pada
+  tawas; tanin daun jambu biji 1.151,5 µg/mL, ketuaan warna optimum 15,52, dan
+  ketahanan luntur cuci bernilai 4 dari uji pencelupan katun, Lestari dkk.,
+  Jurnal Rekayasa Proses UGM.
+</div></footer>
+
+</body>
+</html>

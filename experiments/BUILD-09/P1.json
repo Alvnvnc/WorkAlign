@@ -1,0 +1,292 @@
+{
+  "label": "P1",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/BUILD-07/runs/P1/index.html",
+  "page": {
+    "docHeightViewports": 4.66,
+    "sceneCount": 6,
+    "wrapperTag": "body"
+  },
+  "scenes": [
+    {
+      "index": 0,
+      "tag": "section",
+      "top": 0,
+      "height": 849,
+      "heightViewports": 0.94,
+      "sceneBg": "rgb(243, 240, 233)",
+      "dominantBg": "rgb(250, 248, 244)",
+      "sizes": [
+        11,
+        13,
+        17,
+        22,
+        26,
+        52
+      ],
+      "spacingUnique": [
+        6,
+        12,
+        18,
+        24,
+        30,
+        42,
+        54,
+        78
+      ],
+      "textCount": 31,
+      "mediaBlocks": 1,
+      "textSide": "tengah",
+      "textWidthShare": 0.85,
+      "occupancy": 0.593,
+      "sidedness": 0.161,
+      "contentWidthShare": 0.846
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "top": 849,
+      "height": 776,
+      "heightViewports": 0.86,
+      "sceneBg": "rgb(28, 35, 30)",
+      "dominantBg": "rgba(243, 240, 233, 0.09)",
+      "sizes": [
+        13,
+        17,
+        22,
+        35
+      ],
+      "spacingUnique": [
+        6,
+        18,
+        24,
+        42,
+        54,
+        96
+      ],
+      "textCount": 8,
+      "mediaBlocks": 0,
+      "textSide": "tengah",
+      "textWidthShare": 0.51,
+      "occupancy": 0.414,
+      "sidedness": 0.19,
+      "contentWidthShare": 0.563
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "top": 1624,
+      "height": 838,
+      "heightViewports": 0.93,
+      "sceneBg": "rgb(210, 206, 190)",
+      "dominantBg": null,
+      "sizes": [
+        13,
+        17,
+        22,
+        26,
+        35
+      ],
+      "spacingUnique": [
+        6,
+        18,
+        30,
+        42,
+        78,
+        96
+      ],
+      "textCount": 15,
+      "mediaBlocks": 0,
+      "textSide": "tengah",
+      "textWidthShare": 0.73,
+      "occupancy": 0.383,
+      "sidedness": 0.27,
+      "contentWidthShare": 0.732
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "top": 2463,
+      "height": 559,
+      "heightViewports": 0.62,
+      "sceneBg": "rgb(243, 240, 233)",
+      "dominantBg": "rgba(255, 255, 255, 0.55)",
+      "sizes": [
+        13,
+        22,
+        26,
+        35
+      ],
+      "spacingUnique": [
+        6,
+        18,
+        24,
+        30,
+        54,
+        96
+      ],
+      "textCount": 11,
+      "mediaBlocks": 0,
+      "textSide": "tengah",
+      "textWidthShare": 0.79,
+      "occupancy": 0.54,
+      "sidedness": 0,
+      "contentWidthShare": 0.833
+    },
+    {
+      "index": 4,
+      "tag": "section",
+      "top": 3022,
+      "height": 496,
+      "heightViewports": 0.55,
+      "sceneBg": "rgb(28, 35, 30)",
+      "dominantBg": null,
+      "sizes": [
+        13,
+        17,
+        22
+      ],
+      "spacingUnique": [
+        6,
+        30,
+        96
+      ],
+      "textCount": 4,
+      "mediaBlocks": 0,
+      "textSide": "kanan",
+      "textWidthShare": 0.44,
+      "occupancy": 0.409,
+      "sidedness": 0.567,
+      "contentWidthShare": 0.444
+    },
+    {
+      "index": 5,
+      "tag": "section",
+      "top": 3518,
+      "height": 680,
+      "heightViewports": 0.76,
+      "sceneBg": "rgb(28, 35, 30)",
+      "dominantBg": "rgb(176, 74, 30)",
+      "sizes": [
+        13,
+        17,
+        35
+      ],
+      "spacingUnique": [
+        6,
+        12,
+        18,
+        24,
+        54,
+        66,
+        96
+      ],
+      "textCount": 13,
+      "mediaBlocks": 0,
+      "textSide": "tengah",
+      "textWidthShare": 0.81,
+      "occupancy": 0.232,
+      "sidedness": 0.032,
+      "contentWidthShare": 0.833
+    }
+  ],
+  "crossScene": {
+    "allSizes": [
+      11,
+      13,
+      17,
+      22,
+      26,
+      35,
+      52
+    ],
+    "consecutiveTypeJaccard": [
+      0.429,
+      0.8,
+      0.8,
+      0.4,
+      0.5
+    ],
+    "medianConsecutiveJaccard": 0.5,
+    "distinctBackgrounds": 4,
+    "backgrounds": [
+      "rgb(250, 248, 244)",
+      "rgba(243, 240, 233, 0.09)",
+      "rgba(255, 255, 255, 0.55)",
+      "rgb(176, 74, 30)"
+    ],
+    "sideSequence": [
+      "tengah",
+      "tengah",
+      "tengah",
+      "tengah",
+      "kanan",
+      "tengah"
+    ],
+    "alternations": 2,
+    "sceneHeights": [
+      0.94,
+      0.86,
+      0.93,
+      0.62,
+      0.55,
+      0.76
+    ],
+    "heightSpread": 0.39
+  },
+  "components": {
+    "candidates": 52,
+    "distinctSignatures": 24,
+    "repeatedComponents": 10,
+    "repeatedInstances": 38,
+    "reuseRate": 0.731,
+    "spanningMultipleScenes": 7,
+    "top": [
+      {
+        "signature": "div|span>p|16|0|0|0|nobg|nb|ns|flex",
+        "instances": 10,
+        "scenes": [
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "signature": "div|div>div|16|0|0|0|nobg|nb|ns|flex",
+        "instances": 6,
+        "scenes": [
+          1,
+          5
+        ]
+      },
+      {
+        "signature": "div|span>span|16|24|24|5|bg|b|ns|flex",
+        "instances": 4,
+        "scenes": [
+          0
+        ]
+      },
+      {
+        "signature": "div|span>div|16|0|0|0|nobg|nb|ns|flex",
+        "instances": 4,
+        "scenes": [
+          2
+        ]
+      },
+      {
+        "signature": "div|span>span|16|30|30|5|bg|b|ns|flex",
+        "instances": 4,
+        "scenes": [
+          3
+        ]
+      },
+      {
+        "signature": "div|a>a|16|0|0|0|nobg|nb|ns|flex",
+        "instances": 2,
+        "scenes": [
+          0,
+          5
+        ]
+      }
+    ]
+  }
+}

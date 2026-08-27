@@ -1,0 +1,31 @@
+{
+  "display": {
+    "family": "Iowan Old Style",
+    "stack": "\"Iowan Old Style\", \"Palatino Linotype\", Georgia, \"Times New Roman\", serif",
+    "generic": "serif",
+    "size": 68,
+    "widthDeclared": 1579.64,
+    "widthGeneric": 1579.64,
+    "deltaPx": 0,
+    "distinct": false,
+    "sample": "Petakan karbon tanah kebun rakyat, dari "
+  },
+  "body": {
+    "family": "Helvetica Neue",
+    "stack": "\"Helvetica Neue\", Arial, sans-serif",
+    "generic": "sans-serif",
+    "size": 18,
+    "widthDeclared": 521.3,
+    "widthGeneric": 521.3,
+    "deltaPx": 0,
+    "distinct": false,
+    "sample": "Rimbun memasangkan sensor tanah murah da"
+  },
+  "displayNamed": true,
+  "displayChosen": false,
+  "bodyNamed": true,
+  "bodyChosen": false,
+  "distinctAreaShare": 0,
+  "textElements": 15,
+  "label": "N4"
+}

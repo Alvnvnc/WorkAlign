@@ -1,0 +1,155 @@
+{
+ "_apa": "Dekode LANTAI-01 + sel tafsir §4",
+ "_verdict_sha256": "507ac21ab55d3de307fb794c5b63a007efcf5df39e6e7deb68803d056e926b77",
+ "_protocol_sha256": "d6b2a76bb1a576abf4bb041ad540482d139896ade7e20d4cb2492c4641adc672",
+ "per_perbandingan": [
+  {
+   "perbandingan": 1,
+   "pasangan": "D",
+   "penyajian": 2,
+   "sisi_dipilih": "B",
+   "sumber_dipilih": "EXPERT-PAIR-03/runs/G-K/index.html",
+   "sisi_A": "EXPERT-PAIR-03/runs/G-E/index.html",
+   "sisi_B": "EXPERT-PAIR-03/runs/G-K/index.html"
+  },
+  {
+   "perbandingan": 2,
+   "pasangan": "J",
+   "penyajian": 2,
+   "sisi_dipilih": "B",
+   "sumber_dipilih": "EXPERT-PAIR-02/runs/B2-K/index.html",
+   "sisi_A": "EXPERT-PAIR-02/runs/B2-H/index.html",
+   "sisi_B": "EXPERT-PAIR-02/runs/B2-K/index.html"
+  },
+  {
+   "perbandingan": 3,
+   "pasangan": "D",
+   "penyajian": 3,
+   "sisi_dipilih": "A",
+   "sumber_dipilih": "EXPERT-PAIR-03/runs/G-K/index.html",
+   "sisi_A": "EXPERT-PAIR-03/runs/G-K/index.html",
+   "sisi_B": "EXPERT-PAIR-03/runs/G-E/index.html"
+  },
+  {
+   "perbandingan": 4,
+   "pasangan": "I",
+   "penyajian": 4,
+   "sisi_dipilih": "A",
+   "sumber_dipilih": "BAHASA-01/runs/W-K/index.html",
+   "sisi_A": "BAHASA-01/runs/W-K/index.html",
+   "sisi_B": "BAHASA-01/runs/W-K/index.html"
+  },
+  {
+   "perbandingan": 5,
+   "pasangan": "J",
+   "penyajian": 3,
+   "sisi_dipilih": "B",
+   "sumber_dipilih": "EXPERT-PAIR-02/runs/B2-H/index.html",
+   "sisi_A": "EXPERT-PAIR-02/runs/B2-K/index.html",
+   "sisi_B": "EXPERT-PAIR-02/runs/B2-H/index.html"
+  },
+  {
+   "perbandingan": 6,
+   "pasangan": "I",
+   "penyajian": 1,
+   "sisi_dipilih": "A",
+   "sumber_dipilih": "BAHASA-01/runs/W-K/index.html",
+   "sisi_A": "BAHASA-01/runs/W-K/index.html",
+   "sisi_B": "BAHASA-01/runs/W-K/index.html"
+  },
+  {
+   "perbandingan": 7,
+   "pasangan": "D",
+   "penyajian": 1,
+   "sisi_dipilih": "A",
+   "sumber_dipilih": "EXPERT-PAIR-03/runs/G-K/index.html",
+   "sisi_A": "EXPERT-PAIR-03/runs/G-K/index.html",
+   "sisi_B": "EXPERT-PAIR-03/runs/G-E/index.html"
+  },
+  {
+   "perbandingan": 8,
+   "pasangan": "I",
+   "penyajian": 2,
+   "sisi_dipilih": "A",
+   "sumber_dipilih": "BAHASA-01/runs/W-K/index.html",
+   "sisi_A": "BAHASA-01/runs/W-K/index.html",
+   "sisi_B": "BAHASA-01/runs/W-K/index.html"
+  },
+  {
+   "perbandingan": 9,
+   "pasangan": "J",
+   "penyajian": 1,
+   "sisi_dipilih": "A",
+   "sumber_dipilih": "EXPERT-PAIR-02/runs/B2-K/index.html",
+   "sisi_A": "EXPERT-PAIR-02/runs/B2-K/index.html",
+   "sisi_B": "EXPERT-PAIR-02/runs/B2-H/index.html"
+  },
+  {
+   "perbandingan": 10,
+   "pasangan": "I",
+   "penyajian": 3,
+   "sisi_dipilih": "B",
+   "sumber_dipilih": "BAHASA-01/runs/W-K/index.html",
+   "sisi_A": "BAHASA-01/runs/W-K/index.html",
+   "sisi_B": "BAHASA-01/runs/W-K/index.html"
+  }
+ ],
+ "per_pasangan": {
+  "I": {
+   "nama": "identik",
+   "penyajian": 4,
+   "sisi": {
+    "A": 3,
+    "B": 1
+   },
+   "sumber": {
+    "BAHASA-01/runs/W-K/index.html": 4
+   },
+   "konsisten": true,
+   "terbanyak": {
+    "sumber": "BAHASA-01/runs/W-K/index.html",
+    "jumlah": 4,
+    "dari": 4
+   }
+  },
+  "J": {
+   "nama": "jauh",
+   "penyajian": 3,
+   "sisi": {
+    "B": 2,
+    "A": 1
+   },
+   "sumber": {
+    "EXPERT-PAIR-02/runs/B2-K/index.html": 2,
+    "EXPERT-PAIR-02/runs/B2-H/index.html": 1
+   },
+   "konsisten": false,
+   "terbanyak": {
+    "sumber": "EXPERT-PAIR-02/runs/B2-K/index.html",
+    "jumlah": 2,
+    "dari": 3
+   }
+  },
+  "D": {
+   "nama": "dekat",
+   "penyajian": 3,
+   "sisi": {
+    "B": 1,
+    "A": 2
+   },
+   "sumber": {
+    "EXPERT-PAIR-03/runs/G-K/index.html": 3
+   },
+   "konsisten": true,
+   "terbanyak": {
+    "sumber": "EXPERT-PAIR-03/runs/G-K/index.html",
+    "jumlah": 3,
+    "dari": 3
+   }
+  }
+ },
+ "sel_tafsir": [
+  "J TIDAK konsisten -> tugas dua-pilihan tidak andal untuk apa pun; F236, F253, F258 TURUN STATUS menjadi tidak berdaya sampai alat diganti.",
+  "I terbelah -> tidak ada bukti bias posisi pada n=4. BUKAN bukti ketiadaan bias."
+ ]
+}

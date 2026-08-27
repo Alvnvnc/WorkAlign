@@ -1,0 +1,56 @@
+{
+ "_apa": "JUDGE-03 fase 2 — hakim yang sama pada 30 artefak agent JUDGE-02 (perusahaan fiktif). Praregistrasi: protocol-fase2.md, DIKUNCI sebelum hakim jalan dan sebelum sortir Alvn ada.",
+ "_tanggal": "9-10 Agustus 2026",
+ "insiden": "Peluncuran pertama: 1 hakim (A2) selesai, lalu sesi restart dan scratchpad terhapus. Tiga hakim berikutnya MENOLAK mengarang karena berkas instruksi hilang — perilaku yang benar. Bahan dibangun ulang byte-setara dari fase2-urutan.json (urutan terkunci di repo), tiga hakim dijalankan ulang. Prompt identik kecuali prefiks jalur berkas.",
+ "vonisBiner": {
+  "PRODUKSI": "120/120 (4 hakim x 30)",
+  "TEMPLAT": 0,
+  "_bacaan": "Ancaman rentang-terpotong (protokol §5) TERJADI PENUH pada vonis biner. Sinyal deteksi-templat fase 1 (87,5%) TIDAK menyala pada artefak agent. Dua tafsir yang tak terpisahkan di sini: preferensi-diri (dideklarasikan), atau artefak agent memang tidak berpola templat-pasar (tanpa CTA jual, isi spesifik-domain)."
+ },
+ "reliabilitasKeyakinan": {
+  "antarHakim": {
+   "A-B": {
+    "r": 0.876,
+    "rho": 0.742
+   },
+   "A-C": {
+    "r": 0.948,
+    "rho": 0.82
+   },
+   "B-C": {
+    "r": 0.844,
+    "rho": 0.67
+   }
+  },
+  "testRetest": {
+   "r": 0.911,
+   "rataDeltaAbs": 2.7
+  },
+  "rentangSkorRata": [
+   55.7,
+   85.7
+  ],
+  "median": 71.7,
+  "_bacaan": "Keyakinan BUKAN derau — hakim sepakat kuat artefak mana yang lebih tampak-produksi. Kontras laci (§4) tetap berdaya."
+ },
+ "runtuhnyaKepastian": {
+  "fase1": "keyakinan 99 lazim, ekstrem dua arah",
+  "fase2": "maks rata 85,7, median 71,7",
+  "_bacaan": "Tanpa merek yang bisa dikenali, kepastian hakim runtuh ke tengah. Bukti tak langsung (lemah) untuk peringatan pengenalan-merek F227."
+ },
+ "eksploratif": {
+  "rSkorDensity": 0.769,
+  "rhoSkorDensity": 0.689,
+  "rSkorGini": -0.715,
+  "gerbangV3": {
+   "skorRataLolos27": 73.2,
+   "skorRataGagal3": 65.6
+  },
+  "_peringatan": "POST-HOC. Pada populasi ini hakim dan density cukup sejalan; bisa berarti keduanya membaca hal yang sama, bisa berarti berbagi bias kekayaan-visual. Yang memutus: laci Alvn."
+ },
+ "biaya": {
+  "invokasiAgent": "4 (1 sebelum restart + 3 ulang; 3 penolakan-jujur tidak menghasilkan data)",
+  "tokenSubagent": 331201
+ },
+ "_kontaminasiAlvn": "Per-item vonis di fase2-hakim-*.json DILARANG dibuka Alvn sebelum sortir tiga laci selesai (protokol §5). Laporan hanya agregat."
+}

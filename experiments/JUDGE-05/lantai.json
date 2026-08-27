@@ -1,0 +1,71 @@
+{
+ "_apa": "JUDGE-05 §8 lantai hakim — agregat saja",
+ "_protocol_sha256": "be4bed1548d8b19d9ea980394313719a70c46b812b10b890aaa7e8e125d30c6c",
+ "_rubrik_sha256": "40b403384d4037ead9239713f5dc28550745a9715791ccd82dcf7e10bacd488d",
+ "_lantai_sha256": "2912f1205ccea6207746374fc95dfbe5e09457598fb922544b68478b61caf8eb",
+ "per_lengan": {
+  "A": {
+   "invokasi": 4,
+   "berkas": [
+    {
+     "nama": "A-1.json",
+     "sha256": "0ae795cf4725d5f5c2d472b7a157fe8f80ef064d6d5b545d9517acf155937afb"
+    },
+    {
+     "nama": "A-2.json",
+     "sha256": "e99f9be5f42dbc175135320d2ea7623a15c7e8df41f0a01bcd76116a5540b2bd"
+    },
+    {
+     "nama": "A-3.json",
+     "sha256": "b1422fcd17f0308003708baebf75d7c076aecb7cd81098e6eb11869111300fe5"
+    },
+    {
+     "nama": "A-4.json",
+     "sha256": "969be6464ece66ef2634e7c092fd77e3f46de0fe8115341e158467d92f19227f"
+    }
+   ],
+   "bias_posisi_kartu_identik": {
+    "n_perbandingan_identik": 6,
+    "n_penilaian": 24,
+    "sisi": {
+     "A": 17,
+     "B": 7
+    },
+    "maks": 17,
+    "CI95_wilson": [
+     0.5083,
+     0.8509
+    ],
+    "p_dua_sisi_koin": 0.063915
+   },
+   "test_retest": {
+    "pasangan_invokasi": 6,
+    "kecocokan": [
+     0.9583,
+     0.9167,
+     1.0,
+     0.875,
+     0.9583,
+     0.9167
+    ],
+    "rata": 0.9375,
+    "min": 0.875,
+    "maks": 1.0
+   },
+   "test_retest_tak_identik": {
+    "rata": 1.0,
+    "min": 1.0,
+    "maks": 1.0
+   },
+   "bias_panjang": {
+    "n": 72,
+    "korelasi_pearson_pA_vs_delta_kata": -0.4857,
+    "rentang_delta_kata": [
+     -87,
+     87
+    ],
+    "_catatan": "positif = lebih memilih kartu yang lebih banyak katanya"
+   }
+  }
+ }
+}

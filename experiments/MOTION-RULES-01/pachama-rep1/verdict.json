@@ -1,0 +1,20 @@
+{
+  "target": "https://www.pachama.com/",
+  "chromeTop": 152,
+  "counts": {
+    "tracked": 29,
+    "content": 10,
+    "chrome": 17,
+    "timeDrivenExcluded": 0
+  },
+  "verdict": {
+    "M1": "LULUS",
+    "M2": "LULUS",
+    "M3": "LULUS",
+    "M4": "LULUS",
+    "M5": "TIDAK DAPAT DIPERIKSA DI SINI — saluran audit struktural"
+  },
+  "violations": [],
+  "deviationsM4": [],
+  "timeDrivenExcluded": []
+}

@@ -1,0 +1,142 @@
+{
+  "_": "BUILD-05: RC (aturan + komposisi) vs R (aturan v1) vs N (tanpa aturan). Sumber ekstraksi RC di BUILD-05/measure, N/R di BUILD-03/measure — ekstraktor sama.",
+  "composition": "BUILD-05/composition.json",
+  "groups": {
+    "N(A)": [
+      {
+        "label": "N1",
+        "rules": "BUILD-03/measure/N1.json",
+        "layout": "BUILD-03/measure/N1.layout.json"
+      },
+      {
+        "label": "N2",
+        "rules": "BUILD-03/measure/N2.json",
+        "layout": "BUILD-03/measure/N2.layout.json"
+      },
+      {
+        "label": "N3",
+        "rules": "BUILD-03/measure/N3.json",
+        "layout": "BUILD-03/measure/N3.layout.json"
+      },
+      {
+        "label": "N4",
+        "rules": "BUILD-03/measure/N4.json",
+        "layout": "BUILD-03/measure/N4.layout.json"
+      },
+      {
+        "label": "N5",
+        "rules": "BUILD-03/measure/N5.json",
+        "layout": "BUILD-03/measure/N5.layout.json"
+      }
+    ],
+    "R(A)": [
+      {
+        "label": "R1",
+        "rules": "BUILD-03/measure/R1.json",
+        "layout": "BUILD-03/measure/R1.layout.json"
+      },
+      {
+        "label": "R2",
+        "rules": "BUILD-03/measure/R2.json",
+        "layout": "BUILD-03/measure/R2.layout.json"
+      },
+      {
+        "label": "R3",
+        "rules": "BUILD-03/measure/R3.json",
+        "layout": "BUILD-03/measure/R3.layout.json"
+      },
+      {
+        "label": "R4",
+        "rules": "BUILD-03/measure/R4.json",
+        "layout": "BUILD-03/measure/R4.layout.json"
+      },
+      {
+        "label": "R5",
+        "rules": "BUILD-03/measure/R5.json",
+        "layout": "BUILD-03/measure/R5.layout.json"
+      }
+    ],
+    "RC": [
+      {
+        "label": "RC1",
+        "rules": "BUILD-05/measure/RC1.json",
+        "layout": "BUILD-05/measure/RC1.layout.json"
+      },
+      {
+        "label": "RC2",
+        "rules": "BUILD-05/measure/RC2.json",
+        "layout": "BUILD-05/measure/RC2.layout.json"
+      },
+      {
+        "label": "RC3",
+        "rules": "BUILD-05/measure/RC3.json",
+        "layout": "BUILD-05/measure/RC3.layout.json"
+      },
+      {
+        "label": "RC4",
+        "rules": "BUILD-05/measure/RC4.json",
+        "layout": "BUILD-05/measure/RC4.layout.json"
+      },
+      {
+        "label": "RC5",
+        "rules": "BUILD-05/measure/RC5.json",
+        "layout": "BUILD-05/measure/RC5.layout.json"
+      }
+    ],
+    "RCpatuh": [
+      {
+        "label": "RC1",
+        "rules": "BUILD-05/measure/RC1.json",
+        "layout": "BUILD-05/measure/RC1.layout.json"
+      },
+      {
+        "label": "RC2",
+        "rules": "BUILD-05/measure/RC2.json",
+        "layout": "BUILD-05/measure/RC2.layout.json"
+      }
+    ],
+    "RCabai": [
+      {
+        "label": "RC3",
+        "rules": "BUILD-05/measure/RC3.json",
+        "layout": "BUILD-05/measure/RC3.layout.json"
+      },
+      {
+        "label": "RC4",
+        "rules": "BUILD-05/measure/RC4.json",
+        "layout": "BUILD-05/measure/RC4.layout.json"
+      },
+      {
+        "label": "RC5",
+        "rules": "BUILD-05/measure/RC5.json",
+        "layout": "BUILD-05/measure/RC5.layout.json"
+      }
+    ]
+  },
+  "compare": [
+    [
+      "RC",
+      "N(A)"
+    ],
+    [
+      "RC",
+      "R(A)"
+    ],
+    [
+      "R(A)",
+      "N(A)"
+    ],
+    [
+      "RCpatuh",
+      "N(A)"
+    ],
+    [
+      "RCabai",
+      "N(A)"
+    ],
+    [
+      "RCpatuh",
+      "R(A)"
+    ]
+  ]
+}

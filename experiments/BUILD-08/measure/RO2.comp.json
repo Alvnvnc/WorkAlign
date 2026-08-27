@@ -1,0 +1,111 @@
+{
+  "label": "RO2",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/BUILD-08/runs/RO2/index.html",
+  "boxes": {
+    "total": 17,
+    "text": 12,
+    "visual": 5
+  },
+  "frame": {
+    "left": 144,
+    "right": 1265,
+    "top": 214,
+    "bottom": 686,
+    "widthShare": 0.7785,
+    "heightShare": 0.525,
+    "marginLeft": 144,
+    "marginRight": 175,
+    "gapAbove": 214,
+    "gapBelow": 214,
+    "verticalBias": 0,
+    "sidedness": 0.0215
+  },
+  "frameCore": {
+    "left": 144,
+    "right": 1265,
+    "top": 214,
+    "bottom": 685,
+    "widthShare": 0.7785,
+    "marginLeft": 144,
+    "marginRight": 175
+  },
+  "halves": {
+    "rightAreaShare": 0.2612,
+    "rightBoxShare": 0.4706,
+    "rightAreaShareVisual": 0.8727
+  },
+  "frameInk": {
+    "left": 340,
+    "right": 1370,
+    "widthShare": 0.7153,
+    "heightShare": 0.8667,
+    "marginLeft": 340,
+    "marginRight": 70
+  },
+  "frameVisual": {
+    "left": 144,
+    "right": 1265,
+    "widthShare": 0.7785,
+    "heightShare": 1,
+    "marginLeft": 144,
+    "marginRight": 175
+  },
+  "rows": {
+    "count": 4,
+    "gaps": [
+      24,
+      20,
+      28
+    ]
+  },
+  "columns": {
+    "count": 2,
+    "gutters": [
+      {
+        "x": 752,
+        "width": 80
+      }
+    ],
+    "list": [
+      {
+        "xStart": 144,
+        "xEnd": 752,
+        "widthShare": 0.4222,
+        "boxes": 9,
+        "textBoxes": 5,
+        "areaShare": 0.7388
+      },
+      {
+        "xStart": 832,
+        "xEnd": 1265,
+        "widthShare": 0.3007,
+        "boxes": 8,
+        "textBoxes": 7,
+        "areaShare": 0.2612
+      }
+    ]
+  },
+  "alignment": {
+    "dominantLeft": 835,
+    "sharedLeftEdge": 0.4118
+  },
+  "textBand": {
+    "widestTextBox": 606,
+    "bodyMaxWidth": 420,
+    "headingMaxWidth": 606
+  },
+  "visualMass": {
+    "areaShare": 0.0055,
+    "largest": 0.0003
+  },
+  "excluded": {
+    "backdropBoxes": 2,
+    "fullWidthBands": 0,
+    "contentAtoms": 17
+  },
+  "backdrop": {
+    "count": 2,
+    "largestViewportShare": 0.58,
+    "fullBleed": false
+  }
+}

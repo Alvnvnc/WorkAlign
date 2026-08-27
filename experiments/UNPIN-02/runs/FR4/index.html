@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 100%; }
+  body {
+    background: rgb(243, 240, 233);
+    color: rgb(28, 35, 30);
+    font-family: 'Adwaita Sans', sans-serif;
+  }
+  button, a { font-family: inherit; color: inherit; }
+
+  /* ---- type scale utilities (base 13, ratio 1.15) ---- */
+  .t-52 { font-size: 52px; letter-spacing: -0.035em; }
+  .t-26 { font-size: 26px; letter-spacing: -0.015em; }
+  .t-17 { font-size: 17px; letter-spacing: 0em; }
+  .t-13 { font-size: 13px; letter-spacing: 0.08em; }
+  .t-11 { font-size: 11px; letter-spacing: 0.12em; }
+  .t-10 { font-size: 10px; letter-spacing: 0.14em; }
+
+  .hero {
+    position: relative;
+    width: 100%;
+    min-height: 900px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(243, 240, 233);
+  }
+
+  /* ---- decorative backdrop (D1: visible structure, not a flat wash) ---- */
+  .backdrop {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+  }
+  .backdrop svg { width: 100%; height: 100%; display: block; }
+
+  .annotation {
+    position: absolute;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: rgb(243, 240, 233);
+    border: 1px solid rgba(28, 35, 30, 0.16);
+    border-radius: 5px;
+    padding: 6px 12px;
+    color: rgb(106, 112, 102);
+    text-transform: uppercase;
+    white-space: normal;
+  }
+  .annotation .dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    background: rgb(176, 74, 30);
+    flex-shrink: 0;
+  }
+  .annotation--tl { top: 54px; left: 54px; }
+  .annotation--br { bottom: 54px; right: 54px; }
+
+  /* ---- container: two columns, centered by flex, never by pinned offsets ---- */
+  .container {
+    position: relative;
+    z-index: 2;
+    width: 1248px;
+    height: 820px;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 60px;
+  }
+
+  .content {
+    flex: 0 0 760px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: rgb(176, 74, 30);
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+  .eyebrow .dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    background: rgb(176, 74, 30);
+    flex-shrink: 0;
+  }
+
+  .heading {
+    font-family: 'C059', serif;
+    font-weight: 700;
+    line-height: 1.08;
+    color: rgb(28, 35, 30);
+    max-width: 740px;
+    margin-top: 18px;
+  }
+
+  .description {
+    line-height: 1.5;
+    color: rgb(28, 35, 30);
+    max-width: 420px;
+    margin-top: 24px;
+  }
+
+  .button-group {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 42px;
+  }
+
+  .primary-cta {
+    background: rgb(176, 74, 30);
+    color: rgb(243, 240, 233);
+    border: none;
+    border-radius: 999px;
+    padding: 18px 36px;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .secondary-cta {
+    color: rgb(28, 35, 30);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(28, 35, 30, 0.4);
+    padding-bottom: 6px;
+    line-height: 1;
+  }
+
+  /* ---- metadata / credibility panel (right half) ---- */
+  .metadata-panel {
+    flex: 0 0 428px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+    padding: 24px;
+    background: rgb(236, 232, 222);
+    border: 1px solid rgba(28, 35, 30, 0.16);
+    border-radius: 5px;
+  }
+  .metadata-texture {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+  }
+  .metadata-texture svg { width: 100%; height: 100%; display: block; }
+
+  .metadata-eyebrow-plate {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-self: flex-start;
+    background: rgb(243, 240, 233);
+    border: 1px solid rgba(28, 35, 30, 0.16);
+    border-radius: 5px;
+    padding: 8px 12px;
+    color: rgb(106, 112, 102);
+    text-transform: uppercase;
+  }
+
+  .stat {
+    position: relative;
+    z-index: 1;
+    background: rgb(243, 240, 233);
+    border: 1px solid rgba(28, 35, 30, 0.16);
+    border-left: 2px solid rgb(176, 74, 30);
+    border-radius: 5px;
+    padding: 12px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .stat-value {
+    color: rgb(28, 35, 30);
+    font-weight: 700;
+    line-height: 1;
+  }
+  .stat-unit {
+    color: rgb(106, 112, 102);
+    text-transform: uppercase;
+    line-height: 1.3;
+  }
+</style>
+</head>
+<body>
+  <section class="hero" data-el="section">
+
+    <div class="backdrop" aria-hidden="true">
+      <svg viewBox="0 0 1440 900" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="vign" cx="72%" cy="28%" r="75%">
+            <stop offset="0%" stop-color="rgb(28,35,30)" stop-opacity="0.05" />
+            <stop offset="60%" stop-color="rgb(28,35,30)" stop-opacity="0" />
+          </radialGradient>
+          <pattern id="contour" width="180" height="120" patternUnits="userSpaceOnUse" patternTransform="rotate(-5)">
+            <path d="M-20,18 Q 25,2 70,18 T 160,18 T 250,18" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.16" stroke-width="1.4" />
+            <path d="M-20,42 Q 20,58 65,42 T 155,42 T 245,42" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.12" stroke-width="1.4" />
+            <path d="M-20,66 Q 30,50 75,66 T 165,66 T 255,66" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.19" stroke-width="1.4" />
+            <path d="M-20,90 Q 15,104 60,90 T 150,90 T 240,90" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.10" stroke-width="1.4" />
+            <path d="M-20,110 Q 28,96 73,110 T 163,110 T 253,110" fill="none" stroke="rgb(176,74,30)" stroke-opacity="0.10" stroke-width="1.4" />
+          </pattern>
+        </defs>
+        <rect width="1440" height="900" fill="url(#contour)" />
+        <rect width="1440" height="900" fill="url(#vign)" />
+      </svg>
+    </div>
+
+    <div class="annotation annotation--tl t-10">
+      <span class="dot"></span>
+      <span>0–30&nbsp;cm · lapisan atas</span>
+    </div>
+    <div class="annotation annotation--br t-10">
+      <span class="dot"></span>
+      <span>probe&nbsp;#482 · aktif</span>
+    </div>
+
+    <div class="container" data-el="container">
+      <div class="content">
+        <div class="eyebrow t-13" data-el="eyebrow">
+          <span class="dot"></span>
+          <span>Pemantauan karbon tanah</span>
+        </div>
+
+        <h1 class="heading t-52" data-el="heading">Karbon tanah perkebunan rakyat, terukur dan terverifikasi</h1>
+
+        <p class="description t-17" data-el="description">Rimbun memetakan dan memantau cadangan karbon tanah di kebun rakyat, menghasilkan data terverifikasi untuk pasar karbon.</p>
+
+        <div class="button-group" data-el="button-group">
+          <button type="button" class="primary-cta t-17" data-el="primary-cta">Mulai pemantauan</button>
+          <a href="#metodologi" class="secondary-cta t-17" data-el="secondary-cta">Lihat metodologi →</a>
+        </div>
+      </div>
+
+      <div class="metadata-panel" data-el="metadata">
+        <div class="metadata-texture" aria-hidden="true">
+          <svg viewBox="0 0 428 820" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+                <circle cx="7" cy="7" r="1.3" fill="rgb(28,35,30)" fill-opacity="0.35" />
+              </pattern>
+            </defs>
+            <rect width="428" height="820" fill="url(#dots)" />
+          </svg>
+        </div>
+
+        <div class="metadata-eyebrow-plate t-13">Data lapangan terverifikasi</div>
+
+        <div class="stat">
+          <div class="stat-value t-26">18.400</div>
+          <div class="stat-unit t-11">hektare terpetakan</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value t-26">92%</div>
+          <div class="stat-unit t-11">akurasi pengukuran lapangan</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value t-26">1.240</div>
+          <div class="stat-unit t-11">tCO₂e terverifikasi / tahun</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

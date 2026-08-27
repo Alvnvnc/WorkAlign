@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — pemantauan karbon tanah untuk perkebunan rakyat</title>
+<style>
+  :root{
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+    --r-sm: 5px;
+    --r-pill: 999px;
+  }
+
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background:var(--ground);
+    color:var(--ink);
+    font-family:'Adwaita Sans',sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,p{ margin:0; }
+  a{ text-decoration:none; }
+
+  [data-el="section"]{
+    position:relative;
+    width:100%;
+    min-height:900px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:var(--ground);
+    overflow:hidden;
+  }
+
+  [data-el="container"]{
+    position:relative;
+    width:90%;
+    max-width:1296px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items:stretch;
+    gap:54px;
+  }
+
+  .copy{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    min-width:0;
+  }
+
+  [data-el="eyebrow"]{
+    font-family:'Adwaita Sans',sans-serif;
+    font-size:13px;
+    line-height:1.4;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--accent);
+    font-weight:700;
+    max-width:480px;
+    margin:0 0 18px 0;
+  }
+
+  [data-el="heading"]{
+    font-family:'C059',serif;
+    font-weight:400;
+    font-size:52px;
+    line-height:1.1;
+    letter-spacing:-0.035em;
+    color:var(--ink);
+    max-width:760px;
+    margin:0 0 24px 0;
+  }
+
+  [data-el="description"]{
+    font-family:'Adwaita Sans',sans-serif;
+    font-weight:400;
+    font-size:17px;
+    line-height:1.55;
+    letter-spacing:0em;
+    color:var(--muted);
+    max-width:420px;
+    margin:0 0 30px 0;
+  }
+
+  [data-el="button-group"]{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:18px;
+    margin:0 0 42px 0;
+  }
+
+  [data-el="primary-cta"],
+  [data-el="secondary-cta"]{
+    font-family:'Adwaita Sans',sans-serif;
+    font-weight:700;
+    font-size:17px;
+    letter-spacing:0em;
+    padding:18px 30px;
+    border-radius:var(--r-pill);
+    display:inline-flex;
+    align-items:center;
+  }
+
+  [data-el="primary-cta"]{
+    color:var(--ground);
+    background:var(--accent);
+  }
+
+  [data-el="secondary-cta"]{
+    color:var(--ink);
+    background:transparent;
+    border:1px solid rgba(28,35,30,0.35);
+  }
+
+  [data-el="metadata"]{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+  }
+
+  .stat-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
+  }
+
+  .stat{
+    border:1px solid rgba(28,35,30,0.18);
+    border-radius:var(--r-sm);
+    padding:18px 24px;
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    min-width:132px;
+  }
+
+  .stat-value{
+    font-family:'Adwaita Sans',sans-serif;
+    font-weight:700;
+    font-size:26px;
+    letter-spacing:-0.015em;
+    color:var(--ink);
+    display:flex;
+    align-items:baseline;
+    gap:6px;
+  }
+
+  .stat-value .unit{
+    font-family:'Adwaita Sans',sans-serif;
+    font-weight:700;
+    font-size:10px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+
+  .stat-label{
+    font-family:'Adwaita Sans',sans-serif;
+    font-weight:700;
+    font-size:13px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+
+  .stat-caption{
+    font-family:'Adwaita Sans',sans-serif;
+    font-weight:400;
+    font-size:11px;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--muted);
+    max-width:420px;
+    margin:0;
+  }
+
+  .visual{
+    position:relative;
+    min-width:0;
+    min-height:816px;
+    border-radius:var(--r-sm);
+    overflow:hidden;
+    background:rgb(28,35,30);
+  }
+
+  .visual svg{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    display:block;
+  }
+
+  .visual svg text{
+    font-family:'Adwaita Sans',sans-serif;
+  }
+
+  .tag{
+    position:absolute;
+    top:24px;
+    left:24px;
+    right:24px;
+    font-family:'Adwaita Sans',sans-serif;
+    font-weight:700;
+    font-size:11px;
+    line-height:1.4;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:rgba(243,240,233,0.72);
+    max-width:240px;
+  }
+
+  .callout{
+    position:absolute;
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+    pointer-events:none;
+  }
+
+  .callout .value{
+    font-family:'Adwaita Sans',sans-serif;
+    font-weight:700;
+    font-size:11px;
+    letter-spacing:0.12em;
+    color:var(--ground);
+  }
+
+  .callout .caption{
+    font-family:'Adwaita Sans',sans-serif;
+    font-weight:700;
+    font-size:10px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--accent);
+  }
+
+  .bottom-caption{
+    position:absolute;
+    left:24px;
+    right:24px;
+    bottom:24px;
+    font-family:'Adwaita Sans',sans-serif;
+    font-weight:700;
+    font-size:11px;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:rgba(243,240,233,0.6);
+    max-width:260px;
+  }
+</style>
+</head>
+<body>
+<section data-el="section">
+  <div data-el="container">
+
+    <div class="copy">
+      <p data-el="eyebrow">Pemantauan karbon tanah · perkebunan rakyat</p>
+      <h1 data-el="heading">Karbon tanah yang terukur, bukan ditaksir.</h1>
+      <p data-el="description">Rimbun memadukan sensor tanah dan citra satelit untuk mengukur simpanan karbon di lahan petani kecil. Data yang tahan audit, siap diverifikasi pihak ketiga.</p>
+
+      <div data-el="button-group">
+        <a data-el="primary-cta" href="#mulai">Mulai pemantauan lahan</a>
+        <a data-el="secondary-cta" href="#metodologi">Lihat metodologi</a>
+      </div>
+
+      <div data-el="metadata">
+        <div class="stat-row">
+          <div class="stat">
+            <span class="stat-value">48.200<span class="unit">ha</span></span>
+            <span class="stat-label">Lahan terpantau</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">1.140</span>
+            <span class="stat-label">Petani mitra</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">&plusmn;4,8%</span>
+            <span class="stat-label">Margin verifikasi</span>
+          </div>
+        </div>
+        <p class="stat-caption">Diverifikasi metodologi pihak ketiga · diperbarui triwulanan</p>
+      </div>
+    </div>
+
+    <div class="visual">
+      <svg viewBox="0 0 600 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="depth" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="rgb(42,50,44)"/>
+            <stop offset="1" stop-color="rgb(17,22,18)"/>
+          </linearGradient>
+          <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+            <circle cx="2" cy="2" r="1.5" fill="rgb(243,240,233)" fill-opacity="0.4"/>
+          </pattern>
+        </defs>
+
+        <rect width="600" height="900" fill="url(#depth)"/>
+
+        <g stroke="rgb(243,240,233)" stroke-opacity="0.22" stroke-width="1.4" fill="none">
+          <path d="M -20 90 C 90 70,160 110,260 90 S 420 70,620 95"/>
+          <path d="M -20 180 C 100 155,190 205,290 175 S 440 150,620 185"/>
+          <path d="M -20 270 C 110 250,200 295,300 265 S 460 240,620 275"/>
+          <path d="M -20 360 C 90 335,210 385,310 350 S 470 330,620 365"/>
+          <path d="M -20 450 C 100 425,220 470,320 440 S 480 415,620 455"/>
+          <path d="M -20 540 C 110 515,230 560,330 530 S 490 505,620 545"/>
+          <path d="M -20 630 C 90 605,210 650,320 620 S 470 600,620 635"/>
+          <path d="M -20 720 C 100 700,230 740,330 710 S 480 690,620 725"/>
+          <path d="M -20 810 C 110 790,220 830,320 800 S 470 780,620 815"/>
+        </g>
+
+        <rect x="0" y="636" width="600" height="10" fill="rgb(176,74,30)" fill-opacity="0.55"/>
+        <rect x="0" y="758" width="600" height="6" fill="rgb(176,74,30)" fill-opacity="0.4"/>
+
+        <rect x="378" y="558" width="180" height="220" rx="5" fill="url(#dots)" stroke="rgb(243,240,233)" stroke-opacity="0.3" stroke-width="1"/>
+
+        <g>
+          <g transform="translate(186,246)">
+            <circle r="16" fill="rgb(176,74,30)" fill-opacity="0.18"/>
+            <line x1="-8" y1="0" x2="8" y2="0" stroke="rgb(176,74,30)" stroke-width="2"/>
+            <line x1="0" y1="-8" x2="0" y2="8" stroke="rgb(176,74,30)" stroke-width="2"/>
+          </g>
+          <g transform="translate(372,522)">
+            <circle r="16" fill="rgb(176,74,30)" fill-opacity="0.18"/>
+            <line x1="-8" y1="0" x2="8" y2="0" stroke="rgb(176,74,30)" stroke-width="2"/>
+            <line x1="0" y1="-8" x2="0" y2="8" stroke="rgb(176,74,30)" stroke-width="2"/>
+          </g>
+          <g transform="translate(258,414)">
+            <circle r="10" fill="rgb(243,240,233)" fill-opacity="0.5"/>
+          </g>
+          <g transform="translate(444,330)">
+            <circle r="10" fill="rgb(243,240,233)" fill-opacity="0.5"/>
+          </g>
+          <g transform="translate(138,606)">
+            <circle r="10" fill="rgb(243,240,233)" fill-opacity="0.5"/>
+          </g>
+        </g>
+      </svg>
+
+      <span class="tag">Citra satelit + sensor lapangan</span>
+
+      <div class="callout" style="top:27%; left:25%;">
+        <span class="value">&minus;3,8 tCO&#8322;e/ha</span>
+        <span class="caption">Terverifikasi</span>
+      </div>
+
+      <div class="callout" style="top:58%; left:62%;">
+        <span class="value">0&ndash;30 cm</span>
+      </div>
+
+      <span class="bottom-caption">Zona pemantauan aktif</span>
+    </div>
+
+  </div>
+</section>
+</body>
+</html>

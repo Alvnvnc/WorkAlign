@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgb(243, 240, 233)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN — PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, akhirnya terukur. Rimbun mengubah tanah kebun rakyat yang se"
+  },
+  "container": {
+    "box": {
+      "x": 0,
+      "y": 39,
+      "width": 1440,
+      "height": 822
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN — PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, akhirnya terukur. Rimbun mengubah tanah kebun rakyat yang se"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 78,
+      "y": 131,
+      "width": 546,
+      "height": 20
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN — PEMANTAUAN KARBON TANAH"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 181,
+      "width": 546,
+      "height": 168
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "400",
+      "lineHeight": "56.16px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah kebun rakyat, akhirnya terukur."
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 379,
+      "width": 420,
+      "height": 105
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun mengubah tanah kebun rakyat yang selama ini tak tercatat menjadi data karbon yang bisa dipercaya — untuk petani, "
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 515,
+      "width": 546,
+      "height": 44
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan Demo Lihat Metodologi"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 515,
+      "width": 229,
+      "height": 44
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "20.4px",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(176, 74, 30)",
+      "borderRadius": "999px",
+      "border": "0px none rgb(243, 240, 233)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan Demo"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 325,
+      "y": 515,
+      "width": 200,
+      "height": 44
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "20.4px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Lihat Metodologi"
+  },
+  "metadata": {
+    "box": {
+      "x": 78,
+      "y": 589,
+      "width": 546,
+      "height": 180
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "9.320 ha LAHAN KEBUN RAKYAT TERPANTAU 1.106 KEBUN TERDAFTAR ±3,1% MARGIN GALAT PENGUKURAN 2019 TAHUN MULAI BEROPERASI"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

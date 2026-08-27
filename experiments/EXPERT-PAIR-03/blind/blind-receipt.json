@@ -1,0 +1,28 @@
+{
+ "_apa": "kuitansi board buta — sengaja TANPA pemetaan kode ke lengan",
+ "_benih_rumus": "sha256(\"EXPERT-PAIR-03|\" + sha256(briefs.md) + \"|amandemen-1\")",
+ "_benih": "ac158d8679dcea17836426a4c646ec3dac699696f66db6b09e73db7d27b96568",
+ "jumlah_perbandingan": 4,
+ "kode": [
+  [
+   "1A",
+   "1B"
+  ],
+  [
+   "2A",
+   "2B"
+  ],
+  [
+   "3A",
+   "3B"
+  ],
+  [
+   "4A",
+   "4B"
+  ]
+ ],
+ "ada_satu_pasangan_diulang_dengan_sisi_tertukar": true,
+ "protocol_sha256": "8a7049d9849c19f4072b62f7dfc09c517270a323e430e37b6c695f5f4622c4a5",
+ "board_sha256": "e5afd18943b99825a4414996545140d363ea63ad73bdffeb3a72023da94ac96f",
+ "_catatan": "Perbandingan mana yang merupakan ulangan DISENGAJA tidak ada di berkas ini. Menyebutkannya akan menghancurkan justru lantai yang hendak diukur."
+}

@@ -1,0 +1,238 @@
+{
+ "_note": "TASTE-01 v3. Korpus positif 17, kutub negatif 40, penjaga gini.",
+ "gerbang": {
+  "lantai": 0.07592499999999999,
+  "lantaiCI95": [
+   0.06025,
+   0.099445
+  ],
+  "langit": 0.180765,
+  "penjagaGini": 0.18865,
+  "celah": [
+   0.0408,
+   0.3365
+  ]
+ },
+ "lajuLolos": {
+  "pra20": {
+   "k": 9,
+   "n": 19,
+   "p": 0.47368421052631576,
+   "ci95": [
+    0.2732950548744854,
+    0.6829251748817489
+   ]
+  },
+  "penuh40": {
+   "k": 13,
+   "n": 40,
+   "p": 0.325,
+   "ci95": [
+    0.20084316962661725,
+    0.4798254191110201
+   ]
+  }
+ },
+ "perSitusT": {
+  "dreelio": {
+   "density": 0.06198,
+   "gini": 0.5511,
+   "lolos": false
+  },
+  "finsaro": {
+   "density": 0.06882,
+   "gini": 0.6014,
+   "lolos": false
+  },
+  "spenth": {
+   "density": 0.04176,
+   "gini": 0.7656,
+   "lolos": false
+  },
+  "orchestrix": {
+   "density": 0.12986,
+   "gini": 0.5185,
+   "lolos": true
+  },
+  "makro": {
+   "density": 0.09062,
+   "gini": 0.5972,
+   "lolos": true
+  },
+  "mobiapp": {
+   "density": 0.08958,
+   "gini": 0.5041,
+   "lolos": true
+  },
+  "reson": {
+   "density": 0.05672,
+   "gini": 0.6307,
+   "lolos": false
+  },
+  "payflowio": {
+   "density": 0.12351,
+   "gini": 0.6171,
+   "lolos": true
+  },
+  "lynai": {
+   "density": 0.05992,
+   "gini": 0.5797,
+   "lolos": false
+  },
+  "openlist": {
+   "density": 0.05064,
+   "gini": 0.5045,
+   "lolos": false
+  },
+  "qorvia": {
+   "density": 0.14949,
+   "gini": 0.6858,
+   "lolos": true
+  },
+  "sunbeam": {
+   "density": 0.04078,
+   "gini": 0.721,
+   "lolos": false
+  },
+  "slate-template": {
+   "density": 0.08495,
+   "gini": 0.5857,
+   "lolos": true
+  },
+  "zenvix": {
+   "density": 0.0606,
+   "gini": 0.6137,
+   "lolos": false
+  },
+  "appminimal": {
+   "density": 0.09145,
+   "gini": 0.5519,
+   "lolos": true
+  },
+  "waitlistkit": {
+   "density": 0.0229,
+   "gini": 0.8957,
+   "lolos": false
+  },
+  "kero-ai": {
+   "density": 0.1003,
+   "gini": 0.6432,
+   "lolos": true
+  },
+  "qarin": {
+   "density": 0.05764,
+   "gini": 0.6496,
+   "lolos": false
+  },
+  "astracon": {
+   "density": 0.1019,
+   "gini": 0.5785,
+   "lolos": true
+  },
+  "hypersonic": {
+   "density": 0.03979,
+   "gini": 0.7068,
+   "lolos": false
+  },
+  "saazai": {
+   "density": 0.06284,
+   "gini": 0.6215,
+   "lolos": false
+  },
+  "fintechx-wbs": {
+   "density": 0.06975,
+   "gini": 0.6374,
+   "lolos": false
+  },
+  "lateral": {
+   "density": 0.06268,
+   "gini": 0.6448,
+   "lolos": false
+  },
+  "jet": {
+   "density": 0.01711,
+   "gini": 0.9185,
+   "lolos": false
+  },
+  "corekits": {
+   "density": 0.04367,
+   "gini": 0.7359,
+   "lolos": false
+  },
+  "antaris": {
+   "density": 0.10403,
+   "gini": 0.5236,
+   "lolos": true
+  },
+  "agenio": {
+   "density": 0.05731,
+   "gini": 0.4272,
+   "lolos": false
+  },
+  "swiper-fintech": {
+   "density": 0.05429,
+   "gini": 0.6826,
+   "lolos": false
+  },
+  "verseo": {
+   "density": 0.06054,
+   "gini": 0.5504,
+   "lolos": false
+  },
+  "planar-saas-software-template": {
+   "density": 0.06752,
+   "gini": 0.6599,
+   "lolos": false
+  },
+  "salix": {
+   "density": 0.053,
+   "gini": 0.7076,
+   "lolos": false
+  },
+  "scaleflow": {
+   "density": 0.07661,
+   "gini": 0.4686,
+   "lolos": true
+  },
+  "perpetualx": {
+   "density": 0.06974,
+   "gini": 0.6806,
+   "lolos": false
+  },
+  "calories": {
+   "density": 0.08272,
+   "gini": 0.7209,
+   "lolos": true
+  },
+  "drospecta": {
+   "density": 0.0715,
+   "gini": 0.5829,
+   "lolos": false
+  },
+  "vslelevate": {
+   "density": 0.07508,
+   "gini": 0.7078,
+   "lolos": false
+  },
+  "strand": {
+   "density": 0.06555,
+   "gini": 0.5901,
+   "lolos": false
+  },
+  "payer": {
+   "density": 0.02757,
+   "gini": 0.793,
+   "lolos": false
+  },
+  "agen-ai": {
+   "density": 0.05057,
+   "gini": 0.6519,
+   "lolos": false
+  },
+  "monoshift": {
+   "density": 0.18753,
+   "gini": 0.542,
+   "lolos": true
+  }
+ }
+}

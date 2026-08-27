@@ -1,0 +1,83 @@
+{
+ "url": "https://payflowio.framer.website/",
+ "rows": [
+  {
+   "tag": "div",
+   "id": "main",
+   "top": 0,
+   "bottom": 15278,
+   "h": 15278,
+   "pos": "static",
+   "struktural": false,
+   "tautan": 33,
+   "tombol": 1,
+   "judul": 11,
+   "teks": "Features How it works Pricing Customer Stories Con"
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "top": 0,
+   "bottom": 15278,
+   "h": 15278,
+   "pos": "relative",
+   "struktural": false,
+   "tautan": 33,
+   "tombol": 1,
+   "judul": 11,
+   "teks": "Features How it works Pricing Customer Stories Con"
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "top": 20,
+   "bottom": 69,
+   "h": 49,
+   "pos": "fixed",
+   "struktural": false,
+   "tautan": 6,
+   "tombol": 0,
+   "judul": 0,
+   "teks": "Features How it works Pricing Customer Stories Con"
+  },
+  {
+   "tag": "header",
+   "id": "",
+   "top": 20,
+   "bottom": 69,
+   "h": 49,
+   "pos": "relative",
+   "struktural": true,
+   "tautan": 6,
+   "tombol": 0,
+   "judul": 0,
+   "teks": "Features How it works Pricing Customer Stories Con"
+  },
+  {
+   "tag": "div",
+   "id": "nav-trigger",
+   "top": 4,
+   "bottom": 5,
+   "h": 1,
+   "pos": "absolute",
+   "struktural": false,
+   "tautan": 0,
+   "tombol": 0,
+   "judul": 0,
+   "teks": ""
+  },
+  {
+   "tag": "section",
+   "id": "",
+   "top": 0,
+   "bottom": 1611,
+   "h": 1611,
+   "pos": "relative",
+   "struktural": false,
+   "tautan": 1,
+   "tombol": 0,
+   "judul": 1,
+   "teks": "Trusted by 12,000+ individuals and businesses Stop"
+  }
+ ]
+}

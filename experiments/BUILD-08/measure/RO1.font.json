@@ -1,0 +1,31 @@
+{
+  "display": {
+    "family": "C059",
+    "stack": "C059, serif",
+    "generic": "serif",
+    "size": 52,
+    "widthDeclared": 1360.95,
+    "widthGeneric": 1129.42,
+    "deltaPx": 231.53,
+    "distinct": true,
+    "sample": "Karbon tanah kebun rakyat, kini terukur "
+  },
+  "body": {
+    "family": "Adwaita Sans",
+    "stack": "\"Adwaita Sans\", sans-serif",
+    "generic": "sans-serif",
+    "size": 17,
+    "widthDeclared": 504.72,
+    "widthGeneric": 475.33,
+    "deltaPx": 29.39,
+    "distinct": true,
+    "sample": "Rimbun memadukan sensor lapangan dan cit"
+  },
+  "displayNamed": true,
+  "displayChosen": true,
+  "bodyNamed": true,
+  "bodyChosen": true,
+  "distinctAreaShare": 1,
+  "textElements": 17,
+  "label": "RO1"
+}

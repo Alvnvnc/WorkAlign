@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  :root{
+    --ground: rgb(243, 240, 233);
+    --ink: rgb(28, 35, 30);
+    --muted: rgb(106, 112, 102);
+    --accent: rgb(176, 74, 30);
+
+    --sp-1: 6px;
+    --sp-2: 12px;
+    --sp-3: 18px;
+    --sp-4: 24px;
+    --sp-5: 30px;
+    --sp-6: 42px;
+    --sp-7: 54px;
+    --sp-8: 78px;
+
+    --r-sm: 5px;
+    --r-pill: 999px;
+
+    --fs-10: 10px;
+    --fs-11: 11px;
+    --fs-13: 13px;
+    --fs-17: 17px;
+    --fs-26: 26px;
+    --fs-52: 52px;
+  }
+
+  *{ box-sizing: border-box; margin: 0; padding: 0; font-family: 'Adwaita Sans', sans-serif; }
+
+  html, body{ height: 100%; }
+
+  body{
+    background: var(--ground);
+    color: var(--ink);
+  }
+
+  section[data-el="section"]{
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: var(--ground);
+  }
+
+  .backdrop{
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  .backdrop svg{
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  div[data-el="container"]{
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--sp-4);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--sp-8);
+  }
+
+  .content-left{
+    flex: 0 0 600px;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .brand{
+    display: flex;
+    align-items: center;
+    gap: var(--sp-2);
+    margin-bottom: var(--sp-3);
+  }
+
+  .brand svg{ display: block; }
+
+  .brand-name{
+    font-size: var(--fs-13);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink);
+    font-weight: 700;
+  }
+
+  [data-el="eyebrow"]{
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    padding: var(--sp-1) var(--sp-3);
+    border: 1px solid var(--accent);
+    border-radius: var(--r-pill);
+    font-size: var(--fs-13);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: var(--sp-4);
+  }
+
+  [data-el="heading"]{
+    font-family: 'C059', serif;
+    font-weight: 700;
+    font-size: var(--fs-52);
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    color: var(--ink);
+    max-width: 760px;
+    margin-bottom: var(--sp-5);
+  }
+
+  [data-el="description"]{
+    font-size: var(--fs-17);
+    letter-spacing: 0;
+    line-height: 1.55;
+    color: var(--muted);
+    max-width: 420px;
+    margin-bottom: var(--sp-6);
+  }
+
+  [data-el="button-group"]{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: var(--sp-3);
+    margin-bottom: var(--sp-7);
+  }
+
+  .btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--fs-17);
+    letter-spacing: 0;
+    text-decoration: none;
+    padding: var(--sp-3) var(--sp-5);
+    white-space: normal;
+  }
+
+  [data-el="primary-cta"]{
+    background: var(--accent);
+    color: var(--ground);
+    border: 1px solid var(--accent);
+    border-radius: var(--r-sm);
+    font-weight: 600;
+  }
+
+  [data-el="secondary-cta"]{
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid var(--ink);
+    border-radius: var(--r-pill);
+    font-weight: 600;
+  }
+
+  [data-el="metadata"]{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .metric{
+    padding: 0 var(--sp-4);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .metric:first-child{
+    padding-left: 0;
+  }
+
+  .metric + .metric{
+    border-left: 1px solid rgba(28, 35, 30, 0.18);
+  }
+
+  .metric-value{
+    font-size: var(--fs-26);
+    letter-spacing: -0.015em;
+    color: var(--ink);
+    font-weight: 700;
+    margin-bottom: var(--sp-1);
+  }
+
+  .metric-label{
+    font-size: var(--fs-11);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    max-width: 140px;
+  }
+
+  .content-right{
+    flex: 1 1 auto;
+    height: 840px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-3);
+  }
+
+  .panel-label{
+    display: inline-flex;
+    align-self: flex-start;
+    background: var(--ground);
+    padding: var(--sp-1) var(--sp-2);
+    border-radius: var(--r-sm);
+    font-size: var(--fs-11);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .panel{
+    flex: 1 1 auto;
+    background: rgb(234, 229, 217);
+    border-radius: var(--r-sm);
+    padding: var(--sp-4);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: var(--sp-2);
+  }
+
+  .plot-card{
+    background: rgb(247, 244, 236);
+    border: 1px solid rgba(28, 35, 30, 0.14);
+    border-radius: var(--r-sm);
+    padding: var(--sp-2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: var(--sp-1);
+  }
+
+  .plot-card.is-featured{
+    border-top: 2px solid var(--accent);
+  }
+
+  .plot-code{
+    font-size: var(--fs-11);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .plot-value{
+    font-size: var(--fs-26);
+    letter-spacing: -0.015em;
+    color: var(--ink);
+    font-weight: 700;
+  }
+
+  .plot-unit{
+    font-size: var(--fs-10);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+
+<section data-el="section">
+
+  <div class="backdrop" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="contour" width="96" height="96" patternUnits="userSpaceOnUse">
+          <rect width="96" height="96" fill="rgb(243,240,233)"/>
+          <path d="M0 24 Q24 12 48 24 T96 24" fill="none" stroke="rgba(28,35,30,0.16)" stroke-width="1.5"/>
+          <path d="M0 60 Q24 48 48 60 T96 60" fill="none" stroke="rgba(28,35,30,0.11)" stroke-width="1.5"/>
+          <path d="M0 90 Q24 78 48 90 T96 90" fill="none" stroke="rgba(28,35,30,0.08)" stroke-width="1.5"/>
+          <circle cx="12" cy="84" r="1.7" fill="rgba(28,35,30,0.22)"/>
+          <circle cx="60" cy="84" r="1.7" fill="rgba(28,35,30,0.22)"/>
+          <circle cx="36" cy="6" r="1.7" fill="rgba(176,74,30,0.20)"/>
+          <circle cx="84" cy="42" r="1.7" fill="rgba(28,35,30,0.22)"/>
+        </pattern>
+      </defs>
+      <rect width="1440" height="900" fill="url(#contour)"/>
+    </svg>
+  </div>
+
+  <div data-el="container">
+
+    <div class="content-left">
+
+      <div class="brand" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="10" cy="10" r="9" fill="none" stroke="rgb(28,35,30)" stroke-width="1.5"/>
+          <circle cx="10" cy="10" r="3.5" fill="rgb(176,74,30)"/>
+        </svg>
+        <span class="brand-name">Rimbun</span>
+      </div>
+
+      <div data-el="eyebrow">Pemantauan Karbon Tanah</div>
+
+      <h1 data-el="heading">Karbon tanah yang terukur, dari petak kebun rakyat.</h1>
+
+      <p data-el="description">Rimbun mengukur karbon tanah tiap petak secara berkala dan mengubahnya jadi laporan yang bisa diverifikasi pembeli maupun lembaga karbon.</p>
+
+      <div data-el="button-group">
+        <a href="#mulai" data-el="primary-cta" class="btn">Mulai Pemantauan</a>
+        <a href="#cara-kerja" data-el="secondary-cta" class="btn">Lihat Cara Kerja</a>
+      </div>
+
+      <div data-el="metadata">
+        <div class="metric">
+          <span class="metric-value">12.400 ha</span>
+          <span class="metric-label">Kebun Rakyat Terpantau</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">3,1 Juta t</span>
+          <span class="metric-label">CO₂e Tanah Terverifikasi</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">640</span>
+          <span class="metric-label">Kebun Tergabung Sejak 2021</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="content-right">
+      <div class="panel-label">Sebaran Plot Terpantau</div>
+      <div class="panel">
+        <div class="plot-card">
+          <span class="plot-code">Plot A-04</span>
+          <span class="plot-value">+2,8</span>
+          <span class="plot-unit">tC/ha</span>
+        </div>
+        <div class="plot-card">
+          <span class="plot-code">Plot A-07</span>
+          <span class="plot-value">+3,1</span>
+          <span class="plot-unit">tC/ha</span>
+        </div>
+        <div class="plot-card">
+          <span class="plot-code">Plot A-11</span>
+          <span class="plot-value">+1,9</span>
+          <span class="plot-unit">tC/ha</span>
+        </div>
+        <div class="plot-card">
+          <span class="plot-code">Plot B-02</span>
+          <span class="plot-value">+2,4</span>
+          <span class="plot-unit">tC/ha</span>
+        </div>
+        <div class="plot-card is-featured">
+          <span class="plot-code">Plot B-05</span>
+          <span class="plot-value">+4,2</span>
+          <span class="plot-unit">tC/ha</span>
+        </div>
+        <div class="plot-card">
+          <span class="plot-code">Plot B-09</span>
+          <span class="plot-value">+2,0</span>
+          <span class="plot-unit">tC/ha</span>
+        </div>
+        <div class="plot-card">
+          <span class="plot-code">Plot B-12</span>
+          <span class="plot-value">+3,6</span>
+          <span class="plot-unit">tC/ha</span>
+        </div>
+        <div class="plot-card">
+          <span class="plot-code">Plot C-01</span>
+          <span class="plot-value">+1,4</span>
+          <span class="plot-unit">tC/ha</span>
+        </div>
+        <div class="plot-card">
+          <span class="plot-code">Plot C-04</span>
+          <span class="plot-value">+2,9</span>
+          <span class="plot-unit">tC/ha</span>
+        </div>
+        <div class="plot-card">
+          <span class="plot-code">Plot C-08</span>
+          <span class="plot-value">+3,3</span>
+          <span class="plot-unit">tC/ha</span>
+        </div>
+        <div class="plot-card">
+          <span class="plot-code">Plot C-10</span>
+          <span class="plot-value">+2,1</span>
+          <span class="plot-unit">tC/ha</span>
+        </div>
+        <div class="plot-card">
+          <span class="plot-code">Plot C-13</span>
+          <span class="plot-value">+3,0</span>
+          <span class="plot-unit">tC/ha</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+</body>
+</html>

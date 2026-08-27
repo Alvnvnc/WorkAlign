@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Batang Duga — pendugaan ketebalan gambut sebelum rancangan tata air</title>
+<style>
+  :root{
+    --paper:#F3F1EA; --card:#FBFAF6; --ink:#171512; --ink-2:#54503F;
+    --ink-3:#8B8571; --line:#DCD6C7; --rawa:#3A5241; --rawa-deep:#1F2E25;
+    --warn:#9A4A21; --lulus:#3C6141;
+  }
+  *{box-sizing:border-box;margin:0}
+  html,body{overflow-x:hidden}
+  body{background:var(--paper);color:var(--ink);
+       font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;
+       -webkit-font-smoothing:antialiased}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 40px}
+  .lebar{width:calc(100% + 260px);margin-left:-130px}
+  a{color:inherit;text-decoration:none}
+
+  nav{border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;gap:32px;height:62px}
+  .mark{font:700 19px Georgia,"Times New Roman",serif;letter-spacing:-.02em}
+  .mark span{color:var(--rawa)}
+  .nav-links{display:flex;gap:26px;font-size:13.5px;color:var(--ink-2)}
+  .nav-cta{margin-left:auto;font-size:13.5px;border:1px solid var(--line);
+           padding:8px 16px;border-radius:3px}
+
+  .hero{padding:40px 0 26px}
+  h1{font:600 30px/1.28 Georgia,"Times New Roman",serif;letter-spacing:-.01em}
+  h1 .kecil{display:block;max-width:32ch}
+  h1 .raksasa{display:block;font-size:132px;line-height:.92;letter-spacing:-.045em;
+              margin:10px 0 14px -7px;white-space:nowrap;color:var(--rawa-deep)}
+  .lede{margin-top:18px;font-size:17px;line-height:1.5;color:var(--ink-2);
+        max-width:62ch}
+
+  .kepala{display:flex;align-items:baseline;gap:14px;margin-top:34px;flex-wrap:wrap}
+  .sheet-title{font-weight:600;font-size:14.5px}
+  .sheet-sub{font-size:12.5px;color:var(--ink-3)}
+  .spec{margin-left:auto;font:600 10.5px/1 system-ui;letter-spacing:.09em;
+        color:var(--warn);border:1px solid var(--warn);padding:5px 8px;
+        border-radius:2px}
+
+  .plot{margin-top:14px;background:var(--card);padding:20px 130px 8px}
+  .legenda{display:flex;gap:22px;font-size:11.5px;color:var(--ink-3);
+           padding:12px 0 0;flex-wrap:wrap}
+  .legenda i{display:inline-block;width:22px;height:9px;margin-right:6px;
+             vertical-align:-1px;border-radius:1px}
+
+  .titik{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:30px;
+         border-top:1px solid var(--line)}
+  .titik>div{padding:16px 24px 18px 0}
+  .kode{font-size:11px;color:var(--ink-3);letter-spacing:.1em;text-transform:uppercase}
+  .dalam{font:600 40px/1.1 Georgia,serif;margin-top:8px;letter-spacing:-.03em}
+  .cara{font:600 10.5px/1 system-ui;letter-spacing:.07em;margin-top:8px;color:var(--lulus)}
+  .cara.ragu{color:var(--warn)}
+  .catat{font-size:11.5px;color:var(--ink-3);margin-top:7px;line-height:1.45}
+
+  .sheet-foot{margin-top:26px;padding-top:14px;border-top:1px solid var(--line);
+              font-size:11.5px;color:var(--ink-3);line-height:1.6;max-width:96ch}
+
+  .band{display:flex;gap:40px;margin-top:44px}
+  .band>div{flex:1}
+  .band h3{font-size:13px;font-weight:600;margin-bottom:7px}
+  .band p{font-size:13.5px;color:var(--ink-2);line-height:1.5;max-width:38ch}
+
+  .friction{margin-top:52px;background:var(--rawa-deep);color:#E6EDE7;
+            padding:44px 130px 48px}
+  .friction h2{font:600 34px/1.2 Georgia,serif;margin-bottom:14px;max-width:22ch;
+               letter-spacing:-.02em}
+  .friction p{font-size:14.5px;line-height:1.6;color:#B3C4B7;max-width:66ch}
+
+  .act{display:flex;align-items:center;gap:18px;margin:40px 0 60px}
+  .btn{background:var(--rawa);color:#fff;font-size:14.5px;font-weight:500;
+       padding:12px 22px;border-radius:3px}
+  .act small{font-size:12.5px;color:var(--ink-3)}
+
+  footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:12px;
+         color:var(--ink-3);line-height:1.6}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap nav-in">
+  <div class="mark">Batang <span>Duga</span></div>
+  <div class="nav-links"><a href="#">Cara kerja</a><a href="#">Transek</a><a href="#">Laporan</a></div>
+  <a href="#" class="nav-cta">Pesan survei</a>
+</div></nav>
+
+<div class="wrap hero">
+  <h1><span class="kecil">Sekat kanal digambar di atas</span>
+    <span class="raksasa">dasar gambut,</span>
+    <span class="kecil">bukan di atas permukaannya.</span></h1>
+  <p class="lede">Kami menurunkan batang berskala sampai tahanannya naik tajam,
+  membaca kedalamannya sampai 0,1 m, lalu memeriksa ulir batang untuk memastikan
+  yang menahan memang tanah mineral. Yang Anda terima adalah penampang tegak
+  sepanjang transek, bukan satu angka rata-rata.</p>
+
+  <div class="kepala">
+    <div>
+      <div class="sheet-title">Penampang transek T-2 — 13 titik duga, jarak antar-titik 100 m</div>
+      <div class="sheet-sub">Kedalaman gambut terhadap dasar mineral, dibaca menurut SNI 6789:2017</div>
+    </div>
+    <div class="spec">SPECIMEN · NILAI DEMONSTRASI</div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="plot lebar">
+    <svg viewBox="0 0 1180 300" width="100%" height="300" role="img"
+         aria-label="Penampang tegak gambut sepanjang transek dengan tiga belas titik duga">
+      <rect x="60" y="46" width="1090" height="26" fill="#DCE4DC"></rect>
+      <path d="M60 72 L60 150 L151 168 L242 196 L333 214 L424 236 L515 244 L606 228
+               L697 210 L788 232 L879 250 L970 214 L1061 176 L1150 142 L1150 72 Z"
+            fill="#C7BFA8"></path>
+      <path d="M60 150 L151 168 L242 196 L333 214 L424 236 L515 244 L606 228 L697 210
+               L788 232 L879 250 L970 214 L1061 176 L1150 142"
+            fill="none" stroke="#3A5241" stroke-width="1.6"></path>
+      <line x1="60" y1="72" x2="1150" y2="72" stroke="#171512" stroke-width="1.4"></line>
+      <line x1="60" y1="46" x2="1150" y2="46" stroke="#7C93A8" stroke-width="1.2" stroke-dasharray="5 4"></line>
+      <text x="66" y="40" font-size="11" fill="#7C93A8">muka air, 0,3 m di atas permukaan lahan</text>
+      <text x="66" y="66" font-size="11" fill="#54503F">permukaan lahan</text>
+      <line x1="606" y1="72" x2="606" y2="228" stroke="#9A4A21" stroke-width="1.6"></line>
+      <circle cx="606" cy="228" r="5" fill="#9A4A21"></circle>
+      <text x="560" y="290" font-size="11" fill="#9A4A21">P-07 tertahan</text>
+      <line x1="879" y1="72" x2="879" y2="250" stroke="#3A5241" stroke-width="1.2"></line>
+      <circle cx="879" cy="250" r="5" fill="#3A5241"></circle>
+      <text x="836" y="290" font-size="11" fill="#54503F">P-10 terdalam</text>
+      <text x="60" y="290" font-size="11" fill="#8B8571">P-01</text>
+      <text x="1108" y="290" font-size="11" fill="#8B8571">P-13</text>
+      <text x="60" y="120" font-size="11" fill="#8B8571">0 m</text>
+      <text x="60" y="200" font-size="11" fill="#8B8571">3 m</text>
+      <text x="60" y="266" font-size="11" fill="#8B8571">6 m</text>
+    </svg>
+
+    <div class="legenda">
+      <span><i style="background:#C7BFA8"></i>badan gambut</span>
+      <span><i style="background:#3A5241"></i>batas dasar mineral, dari penetrasi</span>
+      <span><i style="background:#9A4A21"></i>titik yang dicurigai tertahan kayu</span>
+      <span><i style="background:#DCE4DC"></i>lajur muka air pada hari survei</span>
+    </div>
+  </div>
+
+  <div class="titik">
+    <div>
+      <div class="kode">P-03 · 200 m</div>
+      <div class="dalam">3,1 m</div>
+      <div class="cara">DARI PENETRASI</div>
+      <div class="catat">Ulir batang membawa pasir; tahanan naik tajam pada satu tarikan.</div>
+    </div>
+    <div>
+      <div class="kode">P-07 · 600 m</div>
+      <div class="dalam">2,2 m</div>
+      <div class="cara ragu">DICURIGAI TERTAHAN</div>
+      <div class="catat">Ulir bersih, tanpa mineral. Diulang 3 m ke samping dan turun sampai 3,4 m.</div>
+    </div>
+    <div>
+      <div class="kode">P-10 · 900 m</div>
+      <div class="dalam">4,8 m</div>
+      <div class="cara">DARI PEMERCONTOHAN</div>
+      <div class="catat">Zona kontak diambil dengan pengambil contoh tipe piston; dasar lempung lunak.</div>
+    </div>
+    <div>
+      <div class="kode">P-13 · 1 200 m</div>
+      <div class="dalam">1,4 m</div>
+      <div class="cara">DARI PENETRASI</div>
+      <div class="catat">Tepi kubah; ketebalan menipis cepat menuju sungai kecil di timur.</div>
+    </div>
+  </div>
+
+  <div class="sheet-foot">
+    Prosedur dibaca dari SNI 6789:2017, adopsi identik ASTM D4544-12. Batang baja
+    berskala Ø 9,5 mm ± 1,0 mm, panjang 1,0 m atau 1,2 m, bercincin tiap 200 mm
+    (subpasal 7.1); ketebalan dibaca sampai ketelitian 0,1 m saat tahanan naik tajam
+    (subpasal 8.3); ulir batang diperiksa apakah membawa material mineral (subpasal
+    8.4); posisi lateral tiap titik dicatat (subpasal 8.5). Laporan memuat peta posisi
+    beserta elevasi permukaan dan muka air bila tersedia (subpasal 9.2.1) dan tabel
+    kedalaman yang menyebut apakah angka itu dari penetrasi atau dari pemercontohan
+    (subpasal 9.2.2). Nama transek, jarak, dan seluruh kedalaman di atas adalah nilai
+    demonstrasi pada entitas fiktif.
+  </div>
+
+  <div class="band">
+    <div>
+      <h3>Apa yang diukur</h3>
+      <p>Kedalaman tempat tahanan penetrasi naik tajam, di setiap titik, beserta
+      posisi lateralnya — dan cara angka itu diperoleh disebut satu per satu.</p>
+    </div>
+    <div>
+      <h3>Apa yang tidak diukur</h3>
+      <p>Penetrasi tidak menilai kematangan gambut, kadar abu, maupun simpanan
+      karbon. Itu menuntut contoh yang diuji di laboratorium, bukan batang.</p>
+    </div>
+    <div>
+      <h3>Yang Anda bawa pulang</h3>
+      <p>Penampang tegak, tabel kedalaman berlabel cara perolehan, dan daftar titik
+      yang harus diulang sebelum rancangan tata air dikunci.</p>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="friction lebar">
+    <h2>Batang bisa berhenti pada potongan kayu, dan angkanya akan terlihat rapi.</h2>
+    <p>Standarnya menyebut sendiri bahwa penetrasi dapat terhalang kayu di dalam gambut,
+    dan bahwa data seperti itu harus dicurigai lalu diperiksa ulang — subpasal 6.4. P-07
+    adalah contohnya: batang berhenti pada 2,2 m dengan ulir yang bersih, dan titik
+    ulangan tiga meter di sampingnya turun sampai 3,4 m. Dua hal lain juga kami tuliskan
+    apa adanya: bila gambut dialasi lempung lunak atau napal, penetrasi saja tidak cukup
+    (subpasal 6.2), dan sifat batang yang tipis dan lentur membatasi kedalaman yang bisa
+    dicapai (subpasal 6.5). Standar ini menamai dirinya pengukuran awal, dan kami tidak
+    menjualnya sebagai lebih dari itu.</p>
+  </div>
+
+  <div class="act">
+    <a href="#" class="btn">Pesan survei transek</a>
+    <small>Satu regu menyelesaikan satu transek 1,2 km dalam dua hari kerja.</small>
+  </div>
+</div>
+
+<footer><div class="wrap">
+  Batang Duga adalah entitas demonstrasi; ia tidak mewakili penyedia survei mana pun.
+  Prosedur dan angka acuan diambil dari SNI 6789:2017 (adopsi identik ASTM D4544-12),
+  subpasal 6.1, 6.2, 6.4, 6.5, 7.1, 8.3, 8.4, 8.5, 9.2.1, dan 9.2.2. Seluruh nama lokasi,
+  jarak, dan kedalaman adalah nilai demonstrasi.
+</div></footer>
+
+</body>
+</html>
+<!-- penyama ukuran                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      -->

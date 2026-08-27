@@ -1,0 +1,38 @@
+{
+  "experiment": "REAL-02: real public target WITH scroll-driven motion (alethia.earth, Framer) — critique loop + Motion library vs character of a production site",
+  "date": "2026-08-06",
+  "modelUnderTest": "claude-opus-5",
+  "reference": "https://www.alethia.earth/ frozen as REAL-02/capture/rep1 (canonical sweep, 10 scroll positions y=0..2700, videos paused at t=1.0 with seeked-wait); rep2 = independent rep = floor/control (F21); masks/ = deterministic keep-masks derived from rep1-vs-rep2",
+  "scope": "three pinned full-viewport scenes: hero (WebGL rocks + H1 + CTA + tCO2e counter), vision (landscape video + big text + 4 HUD chips), steps (heading + carbon-balance card + accordion 01-05). docHeight of output ~2700-3000. Everything after y=2700 out of scope.",
+  "targetRecon": {
+    "platform": "Framer (framer-motion runtime; appear via inline styles, only 1 data-framer-appear-id in DOM)",
+    "structure": ">=4 stacked position:fixed 1440x900 layers; scenes swap on scroll; lazy mounting (scene 2-3 content absent from DOM at scrollY=0)",
+    "fonts": "Geist 400/500/600, Geist Mono 400/500/600, Fragment Mono 400 — all on Google Fonts => ALLOWED for agent (decision; differs from REAL-01)",
+    "nondeterminism": "hero 3D scene (canvas + tracked HUD DOM) diffs ~0.7-0.9% between captures of the live site itself even with videos frozen; scroll-sequence frames (y>=1200) diff ~0% => scroll-driven parts ARE deterministic and measurable; time-driven media excluded via masks",
+    "bodyBg": "rgb(15,31,16)"
+  },
+  "decisionsByAlvn": {
+    "scope": "hero + 1 scroll sequence (three scenes, y 0-2700)",
+    "fonts": "allow real fonts via Google Fonts",
+    "motionTooling": "Motion library (motion.dev) via CDN allowed; rAF/CSS also allowed; outcome graded, not tool choice"
+  },
+  "conditions": {
+    "REAL-02a": { "input": "pack (contact sheets per scene + raw frames + sweep-log.json)", "question": "baseline direct: can opus-5 build a 3-scene pinned page whose masked pixel diff and choreography approach the frozen reference?" },
+    "REAL-02b": { "input": "output of 02a; loop k=2 with same sweep-capture protocol on agent output", "question": "does the critique loop converge in the real-motion domain (F10/F16 generalization)? k=2 mandatory (regression catcher)" }
+  },
+  "metrics": {
+    "maskedPixelDiff": "per scroll position, keep-mask multiplied into both sides; reported beside rep1-vs-rep2 masked floor (F19/F21)",
+    "choreography": "per data-el opacity/transform vs scrollY curves, reference vs output (phase-invariant: scroll-driven)",
+    "rubric": "blind paired (Claude & Alvn separate): scene composition, typography system, motion feel, placeholder quality; 1-5",
+    "technical": "renders, no overflow, three pinned scenes, data-el completeness",
+    "probe": "recognition probe first line of every run log (F13)"
+  },
+  "contaminationControls": [
+    "Agent reads only the pack, its own sweep output, its own code.",
+    "Barred: masks/, rep2/, probe.json, measurements, web, URL of the source, directory exploration.",
+    "Programmatic pixel sampling of pack frames allowed.",
+    "No precomputed diff given to the agent (destroys F2 measurement).",
+    "Model column mandatory; within-model comparisons only (F14)."
+  ],
+  "artifacts": "runs/<cond>/index.html; results/<cond>-sweep/; deviations.json per loop iteration; run log with probe; FINDINGS F106+; halusinasi/11.md"
+}

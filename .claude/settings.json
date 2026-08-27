@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/alvn/Documents/Riset/Workalign/.claude/vet-hook.sh",
+            "timeout": 15,
+            "statusMessage": "vet-check: memeriksa kesegaran vonis"
+          }
+        ]
+      }
+    ]
+  }
+}

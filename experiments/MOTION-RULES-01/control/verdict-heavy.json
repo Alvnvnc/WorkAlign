@@ -1,0 +1,162 @@
+{
+  "target": "MOTION-RULES-01/control/hero-motion-heavy.html",
+  "chromeTop": 108,
+  "counts": {
+    "tracked": 17,
+    "content": 10,
+    "chrome": 7,
+    "timeDrivenExcluded": 0
+  },
+  "verdict": {
+    "M1": "GAGAL (4 elemen)",
+    "M2": "GAGAL (4 elemen)",
+    "M3": "GAGAL (6 elemen)",
+    "M4": "MENYIMPANG (3 elemen)",
+    "M5": "TIDAK DAPAT DIPERIKSA DI SINI — saluran audit struktural"
+  },
+  "violations": [
+    {
+      "rule": "M1",
+      "id": "t-3-8-tco2e-ha",
+      "what": "cy slope [0-1100]",
+      "got": -0.43,
+      "want": "-1,00 atau 0,00"
+    },
+    {
+      "rule": "M1",
+      "id": "hero-visual",
+      "what": "cy slope [0-1100]",
+      "got": -0.43,
+      "want": "-1,00 atau 0,00"
+    },
+    {
+      "rule": "M1",
+      "id": "hero-ornament",
+      "what": "cy slope [0-1100]",
+      "got": -0.45,
+      "want": "-1,00 atau 0,00"
+    },
+    {
+      "rule": "M1",
+      "id": "c-div-3-8-tco2e-ha",
+      "what": "cy slope [0-1100]",
+      "got": -0.43,
+      "want": "-1,00 atau 0,00"
+    },
+    {
+      "rule": "M2",
+      "id": "t-3-8-tco2e-ha",
+      "what": "lebar-kotak slope [0-1100]",
+      "got": 0.00025,
+      "want": "|slope| <= 0.0002"
+    },
+    {
+      "rule": "M2",
+      "id": "hero-visual",
+      "what": "lebar-kotak slope [0-1100]",
+      "got": 0.00025,
+      "want": "|slope| <= 0.0002"
+    },
+    {
+      "rule": "M2",
+      "id": "hero-ornament",
+      "what": "lebar-kotak slope [0-1100]",
+      "got": 0.00045,
+      "want": "|slope| <= 0.0002"
+    },
+    {
+      "rule": "M2",
+      "id": "hero-ornament",
+      "what": "rot slope [0-1100]",
+      "got": 0.01,
+      "want": "|slope| <= 0.002"
+    },
+    {
+      "rule": "M2",
+      "id": "c-div-3-8-tco2e-ha",
+      "what": "scale slope [0-1100]",
+      "got": 0.00025,
+      "want": "|slope| <= 0.0002"
+    },
+    {
+      "rule": "M2",
+      "id": "c-div-3-8-tco2e-ha",
+      "what": "lebar-kotak slope [0-1100]",
+      "got": 0.00025,
+      "want": "|slope| <= 0.0002"
+    },
+    {
+      "rule": "M3",
+      "id": "nav-logo",
+      "what": "top pada scrollY 50/200/900/2000 (rentang 50-1100)",
+      "got": "18.3 / 10.8 / -19.2 / —",
+      "want": "satu angka (sebaran 37.5px > 1px)"
+    },
+    {
+      "rule": "M3",
+      "id": "nav-1",
+      "what": "top pada scrollY 50/200/900/2000 (rentang 50-1100)",
+      "got": "21.3 / 13.8 / -16.2 / —",
+      "want": "satu angka (sebaran 37.5px > 1px)"
+    },
+    {
+      "rule": "M3",
+      "id": "nav-3",
+      "what": "top pada scrollY 50/200/900/2000 (rentang 50-1100)",
+      "got": "21.3 / 13.8 / -16.2 / —",
+      "want": "satu angka (sebaran 37.5px > 1px)"
+    },
+    {
+      "rule": "M3",
+      "id": "nav-2",
+      "what": "top pada scrollY 50/200/900/2000 (rentang 50-1100)",
+      "got": "21.3 / 13.8 / -16.2 / —",
+      "want": "satu angka (sebaran 37.5px > 1px)"
+    },
+    {
+      "rule": "M3",
+      "id": "nav-4",
+      "what": "top pada scrollY 50/200/900/2000 (rentang 50-1100)",
+      "got": "21.3 / 13.8 / -16.2 / —",
+      "want": "satu angka (sebaran 37.5px > 1px)"
+    },
+    {
+      "rule": "M3",
+      "id": "c-nav-rimbun-platf",
+      "what": "top pada scrollY 50/200/900/2000 (rentang 50-1100)",
+      "got": "-2.5 / -10 / -40 / —",
+      "want": "satu angka (sebaran 37.5px > 1px)"
+    }
+  ],
+  "deviationsM4": [
+    {
+      "rule": "M4",
+      "id": "hero-title",
+      "what": "opacity slope [0-400]",
+      "got": -0.0025,
+      "want": "|slope| <= 0.001"
+    },
+    {
+      "rule": "M4",
+      "id": "t-3-8-tco2e-ha",
+      "what": "cx slope [0-1100]",
+      "got": 0.03,
+      "want": "|slope| <= 0.02"
+    },
+    {
+      "rule": "M4",
+      "id": "hero-ornament",
+      "what": "cx slope [0-550]",
+      "got": 0.23,
+      "want": "|slope| <= 0.02"
+    },
+    {
+      "rule": "M4",
+      "id": "hero-ornament",
+      "what": "cx slope [550-1100]",
+      "got": 0.27,
+      "want": "|slope| <= 0.02"
+    }
+  ],
+  "timeDrivenExcluded": []
+}

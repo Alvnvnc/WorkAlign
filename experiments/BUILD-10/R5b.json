@@ -1,0 +1,265 @@
+{
+  "label": "R5b",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/BUILD-10/runs/R5b/index.html",
+  "page": {
+    "docHeightViewports": 3.81,
+    "sceneCount": 5,
+    "wrapperTag": "body"
+  },
+  "scenes": [
+    {
+      "index": 0,
+      "tag": "section",
+      "top": 0,
+      "height": 668,
+      "heightViewports": 0.74,
+      "sceneBg": "rgb(243, 240, 233)",
+      "dominantBg": "rgb(233, 229, 218)",
+      "sizes": [
+        11,
+        12,
+        13,
+        17,
+        22,
+        26,
+        52
+      ],
+      "spacingUnique": [
+        6,
+        12,
+        18,
+        24,
+        30,
+        42,
+        54
+      ],
+      "textCount": 29,
+      "mediaBlocks": 1,
+      "textSide": "tengah",
+      "visualSide": "kanan",
+      "textWidthShare": 0.78,
+      "occupancy": 0.532,
+      "sidedness": 0.128,
+      "contentWidthShare": 0.783
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "top": 668,
+      "height": 474,
+      "heightViewports": 0.53,
+      "sceneBg": "rgb(28, 35, 30)",
+      "dominantBg": null,
+      "sizes": [
+        13,
+        14,
+        17,
+        26,
+        35
+      ],
+      "spacingUnique": [
+        12,
+        16,
+        18,
+        24,
+        54
+      ],
+      "textCount": 9,
+      "mediaBlocks": 1,
+      "textSide": "tengah",
+      "visualSide": "kiri",
+      "textWidthShare": 0.76,
+      "occupancy": 0.732,
+      "sidedness": 0.101,
+      "contentWidthShare": 0.756
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "top": 1142,
+      "height": 538,
+      "heightViewports": 0.6,
+      "sceneBg": "rgb(226, 229, 213)",
+      "dominantBg": null,
+      "sizes": [
+        13,
+        17,
+        35
+      ],
+      "spacingUnique": [
+        6,
+        24
+      ],
+      "textCount": 4,
+      "mediaBlocks": 0,
+      "textSide": "tengah",
+      "visualSide": null,
+      "textWidthShare": 0.53,
+      "occupancy": 0.608,
+      "sidedness": 0,
+      "contentWidthShare": 0.528
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "top": 1681,
+      "height": 757,
+      "heightViewports": 0.84,
+      "sceneBg": "rgb(243, 240, 233)",
+      "dominantBg": "rgb(233, 229, 218)",
+      "sizes": [
+        13,
+        17,
+        22,
+        35
+      ],
+      "spacingUnique": [
+        6,
+        12,
+        18,
+        24,
+        30,
+        54
+      ],
+      "textCount": 15,
+      "mediaBlocks": 1,
+      "textSide": "tengah",
+      "visualSide": "kanan",
+      "textWidthShare": 0.72,
+      "occupancy": 0.714,
+      "sidedness": 0.118,
+      "contentWidthShare": 0.732
+    },
+    {
+      "index": 4,
+      "tag": "section",
+      "top": 2437,
+      "height": 994,
+      "heightViewports": 1.1,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": "rgb(176, 74, 30)",
+      "sizes": [
+        11,
+        13,
+        17,
+        22,
+        26,
+        35
+      ],
+      "spacingUnique": [
+        6,
+        12,
+        18,
+        24,
+        30,
+        42,
+        54
+      ],
+      "textCount": 19,
+      "mediaBlocks": 1,
+      "textSide": "tengah",
+      "visualSide": "tengah",
+      "textWidthShare": 0.44,
+      "occupancy": 0.333,
+      "sidedness": 0.001,
+      "contentWidthShare": 0.444
+    }
+  ],
+  "crossScene": {
+    "allSizes": [
+      11,
+      12,
+      13,
+      14,
+      17,
+      22,
+      26,
+      35,
+      52
+    ],
+    "consecutiveTypeJaccard": [
+      0.333,
+      0.6,
+      0.75,
+      0.667
+    ],
+    "medianConsecutiveJaccard": 0.667,
+    "distinctBackgrounds": 2,
+    "backgrounds": [
+      "rgb(233, 229, 218)",
+      "rgb(176, 74, 30)"
+    ],
+    "sideSequence": [
+      "tengah",
+      "tengah",
+      "tengah",
+      "tengah",
+      "tengah"
+    ],
+    "alternations": 0,
+    "visualSideSequence": [
+      "kanan",
+      "kiri",
+      "kanan",
+      "tengah"
+    ],
+    "visualAlternations": 3,
+    "sceneHeights": [
+      0.74,
+      0.53,
+      0.6,
+      0.84,
+      1.1
+    ],
+    "heightSpread": 0.57
+  },
+  "components": {
+    "candidates": 43,
+    "distinctSignatures": 26,
+    "repeatedComponents": 5,
+    "repeatedInstances": 22,
+    "reuseRate": 0.512,
+    "spanningMultipleScenes": 3,
+    "top": [
+      {
+        "signature": "div|span>span|16|0|0|0|nobg|nb|ns|flex",
+        "instances": 10,
+        "scenes": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "signature": "div|span>div|16|0|0|0|nobg|nb|ns|flex",
+        "instances": 4,
+        "scenes": [
+          3
+        ]
+      },
+      {
+        "signature": "div|h3>p|16|0|0|0|nobg|nb|ns|block",
+        "instances": 4,
+        "scenes": [
+          3
+        ]
+      },
+      {
+        "signature": "div|a>a|16|0|0|0|nobg|nb|ns|flex",
+        "instances": 2,
+        "scenes": [
+          0,
+          4
+        ]
+      },
+      {
+        "signature": "div|div|16|0|0|0|nobg|nb|ns|block",
+        "instances": 2,
+        "scenes": [
+          0,
+          3
+        ]
+      }
+    ]
+  }
+}

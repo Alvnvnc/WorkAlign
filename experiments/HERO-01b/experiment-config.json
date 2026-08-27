@@ -1,0 +1,43 @@
+{
+  "experiment": "HERO-01b: Layout-Box Spec Semantics + Standard-Scale Priors (follow-up to HERO-01 findings F3/F4)",
+  "date": "2026-08-06",
+  "hypothesis": "Jika format spec mewajibkan semantik geometri layout-box (margin CSS, bukan jarak tinta) dan prior skala standar untuk properti entangled, error sistematis ekstraksi R2 (+5..+17px spacing; weight 800 vs 700) hilang, dan D1 mengalahkan D0.",
+  "modelUnderTest": "claude-fable-5, via Claude Code headless (claude -p), fresh context per run — kontinuitas model dengan HERO-01",
+  "renderer": "Playwright driving system Google Chrome, headless, viewport 1440x900, deviceScaleFactor 1, screenshot clipped to 1440x900",
+  "reference": {
+    "type": "frozen from HERO-01 (sha256-verified identical copy)",
+    "sha256": "f1ae482be987fda5b60748c06b0d3f910afba06275d2b4ff61a29ea4dd185103",
+    "sectionSize": "1440x720, frozen",
+    "fonts": "system font stack only"
+  },
+  "intervention": {
+    "specFormat": [
+      "Dua lapis pengukuran: observasi tinta (ink) dicatat sebagai audit trail, lalu dikonversi ke nilai layout-box menggunakan half-leading = (lineHeight - fontSize) / 2 per sisi garis.",
+      "Field utama spacing adalah marginTop (margin CSS antar layout box), bukan gapToPrevious antar piksel tinta.",
+      "estimatedLayoutBox wajib: untuk teks, tinggi = lineHeight x jumlah baris.",
+      "confidence + priorUsed wajib per elemen untuk properti yang diestimasi."
+    ],
+    "priors": [
+      "Type scale standar (12/14/16/18/20/24/30/36/48/60/72) saat fontSize ambigu.",
+      "Weight umum 400/500/600/700; 800+ hanya dengan bukti piksel kuat (counter-move F4: 64px/700 jauh lebih umum daripada 64px/800).",
+      "Grid spacing kelipatan 4px saat nilai jatuh di antara grid."
+    ],
+    "protocolDeviation": "Sampling piksel programatik kini DIIZINKAN secara eksplisit (di HERO-01 inisiatif sendiri oleh R2; standarisasi sesuai catatan harness FINDINGS). Instrumen tetap harus menghormati semantik layout-box saat konversi."
+  },
+  "conditions": {
+    "R2b": "Ekstraksi: screenshot -> spec format baru (layout-box + priors). Dinilai terhadap ground-truth manifest.",
+    "D1b": "Pipeline: spec R2b (tanpa screenshot) -> kode. Prompt generator IDENTIK dengan D1 (hanya path berbeda) agar intervensi terisolasi di format spec.",
+    "D0b": "Kontrol direct: screenshot -> kode. Prompt identik D0 (hanya path berbeda); baseline berpasangan dalam kondisi harness yang sama."
+  },
+  "notRerun": "D2 (oracle) tidak diulang — kapabilitas spec-to-code sudah ditetapkan di HERO-01 (0,04% diff, geometri 0,2px).",
+  "metrics": [
+    "pixel diff: ImageMagick compare -fuzz 5% -metric AE pada crop 1440x720, dibagi 1036800 px (mereproduksi angka HERO-01)",
+    "element completeness, text accuracy, style accuracy, geometry deltas via tools/compare.js",
+    "kualitas ekstraksi R2b vs manifest: spacing, weight, ukuran, warna"
+  ],
+  "contaminationControls": [
+    "Reference sintetis lokal; tidak ada di web.",
+    "Setiap run contexts segar (claude -p terpisah); prompt melarang membaca file lain, menjelajah direktori, atau mengakses web.",
+    "Ground truth hanya dipakai evaluator (saya), tidak pernah masuk prompt R2b/D1b/D0b."
+  ]
+}

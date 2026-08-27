@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "phase": "A",
+  "status": "sealed-until-human-verdict",
+  "mapping": {
+    "R01": "tide",
+    "R02": "grove",
+    "R03": "orchid",
+    "R04": "nocturne"
+  }
+}

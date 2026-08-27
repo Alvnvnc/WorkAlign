@@ -1,0 +1,109 @@
+{
+ "url": "https://openlist.framer.website/",
+ "rows": [
+  {
+   "tag": "div",
+   "id": "main",
+   "top": 0,
+   "bottom": 1462,
+   "h": 1462,
+   "pos": "static",
+   "struktural": false,
+   "tautan": 8,
+   "tombol": 1,
+   "judul": 2,
+   "teks": "Something beautiful is on its way. Join our newsle"
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "top": 0,
+   "bottom": 1462,
+   "h": 1462,
+   "pos": "relative",
+   "struktural": false,
+   "tautan": 8,
+   "tombol": 1,
+   "judul": 2,
+   "teks": "Something beautiful is on its way. Join our newsle"
+  },
+  {
+   "tag": "div",
+   "id": "join",
+   "top": 0,
+   "bottom": 10,
+   "h": 10,
+   "pos": "absolute",
+   "struktural": false,
+   "tautan": 0,
+   "tombol": 0,
+   "judul": 0,
+   "teks": ""
+  },
+  {
+   "tag": "section",
+   "id": "",
+   "top": 0,
+   "bottom": 900,
+   "h": 900,
+   "pos": "relative",
+   "struktural": false,
+   "tautan": 1,
+   "tombol": 1,
+   "judul": 1,
+   "teks": "Something beautiful is on its way. Join our newsle"
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "top": 12,
+   "bottom": 888,
+   "h": 876,
+   "pos": "relative",
+   "struktural": false,
+   "tautan": 1,
+   "tombol": 1,
+   "judul": 1,
+   "teks": "Something beautiful is on its way. Join our newsle"
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "top": 12,
+   "bottom": 888,
+   "h": 876,
+   "pos": "absolute",
+   "struktural": false,
+   "tautan": 0,
+   "tombol": 0,
+   "judul": 0,
+   "teks": ""
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "top": 12,
+   "bottom": 888,
+   "h": 876,
+   "pos": "absolute",
+   "struktural": false,
+   "tautan": 0,
+   "tombol": 0,
+   "judul": 0,
+   "teks": ""
+  },
+  {
+   "tag": "img",
+   "id": "",
+   "top": 12,
+   "bottom": 888,
+   "h": 876,
+   "pos": "static",
+   "struktural": false,
+   "tautan": 0,
+   "tombol": 0,
+   "judul": 0,
+   "teks": ""
+  }
+ ]
+}

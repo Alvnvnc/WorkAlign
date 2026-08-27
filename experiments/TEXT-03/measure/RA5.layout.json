@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgb(243, 240, 233)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, terukur bukan ditaksir. Rimbun memantau cadangan karbon tanah perkebu"
+  },
+  "container": {
+    "box": {
+      "x": 80,
+      "y": 45,
+      "width": 1280,
+      "height": 810
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, terukur bukan ditaksir. Rimbun memantau cadangan karbon tanah perkebu"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 80,
+      "y": 163,
+      "width": 742,
+      "height": 16
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(176, 74, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(176, 74, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH"
+  },
+  "heading": {
+    "box": {
+      "x": 80,
+      "y": 203,
+      "width": 742,
+      "height": 112
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "700",
+      "lineHeight": "56.16px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah kebun rakyat, terukur bukan ditaksir."
+  },
+  "description": {
+    "box": {
+      "x": 80,
+      "y": 339,
+      "width": 420,
+      "height": 105
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun memantau cadangan karbon tanah perkebunan rakyat di Jambi dan Sumatra Selatan, dari sampel di lapangan sampai lap"
+  },
+  "button-group": {
+    "box": {
+      "x": 80,
+      "y": 626,
+      "width": 742,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan audit lahan Lihat metodologi"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 80,
+      "y": 626,
+      "width": 272,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "17px",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(176, 74, 30)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(176, 74, 30)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan audit lahan"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 370,
+      "y": 626,
+      "width": 199,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "17px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "5px",
+      "border": "1px solid rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Lihat metodologi"
+  },
+  "metadata": {
+    "box": {
+      "x": 80,
+      "y": 705,
+      "width": 420,
+      "height": 32
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "9.320 ha lahan kebun rakyat terpantau di Jambi dan Sumatra Selatan, beroperasi sejak 2019."
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

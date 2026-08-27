@@ -1,0 +1,4 @@
+P1_authored=B
+P1_kirim=B
+P2_authored=B
+P2_kirim=SETARA

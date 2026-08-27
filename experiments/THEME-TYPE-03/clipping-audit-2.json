@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "status": "post-verdict-diagnostic-not-gate",
+  "trigger": "human report: ada bagian terpotong di antara keduanya",
+  "finding": "the soil-horizon SVG is not DOM-clipped; its 1200x96 viewBox scales proportionally and becomes visually thin, especially inside the two-column blind board",
+  "instrument_floor": "two rerun receipts byte-identical; proportional-height tolerance 0.01 CSS px for browser subpixel rounding",
+  "checks": {
+    "all_svg_heights_match_aspect_ratio": true,
+    "no_clipping_ancestor": true
+  },
+  "results": {
+    "control": [
+      {
+        "viewport_width": 1440,
+        "viewbox": {
+          "width": 1200,
+          "height": 96,
+          "aspect_ratio": 12.5
+        },
+        "horizon": {
+          "width": 1200,
+          "height": 96
+        },
+        "svg": {
+          "width": 1200,
+          "height": 96,
+          "expected_proportional_height": 96
+        },
+        "method_top_minus_svg_bottom": 0,
+        "clipping_ancestors": []
+      },
+      {
+        "viewport_width": 720,
+        "viewbox": {
+          "width": 1200,
+          "height": 96,
+          "aspect_ratio": 12.5
+        },
+        "horizon": {
+          "width": 680,
+          "height": 54.391
+        },
+        "svg": {
+          "width": 680,
+          "height": 54.391,
+          "expected_proportional_height": 54.4
+        },
+        "method_top_minus_svg_bottom": 0,
+        "clipping_ancestors": []
+      },
+      {
+        "viewport_width": 375,
+        "viewbox": {
+          "width": 1200,
+          "height": 96,
+          "aspect_ratio": 12.5
+        },
+        "horizon": {
+          "width": 335,
+          "height": 26.797
+        },
+        "svg": {
+          "width": 335,
+          "height": 26.797,
+          "expected_proportional_height": 26.8
+        },
+        "method_top_minus_svg_bottom": 0,
+        "clipping_ancestors": []
+      }
+    ],
+    "candidate": [
+      {
+        "viewport_width": 1440,
+        "viewbox": {
+          "width": 1200,
+          "height": 96,
+          "aspect_ratio": 12.5
+        },
+        "horizon": {
+          "width": 1200,
+          "height": 96
+        },
+        "svg": {
+          "width": 1200,
+          "height": 96,
+          "expected_proportional_height": 96
+        },
+        "method_top_minus_svg_bottom": 0,
+        "clipping_ancestors": []
+      },
+      {
+        "viewport_width": 720,
+        "viewbox": {
+          "width": 1200,
+          "height": 96,
+          "aspect_ratio": 12.5
+        },
+        "horizon": {
+          "width": 680,
+          "height": 54.391
+        },
+        "svg": {
+          "width": 680,
+          "height": 54.391,
+          "expected_proportional_height": 54.4
+        },
+        "method_top_minus_svg_bottom": 0,
+        "clipping_ancestors": []
+      },
+      {
+        "viewport_width": 375,
+        "viewbox": {
+          "width": 1200,
+          "height": 96,
+          "aspect_ratio": 12.5
+        },
+        "horizon": {
+          "width": 335,
+          "height": 26.797
+        },
+        "svg": {
+          "width": 335,
+          "height": 26.797,
+          "expected_proportional_height": 26.8
+        },
+        "method_top_minus_svg_bottom": 0,
+        "clipping_ancestors": []
+      }
+    ],
+    "board": [
+      {
+        "code": "P01",
+        "intrinsic_width": 1440,
+        "intrinsic_height": 1559,
+        "rendered_width": 664,
+        "rendered_height": 718.859,
+        "scale": 0.461111,
+        "rendered_horizon_height_estimate": 44.267
+      },
+      {
+        "code": "P02",
+        "intrinsic_width": 1440,
+        "intrinsic_height": 1633,
+        "rendered_width": 664,
+        "rendered_height": 752.984,
+        "scale": 0.461111,
+        "rendered_horizon_height_estimate": 44.267
+      }
+    ]
+  }
+}

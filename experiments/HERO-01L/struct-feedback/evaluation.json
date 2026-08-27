@@ -1,0 +1,155 @@
+{
+  "B2": {
+    "baselinePx": 0,
+    "descSweep": {
+      "divergent": 7,
+      "n": 24,
+      "values": [
+        0,
+        0,
+        3036.44,
+        0,
+        0,
+        2775.47,
+        0,
+        2919.61,
+        0,
+        0,
+        0,
+        2829.68,
+        0,
+        2996.77,
+        0,
+        0,
+        0,
+        2653.55,
+        0,
+        0,
+        0,
+        2892.01,
+        0,
+        0
+      ]
+    },
+    "headSweep": {
+      "divergent": 4,
+      "n": 4,
+      "values": [
+        44007,
+        65847.6,
+        23514.3,
+        63210.9
+      ]
+    },
+    "structural": {
+      "centeredBy": null,
+      "pinnedOffset": 163,
+      "pinnedOn": "eyebrow",
+      "headingMaxWidth": "none",
+      "headingWhiteSpace": "nowrap",
+      "headingHasBr": true
+    }
+  },
+  "B3-pixel": {
+    "baselinePx": 0,
+    "descSweep": {
+      "divergent": 7,
+      "n": 24,
+      "values": [
+        0,
+        0,
+        3036.44,
+        0,
+        0,
+        2775.47,
+        0,
+        2919.61,
+        0,
+        0,
+        0,
+        2829.68,
+        0,
+        2996.77,
+        0,
+        0,
+        0,
+        2653.55,
+        0,
+        0,
+        0,
+        2892.01,
+        0,
+        0
+      ]
+    },
+    "headSweep": {
+      "divergent": 4,
+      "n": 4,
+      "values": [
+        44007,
+        65847.6,
+        23514.3,
+        63210.9
+      ]
+    },
+    "structural": {
+      "centeredBy": null,
+      "pinnedOffset": 163,
+      "pinnedOn": "eyebrow",
+      "headingMaxWidth": "none",
+      "headingWhiteSpace": "nowrap",
+      "headingHasBr": true
+    }
+  },
+  "B3-struct": {
+    "baselinePx": 0,
+    "descSweep": {
+      "divergent": 7,
+      "n": 24,
+      "values": [
+        0,
+        0,
+        3036.44,
+        0,
+        0,
+        2775.47,
+        0,
+        2919.61,
+        0,
+        0,
+        0,
+        2829.68,
+        0,
+        2996.77,
+        0,
+        0,
+        0,
+        2653.55,
+        0,
+        0,
+        0,
+        2892.01,
+        0,
+        0
+      ]
+    },
+    "headSweep": {
+      "divergent": 1,
+      "n": 4,
+      "values": [
+        24098,
+        0,
+        0,
+        0
+      ]
+    },
+    "structural": {
+      "centeredBy": "section",
+      "pinnedOffset": 0,
+      "pinnedOn": null,
+      "headingMaxWidth": "704px",
+      "headingWhiteSpace": "normal",
+      "headingHasBr": false
+    }
+  }
+}

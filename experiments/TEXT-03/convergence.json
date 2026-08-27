@@ -1,0 +1,1387 @@
+{
+  "manifest": "TEXT-03/samples.json",
+  "within": {
+    "N tanpa aturan": {
+      "slotIdentical": {
+        "median": 0,
+        "min": 0,
+        "max": 1
+      },
+      "jaccard": {
+        "median": 0.1976,
+        "min": 0.125,
+        "max": 0.2292
+      },
+      "jaccardResidual": {
+        "median": 0.1527,
+        "min": 0.08,
+        "max": 0.2025
+      },
+      "bigramShared": {
+        "median": 4,
+        "min": 2,
+        "max": 7
+      },
+      "bigramResidual": {
+        "median": 2,
+        "min": 0,
+        "max": 4
+      },
+      "numberShared": {
+        "median": 0,
+        "min": 0,
+        "max": 1
+      },
+      "n": 10
+    },
+    "RO lima blok": {
+      "slotIdentical": {
+        "median": 0,
+        "min": 0,
+        "max": 2
+      },
+      "jaccard": {
+        "median": 0.1527,
+        "min": 0.0943,
+        "max": 0.2462
+      },
+      "jaccardResidual": {
+        "median": 0.1042,
+        "min": 0.0645,
+        "max": 0.2245
+      },
+      "bigramShared": {
+        "median": 2.5,
+        "min": 1,
+        "max": 7
+      },
+      "bigramResidual": {
+        "median": 0.5,
+        "min": 0,
+        "max": 3
+      },
+      "numberShared": {
+        "median": 0,
+        "min": 0,
+        "max": 1
+      },
+      "n": 10
+    },
+    "RK enam blok": {
+      "slotIdentical": {
+        "median": 1,
+        "min": 0,
+        "max": 2
+      },
+      "jaccard": {
+        "median": 0.6712,
+        "min": 0.5116,
+        "max": 0.7949
+      },
+      "jaccardResidual": {
+        "median": 0.2427,
+        "min": 0.0625,
+        "max": 0.4615
+      },
+      "bigramShared": {
+        "median": 22,
+        "min": 13,
+        "max": 27
+      },
+      "bigramResidual": {
+        "median": 1,
+        "min": 0,
+        "max": 2
+      },
+      "numberShared": {
+        "median": 4,
+        "min": 4,
+        "max": 4
+      },
+      "n": 10
+    },
+    "H manusia": {
+      "slotIdentical": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "jaccard": {
+        "median": 0.1075,
+        "min": 0.0991,
+        "max": 0.1099
+      },
+      "jaccardResidual": {
+        "median": 0.1075,
+        "min": 0.0991,
+        "max": 0.1099
+      },
+      "bigramShared": {
+        "median": 1,
+        "min": 1,
+        "max": 3
+      },
+      "bigramResidual": {
+        "median": 1,
+        "min": 1,
+        "max": 3
+      },
+      "numberShared": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "n": 3
+    },
+    "RA atom": {
+      "slotIdentical": {
+        "median": 1,
+        "min": 0,
+        "max": 2
+      },
+      "jaccard": {
+        "median": 0.58,
+        "min": 0.52,
+        "max": 0.7561
+      },
+      "jaccardResidual": {
+        "median": 0.2212,
+        "min": 0.1364,
+        "max": 0.4737
+      },
+      "bigramShared": {
+        "median": 24,
+        "min": 22,
+        "max": 28
+      },
+      "bigramResidual": {
+        "median": 2,
+        "min": 0,
+        "max": 4
+      },
+      "numberShared": {
+        "median": 4,
+        "min": 4,
+        "max": 4
+      },
+      "n": 10
+    }
+  },
+  "between": {
+    "RA atom × RK enam blok": {
+      "slotIdentical": {
+        "median": 1,
+        "min": 0,
+        "max": 3
+      },
+      "jaccard": {
+        "median": 0.5333,
+        "min": 0.4681,
+        "max": 0.6667
+      },
+      "jaccardResidual": {
+        "median": 0.1364,
+        "min": 0.0476,
+        "max": 0.3333
+      },
+      "bigramShared": {
+        "median": 20,
+        "min": 15,
+        "max": 25
+      },
+      "bigramResidual": {
+        "median": 1,
+        "min": 0,
+        "max": 3
+      },
+      "numberShared": {
+        "median": 4,
+        "min": 4,
+        "max": 4
+      },
+      "n": 25
+    },
+    "RA atom × RO lima blok": {
+      "slotIdentical": {
+        "median": 1,
+        "min": 0,
+        "max": 2
+      },
+      "jaccard": {
+        "median": 0.15,
+        "min": 0.0735,
+        "max": 0.2286
+      },
+      "jaccardResidual": {
+        "median": 0.0882,
+        "min": 0,
+        "max": 0.1765
+      },
+      "bigramShared": {
+        "median": 3,
+        "min": 1,
+        "max": 6
+      },
+      "bigramResidual": {
+        "median": 1,
+        "min": 0,
+        "max": 2
+      },
+      "numberShared": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "n": 25
+    },
+    "RA atom × N tanpa aturan": {
+      "slotIdentical": {
+        "median": 0,
+        "min": 0,
+        "max": 1
+      },
+      "jaccard": {
+        "median": 0.125,
+        "min": 0.0685,
+        "max": 0.2317
+      },
+      "jaccardResidual": {
+        "median": 0.0714,
+        "min": 0.0213,
+        "max": 0.1429
+      },
+      "bigramShared": {
+        "median": 2,
+        "min": 0,
+        "max": 4
+      },
+      "bigramResidual": {
+        "median": 1,
+        "min": 0,
+        "max": 3
+      },
+      "numberShared": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "n": 25
+    }
+  },
+  "perSample": {
+    "N tanpa aturan": [
+      {
+        "label": "N1",
+        "slots": {
+          "eyebrow": "PEMANTAUAN KARBON TANAH · PERKEBUNAN RAKYAT",
+          "heading": "Buktikan karbon di tanah kebun Anda, bukan sekadar janji",
+          "description": "Rimbun memadukan sensor tanah, citra satelit, dan verifikasi lapangan agar petani dan koperasi perkebunan rakyat punya data karbon tanah yang bisa diaudit — syarat utama untuk mengakses pasar kredit karbon dan insentif keberlanjutan.",
+          "primary-cta": "Mulai Pemantauan Kebun",
+          "secondary-cta": "Lihat Cara Kerja",
+          "metadata": "Hektar kebun terpantau 45.200ha Petani & koperasi mitra 3.140 Akurasi tervalidasi lab ±4,2%"
+        },
+        "numbers": [
+          "45.200",
+          "3.140",
+          "±4,2",
+          "2026",
+          "3,82%",
+          "0,34",
+          "2024",
+          "6,1",
+          "18,7",
+          "31%",
+          "1.860"
+        ],
+        "contentWordCount": 68,
+        "residualWordCount": 48,
+        "residualSample": [
+          "buktikan",
+          "bukan",
+          "sekadar",
+          "janji",
+          "memadukan",
+          "verifikasi",
+          "petani",
+          "punya",
+          "data",
+          "diaudit",
+          "syarat",
+          "utama",
+          "mengakses",
+          "pasar"
+        ]
+      },
+      {
+        "label": "N2",
+        "slots": {
+          "eyebrow": "KARBON TANAH TERVERIFIKASI",
+          "heading": "Pantau karbon tanah kebun rakyat, dari akar sampai kredit.",
+          "description": "Rimbun memadukan sampel tanah lapangan dengan model satelit untuk mengukur stok karbon organik di kebun sawit dan kopi rakyat — memberi koperasi dan petani data yang bisa dipertanggungjawabkan saat bernegosiasi dengan pembeli karbon maupun offtaker komoditas.",
+          "primary-cta": "Jadwalkan Demo Lapangan",
+          "secondary-cta": "Lihat Metodologi Pengukuran",
+          "metadata": "18.420 ha Lahan perkebunan rakyat terpantau aktif 4.960 Petani mitra di 6 provinsi Sumatra & Kalimantan ±7,5% Margin galat pengukuran, diverifikasi pihak ketiga 92 hari Rata-rata siklus dari sampel tanah ke laporan kredit"
+        },
+        "numbers": [
+          "18.420",
+          "4.960",
+          "7,5%",
+          "44,2",
+          "2,1",
+          "1,4"
+        ],
+        "contentWordCount": 79,
+        "residualWordCount": 47,
+        "residualSample": [
+          "produk",
+          "metodologi",
+          "studi",
+          "kasus",
+          "terverifikasi",
+          "pantau",
+          "akar",
+          "kredit",
+          "memadukan",
+          "model",
+          "mengukur",
+          "stok",
+          "organik",
+          "sawit"
+        ]
+      },
+      {
+        "label": "N3",
+        "slots": {
+          "eyebrow": "PEMANTAUAN KARBON TANAH · PERKEBUNAN RAKYAT",
+          "heading": "Karbon di bawah kebun Anda, akhirnya bisa diukur dan dijual",
+          "description": "Rimbun memadukan sensor tanah, citra satelit, dan sampel laboratorium untuk menghitung stok karbon organik di kebun sawit, karet, dan kopi rakyat — lalu mengubahnya menjadi kredit karbon yang bisa diverifikasi pembeli internasional.",
+          "primary-cta": "Daftarkan Kebun Anda",
+          "secondary-cta": "Lihat Metodologi Pengukuran",
+          "metadata": "18.240ha kebun rakyat terpantau 6.114 petani di 4 provinsi ±0,4tCO2e/ha akurasi, 1.240 titik sampel lab Kerangka pengukuran mengacu pada Verra VM0042 dan baseline SOC SNI 8331:2018, diaudit pihak ketiga tiap dua musim tanam."
+        },
+        "numbers": [
+          "18.240",
+          "6.114",
+          "±0,4",
+          "1.240",
+          "0042",
+          "8331",
+          "2018",
+          "42,7",
+          "3,2"
+        ],
+        "contentWordCount": 69,
+        "residualWordCount": 48,
+        "residualSample": [
+          "bawah",
+          "akhirnya",
+          "diukur",
+          "dijual",
+          "memadukan",
+          "menghitung",
+          "stok",
+          "organik",
+          "sawit",
+          "karet",
+          "kopi",
+          "lalu",
+          "mengubahnya",
+          "menjadi"
+        ]
+      },
+      {
+        "label": "N4",
+        "slots": {
+          "eyebrow": "VERIFIKASI KARBON TANAH · PERKEBUNAN RAKYAT",
+          "heading": "Petakan karbon tanah kebun rakyat, dari akar hingga sertifikat.",
+          "description": "Rimbun memasangkan sensor tanah murah dan citra satelit dengan validasi lapangan petugas lokal, sehingga koperasi dan smallholder bisa membuktikan penyerapan karbon kebun mereka — lalu menukarnya jadi pendapatan tambahan yang terverifikasi.",
+          "primary-cta": "Mulai Pemantauan Kebun",
+          "secondary-cta": "Lihat Studi Kasus",
+          "metadata": "18.400ha luas kebun rakyat terpantau di 6 provinsi 312 koperasi & kelompok tani mitra aktif 96,4% akurasi validasi lapangan vs. sensor Rp 41M+ nilai kredit karbon tersalurkan ke petani"
+        },
+        "numbers": [
+          "18.400",
+          "312",
+          "96,4"
+        ],
+        "contentWordCount": 48,
+        "residualWordCount": 33,
+        "residualSample": [
+          "verifikasi",
+          "petakan",
+          "akar",
+          "sertifikat",
+          "memasangkan",
+          "murah",
+          "validasi",
+          "petugas",
+          "lokal",
+          "sehingga",
+          "smallholder",
+          "membuktikan",
+          "penyerapan",
+          "lalu"
+        ]
+      },
+      {
+        "label": "N5",
+        "slots": {
+          "eyebrow": "RIMBUN · PEMANTAUAN KARBON TANAH",
+          "heading": "Ukur karbon di bawah tanah, bukan sekadar tebakan perkebunan rakyat.",
+          "description": "Rimbun memadukan sensor tanah murah, citra satelit, dan model kalibrasi laboratorium untuk memberi petani dan koperasi bukti simpanan karbon yang bisa diverifikasi — siap dipakai untuk skema insentif dan pasar karbon.",
+          "primary-cta": "Mulai pemantauan lahan",
+          "secondary-cta": "Lihat metodologi",
+          "metadata": "18.400ha Lahan perkebunan rakyat terpantau 3.150+ Petani & koperasi mitra aktif ±4,2% MAE Akurasi model vs. sampel laboratorium 27kab. Kabupaten di Sumatra & Kalimantan"
+        },
+        "numbers": [
+          "18.400",
+          "3.150",
+          "±4,2%"
+        ],
+        "contentWordCount": 43,
+        "residualWordCount": 28,
+        "residualSample": [
+          "ukur",
+          "bawah",
+          "bukan",
+          "sekadar",
+          "tebakan",
+          "memadukan",
+          "murah",
+          "model",
+          "kalibrasi",
+          "memberi",
+          "petani",
+          "bukti",
+          "simpanan",
+          "diverifikasi"
+        ]
+      }
+    ],
+    "RO lima blok": [
+      {
+        "label": "RO1",
+        "slots": {
+          "eyebrow": "PEMANTAUAN KARBON TANAH",
+          "heading": "Karbon tanah kebun rakyat, kini terukur — bukan tertebak.",
+          "description": "Rimbun memadukan sensor lapangan dan citra satelit tervalidasi laboratorium, memetakan stok karbon tanah kebun sawit, karet, dan kopi rakyat.",
+          "primary-cta": "Jadwalkan Survei Karbon",
+          "secondary-cta": "Baca Metodologi",
+          "metadata": "18.600 ha LAHAN KEBUN RAKYAT TERPANTAU 4.100 PETANI MITRA TERDAFTAR ±3,8% MARGIN GALAT, TERVALIDASI LAB INDEPENDEN"
+        },
+        "numbers": [
+          "18.600",
+          "4.100",
+          "±3,8%"
+        ],
+        "contentWordCount": 55,
+        "residualWordCount": 36,
+        "residualSample": [
+          "kini",
+          "terukur",
+          "bukan",
+          "tertebak",
+          "memadukan",
+          "tervalidasi",
+          "memetakan",
+          "stok",
+          "sawit",
+          "karet",
+          "kopi",
+          "jadwalkan",
+          "survei",
+          "baca"
+        ]
+      },
+      {
+        "label": "RO2",
+        "slots": {
+          "eyebrow": "PEMANTAUAN KARBON TANAH",
+          "heading": "Karbon tanah kebun rakyat, terukur dan tepercaya.",
+          "description": "Rimbun memasang sensor tanah dan memverifikasi cadangan karbon di kebun sawit, karet, dan kopi rakyat — agar petani mendapat insentif karbon berbasis data, bukan taksiran kasar.",
+          "primary-cta": "Mulai pemantauan lahan",
+          "secondary-cta": "Lihat metodologi",
+          "metadata": "REKAM JEJAK 18.400 ha lahan kebun rakyat terpantau 1.240 kebun petani mitra aktif ±4% presisi tervalidasi laboratorium"
+        },
+        "numbers": [
+          "18.400",
+          "1.240",
+          "±4%"
+        ],
+        "contentWordCount": 35,
+        "residualWordCount": 24,
+        "residualSample": [
+          "terukur",
+          "tepercaya",
+          "memasang",
+          "memverifikasi",
+          "cadangan",
+          "sawit",
+          "karet",
+          "kopi",
+          "petani",
+          "mendapat",
+          "insentif",
+          "berbasis",
+          "data",
+          "bukan"
+        ]
+      },
+      {
+        "label": "RO3",
+        "slots": {
+          "eyebrow": "PERKEBUNAN RAKYAT · KARBON TANAH",
+          "heading": "Rimbun mengukur karbon tanah kebun rakyat, hektar demi hektar.",
+          "description": "Sensor tanah dan citra satelit kami memetakan cadangan karbon di kebun rakyat — data siap pakai untuk skema insentif iklim.",
+          "primary-cta": "Daftarkan Kebun Sekarang",
+          "secondary-cta": "Pelajari Metodologinya",
+          "metadata": "DIVALIDASI DI LAPANGAN 12.400 ha LAHAN KEBUN RAKYAT TERPANTAU 340+ KELOMPOK TANI MITRA DI 6 PROVINSI 96% AKURASI VALIDASI LAPANGAN ±4,2 tCO₂/ha PRESISI PENGUKURAN KARBON TANAH Divalidasi bersama penyuluh pertanian dan lembaga sertifikasi karbon independen."
+        },
+        "numbers": [
+          "12.400",
+          "340+",
+          "96%",
+          "±4,2"
+        ],
+        "contentWordCount": 44,
+        "residualWordCount": 30,
+        "residualSample": [
+          "mengukur",
+          "hektar",
+          "demi",
+          "memetakan",
+          "cadangan",
+          "data",
+          "siap",
+          "pakai",
+          "skema",
+          "insentif",
+          "iklim",
+          "daftarkan",
+          "sekarang",
+          "pelajari"
+        ]
+      },
+      {
+        "label": "RO4",
+        "slots": {
+          "eyebrow": "PEMANTAUAN KARBON TANAH",
+          "heading": "Tanah kebun Anda menyimpan karbon. Kini itu bisa dibuktikan.",
+          "description": "Rimbun memasang sensor tanah dan model pengukuran di kebun sawit, karet, dan kopi rakyat, lalu mengubah data itu menjadi laporan karbon yang siap dipakai untuk klaim dan insentif hijau.",
+          "primary-cta": "Mulai pemantauan kebun",
+          "secondary-cta": "Lihat metodologi",
+          "metadata": "1.240 ha KEBUN RAKYAT TERPANTAU 86 DESA DAMPINGAN ±3% AKURASI VS UJI LAB"
+        },
+        "numbers": [
+          "1.240",
+          "±3%"
+        ],
+        "contentWordCount": 36,
+        "residualWordCount": 25,
+        "residualSample": [
+          "menyimpan",
+          "kini",
+          "dibuktikan",
+          "memasang",
+          "model",
+          "sawit",
+          "karet",
+          "kopi",
+          "lalu",
+          "mengubah",
+          "data",
+          "menjadi",
+          "laporan",
+          "siap"
+        ]
+      },
+      {
+        "label": "RO5",
+        "slots": {
+          "eyebrow": "RIMBUN · KARBON TANAH PERKEBUNAN RAKYAT",
+          "heading": "Karbon tanah kebun rakyat, akhirnya terukur.",
+          "description": "Rimbun memantau kadar karbon tanah perkebunan rakyat secara berkala, memberi bukti terverifikasi untuk akses insentif karbon yang adil.",
+          "primary-cta": "Daftarkan Kebun Anda",
+          "secondary-cta": "Lihat Cara Kerja",
+          "metadata": "12.400 HEKTAR LAHAN TERPANTAU 3.200+ PETANI MITRA 94% AKURASI TERVALIDASI LAPANGAN"
+        },
+        "numbers": [
+          "12.400",
+          "3.200+",
+          "94%"
+        ],
+        "contentWordCount": 27,
+        "residualWordCount": 22,
+        "residualSample": [
+          "akhirnya",
+          "terukur",
+          "memantau",
+          "kadar",
+          "secara",
+          "berkala",
+          "memberi",
+          "bukti",
+          "terverifikasi",
+          "akses",
+          "insentif",
+          "adil",
+          "daftarkan",
+          "lihat"
+        ]
+      }
+    ],
+    "RK enam blok": [
+      {
+        "label": "RK1",
+        "slots": {
+          "eyebrow": "PEMANTAUAN KARBON TANAH",
+          "heading": "Karbon tanah kebun rakyat, terukur dan tepercaya.",
+          "description": "Rimbun mengukur karbon tanah lewat sampel inti tanah di titik acak berstrata, diuji laboratorium terakreditasi, dengan kunjungan lapangan tiap kuartal.",
+          "primary-cta": "Ajukan Pemantauan Kebun",
+          "secondary-cta": "Lihat Metodologi",
+          "metadata": "REKAM JEJAK 9.320 ha lahan kebun rakyat terpantau 1.106 kebun terdaftar ±3,1% margin galat pengukuran 2019 tahun mulai beroperasi Cakupan: Jambi dan Sumatra Selatan"
+        },
+        "numbers": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ],
+        "contentWordCount": 38,
+        "residualWordCount": 10,
+        "residualSample": [
+          "terukur",
+          "tepercaya",
+          "mengukur",
+          "lewat",
+          "ajukan",
+          "lihat",
+          "metodologi",
+          "rekam",
+          "jejak",
+          "cakupan"
+        ]
+      },
+      {
+        "label": "RK2",
+        "slots": {
+          "eyebrow": "RIMBUN · PEMANTAUAN KARBON TANAH PERKEBUNAN RAKYAT",
+          "heading": "Karbon tanah kebun rakyat, kini terukur.",
+          "description": "Rimbun mengambil sampel inti tanah di titik acak berstrata, menguji tiap sampel di laboratorium terakreditasi, dan mengunjungi kembali kebun setiap kuartal.",
+          "primary-cta": "Jadwalkan audit lahan",
+          "secondary-cta": "Lihat metodologinya",
+          "metadata": "RIMBUN DALAM ANGKA LAHAN KEBUN RAKYAT TERPANTAU 9.320 ha KEBUN TERDAFTAR 1.106 MARGIN GALAT PENGUKURAN ±3,1% TAHUN MULAI BEROPERASI 2019 WILAYAH KERJA: JAMBI DAN SUMATRA SELATAN"
+        },
+        "numbers": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ],
+        "contentWordCount": 39,
+        "residualWordCount": 12,
+        "residualSample": [
+          "kini",
+          "terukur",
+          "mengambil",
+          "menguji",
+          "mengunjungi",
+          "kembali",
+          "jadwalkan",
+          "audit",
+          "lihat",
+          "metodologinya",
+          "wilayah",
+          "kerja"
+        ]
+      },
+      {
+        "label": "RK3",
+        "slots": {
+          "eyebrow": "RIMBUN — PEMANTAUAN KARBON TANAH",
+          "heading": "Karbon tanah kebun rakyat, terpantau titik demi titik.",
+          "description": "Rimbun mengukur karbon tanah kebun rakyat di Jambi dan Sumatra Selatan: sampel inti tanah di titik acak berstrata, diuji laboratorium terakreditasi, dengan kunjungan lapangan tiap kuartal.",
+          "primary-cta": "Daftarkan Kebun Anda",
+          "secondary-cta": "Lihat Metodologi",
+          "metadata": "9.320 ha lahan kebun rakyat terpantau 1.106 kebun terdaftar ±3,1% margin galat pengukuran 2019 tahun mulai beroperasi"
+        },
+        "numbers": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ],
+        "contentWordCount": 43,
+        "residualWordCount": 5,
+        "residualSample": [
+          "demi",
+          "mengukur",
+          "daftarkan",
+          "lihat",
+          "metodologi"
+        ]
+      },
+      {
+        "label": "RK4",
+        "slots": {
+          "eyebrow": "RIMBUN · PEMANTAUAN KARBON TANAH",
+          "heading": "Karbon tanah kebun rakyat, terukur dan tepercaya",
+          "description": "Sampel inti tanah diambil di titik acak berstrata, diuji di laboratorium terakreditasi, dengan kunjungan lapangan tiap kuartal.",
+          "primary-cta": "Daftarkan Kebun Anda",
+          "secondary-cta": "Lihat Metodologi",
+          "metadata": "Beroperasi sejak 2019 di Jambi dan Sumatra Selatan."
+        },
+        "numbers": [
+          "2019",
+          "9.320",
+          "1.106",
+          "±3,1%"
+        ],
+        "contentWordCount": 35,
+        "residualWordCount": 8,
+        "residualSample": [
+          "terukur",
+          "tepercaya",
+          "diambil",
+          "daftarkan",
+          "lihat",
+          "metodologi",
+          "sejak",
+          "ringkasan"
+        ]
+      },
+      {
+        "label": "RK5",
+        "slots": {
+          "eyebrow": "RIMBUN — PEMANTAUAN KARBON TANAH",
+          "heading": "Karbon tanah kebun rakyat, terukur dan tercatat.",
+          "description": "Rimbun mengukur karbon tanah kebun rakyat lewat pengambilan sampel inti tanah di titik acak berstrata, diuji di laboratorium terakreditasi, dengan kunjungan lapangan tiap kuartal.",
+          "primary-cta": "Jadwalkan audit lahan",
+          "secondary-cta": "Lihat metodologi",
+          "metadata": "9.320 ha LAHAN KEBUN RAKYAT TERPANTAU 1.106 KEBUN TERDAFTAR ±3,1% MARGIN GALAT PENGUKURAN 2019 TAHUN MULAI BEROPERASI CAKUPAN PEMANTAUAN: JAMBI DAN SUMATRA SELATAN"
+        },
+        "numbers": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ],
+        "contentWordCount": 39,
+        "residualWordCount": 9,
+        "residualSample": [
+          "terukur",
+          "tercatat",
+          "mengukur",
+          "lewat",
+          "jadwalkan",
+          "audit",
+          "lihat",
+          "metodologi",
+          "cakupan"
+        ]
+      }
+    ],
+    "H manusia": [
+      {
+        "label": "H-alethia",
+        "slots": {
+          "eyebrow": null,
+          "heading": null,
+          "description": null,
+          "primary-cta": null,
+          "secondary-cta": null,
+          "metadata": null
+        },
+        "numbers": [
+          "4.3"
+        ],
+        "contentWordCount": 76,
+        "residualWordCount": 62,
+        "residualSample": [
+          "solutions",
+          "tech",
+          "company",
+          "resources",
+          "let",
+          "talk",
+          "where",
+          "ecosystem",
+          "science",
+          "enterprise",
+          "strategy",
+          "meet",
+          "know",
+          "impact"
+        ]
+      },
+      {
+        "label": "H-pachama",
+        "slots": {
+          "eyebrow": null,
+          "heading": null,
+          "description": null,
+          "primary-cta": null,
+          "secondary-cta": null,
+          "metadata": null
+        },
+        "numbers": [
+          "2026"
+        ],
+        "contentWordCount": 49,
+        "residualWordCount": 41,
+        "residualSample": [
+          "state",
+          "voluntary",
+          "carbon",
+          "market",
+          "here",
+          "explore",
+          "insights",
+          "now",
+          "why",
+          "direct",
+          "solutions",
+          "platform",
+          "resources",
+          "log"
+        ]
+      },
+      {
+        "label": "H-watershed",
+        "slots": {
+          "eyebrow": null,
+          "heading": null,
+          "description": null,
+          "primary-cta": null,
+          "secondary-cta": null,
+          "metadata": null
+        },
+        "numbers": [],
+        "contentWordCount": 79,
+        "residualWordCount": 60,
+        "residualSample": [
+          "guide",
+          "impact",
+          "corporate",
+          "footprint",
+          "manageable",
+          "this",
+          "shows",
+          "you",
+          "how",
+          "download",
+          "now",
+          "platform",
+          "solutions",
+          "resources"
+        ]
+      }
+    ],
+    "RA atom": [
+      {
+        "label": "RA1",
+        "slots": {
+          "eyebrow": "RIMBUN — PEMANTAUAN KARBON TANAH",
+          "heading": "Karbon tanah kebun rakyat, akhirnya terukur.",
+          "description": "Rimbun mengubah tanah kebun rakyat yang selama ini tak tercatat menjadi data karbon yang bisa dipercaya — untuk petani, koperasi, dan pembeli karbon.",
+          "primary-cta": "Jadwalkan Demo",
+          "secondary-cta": "Lihat Metodologi",
+          "metadata": "9.320 ha LAHAN KEBUN RAKYAT TERPANTAU 1.106 KEBUN TERDAFTAR ±3,1% MARGIN GALAT PENGUKURAN 2019 TAHUN MULAI BEROPERASI"
+        },
+        "numbers": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ],
+        "contentWordCount": 44,
+        "residualWordCount": 18,
+        "residualSample": [
+          "akhirnya",
+          "terukur",
+          "mengubah",
+          "selama",
+          "tercatat",
+          "menjadi",
+          "data",
+          "dipercaya",
+          "petani",
+          "pembeli",
+          "jadwalkan",
+          "demo",
+          "lihat",
+          "metodologi"
+        ]
+      },
+      {
+        "label": "RA2",
+        "slots": {
+          "eyebrow": "PEMANTAUAN KARBON TANAH",
+          "heading": "Karbon tanah kebun rakyat, terukur bukan ditebak.",
+          "description": "Rimbun memantau karbon di tanah perkebunan rakyat, dari sampel lapangan sampai laporan yang bisa diverifikasi.",
+          "primary-cta": "Ajukan pemantauan kebun",
+          "secondary-cta": "Lihat cara kerja",
+          "metadata": "9.320 ha LAHAN KEBUN RAKYAT TERPANTAU 1.106 KEBUN TERDAFTAR ±3,1% MARGIN GALAT PENGUKURAN 2019 TAHUN MULAI BEROPERASI CARA KERJA Sampel inti tanah Titik acak berstrata Laboratorium terakreditasi Kunjungan lapangan kuartalan Wilayah operasi: Jambi dan Sumatra Selatan"
+        },
+        "numbers": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ],
+        "contentWordCount": 42,
+        "residualWordCount": 13,
+        "residualSample": [
+          "terukur",
+          "bukan",
+          "ditebak",
+          "memantau",
+          "laporan",
+          "diverifikasi",
+          "ajukan",
+          "lihat",
+          "cara",
+          "kerja",
+          "kuartalan",
+          "wilayah",
+          "operasi"
+        ]
+      },
+      {
+        "label": "RA3",
+        "slots": {
+          "eyebrow": "PEMANTAUAN KARBON TANAH",
+          "heading": "Karbon tanah kebun rakyat, diukur — bukan ditaksir.",
+          "description": "Simpanan karbon tanah kebun rakyat kami ukur langsung di lapangan — bukan ditaksir dari jauh. Aktif di Jambi dan Sumatra Selatan.",
+          "primary-cta": "Mulai pemantauan",
+          "secondary-cta": "Lihat cara kerja",
+          "metadata": "9.320 ha Lahan kebun rakyat terpantau 1.106 Kebun terdaftar ±3,1% Margin galat pengukuran 2019 Tahun mulai beroperasi"
+        },
+        "numbers": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ],
+        "contentWordCount": 41,
+        "residualWordCount": 12,
+        "residualSample": [
+          "diukur",
+          "bukan",
+          "ditaksir",
+          "simpanan",
+          "ukur",
+          "langsung",
+          "jauh",
+          "aktif",
+          "kuartalan",
+          "lihat",
+          "cara",
+          "kerja"
+        ]
+      },
+      {
+        "label": "RA4",
+        "slots": {
+          "eyebrow": "RIMBUN — PEMANTAUAN KARBON TANAH",
+          "heading": "Karbon tanah kebun rakyat, terukur dari akar rumput.",
+          "description": "Rimbun memetakan cadangan karbon di 9.320 ha kebun rakyat lewat sampel inti tanah pada titik acak berstrata, diuji laboratorium terakreditasi.",
+          "primary-cta": "Daftarkan kebun Anda",
+          "secondary-cta": "Lihat metodologi",
+          "metadata": "Beroperasi sejak 2019 — aktif di Jambi dan Sumatra Selatan"
+        },
+        "numbers": [
+          "9.320",
+          "2019",
+          "1.106",
+          "±3,1%"
+        ],
+        "contentWordCount": 48,
+        "residualWordCount": 12,
+        "residualSample": [
+          "terukur",
+          "akar",
+          "rumput",
+          "memetakan",
+          "cadangan",
+          "lewat",
+          "daftarkan",
+          "lihat",
+          "metodologi",
+          "sejak",
+          "aktif",
+          "kuartalan"
+        ]
+      },
+      {
+        "label": "RA5",
+        "slots": {
+          "eyebrow": "PEMANTAUAN KARBON TANAH",
+          "heading": "Karbon tanah kebun rakyat, terukur bukan ditaksir.",
+          "description": "Rimbun memantau cadangan karbon tanah perkebunan rakyat di Jambi dan Sumatra Selatan, dari sampel di lapangan sampai laporan yang bisa diverifikasi.",
+          "primary-cta": "Jadwalkan audit lahan",
+          "secondary-cta": "Lihat metodologi",
+          "metadata": "9.320 ha lahan kebun rakyat terpantau di Jambi dan Sumatra Selatan, beroperasi sejak 2019."
+        },
+        "numbers": [
+          "9.320",
+          "2019.",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ],
+        "contentWordCount": 50,
+        "residualWordCount": 15,
+        "residualSample": [
+          "terukur",
+          "bukan",
+          "ditaksir",
+          "memantau",
+          "cadangan",
+          "laporan",
+          "diverifikasi",
+          "cara",
+          "kerja",
+          "kuartalan",
+          "jadwalkan",
+          "audit",
+          "lihat",
+          "metodologi"
+        ]
+      }
+    ]
+  },
+  "evidence": {
+    "N tanpa aturan": [
+      {
+        "pair": "N1×N3",
+        "slot": [
+          "eyebrow"
+        ],
+        "angka": []
+      },
+      {
+        "pair": "N1×N4",
+        "slot": [
+          "primary-cta"
+        ],
+        "angka": []
+      },
+      {
+        "pair": "N2×N3",
+        "slot": [
+          "secondary-cta"
+        ],
+        "angka": []
+      },
+      {
+        "pair": "N4×N5",
+        "slot": [],
+        "angka": [
+          "18.400"
+        ]
+      }
+    ],
+    "RO lima blok": [
+      {
+        "pair": "RO1×RO2",
+        "slot": [
+          "eyebrow"
+        ],
+        "angka": []
+      },
+      {
+        "pair": "RO1×RO4",
+        "slot": [
+          "eyebrow"
+        ],
+        "angka": []
+      },
+      {
+        "pair": "RO2×RO4",
+        "slot": [
+          "eyebrow",
+          "secondary-cta"
+        ],
+        "angka": [
+          "1.240"
+        ]
+      },
+      {
+        "pair": "RO3×RO5",
+        "slot": [],
+        "angka": [
+          "12.400"
+        ]
+      }
+    ],
+    "RK enam blok": [
+      {
+        "pair": "RK1×RK2",
+        "slot": [],
+        "angka": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ]
+      },
+      {
+        "pair": "RK1×RK3",
+        "slot": [
+          "secondary-cta"
+        ],
+        "angka": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ]
+      },
+      {
+        "pair": "RK1×RK4",
+        "slot": [
+          "heading",
+          "secondary-cta"
+        ],
+        "angka": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ]
+      },
+      {
+        "pair": "RK1×RK5",
+        "slot": [
+          "secondary-cta"
+        ],
+        "angka": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ]
+      },
+      {
+        "pair": "RK2×RK3",
+        "slot": [],
+        "angka": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ]
+      },
+      {
+        "pair": "RK2×RK4",
+        "slot": [],
+        "angka": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ]
+      },
+      {
+        "pair": "RK2×RK5",
+        "slot": [
+          "primary-cta"
+        ],
+        "angka": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ]
+      },
+      {
+        "pair": "RK3×RK4",
+        "slot": [
+          "primary-cta",
+          "secondary-cta"
+        ],
+        "angka": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ]
+      },
+      {
+        "pair": "RK3×RK5",
+        "slot": [
+          "eyebrow",
+          "secondary-cta"
+        ],
+        "angka": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ]
+      },
+      {
+        "pair": "RK4×RK5",
+        "slot": [
+          "secondary-cta"
+        ],
+        "angka": [
+          "2019",
+          "9.320",
+          "1.106",
+          "±3,1%"
+        ]
+      }
+    ],
+    "H manusia": [],
+    "RA atom": [
+      {
+        "pair": "RA1×RA2",
+        "slot": [],
+        "angka": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ]
+      },
+      {
+        "pair": "RA1×RA3",
+        "slot": [
+          "metadata"
+        ],
+        "angka": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ]
+      },
+      {
+        "pair": "RA1×RA4",
+        "slot": [
+          "eyebrow",
+          "secondary-cta"
+        ],
+        "angka": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ]
+      },
+      {
+        "pair": "RA1×RA5",
+        "slot": [
+          "secondary-cta"
+        ],
+        "angka": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ]
+      },
+      {
+        "pair": "RA2×RA3",
+        "slot": [
+          "eyebrow",
+          "secondary-cta"
+        ],
+        "angka": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ]
+      },
+      {
+        "pair": "RA2×RA4",
+        "slot": [],
+        "angka": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ]
+      },
+      {
+        "pair": "RA2×RA5",
+        "slot": [
+          "eyebrow"
+        ],
+        "angka": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ]
+      },
+      {
+        "pair": "RA3×RA4",
+        "slot": [],
+        "angka": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ]
+      },
+      {
+        "pair": "RA3×RA5",
+        "slot": [
+          "eyebrow"
+        ],
+        "angka": [
+          "9.320",
+          "1.106",
+          "±3,1%",
+          "2019"
+        ]
+      },
+      {
+        "pair": "RA4×RA5",
+        "slot": [
+          "secondary-cta"
+        ],
+        "angka": [
+          "9.320",
+          "2019",
+          "1.106",
+          "±3,1%"
+        ]
+      }
+    ]
+  },
+  "noiseFloor": {
+    "slotIdentical": 6,
+    "slotComparable": 6,
+    "identicalSlots": [
+      "eyebrow",
+      "heading",
+      "description",
+      "primary-cta",
+      "secondary-cta",
+      "metadata"
+    ],
+    "jaccard": 1,
+    "jaccardResidual": 1,
+    "bigramShared": 66,
+    "bigramResidual": 50,
+    "numberShared": 11,
+    "sharedNumbers": [
+      "45.200",
+      "3.140",
+      "±4,2",
+      "2026",
+      "3,82%",
+      "0,34",
+      "2024",
+      "6,1",
+      "18,7",
+      "31%",
+      "1.860"
+    ]
+  }
+}

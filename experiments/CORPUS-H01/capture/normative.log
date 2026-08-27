@@ -1,0 +1,16 @@
+node:internal/process/promises:332
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+page.goto: Timeout 90000ms exceeded.
+Call log:
+[2m  - navigating to "https://normative.io/", waiting until "networkidle"[22m
+
+    at /home/alvn/Documents/Riset/Workalign/experiments/tools/shot.js:88:11 {
+  log: [
+    '  - navigating to "https://normative.io/", waiting until "networkidle"'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v25.4.0

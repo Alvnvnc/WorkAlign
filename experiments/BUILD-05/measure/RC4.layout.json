@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgb(243, 240, 233)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, terukur dan tepercaya. Rimbun memantau karbon tanah di kebun sawit da"
+  },
+  "container": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, terukur dan tepercaya. Rimbun memantau karbon tanah di kebun sawit da"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 78,
+      "y": 185,
+      "width": 560,
+      "height": 15
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(176, 74, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(176, 74, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 218,
+      "width": 560,
+      "height": 168
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "700",
+      "lineHeight": "56.16px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah kebun rakyat, terukur dan tepercaya."
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 411,
+      "width": 420,
+      "height": 79
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun memantau karbon tanah di kebun sawit dan kakao rakyat secara berkala, menghasilkan data yang siap diverifikasi pe"
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 520,
+      "width": 560,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan Demo Lihat Metodologi"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 521,
+      "width": 198,
+      "height": 56
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(176, 74, 30)",
+      "borderRadius": "999px",
+      "border": "0px none rgb(243, 240, 233)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan Demo"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 294,
+      "y": 520,
+      "width": 198,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(28, 35, 30, 0.28)",
+      "textAlign": "start"
+    },
+    "text": "Lihat Metodologi"
+  },
+  "metadata": {
+    "box": {
+      "x": 78,
+      "y": 620,
+      "width": 560,
+      "height": 95
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "18.500 ha KEBUN RAKYAT TERPANTAU 3 Tahun DATA LAPANGAN BERKELANJUTAN ±4% MARGIN GALAT PENGUKURAN"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

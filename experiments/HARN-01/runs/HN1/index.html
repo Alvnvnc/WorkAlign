@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  :root{
+    --ground:rgb(243,240,233);
+    --ink:rgb(28,35,30);
+    --muted:rgb(106,112,102);
+    --accent:rgb(176,74,30);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;background:var(--ground);}
+  body{
+    font-family:'Adwaita Sans',sans-serif;
+    font-size:17px;
+    letter-spacing:0;
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{text-decoration:none;color:inherit;}
+
+  section[data-el="section"]{
+    position:relative;
+    width:100%;
+    min-height:900px;
+    display:flex;
+    align-items:stretch;
+    justify-content:center;
+    padding:42px 78px;
+    overflow:hidden;
+    background:var(--ground);
+  }
+
+  .backdrop{
+    position:absolute;
+    inset:0;
+    z-index:0;
+    pointer-events:none;
+  }
+  .backdrop svg{width:100%;height:100%;display:block;}
+
+  div[data-el="container"]{
+    position:relative;
+    z-index:1;
+    width:100%;
+    max-width:1284px;
+    margin:0 auto;
+    display:flex;
+    flex-direction:row;
+    align-items:stretch;
+    gap:42px;
+  }
+
+  .content-col{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    flex:1 1 auto;
+    min-width:0;
+  }
+
+  .copy{
+    display:flex;
+    flex-direction:column;
+    gap:24px;
+  }
+
+  span[data-el="eyebrow"]{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    font-size:13px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--muted);
+    font-weight:600;
+  }
+  span[data-el="eyebrow"]::before{
+    content:"";
+    width:6px;
+    height:6px;
+    border-radius:999px;
+    background:var(--accent);
+    flex:none;
+  }
+
+  h1[data-el="heading"]{
+    margin:0;
+    max-width:760px;
+    font-family:'C059',serif;
+    font-size:52px;
+    line-height:1.1;
+    letter-spacing:-0.035em;
+    font-weight:700;
+    color:var(--ink);
+  }
+
+  p[data-el="description"]{
+    margin:0;
+    max-width:420px;
+    font-size:17px;
+    line-height:1.55;
+    letter-spacing:0;
+    color:var(--ink);
+  }
+
+  div[data-el="button-group"]{
+    display:flex;
+    align-items:center;
+    gap:18px;
+  }
+
+  a[data-el="primary-cta"]{
+    display:inline-flex;
+    align-items:center;
+    padding:18px 30px;
+    border-radius:999px;
+    background:var(--accent);
+    color:var(--ground);
+    font-size:17px;
+    letter-spacing:0;
+    font-weight:600;
+  }
+
+  a[data-el="secondary-cta"]{
+    display:inline-flex;
+    align-items:center;
+    padding:18px 30px;
+    border-radius:999px;
+    background:transparent;
+    border:1px solid var(--ink);
+    color:var(--ink);
+    font-size:17px;
+    letter-spacing:0;
+    font-weight:600;
+  }
+
+  div[data-el="metadata"]{
+    display:flex;
+    align-items:stretch;
+    gap:42px;
+  }
+  .metric{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    padding-left:24px;
+    border-left:1px solid rgba(28,35,30,0.18);
+  }
+  .metric:first-child{
+    padding-left:0;
+    border-left:none;
+  }
+  .metric-value{
+    font-size:26px;
+    letter-spacing:-0.015em;
+    font-weight:600;
+    color:var(--ink);
+  }
+  .metric-label{
+    font-size:11px;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+
+  .visual-col{
+    display:flex;
+    flex-direction:column;
+    flex:0 0 560px;
+    min-width:0;
+  }
+
+  .plot-panel{
+    position:relative;
+    flex:1;
+    border-radius:5px;
+    overflow:hidden;
+    background:var(--ground);
+    border:1px solid rgba(28,35,30,0.14);
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    padding:30px;
+    gap:24px;
+  }
+  .plot-panel .texture{
+    position:absolute;
+    inset:0;
+    z-index:0;
+    pointer-events:none;
+  }
+  .plot-panel .texture svg{width:100%;height:100%;display:block;}
+
+  .panel-tag{
+    position:relative;
+    z-index:1;
+    align-self:flex-start;
+    padding:6px 12px;
+    border-radius:999px;
+    background:var(--ground);
+    border:1px solid rgba(28,35,30,0.16);
+    font-size:11px;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+
+  .plot-grid{
+    position:relative;
+    z-index:1;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    grid-auto-rows:66px;
+    gap:12px;
+  }
+  .plot-cell{
+    border-radius:5px;
+    border:1.5px solid rgba(28,35,30,0.3);
+    background:rgba(28,35,30,0.06);
+  }
+  .plot-cell.mid{background:rgba(28,35,30,0.14);}
+  .plot-cell.high{background:rgba(28,35,30,0.24);}
+  .plot-cell.flag{
+    background:var(--accent);
+    border-color:var(--accent);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:10px;
+    letter-spacing:0.14em;
+    color:var(--ground);
+  }
+
+  .panel-stat{
+    position:relative;
+    z-index:1;
+    align-self:flex-start;
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    padding:12px 18px;
+    border-radius:5px;
+    background:var(--ground);
+    border:1px solid rgba(28,35,30,0.16);
+  }
+  .panel-stat .value{
+    font-size:17px;
+    letter-spacing:0;
+    font-weight:600;
+    color:var(--ink);
+  }
+  .panel-stat .unit{
+    font-size:10px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+</style>
+</head>
+<body>
+<section data-el="section">
+  <div class="backdrop" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="vign" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="rgb(28,35,30)" stop-opacity="0"/>
+          <stop offset="100%" stop-color="rgb(28,35,30)" stop-opacity="0.05"/>
+        </linearGradient>
+      </defs>
+      <rect width="1440" height="900" fill="rgb(243,240,233)"/>
+      <rect width="1440" height="900" fill="url(#vign)"/>
+      <g fill="none" stroke="rgb(28,35,30)" stroke-width="2" opacity="0.22">
+        <path d="M-40,120 C 260,60 520,170 820,110 S 1300,150 1480,90"/>
+        <path d="M-40,230 C 300,170 560,270 860,210 S 1320,250 1480,200"/>
+        <path d="M-40,340 C 280,290 540,380 840,320 S 1310,350 1480,300"/>
+        <path d="M-40,460 C 260,410 560,500 860,440 S 1330,470 1480,420"/>
+        <path d="M-40,580 C 300,530 560,620 860,560 S 1320,600 1480,540"/>
+        <path d="M-40,700 C 280,650 540,740 840,680 S 1310,710 1480,660"/>
+        <path d="M-40,820 C 260,780 560,860 860,800 S 1330,830 1480,780"/>
+      </g>
+      <g fill="rgb(28,35,30)" opacity="0.3">
+        <circle cx="180" cy="180" r="3"/>
+        <circle cx="420" cy="360" r="3"/>
+        <circle cx="260" cy="520" r="3"/>
+        <circle cx="560" cy="680" r="3"/>
+        <circle cx="90" cy="700" r="3"/>
+        <circle cx="700" cy="240" r="3"/>
+      </g>
+    </svg>
+  </div>
+
+  <div data-el="container">
+    <div class="content-col">
+      <div class="copy">
+        <span data-el="eyebrow">Pemantauan Karbon Tanah</span>
+        <h1 data-el="heading">Karbon tanah yang bisa dibuktikan, petak demi petak</h1>
+        <p data-el="description">Rimbun memantau simpanan karbon tanah di perkebunan rakyat lewat sensor lapangan dan citra satelit, sehingga setiap ton karbon punya bukti yang bisa diaudit.</p>
+        <div data-el="button-group">
+          <a data-el="primary-cta" href="#mulai">Mulai pemantauan</a>
+          <a data-el="secondary-cta" href="#metodologi">Lihat metodologi</a>
+        </div>
+      </div>
+      <div data-el="metadata">
+        <div class="metric">
+          <span class="metric-value">18.400 ha</span>
+          <span class="metric-label">Lahan terpantau</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">1.240+</span>
+          <span class="metric-label">Perkebunan rakyat</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">99,2%</span>
+          <span class="metric-label">Akurasi terverifikasi</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="visual-col">
+      <div class="plot-panel">
+        <div class="texture" aria-hidden="true">
+          <svg viewBox="0 0 560 816" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="panelVign" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="rgb(28,35,30)" stop-opacity="0"/>
+                <stop offset="100%" stop-color="rgb(28,35,30)" stop-opacity="0.06"/>
+              </linearGradient>
+            </defs>
+            <rect width="560" height="816" fill="rgb(243,240,233)"/>
+            <rect width="560" height="816" fill="url(#panelVign)"/>
+            <g stroke="rgb(28,35,30)" stroke-width="1" opacity="0.12">
+              <path d="M0,102 H560"/>
+              <path d="M0,204 H560"/>
+              <path d="M0,306 H560"/>
+              <path d="M0,408 H560"/>
+              <path d="M0,510 H560"/>
+              <path d="M0,612 H560"/>
+              <path d="M0,714 H560"/>
+              <path d="M140,0 V816"/>
+              <path d="M280,0 V816"/>
+              <path d="M420,0 V816"/>
+            </g>
+          </svg>
+        </div>
+
+        <span class="panel-tag">Citra petak · diperbarui harian</span>
+
+        <div class="plot-grid">
+          <div class="plot-cell"></div>
+          <div class="plot-cell mid"></div>
+          <div class="plot-cell"></div>
+          <div class="plot-cell high"></div>
+          <div class="plot-cell mid"></div>
+          <div class="plot-cell flag">A-12</div>
+          <div class="plot-cell"></div>
+          <div class="plot-cell mid"></div>
+          <div class="plot-cell high"></div>
+          <div class="plot-cell"></div>
+          <div class="plot-cell flag">C-04</div>
+          <div class="plot-cell mid"></div>
+        </div>
+
+        <div class="panel-stat">
+          <span class="value">4,8 tCO₂e/ha</span>
+          <span class="unit">Median karbon tanah per petak</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>

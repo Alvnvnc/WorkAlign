@@ -1,0 +1,65 @@
+{
+  "S1": {
+    "innerWidth": 1284,
+    "contentHeight": 446,
+    "bands": 107,
+    "declaredSpan": 1,
+    "fill": 0.8225,
+    "sidedness": 0.1433,
+    "occupancy": 0.6081
+  },
+  "S2": {
+    "innerWidth": 1284,
+    "contentHeight": 922,
+    "bands": 211,
+    "declaredSpan": 0.9759,
+    "fill": 0.7288,
+    "sidedness": 0.2171,
+    "occupancy": 0.5316
+  },
+  "S3": {
+    "innerWidth": 1128,
+    "contentHeight": 562,
+    "bands": 120,
+    "declaredSpan": 0.9725,
+    "fill": 0.7558,
+    "sidedness": 0.2476,
+    "occupancy": 0.5133
+  },
+  "R1": {
+    "innerWidth": 760,
+    "contentHeight": 510,
+    "bands": 89,
+    "declaredSpan": 1,
+    "fill": 0.7095,
+    "sidedness": 0.2905,
+    "occupancy": 0.4508
+  },
+  "R2": {
+    "innerWidth": 720,
+    "contentHeight": 471,
+    "bands": 87,
+    "declaredSpan": 1,
+    "fill": 0.7202,
+    "sidedness": 0.2798,
+    "occupancy": 0.4766
+  },
+  "v1(kosong)": {
+    "innerWidth": 972,
+    "contentHeight": 554,
+    "bands": 89,
+    "declaredSpan": 0.8025,
+    "fill": 0.7454,
+    "sidedness": 0.3907,
+    "occupancy": 0.3444
+  },
+  "v2(terisi)": {
+    "innerWidth": 972,
+    "contentHeight": 554,
+    "bands": 106,
+    "declaredSpan": 1,
+    "fill": 0.7737,
+    "sidedness": 0.2263,
+    "occupancy": 0.4806
+  }
+}

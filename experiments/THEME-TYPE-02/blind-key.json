@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "phase": "B",
+  "status": "sealed-until-human-verdict",
+  "mapping": {
+    "S01": "t1n",
+    "S02": "t0n",
+    "S03": "t0g",
+    "S04": "t1g"
+  }
+}

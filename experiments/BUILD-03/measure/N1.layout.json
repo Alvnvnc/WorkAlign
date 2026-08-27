@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(243, 239, 225)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(243, 239, 225)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun PEMANTAUAN KARBON TANAH · PERKEBUNAN RAKYAT Buktikan karbon di tanah kebun Anda, bukan sekadar janji Rimbun memad"
+  },
+  "container": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(243, 239, 225)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(243, 239, 225)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · PERKEBUNAN RAKYAT Buktikan karbon di tanah kebun Anda, bukan sekadar janji Rimbun memadukan se"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 64,
+      "y": 215,
+      "width": 435,
+      "height": 30
+    },
+    "styles": {
+      "fontSize": "12.5px",
+      "fontWeight": "700",
+      "lineHeight": "normal",
+      "color": "rgb(199, 217, 154)",
+      "backgroundColor": "rgba(124, 143, 74, 0.14)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(156, 177, 102, 0.35)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · PERKEBUNAN RAKYAT"
+  },
+  "heading": {
+    "box": {
+      "x": 64,
+      "y": 267,
+      "width": 618,
+      "height": 177
+    },
+    "styles": {
+      "fontSize": "54px",
+      "fontWeight": "700",
+      "lineHeight": "58.86px",
+      "color": "rgb(250, 248, 240)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(250, 248, 240)",
+      "textAlign": "start"
+    },
+    "text": "Buktikan karbon di tanah kebun Anda, bukan sekadar janji"
+  },
+  "description": {
+    "box": {
+      "x": 64,
+      "y": 467,
+      "width": 612,
+      "height": 119
+    },
+    "styles": {
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "29.7px",
+      "color": "rgba(243, 239, 225, 0.68)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgba(243, 239, 225, 0.68)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun memadukan sensor tanah, citra satelit, dan verifikasi lapangan agar petani dan koperasi perkebunan rakyat punya d"
+  },
+  "button-group": {
+    "box": {
+      "x": 64,
+      "y": 624,
+      "width": 475,
+      "height": 50
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(243, 239, 225)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(243, 239, 225)",
+      "textAlign": "start"
+    },
+    "text": "Mulai Pemantauan Kebun Lihat Cara Kerja"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 64,
+      "y": 625,
+      "width": 268,
+      "height": 48
+    },
+    "styles": {
+      "fontSize": "15.5px",
+      "fontWeight": "700",
+      "lineHeight": "normal",
+      "color": "rgb(32, 19, 4)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "10px",
+      "border": "0px none rgb(32, 19, 4)",
+      "textAlign": "start"
+    },
+    "text": "Mulai Pemantauan Kebun"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 350,
+      "y": 624,
+      "width": 189,
+      "height": 50
+    },
+    "styles": {
+      "fontSize": "15.5px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(243, 239, 225)",
+      "backgroundColor": "rgba(243, 239, 225, 0.03)",
+      "borderRadius": "10px",
+      "border": "1px solid rgba(243, 239, 225, 0.14)",
+      "textAlign": "start"
+    },
+    "text": "Lihat Cara Kerja"
+  },
+  "metadata": {
+    "box": {
+      "x": 64,
+      "y": 720,
+      "width": 560,
+      "height": 84
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(243, 239, 225)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "Hektar kebun terpantau 45.200ha Petani & koperasi mitra 3.140 Akurasi tervalidasi lab ±4,2%"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

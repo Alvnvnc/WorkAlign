@@ -1,0 +1,227 @@
+{
+ "_apa": "vonis mentah hakim Gemini JUDGE-07 (konsep01-s1)",
+ "_PERINGATAN": "BUKAN vonis manusia. TIDAK PERNAH menimpa verdict Alvn.",
+ "model": "google/gemini-3.1-pro-preview",
+ "invokasi": 4,
+ "pertanyaan": "mana yang lebih authored / lebih sedikit terasa generic AI?",
+ "_manifes_sha256": "0f2ed13d44d2698224722a557e43f1bca7c1392bbce7342beea7fea8a3119d71",
+ "hasil": {
+  "KS1-1": [
+   {
+    "pilih": "A",
+    "p_A": 0.95
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.85
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.85
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.99
+   }
+  ],
+  "KS1-2": [
+   {
+    "pilih": "A",
+    "p_A": 0.95
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.88
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.95
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.9
+   }
+  ],
+  "KS1-3": [
+   {
+    "pilih": "A",
+    "p_A": 0.95
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.85
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.9
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   }
+  ],
+  "KS1-4": [
+   {
+    "pilih": "B",
+    "p_A": 0.25
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.95
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.05
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.85
+   }
+  ],
+  "KS1-5": [
+   {
+    "pilih": "A",
+    "p_A": 0.95
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.95
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.95
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.95
+   }
+  ],
+  "KS1-6": [
+   {
+    "pilih": "A",
+    "p_A": 0.85
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.9
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.15
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.05
+   }
+  ],
+  "KS1-7": [
+   {
+    "pilih": "A",
+    "p_A": 0.95
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.95
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.95
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.95
+   }
+  ],
+  "KS1-8": [
+   {
+    "pilih": "B",
+    "p_A": 0.15
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.15
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.15
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.05
+   }
+  ],
+  "KS1-9": [
+   {
+    "pilih": "B",
+    "p_A": 0.15
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.05
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.15
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   }
+  ],
+  "KS1-10": [
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.65
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   }
+  ],
+  "KS1-11": [
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   }
+  ],
+  "KS1-12": [
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   }
+  ]
+ },
+ "gagal": []
+}

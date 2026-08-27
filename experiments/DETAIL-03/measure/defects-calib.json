@@ -1,0 +1,114 @@
+{
+  "RD1": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "RD2": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "RD3": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [
+      {
+        "kind": "wrap",
+        "parent": "metadata",
+        "rows": [
+          2,
+          1
+        ],
+        "items": [
+          "div",
+          "div",
+          "div"
+        ],
+        "text": "1.240\n            Kebun terpantau\n          \n   "
+      }
+    ],
+    "belowFoldScope": "hero",
+    "total": 1
+  },
+  "RD4": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "RD5": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [
+      {
+        "kind": "tinggiTimpang",
+        "parent": "metadata",
+        "heights": [
+          51,
+          51,
+          85
+        ],
+        "lineHeight": 20,
+        "items": [
+          "div",
+          "div",
+          "div"
+        ],
+        "text": "48.200 ha\n            Lahan terpantau\n          "
+      }
+    ],
+    "belowFoldScope": "hero",
+    "total": 1
+  },
+  "RT1": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "RT2": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "RT3": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "RT4": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "RT5": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  }
+}

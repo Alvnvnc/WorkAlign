@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "command": "node experiments/TYPE-COLOR-02/audit.js",
+  "inputs_sha256": {
+    "lock": "703d71538b97db62e4808705e657a518d1e27c17b64fd8a43c49a719ac443a8f",
+    "type_color_01_captures": "15035e54b5a722cc11bcd7a9b42788f15c31716cf5dd6e296730ced684ef519d",
+    "glyph_receipt": "8f96570120a965dd1ba6ee0699844df45f6df4256381a42418d6a93ad7185094",
+    "auditor": "0a82a262e1de48c496090af0a7da30baac40f236d58fd712961c7e75546a8991"
+  },
+  "imported_guards": {
+    "capture_stable": true,
+    "color_geometry_invariant": true,
+    "no_render_errors": true,
+    "no_horizontal_overflow": true,
+    "all_color_roles_resolve": true,
+    "all_font_roles_resolve": true
+  },
+  "screenshot_checks": [
+    {
+      "arm": "t0c0",
+      "viewport": "desktop",
+      "replicate": 1,
+      "file": "experiments/TYPE-COLOR-01/render/t0c0-desktop-replicate-1.png",
+      "expected_sha256": "7de6ea0321f78ef5235130148c554167946c73c8d329add24034779a2c0bb736",
+      "actual_sha256": "7de6ea0321f78ef5235130148c554167946c73c8d329add24034779a2c0bb736",
+      "matched": true
+    },
+    {
+      "arm": "t0c0",
+      "viewport": "desktop",
+      "replicate": 2,
+      "file": "experiments/TYPE-COLOR-01/render/t0c0-desktop-replicate-2.png",
+      "expected_sha256": "7de6ea0321f78ef5235130148c554167946c73c8d329add24034779a2c0bb736",
+      "actual_sha256": "7de6ea0321f78ef5235130148c554167946c73c8d329add24034779a2c0bb736",
+      "matched": true
+    },
+    {
+      "arm": "t0c0",
+      "viewport": "mobile",
+      "replicate": 1,
+      "file": "experiments/TYPE-COLOR-01/render/t0c0-mobile-replicate-1.png",
+      "expected_sha256": "d6c220ec6e8d009f93674ccc0bdf34b21cfb78075d616dfaefd78571cc923c3b",
+      "actual_sha256": "d6c220ec6e8d009f93674ccc0bdf34b21cfb78075d616dfaefd78571cc923c3b",
+      "matched": true
+    },
+    {
+      "arm": "t0c1",
+      "viewport": "desktop",
+      "replicate": 1,
+      "file": "experiments/TYPE-COLOR-01/render/t0c1-desktop-replicate-1.png",
+      "expected_sha256": "c4717e4daea188f501dc40e1b532e5cd1e2a82b80246954c85e58d32acf97391",
+      "actual_sha256": "c4717e4daea188f501dc40e1b532e5cd1e2a82b80246954c85e58d32acf97391",
+      "matched": true
+    },
+    {
+      "arm": "t0c1",
+      "viewport": "desktop",
+      "replicate": 2,
+      "file": "experiments/TYPE-COLOR-01/render/t0c1-desktop-replicate-2.png",
+      "expected_sha256": "c4717e4daea188f501dc40e1b532e5cd1e2a82b80246954c85e58d32acf97391",
+      "actual_sha256": "c4717e4daea188f501dc40e1b532e5cd1e2a82b80246954c85e58d32acf97391",
+      "matched": true
+    },
+    {
+      "arm": "t0c1",
+      "viewport": "mobile",
+      "replicate": 1,
+      "file": "experiments/TYPE-COLOR-01/render/t0c1-mobile-replicate-1.png",
+      "expected_sha256": "f72d3e08d3696dee0a854cd2edf06a55b61df5b0460265144f7d08983568413f",
+      "actual_sha256": "f72d3e08d3696dee0a854cd2edf06a55b61df5b0460265144f7d08983568413f",
+      "matched": true
+    },
+    {
+      "arm": "t1c0",
+      "viewport": "desktop",
+      "replicate": 1,
+      "file": "experiments/TYPE-COLOR-01/render/t1c0-desktop-replicate-1.png",
+      "expected_sha256": "1a6ab64c6a24f762af3e4045f3836279886abebe12d76d3c9023aa3540b6f596",
+      "actual_sha256": "1a6ab64c6a24f762af3e4045f3836279886abebe12d76d3c9023aa3540b6f596",
+      "matched": true
+    },
+    {
+      "arm": "t1c0",
+      "viewport": "desktop",
+      "replicate": 2,
+      "file": "experiments/TYPE-COLOR-01/render/t1c0-desktop-replicate-2.png",
+      "expected_sha256": "1a6ab64c6a24f762af3e4045f3836279886abebe12d76d3c9023aa3540b6f596",
+      "actual_sha256": "1a6ab64c6a24f762af3e4045f3836279886abebe12d76d3c9023aa3540b6f596",
+      "matched": true
+    },
+    {
+      "arm": "t1c0",
+      "viewport": "mobile",
+      "replicate": 1,
+      "file": "experiments/TYPE-COLOR-01/render/t1c0-mobile-replicate-1.png",
+      "expected_sha256": "c7247e1d94bd21997758729cb0f39f571e6c666ac295e66363ebeb031d688901",
+      "actual_sha256": "c7247e1d94bd21997758729cb0f39f571e6c666ac295e66363ebeb031d688901",
+      "matched": true
+    },
+    {
+      "arm": "t1c1",
+      "viewport": "desktop",
+      "replicate": 1,
+      "file": "experiments/TYPE-COLOR-01/render/t1c1-desktop-replicate-1.png",
+      "expected_sha256": "c76844bb2f268750af855ea12626a209c575c9a9c76f672ac734c16243696a40",
+      "actual_sha256": "c76844bb2f268750af855ea12626a209c575c9a9c76f672ac734c16243696a40",
+      "matched": true
+    },
+    {
+      "arm": "t1c1",
+      "viewport": "desktop",
+      "replicate": 2,
+      "file": "experiments/TYPE-COLOR-01/render/t1c1-desktop-replicate-2.png",
+      "expected_sha256": "c76844bb2f268750af855ea12626a209c575c9a9c76f672ac734c16243696a40",
+      "actual_sha256": "c76844bb2f268750af855ea12626a209c575c9a9c76f672ac734c16243696a40",
+      "matched": true
+    },
+    {
+      "arm": "t1c1",
+      "viewport": "mobile",
+      "replicate": 1,
+      "file": "experiments/TYPE-COLOR-01/render/t1c1-mobile-replicate-1.png",
+      "expected_sha256": "bc928d8acfbc719f7d74b6f36fb34ff27754378217869ad943b04e1729a756e9",
+      "actual_sha256": "bc928d8acfbc719f7d74b6f36fb34ff27754378217869ad943b04e1729a756e9",
+      "matched": true
+    }
+  ],
+  "glyph_shape_proof": {
+    "method": "fixed 800x150 raster; exact RGB pixel comparison; no difference threshold",
+    "noise_floor": "two independent PNG captures per declared and generic stack must be byte-identical",
+    "negative_control": {
+      "id": "negative-missing-mono",
+      "kind": "negative",
+      "declared_stack": "\"Definitely Missing TYPE COLOR 02\", monospace",
+      "generic": "monospace",
+      "font_path": null,
+      "font_sha256": null,
+      "document_fonts_check": true,
+      "capture_floor": {
+        "declared_byte_identical": true,
+        "generic_byte_identical": true,
+        "declared_sha256": "f1618eb024fe66c96f752efa6cbc5f6ca1edde2c6758183c0456d18f4d0407f0",
+        "generic_sha256": "f1618eb024fe66c96f752efa6cbc5f6ca1edde2c6758183c0456d18f4d0407f0"
+      },
+      "raster": {
+        "width": 800,
+        "height": 150,
+        "pixels": 120000,
+        "different_pixels": 0,
+        "absolute_channel_delta": 0,
+        "byte_identical_raster": true
+      },
+      "expectation_passed": true
+    },
+    "positive": {
+      "positive-c059": {
+        "different_pixels": 19703,
+        "capture_floor": {
+          "declared_byte_identical": true,
+          "generic_byte_identical": true,
+          "declared_sha256": "fa70fa723698de974fc4c5c95a22aa551647acfd1b835b5e68a5c3cd3b2874d1",
+          "generic_sha256": "a969b58382ef211dc21da0070dd4d25a1fbc20cc0536bb43489471eaec7ca943"
+        },
+        "expectation_passed": true,
+        "document_fonts_check": true
+      },
+      "positive-adwaita": {
+        "different_pixels": 17626,
+        "capture_floor": {
+          "declared_byte_identical": true,
+          "generic_byte_identical": true,
+          "declared_sha256": "44b2f80d15b3877030ec2459b63e4013ac795cc1274f7da3ea1a5bf40922ebaa",
+          "generic_sha256": "2740d9231493a13bb1d5ae38efd79f5253964f371b0685fdd329fe0be7772303"
+        },
+        "expectation_passed": true,
+        "document_fonts_check": true
+      },
+      "positive-jetbrains-mono": {
+        "different_pixels": 10235,
+        "capture_floor": {
+          "declared_byte_identical": true,
+          "generic_byte_identical": true,
+          "declared_sha256": "64441215e16922d74dd3b8f2eadaef50f50d7d9a52346620d08d9511307af0f3",
+          "generic_sha256": "f1618eb024fe66c96f752efa6cbc5f6ca1edde2c6758183c0456d18f4d0407f0"
+        },
+        "expectation_passed": true,
+        "document_fonts_check": true
+      }
+    }
+  },
+  "combined_font_proof": {
+    "c059": true,
+    "adwaita_sans": true,
+    "jetbrains_mono": true,
+    "computed_roles_match_treatment": true
+  },
+  "validity": {
+    "conformance_rerun_passed": true,
+    "imported_guards_passed": true,
+    "screenshots_match_receipt": true,
+    "combined_font_proof_passed": true
+  },
+  "status": "pass",
+  "selector_open": true,
+  "aggregate_score": null
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "phase": "locked-before-first-capture",
+  "locked_at": "2026-08-11T11:04:52.724Z",
+  "command": "node experiments/TYPE-COLOR-01/freeze.js",
+  "freezer_sha256": "01690cce9437841f6fbb941dfb42b85b9af19abf6091b4e5ee329ac5a6f0b914",
+  "frozen_files_sha256": {
+    "experiments/TYPE-COLOR-01/protocol.md": "5fcd5474213471a1a812e91cae687e8718475200fe6d8f68622cee4cb76e8c2a",
+    "experiments/TYPE-COLOR-01/treatments.json": "1d170c69a0791bb665d7f360deffe3d6e468dd825414e6f1c304b096a748fb19",
+    "experiments/TYPE-COLOR-01/specimen.html": "610d76bbfc78aca28032154bfc71fa9bcc79dce9f2709ca8db1c77d0447c5642",
+    "experiments/TYPE-COLOR-01/capture.js": "8d7835ee19da9c70dfa5b7a8d9df23b7d3bfd4506e681b45b6d4be935198b06b",
+    "experiments/COLOR-03/arm-a1.css": "096d8dffdd9bfba997de753abe9503589dbbd0df28e0207907f6a5af6288126a",
+    "experiments/COLOR-03/arm-b.css": "976b5fe3dc6df7ee7ddaceade1adf2e94ab8cf72bac439553d8bfc5e7570561c",
+    "experiments/COLOR-03/system.json": "75326bc42870304d5575b8ccc7c4d3a2c45cbc2acf2c5e9ee186ec9e54638ff5",
+    "experiments/COLOR-03/thresholds.json": "4c3a3991f1d7272768d27e1ada3c759410dd73a820fa532558e12c7cbac995f9",
+    "experiments/tools/font-fallback-check.js": "befc7287276464217ac7e231bcb42103fd30fe5605e74e3974725d20040c1619",
+    "/usr/share/fonts/gsfonts/C059-Roman.otf": "e00cc7b88f0cf25ae43f0e48de39d0043fe042b55719a3ac32669ab3369542ec",
+    "/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf": "8381c33b9a44f066f2b99dba3d416a2342891e28c956a35dfd8d16ee2987e6d4",
+    "/usr/share/fonts/TTF/JetBrainsMono-Regular.ttf": "a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f"
+  },
+  "outputs_absent": true
+}

@@ -1,0 +1,27 @@
+{
+ "url": "https://greenly.earth/",
+ "overlay": [
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "absolute",
+   "w": 18,
+   "h": 18,
+   "x": 946,
+   "y": 697,
+   "href": "",
+   "teks": ""
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "absolute",
+   "w": 18,
+   "h": 18,
+   "x": 599,
+   "y": 786,
+   "href": "",
+   "teks": ""
+  }
+ ]
+}

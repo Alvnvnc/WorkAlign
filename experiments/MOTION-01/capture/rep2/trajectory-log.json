@@ -1,0 +1,1998 @@
+{
+  "url": "file:///home/alvn/Documents/Riset/Workalign/experiments/MOTION-01/reference.html",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "script": {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "settleMs": 4000,
+    "phases": [
+      {
+        "name": "idle",
+        "frames": 8,
+        "intervalMs": 500,
+        "pointer": [
+          720,
+          450
+        ]
+      },
+      {
+        "name": "pointer",
+        "points": [
+          [
+            80,
+            80
+          ],
+          [
+            720,
+            80
+          ],
+          [
+            1360,
+            80
+          ],
+          [
+            80,
+            450
+          ],
+          [
+            1360,
+            450
+          ],
+          [
+            80,
+            820
+          ],
+          [
+            720,
+            820
+          ],
+          [
+            1360,
+            820
+          ],
+          [
+            720,
+            450
+          ]
+        ],
+        "settleMs": 600
+      },
+      {
+        "name": "scroll",
+        "positions": [
+          0,
+          225,
+          450,
+          675,
+          900
+        ],
+        "settleMs": 400,
+        "pointer": [
+          720,
+          450
+        ]
+      },
+      {
+        "name": "holdout-pointer",
+        "type": "pointer",
+        "scrollTo": 0,
+        "points": [
+          [
+            400,
+            300
+          ],
+          [
+            1040,
+            600
+          ],
+          [
+            360,
+            750
+          ],
+          [
+            1120,
+            200
+          ]
+        ],
+        "settleMs": 600
+      },
+      {
+        "name": "holdout-scroll",
+        "type": "scroll",
+        "positions": [
+          150,
+          600
+        ],
+        "settleMs": 400,
+        "pointer": [
+          720,
+          450
+        ]
+      }
+    ]
+  },
+  "startedAt": "2026-08-05T22:44:50.834Z",
+  "frames": [
+    {
+      "file": "frames/idle-0.png",
+      "phase": "idle",
+      "idx": 0,
+      "t": 587,
+      "pointer": [
+        720,
+        450
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 198.5,
+          "y": 202.5,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 524.5,
+          "y": 423.6,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1047.5,
+          "y": 255.9,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 850,
+          "y": 550,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 300,
+          "y": 600,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/idle-1.png",
+      "phase": "idle",
+      "idx": 1,
+      "t": 1153,
+      "pointer": [
+        720,
+        450
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 206.4,
+          "y": 195.8,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 527.8,
+          "y": 431.2,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1061,
+          "y": 254.3,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 850,
+          "y": 550,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 300,
+          "y": 600,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/idle-2.png",
+      "phase": "idle",
+      "idx": 2,
+      "t": 1715,
+      "pointer": [
+        720,
+        450
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 211.3,
+          "y": 192.1,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 529,
+          "y": 434,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1066,
+          "y": 251.3,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 850,
+          "y": 550,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 300,
+          "y": 600,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/idle-3.png",
+      "phase": "idle",
+      "idx": 3,
+      "t": 2279,
+      "pointer": [
+        720,
+        450
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 211.3,
+          "y": 193.8,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 527.9,
+          "y": 430.9,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1058.9,
+          "y": 247.9,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 850,
+          "y": 550,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 300,
+          "y": 600,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/idle-4.png",
+      "phase": "idle",
+      "idx": 4,
+      "t": 2850,
+      "pointer": [
+        720,
+        450
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 206.1,
+          "y": 200.1,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 524.5,
+          "y": 422.7,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1044.5,
+          "y": 245.1,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 850,
+          "y": 550,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 300,
+          "y": 600,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/idle-5.png",
+      "phase": "idle",
+      "idx": 5,
+      "t": 3417,
+      "pointer": [
+        720,
+        450
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 198.1,
+          "y": 206.2,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 520,
+          "y": 413.6,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1034.7,
+          "y": 244,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 850,
+          "y": 550,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 300,
+          "y": 600,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/idle-6.png",
+      "phase": "idle",
+      "idx": 6,
+      "t": 3982,
+      "pointer": [
+        720,
+        450
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 191.2,
+          "y": 207.9,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 515.6,
+          "y": 407.4,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1036.6,
+          "y": 244.8,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 850,
+          "y": 550,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 300,
+          "y": 600,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/idle-7.png",
+      "phase": "idle",
+      "idx": 7,
+      "t": 4546,
+      "pointer": [
+        720,
+        450
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 188,
+          "y": 204.2,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 512.3,
+          "y": 406.4,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1048.8,
+          "y": 247.4,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 850,
+          "y": 550,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 300,
+          "y": 600,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/pointer-0.png",
+      "phase": "pointer",
+      "idx": 0,
+      "t": 5217,
+      "pointer": [
+        80,
+        80
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 191.3,
+          "y": 196.2,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 511,
+          "y": 412.9,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1063.7,
+          "y": 251.5,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 821.2,
+          "y": 533.3,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 319.2,
+          "y": 611.1,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/pointer-1.png",
+      "phase": "pointer",
+      "idx": 1,
+      "t": 5897,
+      "pointer": [
+        720,
+        80
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 199.9,
+          "y": 192,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 513.2,
+          "y": 423.6,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1063.8,
+          "y": 254.8,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 850,
+          "y": 533.3,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 300,
+          "y": 611.1,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/pointer-2.png",
+      "phase": "pointer",
+      "idx": 2,
+      "t": 6583,
+      "pointer": [
+        1360,
+        80
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 208.9,
+          "y": 195.8,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 518.1,
+          "y": 432.4,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1048.7,
+          "y": 256,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 878.8,
+          "y": 533.3,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 280.8,
+          "y": 611.1,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/pointer-3.png",
+      "phase": "pointer",
+      "idx": 3,
+      "t": 7262,
+      "pointer": [
+        80,
+        450
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 212,
+          "y": 203.7,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 523.5,
+          "y": 433.3,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1035.3,
+          "y": 254.3,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 821.2,
+          "y": 550,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 319.2,
+          "y": 600,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/pointer-4.png",
+      "phase": "pointer",
+      "idx": 4,
+      "t": 7934,
+      "pointer": [
+        1360,
+        450
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 207.5,
+          "y": 208,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 527.7,
+          "y": 426.1,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1037.6,
+          "y": 250.5,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 878.8,
+          "y": 550,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 280.8,
+          "y": 600,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/pointer-5.png",
+      "phase": "pointer",
+      "idx": 5,
+      "t": 8627,
+      "pointer": [
+        80,
+        820
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 198.1,
+          "y": 204.3,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 529,
+          "y": 415.1,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1053.5,
+          "y": 246.5,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 821.2,
+          "y": 566.7,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 319.2,
+          "y": 588.9,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/pointer-6.png",
+      "phase": "pointer",
+      "idx": 6,
+      "t": 9297,
+      "pointer": [
+        720,
+        820
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 190.2,
+          "y": 196.5,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 526.8,
+          "y": 407.2,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1065.4,
+          "y": 244.2,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 850,
+          "y": 566.7,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 300,
+          "y": 588.9,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/pointer-7.png",
+      "phase": "pointer",
+      "idx": 7,
+      "t": 9983,
+      "pointer": [
+        1360,
+        820
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 188.3,
+          "y": 192,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 521.9,
+          "y": 407.1,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1060.6,
+          "y": 244.6,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 878.8,
+          "y": 566.7,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 280.8,
+          "y": 588.9,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/pointer-8.png",
+      "phase": "pointer",
+      "idx": 8,
+      "t": 10676,
+      "pointer": [
+        720,
+        450
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 194.1,
+          "y": 195.7,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 516.4,
+          "y": 415.1,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1044.1,
+          "y": 247.6,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 850,
+          "y": 550,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 300,
+          "y": 600,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/scroll-0.png",
+      "phase": "scroll",
+      "idx": 0,
+      "t": 11145,
+      "pointer": [
+        720,
+        450
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 200.7,
+          "y": 201.1,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 513.2,
+          "y": 422.8,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1035.5,
+          "y": 250.4,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 850,
+          "y": 550,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 300,
+          "y": 600,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/scroll-1.png",
+      "phase": "scroll",
+      "idx": 1,
+      "t": 11623,
+      "pointer": [
+        720,
+        450
+      ],
+      "scrollY": 225,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 207.2,
+          "y": -18.8,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 511.3,
+          "y": 204.8,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1034.9,
+          "y": 28.2,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 850,
+          "y": 325,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 300,
+          "y": 375,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 425,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 608.8,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 980,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/scroll-2.png",
+      "phase": "scroll",
+      "idx": 2,
+      "t": 12088,
+      "pointer": [
+        720,
+        450
+      ],
+      "scrollY": 450,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 211.2,
+          "y": -242,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 511.1,
+          "y": -16.4,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1042.6,
+          "y": -194.8,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 850,
+          "y": 100,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 300,
+          "y": 150,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 200,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 417.5,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 710,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/scroll-3.png",
+      "phase": "scroll",
+      "idx": 3,
+      "t": 12545,
+      "pointer": [
+        720,
+        450
+      ],
+      "scrollY": 675,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 211.8,
+          "y": -469,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 512.4,
+          "y": -241.6,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1053.9,
+          "y": -419,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 850,
+          "y": -125,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 300,
+          "y": -75,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": -25,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 226.3,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 440,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/scroll-4.png",
+      "phase": "scroll",
+      "idx": 4,
+      "t": 13021,
+      "pointer": [
+        720,
+        450
+      ],
+      "scrollY": 900,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 208.7,
+          "y": -699.1,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 515.3,
+          "y": -470.9,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1063.7,
+          "y": -644.6,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 850,
+          "y": -350,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 300,
+          "y": -300,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": -250,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 35,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 170,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/holdout-pointer-0.png",
+      "phase": "holdout-pointer",
+      "idx": 0,
+      "t": 14100,
+      "pointer": [
+        400,
+        300
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 194.3,
+          "y": 192,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 523.9,
+          "y": 412.4,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1055.8,
+          "y": 250.1,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 835.6,
+          "y": 543.3,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 309.6,
+          "y": 604.5,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/holdout-pointer-1.png",
+      "phase": "holdout-pointer",
+      "idx": 1,
+      "t": 14779,
+      "pointer": [
+        1040,
+        600
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 188.4,
+          "y": 195.7,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 527.9,
+          "y": 406.3,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1039.7,
+          "y": 246.3,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 864.4,
+          "y": 556.8,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 290.4,
+          "y": 595.5,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/holdout-pointer-2.png",
+      "phase": "holdout-pointer",
+      "idx": 2,
+      "t": 15459,
+      "pointer": [
+        360,
+        750
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 189.8,
+          "y": 203.7,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 528.9,
+          "y": 408.5,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1034.4,
+          "y": 244.1,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 833.8,
+          "y": 563.5,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 310.8,
+          "y": 591,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/holdout-pointer-3.png",
+      "phase": "holdout-pointer",
+      "idx": 3,
+      "t": 16131,
+      "pointer": [
+        1120,
+        200
+      ],
+      "scrollY": 0,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 197.5,
+          "y": 208,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 526.6,
+          "y": 417.5,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1045.8,
+          "y": 244.7,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 868,
+          "y": 538.8,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 288,
+          "y": 607.5,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 650,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 800,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1250,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/holdout-scroll-0.png",
+      "phase": "holdout-scroll",
+      "idx": 0,
+      "t": 16610,
+      "pointer": [
+        720,
+        450
+      ],
+      "scrollY": 150,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 204.4,
+          "y": 56.3,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 523.4,
+          "y": 275.4,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1057.9,
+          "y": 96.7,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 850,
+          "y": 400,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 300,
+          "y": 450,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 500,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 672.5,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 1070,
+          "width": 160,
+          "height": 160
+        }
+      }
+    },
+    {
+      "file": "frames/holdout-scroll-1.png",
+      "phase": "holdout-scroll",
+      "idx": 1,
+      "t": 17076,
+      "pointer": [
+        720,
+        450
+      ],
+      "scrollY": 600,
+      "dom": {
+        "nav": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 48
+        },
+        "drift-1": {
+          "x": 209.7,
+          "y": -398.5,
+          "width": 96,
+          "height": 120
+        },
+        "drift-2": {
+          "x": 519.6,
+          "y": -168.6,
+          "width": 80,
+          "height": 80
+        },
+        "drift-3": {
+          "x": 1065.3,
+          "y": -350.6,
+          "width": 140,
+          "height": 90
+        },
+        "pointer-1": {
+          "x": 850,
+          "y": -50,
+          "width": 110,
+          "height": 110
+        },
+        "pointer-2": {
+          "x": 300,
+          "y": 0,
+          "width": 70,
+          "height": 100
+        },
+        "static-1": {
+          "x": 1200,
+          "y": 50,
+          "width": 100,
+          "height": 100
+        },
+        "scroll-slow": {
+          "x": 150,
+          "y": 290,
+          "width": 240,
+          "height": 90
+        },
+        "scroll-fast": {
+          "x": 1080,
+          "y": 530,
+          "width": 160,
+          "height": 160
+        }
+      }
+    }
+  ]
+}

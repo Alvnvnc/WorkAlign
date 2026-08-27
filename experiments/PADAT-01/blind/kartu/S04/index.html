@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tigaratus — sortasi dan penilaian mutu biji kopi</title>
+<style>
+  :root{
+    --paper:#F5F1EA; --card:#FCFAF6; --ink:#1B1611; --ink-2:#574C3E;
+    --ink-3:#8B7E6D; --line:#E1D8C9; --biji:#6B4423; --biji-deep:#3E2716;
+    --warn:#9C4A1E; --lolos:#3F6B3A;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--paper);color:var(--ink);
+       font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;
+       -webkit-font-smoothing:antialiased}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 40px}
+  a{color:inherit;text-decoration:none}
+
+  nav{border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;gap:32px;height:62px}
+  .mark{font:700 19px Georgia,"Times New Roman",serif;letter-spacing:-.02em}
+  .mark span{color:var(--biji)}
+  .nav-links{display:flex;gap:26px;font-size:13.5px;color:var(--ink-2)}
+  .nav-cta{margin-left:auto;font-size:13.5px;border:1px solid var(--line);
+           padding:8px 16px;border-radius:3px}
+
+  .hero{padding:52px 0 40px}
+  h1{font:600 40px/1.16 Georgia,"Times New Roman",serif;letter-spacing:-.015em;
+     max-width:21ch}
+  .lede{margin-top:16px;font-size:17px;line-height:1.5;color:var(--ink-2);
+        max-width:60ch}
+
+  .sheet{margin-top:52px;background:var(--card);border:1px solid var(--line);
+         border-radius:4px;overflow:hidden}
+  .sheet-head{display:flex;align-items:baseline;gap:14px;padding:20px 26px;
+              border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .sheet-title{font-weight:600;font-size:14.5px}
+  .sheet-sub{font-size:12.5px;color:var(--ink-3)}
+  .spec{margin-left:auto;font:600 10.5px/1 system-ui;letter-spacing:.09em;
+        color:var(--warn);border:1px solid var(--warn);padding:5px 8px;
+        border-radius:2px}
+
+  .isi{display:flex;align-items:flex-start}
+  .tally{flex:0 0 520px;border-right:1px solid var(--line)}
+  table{width:100%;border-collapse:collapse}
+  th,td{text-align:left;padding:7px 22px;font-size:13px}
+  thead th{font-size:11.5px;font-weight:600;color:var(--ink-3);
+           padding-top:13px;padding-bottom:9px;letter-spacing:.02em}
+  td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+  tbody tr:nth-child(even){background:rgba(107,68,35,.035)}
+  tfoot td{border-top:1px solid var(--line);font-weight:600;padding-top:10px;
+           padding-bottom:12px}
+  .skala{flex:1;padding:14px 22px 4px}
+  .bar{display:block;width:100%;height:auto}
+
+  .sheet-foot{display:flex;gap:34px;padding:22px 26px;
+              border-top:1px solid var(--line);flex-wrap:wrap}
+  .read{font-size:12.5px;color:var(--ink-2)}
+  .read b{display:block;font:600 20px/1.2 system-ui;color:var(--ink);margin-bottom:2px}
+  .read .unit{font-size:12px;font-weight:400;color:var(--ink-3)}
+  .prov{font-size:11.5px;color:var(--ink-3);line-height:1.45;margin-top:3px}
+
+  .scene{margin-top:96px;padding-top:40px;border-top:1px solid var(--line)}
+  .band{display:flex;gap:56px}
+  .band>div{flex:1;padding:20px 24px 0 0}
+  .band h3{font-size:13px;font-weight:600;margin-bottom:7px}
+  .band p{font-size:13.5px;color:var(--ink-2);line-height:1.5;max-width:38ch}
+
+  .friction{margin-top:72px;background:var(--biji-deep);color:#F1EAE2;
+            border-radius:4px;padding:28px 30px}
+  .friction h2{font:600 20px/1.3 Georgia,serif;margin-bottom:10px}
+  .friction p{font-size:14.5px;line-height:1.6;color:#D2C2B2;max-width:66ch}
+
+  .act{display:flex;align-items:center;gap:18px;margin:48px 0 96px}
+  .btn{background:var(--biji);color:#fff;font-size:14.5px;font-weight:500;
+       padding:12px 22px;border-radius:3px}
+  .act small{font-size:12.5px;color:var(--ink-3)}
+
+  footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:12px;
+         color:var(--ink-3);line-height:1.6}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap nav-in">
+  <div class="mark">Tiga<span>ratus</span></div>
+  <div class="nav-links"><a href="#">Cara nilai</a><a href="#">Tarif sortasi</a><a href="#">Hasil lot</a></div>
+  <a href="#" class="nav-cta">Kirim contoh</a>
+</div></nav>
+
+<div class="wrap hero">
+  <h1>Lot Anda Mutu 2. Yang memisahkannya dari Mutu 1 muat dalam satu genggam.</h1>
+  <p class="lede">Kami menghitung nilai cacat dari contoh 300 gram menurut SNI
+  01-2907-2008, lalu menunjukkan biji mana yang menyumbang paling besar. Bukan
+  supaya Anda tahu nilainya, melainkan supaya Anda tahu apa yang harus dibuang.</p>
+
+  <div class="sheet">
+    <div class="sheet-head">
+      <div>
+        <div class="sheet-title">Lembar nilai cacat — lot Sikapa 7, contoh uji 300 g</div>
+        <div class="sheet-sub">Bobot cacat dan ambang mutu dari SNI 01-2907-2008; hitungan biji dari contoh ini</div>
+      </div>
+      <div class="spec">SPECIMEN · HITUNGAN DEMONSTRASI</div>
+    </div>
+
+    <div class="isi">
+      <div class="tally">
+        <table>
+          <thead><tr>
+            <th>Jenis cacat</th><th class="n">Jumlah</th>
+            <th class="n">Bobot</th><th class="n">Nilai</th>
+          </tr></thead>
+          <tbody>
+            <tr><td>Biji hitam</td><td class="n">6</td><td class="n">1</td><td class="n">6,0</td></tr>
+            <tr><td>Biji hitam sebagian</td><td class="n">5</td><td class="n">½</td><td class="n">2,5</td></tr>
+            <tr><td>Biji coklat</td><td class="n">12</td><td class="n">¼</td><td class="n">3,0</td></tr>
+            <tr><td>Biji pecah</td><td class="n">14</td><td class="n">⅕</td><td class="n">2,8</td></tr>
+            <tr><td>Biji muda</td><td class="n">9</td><td class="n">⅕</td><td class="n">1,8</td></tr>
+            <tr><td>Biji berlubang satu</td><td class="n">8</td><td class="n">⅒</td><td class="n">0,8</td></tr>
+            <tr><td>Kulit tanduk ukuran sedang</td><td class="n">3</td><td class="n">⅕</td><td class="n">0,6</td></tr>
+            <tr><td>Ranting, tanah atau batu kecil</td><td class="n">1</td><td class="n">1</td><td class="n">1,0</td></tr>
+          </tbody>
+          <tfoot><tr><td>Jumlah nilai cacat</td><td class="n">58</td><td class="n"></td><td class="n">18,5</td></tr></tfoot>
+        </table>
+      </div>
+
+      <div class="skala">
+        <svg class="bar" viewBox="0 0 1040 152" role="img"
+             aria-label="Bagan golongan mutu menurut jumlah nilai cacat, dengan lot ini pada 18,5 di Mutu 2 dan proyeksi 10,0 di Mutu 1">
+          <rect x="56"  y="44" width="132" height="34" fill="#CBD9C6"/>
+          <rect x="188" y="44" width="168" height="34" fill="#E3DCC6"/>
+          <rect x="356" y="44" width="228" height="34" fill="#E6D2B8"/>
+          <rect x="584" y="44" width="192" height="34" fill="#E3C4A8"/>
+          <rect x="776" y="44" width="240" height="34" fill="#DDB39A"/>
+
+          <text x="122" y="66" font-size="12" fill="#33452F" text-anchor="middle">Mutu 1</text>
+          <text x="272" y="66" font-size="12" fill="#574C3E" text-anchor="middle">Mutu 2</text>
+          <text x="470" y="66" font-size="12" fill="#574C3E" text-anchor="middle">Mutu 3</text>
+          <text x="680" y="66" font-size="12" fill="#574C3E" text-anchor="middle">Mutu 4a</text>
+          <text x="896" y="66" font-size="12" fill="#574C3E" text-anchor="middle">Mutu 4b</text>
+
+          <text x="56"  y="98" font-size="11" fill="#8B7E6D" text-anchor="middle">0</text>
+          <text x="188" y="98" font-size="11" fill="#8B7E6D" text-anchor="middle">11</text>
+          <text x="356" y="98" font-size="11" fill="#8B7E6D" text-anchor="middle">25</text>
+          <text x="584" y="98" font-size="11" fill="#8B7E6D" text-anchor="middle">44</text>
+          <text x="776" y="98" font-size="11" fill="#8B7E6D" text-anchor="middle">60</text>
+          <text x="1016" y="98" font-size="11" fill="#8B7E6D" text-anchor="middle">80</text>
+
+          <line x1="278" y1="30" x2="278" y2="86" stroke="#9C4A1E" stroke-width="2"/>
+          <text x="278" y="24" font-size="12.5" fill="#9C4A1E" text-anchor="middle" font-weight="600">lot ini · 18,5</text>
+
+          <line x1="176" y1="38" x2="176" y2="86" stroke="#3F6B3A" stroke-width="1.6" stroke-dasharray="3 3"/>
+          <text x="176" y="118" font-size="12" fill="#3F6B3A" text-anchor="middle">10,0 bila biji hitam dibuang</text>
+
+          <text x="56" y="142" font-size="11" fill="#8B7E6D">Mutu 5 dan Mutu 6 berlanjut sampai 225, di luar bagan ini.</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="sheet-foot">
+      <div class="read"><b>18,5</b>
+        jumlah nilai cacat, contoh 300 g
+        <div class="prov">Dihitung · SNI 01-2907-2008 Tabel 7 · hitungan biji data demonstrasi</div></div>
+      <div class="read"><b>Maks 11</b>
+        ambang Mutu 1
+        <div class="prov">Standar · SNI 01-2907-2008 Tabel 6 · Mutu 2 adalah 12 sampai 25</div></div>
+      <div class="read"><b>8,5</b>
+        disumbang biji hitam dan hitam sebagian
+        <div class="prov">Dihitung · 6,0 + 2,5 dari tabel di kiri · sisanya 10,0</div></div>
+    </div>
+  </div>
+
+  <div class="scene"><div class="band">
+    <div><h3>Contoh 300 gram, bukan kira-kira</h3>
+      <p>Standar menetapkan jumlah nilai cacat dihitung dari contoh uji seberat
+      300 g. Kami menimbangnya di depan Anda.</p></div>
+    <div><h3>Satu biji dihitung sekali</h3>
+      <p>Bila satu biji punya lebih dari satu cacat, yang dipakai bobot terbesar.
+      Itu aturan standar, bukan kelonggaran kami.</p></div>
+    <div><h3>Mutu umum diperiksa terpisah</h3>
+      <p>Serangga hidup dan bau kapang harus nihil; kadar air maks 12,5 % dan
+      kadar kotoran maks 0,5 % fraksi massa.</p></div>
+  </div></div>
+
+  <div class="friction">
+    <h2>Sortasi tidak menaikkan mutu. Ia hanya membuang yang menurunkannya.</h2>
+    <p>Membuang biji hitam memang membawa lot ini dari 18,5 ke 10,0, tetapi
+    bobotnya ikut hilang bersamanya — Anda menjual lebih sedikit kilogram pada
+    harga yang lebih baik, bukan jumlah yang sama pada harga lebih baik. Kami
+    menghitung kedua sisinya sebelum Anda memutuskan, dan pada sebagian lot
+    jawabannya memang tidak sepadan.</p>
+  </div>
+
+  <div class="act">
+    <a href="#" class="btn">Kirim contoh 300 gram</a>
+    <small>Hasil nilai cacat keluar di hari yang sama</small>
+  </div>
+</div>
+
+<footer><div class="wrap">
+  Tigaratus adalah entitas fiktif yang dibuat untuk percobaan desain; nama lot
+  dan seluruh hitungan biji di halaman ini adalah data demonstrasi.
+  Rujukan nyata: bobot nilai cacat per jenis (Tabel 7), penggolongan mutu menurut
+  jumlah nilai cacat (Tabel 6), contoh uji 300 g, aturan bobot terbesar bila satu
+  biji punya lebih dari satu cacat, serta syarat mutu umum kadar air maks 12,5 %
+  dan kadar kotoran maks 0,5 % fraksi massa — seluruhnya dari SNI 01-2907-2008,
+  Biji kopi, Badan Standardisasi Nasional.
+</div></footer>
+
+</body>
+</html>

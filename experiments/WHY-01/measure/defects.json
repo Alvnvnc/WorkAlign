@@ -1,0 +1,97 @@
+{
+  "CC1": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [
+      {
+        "kind": "wrap",
+        "parent": "metadata",
+        "rows": [
+          2,
+          1
+        ],
+        "items": [
+          "div",
+          "div",
+          "div"
+        ],
+        "text": "18.500ha\n                Lahan terpantau\n       "
+      }
+    ],
+    "belowFoldScope": "hero",
+    "total": 1
+  },
+  "CC2": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "CC3": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "CC4": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "CC5": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "CW1": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "CW2": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "CW3": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "CW4": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "CW5": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  }
+}

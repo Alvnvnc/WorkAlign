@@ -1,0 +1,15 @@
+{
+  "_note": "Tujuh artefak lolos-gerbang JUDGE-01, satu per lengan. Diukur ULANG dalam satu jalan tunggal supaya ketujuhnya memakai versi alat yang sama — bukan dijahit dari empat percobaan yang diukur pada hari berbeda.",
+  "samples": [
+    { "label": "FR1", "png": "../UNPIN-02/runs/FR1/render.png" },
+    { "label": "BR5", "png": "../UNPIN-02/runs/BR5/render.png" },
+    { "label": "FT5", "png": "../UNPIN-03/runs/FT5/render.png" },
+    { "label": "BT3", "png": "../UNPIN-03/runs/BT3/render.png" },
+    { "label": "CC2", "png": "../WHY-01/runs/CC2/render.png" },
+    { "label": "CW2", "png": "../WHY-01/runs/CW2/render.png" },
+    { "label": "HN4", "png": "../HARN-01/runs/HN4/render.png" }
+  ],
+  "groups": {
+    "TUJUH": ["FR1", "BR5", "FT5", "BT3", "CC2", "CW2", "HN4"]
+  }
+}

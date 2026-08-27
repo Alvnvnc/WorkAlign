@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: rgb(243, 240, 233);
+    color: rgb(28, 35, 30);
+  }
+  body {
+    font-family: 'Adwaita Sans', sans-serif;
+  }
+
+  section[data-el="section"] {
+    width: 100%;
+    min-height: 900px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: radial-gradient(ellipse 820px 640px at 80% 42%, rgba(176, 74, 30, 0.06), transparent 68%);
+    background-color: rgb(243, 240, 233);
+  }
+
+  div[data-el="container"] {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 810px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 54px;
+  }
+
+  .content {
+    flex: 0 0 630px;
+    display: flex;
+    flex-direction: column;
+    gap: 42px;
+  }
+
+  .copy-block {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .brandmark {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  p[data-el="eyebrow"] {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.4;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: rgb(106, 112, 102);
+  }
+
+  h1[data-el="heading"] {
+    margin: 0;
+    max-width: 760px;
+    font-family: 'C059', serif;
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    color: rgb(28, 35, 30);
+  }
+
+  p[data-el="description"] {
+    margin: 0;
+    max-width: 420px;
+    font-size: 17px;
+    line-height: 1.55;
+    letter-spacing: 0;
+    font-weight: 400;
+    color: rgb(28, 35, 30);
+  }
+
+  div[data-el="button-group"] {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 18px;
+  }
+
+  a[data-el="primary-cta"] {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 30px;
+    border-radius: 999px;
+    background: rgb(176, 74, 30);
+    color: rgb(243, 240, 233);
+    font-size: 17px;
+    letter-spacing: 0;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 1px 2px rgba(28, 35, 30, 0.28);
+  }
+
+  a[data-el="secondary-cta"] {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 6px;
+    border-radius: 999px;
+    background: transparent;
+    color: rgb(28, 35, 30);
+    font-size: 17px;
+    letter-spacing: 0;
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(28, 35, 30, 0.3);
+  }
+
+  .right-col {
+    flex: 0 0 516px;
+    display: flex;
+  }
+
+  div[data-el="metadata"] {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px;
+    border-radius: 5px;
+    background: rgba(28, 35, 30, 0.035);
+    border: 1px solid rgba(28, 35, 30, 0.08);
+    box-shadow: 0 1px 2px rgba(28, 35, 30, 0.14);
+  }
+
+  .metadata-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .metadata-head span {
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: rgb(106, 112, 102);
+  }
+
+  .stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .stat-tile {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 24px;
+    border-radius: 5px;
+    background: rgba(243, 240, 233, 0.6);
+  }
+
+  .stat-tile .label {
+    font-size: 13px;
+    line-height: 1.35;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: rgb(106, 112, 102);
+  }
+
+  .stat-tile .value {
+    font-size: 26px;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+    color: rgb(28, 35, 30);
+  }
+
+  .meta-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: rgba(28, 35, 30, 0.35);
+  }
+
+  .meta-divider .rule {
+    flex: 1 1 auto;
+    height: 1px;
+    background: rgba(28, 35, 30, 0.12);
+  }
+
+  .coverage {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.5;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: rgb(106, 112, 102);
+  }
+
+  .coverage b {
+    color: rgb(28, 35, 30);
+  }
+</style>
+</head>
+<body>
+
+<section data-el="section">
+  <div data-el="container">
+
+    <div class="content">
+      <div class="copy-block">
+        <p data-el="eyebrow">
+          <span class="brandmark">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 14C8 14 3 11.6 3 7.2C3 4.6 5 2.8 7.6 3.2C7.9 5.2 8 7 8 7C8 7 8.1 5.2 8.4 3.2C11 2.8 13 4.6 13 7.2C13 11.6 8 14 8 14Z" stroke="rgb(176,74,30)" stroke-width="1.3" stroke-linejoin="round"/>
+              <path d="M8 7V13.4" stroke="rgb(176,74,30)" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+            Rimbun · pemantauan karbon tanah perkebunan rakyat
+          </span>
+        </p>
+
+        <h1 data-el="heading">Karbon tanah kebun rakyat, kini terukur.</h1>
+
+        <p data-el="description">
+          Rimbun mengambil sampel inti tanah di titik acak berstrata, menguji tiap sampel di laboratorium terakreditasi, dan mengunjungi kembali kebun setiap kuartal.
+        </p>
+      </div>
+
+      <div data-el="button-group">
+        <a data-el="primary-cta" href="#audit">
+          Jadwalkan audit lahan
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a data-el="secondary-cta" href="#metodologi">
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+            <path d="M3 1L7 5L3 9" stroke="rgb(28,35,30)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Lihat metodologinya
+        </a>
+      </div>
+    </div>
+
+    <div class="right-col">
+      <div data-el="metadata">
+        <div class="metadata-head">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <circle cx="9" cy="9" r="6.4" stroke="rgb(106,112,102)" stroke-width="1.2"/>
+            <circle cx="9" cy="9" r="1.4" fill="rgb(106,112,102)"/>
+          </svg>
+          <span>Rimbun dalam angka</span>
+        </div>
+
+        <div class="stat-grid">
+          <div class="stat-tile">
+            <span class="label">Lahan kebun rakyat terpantau</span>
+            <span class="value">9.320 ha</span>
+          </div>
+          <div class="stat-tile">
+            <span class="label">Kebun terdaftar</span>
+            <span class="value">1.106</span>
+          </div>
+          <div class="stat-tile">
+            <span class="label">Margin galat pengukuran</span>
+            <span class="value">±3,1%</span>
+          </div>
+          <div class="stat-tile">
+            <span class="label">Tahun mulai beroperasi</span>
+            <span class="value">2019</span>
+          </div>
+        </div>
+
+        <div class="meta-divider" aria-hidden="true">
+          <svg width="34" height="14" viewBox="0 0 34 14" fill="none">
+            <path d="M1 13V5M9 13V1M17 13V7M25 13V3M33 13V9" stroke="rgb(106,112,102)" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+          <span class="rule"></span>
+        </div>
+
+        <p class="coverage">Wilayah kerja: <b>Jambi dan Sumatra Selatan</b></p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

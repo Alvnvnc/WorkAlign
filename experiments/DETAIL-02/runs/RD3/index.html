@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  :root{
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+  }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; background:var(--ground); }
+  body{
+    font-family:'Adwaita Sans', sans-serif;
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+  }
+
+  section[data-el="section"]{
+    display:grid;
+    grid-template-columns:1fr;
+    grid-template-rows:1fr;
+    min-height:900px;
+    width:100%;
+    padding:30px 78px;
+    background:var(--ground);
+  }
+
+  .backdrop-layer,
+  [data-el="container"]{
+    grid-column:1;
+    grid-row:1;
+  }
+
+  .backdrop-layer{ width:100%; height:100%; overflow:hidden; }
+  .backdrop-layer svg{ display:block; width:100%; height:100%; }
+
+  [data-el="container"]{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    grid-template-rows:1fr;
+    column-gap:54px;
+  }
+
+  .left-col{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    min-width:0;
+  }
+
+  .right-col{
+    display:flex;
+    min-width:0;
+  }
+
+  [data-el="eyebrow"]{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin:0;
+    font-size:13px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    font-weight:600;
+    color:var(--accent);
+  }
+  .eyebrow-dot{
+    width:6px; height:6px;
+    border-radius:999px;
+    background:var(--accent);
+    display:inline-block;
+    flex:none;
+  }
+
+  [data-el="heading"]{
+    margin:18px 0 0 0;
+    max-width:760px;
+    font-family:'C059', serif;
+    font-weight:400;
+    font-size:52px;
+    line-height:1.1;
+    letter-spacing:-0.035em;
+    color:var(--ink);
+  }
+
+  [data-el="description"]{
+    margin:24px 0 0 0;
+    max-width:420px;
+    font-size:17px;
+    line-height:1.55;
+    letter-spacing:0em;
+    color:var(--ink);
+    opacity:0.78;
+  }
+
+  [data-el="button-group"]{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:18px;
+    margin:30px 0 0 0;
+  }
+
+  [data-el="primary-cta"],
+  [data-el="secondary-cta"]{
+    font-family:'Adwaita Sans', sans-serif;
+    font-size:17px;
+    letter-spacing:0em;
+    line-height:1.4;
+    padding:12px 30px;
+    border-radius:999px;
+    text-decoration:none;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:600;
+  }
+  [data-el="primary-cta"]{
+    background:var(--accent);
+    color:var(--ground);
+    border:1.5px solid var(--accent);
+  }
+  [data-el="secondary-cta"]{
+    background:transparent;
+    color:var(--ink);
+    border:1.5px solid rgba(28,35,30,0.35);
+  }
+
+  [data-el="metadata"]{
+    display:flex;
+    flex-wrap:wrap;
+    margin:42px 0 0 0;
+  }
+  .stat{
+    padding:0 24px;
+    border-left:1px solid rgba(28,35,30,0.18);
+  }
+  .stat:first-child{ padding-left:0; border-left:none; }
+  .stat-value{
+    display:block;
+    font-family:'Adwaita Sans', sans-serif;
+    font-size:26px;
+    letter-spacing:-0.015em;
+    font-weight:700;
+    color:var(--ink);
+  }
+  .stat-label{
+    display:block;
+    margin:6px 0 0 0;
+    font-family:'Adwaita Sans', sans-serif;
+    font-size:13px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+
+  .visual-panel{
+    width:100%;
+    height:100%;
+    border:1px solid rgba(28,35,30,0.14);
+    border-radius:5px;
+    background:rgba(243,240,233,0.55);
+    padding:24px;
+    display:flex;
+  }
+  .visual-panel svg{ width:100%; height:100%; display:block; }
+</style>
+</head>
+<body>
+  <section data-el="section">
+    <div class="backdrop-layer" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+        <path d="M -60,60 C 120,-40 320,20 360,140 C 400,260 260,340 120,300 C -20,260 -100,140 -60,60 Z" fill="rgb(28,35,30)" fill-opacity="0.06"/>
+        <path d="M -80,700 C 60,620 260,660 300,780 C 340,900 180,940 20,900 C -120,860 -160,760 -80,700 Z" fill="rgb(106,112,102)" fill-opacity="0.08"/>
+        <path d="M 1180,-40 C 1320,-60 1500,20 1480,140 C 1460,260 1300,300 1200,240 C 1100,180 1080,20 1180,-40 Z" fill="rgb(28,35,30)" fill-opacity="0.07"/>
+        <path d="M 1200,760 C 1360,700 1500,780 1480,860 C 1460,940 1280,940 1160,900 C 1080,870 1080,800 1200,760 Z" fill="rgb(176,74,30)" fill-opacity="0.05"/>
+        <path d="M 500,780 C 650,740 820,760 860,830 C 900,900 760,920 600,900 C 480,880 420,820 500,780 Z" fill="rgb(106,112,102)" fill-opacity="0.06"/>
+        <path d="M0,140 C240,100 480,180 720,130 C960,80 1200,160 1440,110" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.14" stroke-width="2"/>
+        <path d="M0,260 C260,220 500,300 760,250 C1000,210 1220,280 1440,240" fill="none" stroke="rgb(106,112,102)" stroke-opacity="0.16" stroke-width="1.5"/>
+        <path d="M0,400 C220,440 460,360 700,410 C960,460 1200,380 1440,420" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.12" stroke-width="2"/>
+        <path d="M0,540 C260,500 520,580 780,530 C1020,490 1240,560 1440,520" fill="none" stroke="rgb(176,74,30)" stroke-opacity="0.10" stroke-width="1.5"/>
+        <path d="M0,680 C240,720 500,640 760,690 C1000,730 1220,660 1440,700" fill="none" stroke="rgb(106,112,102)" stroke-opacity="0.14" stroke-width="1.5"/>
+        <path d="M0,820 C260,780 520,860 780,810 C1020,770 1240,840 1440,800" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.10" stroke-width="2"/>
+      </svg>
+    </div>
+
+    <div data-el="container">
+      <div class="left-col">
+        <p data-el="eyebrow"><span class="eyebrow-dot"></span>Pemantauan Karbon Tanah</p>
+        <h1 data-el="heading">Karbon di tanah kebun rakyat, kini terukur.</h1>
+        <p data-el="description">Rimbun memantau simpanan karbon tanah dari tiap petak kebun rakyat, lalu mengubahnya menjadi bukti yang bisa diverifikasi pembeli maupun regulator.</p>
+        <div data-el="button-group">
+          <a href="#" data-el="primary-cta">Mulai pemantauan kebun</a>
+          <a href="#" data-el="secondary-cta">Lihat cara kerja</a>
+        </div>
+        <div data-el="metadata">
+          <div class="stat">
+            <span class="stat-value">1.240</span>
+            <span class="stat-label">Kebun terpantau</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">38.600</span>
+            <span class="stat-label">Hektare terukur</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">±2,1%</span>
+            <span class="stat-label">Margin verifikasi lapangan</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="right-col">
+        <div class="visual-panel">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 700" preserveAspectRatio="none">
+            <text x="15" y="35" font-family="'Adwaita Sans', sans-serif" font-size="15" letter-spacing="1.2" fill="rgb(106,112,102)" style="text-transform:uppercase;">Plot Karbon Terpantau</text>
+
+            <!-- row 0 -->
+            <rect x="15"  y="60" width="70" height="70" rx="5" fill="rgba(28,35,30,0.10)"  stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="95"  y="60" width="70" height="70" rx="5" fill="rgba(106,112,102,0.18)" stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="175" y="60" width="70" height="70" rx="5" fill="rgba(28,35,30,0.22)"  stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="255" y="60" width="70" height="70" rx="5" fill="rgb(176,74,30)"        stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="335" y="60" width="70" height="70" rx="5" fill="rgba(106,112,102,0.14)" stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="415" y="60" width="70" height="70" rx="5" fill="rgba(28,35,30,0.16)"  stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+
+            <!-- row 1 -->
+            <rect x="15"  y="140" width="70" height="70" rx="5" fill="rgba(106,112,102,0.12)" stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="95"  y="140" width="70" height="70" rx="5" fill="rgba(28,35,30,0.26)"  stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="175" y="140" width="70" height="70" rx="5" fill="rgba(106,112,102,0.20)" stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="255" y="140" width="70" height="70" rx="5" fill="rgba(28,35,30,0.12)"  stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="335" y="140" width="70" height="70" rx="5" fill="rgba(176,74,30,0.35)" stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="415" y="140" width="70" height="70" rx="5" fill="rgba(106,112,102,0.18)" stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+
+            <!-- row 2 -->
+            <rect x="15"  y="220" width="70" height="70" rx="5" fill="rgba(28,35,30,0.18)"  stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="95"  y="220" width="70" height="70" rx="5" fill="rgba(106,112,102,0.10)" stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="175" y="220" width="70" height="70" rx="5" fill="rgb(176,74,30)"        stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="255" y="220" width="70" height="70" rx="5" fill="rgba(28,35,30,0.20)"  stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="335" y="220" width="70" height="70" rx="5" fill="rgba(106,112,102,0.16)" stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="415" y="220" width="70" height="70" rx="5" fill="rgba(28,35,30,0.24)"  stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+
+            <!-- row 3 -->
+            <rect x="15"  y="300" width="70" height="70" rx="5" fill="rgba(106,112,102,0.22)" stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="95"  y="300" width="70" height="70" rx="5" fill="rgba(28,35,30,0.14)"  stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="175" y="300" width="70" height="70" rx="5" fill="rgba(106,112,102,0.18)" stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="255" y="300" width="70" height="70" rx="5" fill="rgba(176,74,30,0.30)" stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="335" y="300" width="70" height="70" rx="5" fill="rgba(28,35,30,0.10)"  stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="415" y="300" width="70" height="70" rx="5" fill="rgba(106,112,102,0.20)" stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+
+            <!-- row 4 -->
+            <rect x="15"  y="380" width="70" height="70" rx="5" fill="rgba(28,35,30,0.16)"  stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="95"  y="380" width="70" height="70" rx="5" fill="rgba(106,112,102,0.24)" stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="175" y="380" width="70" height="70" rx="5" fill="rgba(28,35,30,0.12)"  stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="255" y="380" width="70" height="70" rx="5" fill="rgba(106,112,102,0.14)" stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="335" y="380" width="70" height="70" rx="5" fill="rgba(28,35,30,0.20)"  stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+            <rect x="415" y="380" width="70" height="70" rx="5" fill="rgba(176,74,30,0.25)" stroke="rgb(28,35,30)" stroke-opacity="0.3"/>
+
+            <g transform="translate(290,95)">
+              <circle r="9" fill="none" stroke="rgb(243,240,233)" stroke-width="1.5"/>
+              <line x1="-15" y1="0" x2="15" y2="0" stroke="rgb(243,240,233)" stroke-width="1.5"/>
+              <line x1="0" y1="-15" x2="0" y2="15" stroke="rgb(243,240,233)" stroke-width="1.5"/>
+            </g>
+            <g transform="translate(210,255)">
+              <circle r="9" fill="none" stroke="rgb(243,240,233)" stroke-width="1.5"/>
+              <line x1="-15" y1="0" x2="15" y2="0" stroke="rgb(243,240,233)" stroke-width="1.5"/>
+              <line x1="0" y1="-15" x2="0" y2="15" stroke="rgb(243,240,233)" stroke-width="1.5"/>
+            </g>
+
+            <line x1="15" y1="470" x2="485" y2="470" stroke="rgb(28,35,30)" stroke-opacity="0.15" stroke-width="1"/>
+            <text x="15" y="500" font-family="'Adwaita Sans', sans-serif" font-size="20" font-weight="600" fill="rgb(28,35,30)">Plot B-04 · 3,1 tCO₂e/ha</text>
+            <text x="15" y="528" font-family="'Adwaita Sans', sans-serif" font-size="15" letter-spacing="1" fill="rgb(106,112,102)" style="text-transform:uppercase;">Terverifikasi lapangan · 96%</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

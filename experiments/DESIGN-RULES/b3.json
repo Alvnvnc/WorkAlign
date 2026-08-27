@@ -1,0 +1,162 @@
+{
+  "label": "B3-struct (output agent kita)",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/HERO-01L/runs/B3-struct/index.html",
+  "capturedAt": null,
+  "rules": {
+    "typeScale": {
+      "sizes": [
+        14,
+        16,
+        18,
+        64
+      ],
+      "ratios": [
+        1.143,
+        1.125,
+        3.556
+      ],
+      "ratioSpread": 2.431,
+      "scaleFit": {
+        "ratio": 1.125,
+        "fit": 1
+      },
+      "areaShareBySize": {
+        "14": 0.0043,
+        "16": 0.0059,
+        "18": 0.0171,
+        "64": 0.0457
+      }
+    },
+    "spacing": {
+      "baseUnit": null,
+      "uniqueValues": [
+        6,
+        8,
+        11,
+        12,
+        20,
+        24,
+        32
+      ],
+      "histogram": {
+        "6": 2,
+        "8": 1,
+        "11": 4,
+        "12": 1,
+        "20": 1,
+        "24": 2,
+        "32": 1
+      }
+    },
+    "colour": {
+      "bodyBg": "rgb(255, 255, 255)",
+      "palette": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "areaShare": 0.9937
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.7)",
+          "areaShare": 0.0035
+        },
+        {
+          "color": "rgb(15, 23, 42)",
+          "areaShare": 0.0028
+        }
+      ],
+      "accentAreaShare": 0.0041,
+      "accentChannel": "teks"
+    },
+    "radius": [
+      10,
+      9999
+    ],
+    "tracking": [
+      {
+        "size": 14,
+        "emTracking": 0
+      },
+      {
+        "size": 16,
+        "emTracking": 0
+      },
+      {
+        "size": 18,
+        "emTracking": 0
+      },
+      {
+        "size": 64,
+        "emTracking": -0.025
+      }
+    ],
+    "measureCharsPerLine": 59
+  },
+  "axes": {
+    "bespoke": {
+      "score": 4,
+      "max": 4,
+      "signals": [
+        {
+          "name": "font non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "75% ukuran font = default Tailwind"
+        },
+        {
+          "name": "spasi non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "71% nilai spasi unik = default Tailwind"
+        },
+        {
+          "name": "radius non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "radius: 10, 9999px"
+        },
+        {
+          "name": "tracking optis",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "teks besar lebih rapat (Δ 0.025 em)"
+        }
+      ]
+    },
+    "coherent": {
+      "score": 3,
+      "max": 4,
+      "signals": [
+        {
+          "name": "skala geometrik",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "100% ukuran pada skala rasio 1.125"
+        },
+        {
+          "name": "ritme spasi",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "tidak ada unit dasar konsisten"
+        },
+        {
+          "name": "kehematan aksen",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "aksen (teks) menutupi 0.41% area"
+        },
+        {
+          "name": "measure terkendali",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "median ±59 karakter/baris"
+        }
+      ]
+    },
+    "verdict": "khas + berisistem (expert)",
+    "stockShares": {
+      "font": 0.75,
+      "spacing": 0.714,
+      "radius": 0.5
+    }
+  }
+}

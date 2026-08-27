@@ -1,0 +1,116 @@
+{
+ "_apa": "SELISIH-01 — penerapan MESIN aturan §4 pada dua jangkar",
+ "_aturan": "protocol.md §4: saluran informatif = J > D; ambang usulan = nilai J pada saluran informatif; nol informatif -> kalibrasi GAGAL.",
+ "_lantai": {
+  "ekstraksi": "nol persis di enam saluran (jarak.json floor)",
+  "tangkapan": "nol persis — rep1 dan rep2 tiap lengan byte-identik"
+ },
+ "sumbu": [
+  {
+   "sumbu": "neural",
+   "label": "rupa global (DINOv2)",
+   "J": 0.02695,
+   "D": 0.07151,
+   "lantai_ekstraksi": 0,
+   "lantai_tangkapan": 0,
+   "informatif_J_lebih_besar": false,
+   "rasio_J_per_D": 0.3769
+  },
+  {
+   "sumbu": "ink",
+   "label": "sebaran terang spasial",
+   "J": 0.06206,
+   "D": 0.04494,
+   "lantai_ekstraksi": 0,
+   "lantai_tangkapan": 0,
+   "informatif_J_lebih_besar": true,
+   "rasio_J_per_D": 1.381
+  },
+  {
+   "sumbu": "tone",
+   "label": "distribusi terang global",
+   "J": 0.04075,
+   "D": 0.0923,
+   "lantai_ekstraksi": 0,
+   "lantai_tangkapan": 0,
+   "informatif_J_lebih_besar": false,
+   "rasio_J_per_D": 0.4415
+  },
+  {
+   "sumbu": "chroma",
+   "label": "palet terlihat (luas)",
+   "J": 0.01612,
+   "D": 0.08844,
+   "lantai_ekstraksi": 0,
+   "lantai_tangkapan": 0,
+   "informatif_J_lebih_besar": false,
+   "rasio_J_per_D": 0.1823
+  },
+  {
+   "sumbu": "edge",
+   "label": "kepadatan detail (linear)",
+   "J": 0.10429,
+   "D": 0.0707,
+   "lantai_ekstraksi": 0,
+   "lantai_tangkapan": 0,
+   "informatif_J_lebih_besar": true,
+   "rasio_J_per_D": 1.4751
+  },
+  {
+   "sumbu": "edgeVis",
+   "label": "kepadatan detail TERLIHAT",
+   "J": 0.04997,
+   "D": 0.03511,
+   "lantai_ekstraksi": 0,
+   "lantai_tangkapan": 0,
+   "informatif_J_lebih_besar": true,
+   "rasio_J_per_D": 1.4232
+  },
+  {
+   "sumbu": "M4_rentang_tipe",
+   "label": "rentang tipe (DOM, F261)",
+   "J": 0.19,
+   "D": 8.76,
+   "lantai_ekstraksi": 0.0,
+   "lantai_tangkapan": 0.0,
+   "informatif_J_lebih_besar": false,
+   "rasio_J_per_D": 0.0217
+  }
+ ],
+ "informatif": [
+  "ink",
+  "edge",
+  "edgeVis"
+ ],
+ "non_informatif": [
+  "neural",
+  "tone",
+  "chroma",
+  "M4_rentang_tipe"
+ ],
+ "kalibrasi_gagal_menurut_huruf_aturan": false,
+ "ambang_usulan_besar": {
+  "ink": 0.06206,
+  "edge": 0.10429,
+  "edgeVis": 0.04997
+ },
+ "lantai_kebetulan": {
+  "sumbu_total": 7,
+  "informatif": 3,
+  "harapan_bila_tak_ada_kaitan": 3.5,
+  "p_setidaknya_sebanyak_ini_bila_koin": 0.7734,
+  "_arti": "Tiap sumbu berpeluang 0,5 memberi J>D bila tidak ada kaitan sama sekali. Angka ini mengukur seberapa TIDAK mengejutkan hasil pemilihan saluran, bukan seberapa kuat ambangnya."
+ },
+ "konteks_densitas_vet": {
+  "_status": "KONTEKS SAJA — dilarang jadi ambang (protocol.md §4 butir 5)",
+  "nilai": {
+   "J-B2-K": 0.08408,
+   "J-B2-H": 0.07267,
+   "D-G-K": 0.071,
+   "D-G-E": 0.06446
+  },
+  "selisih_J": 0.01141,
+  "selisih_D": 0.00654
+ },
+ "_status_ambang": "USULAN. Ambang dari dua pasangan adalah KEPUTUSAN, bukan pengukuran (protocol.md §5). Menunggu pengesahan Alvn."
+}

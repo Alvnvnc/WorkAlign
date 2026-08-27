@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keropak — studio konservasi naskah lontar</title>
+<!--
+  IDIOM 5b — KATALOG BERBIDANG. Revisi I5 menurut arah Alvn: "lima masih bisa
+  diperbaiki seperti 2".
+
+  Yang DIPERTAHANKAN dari I5, karena itulah identitasnya: naskah BERNAMA
+  mendahului klaim layanan, dan tiap entri memakai grid serta bidangnya sendiri
+  alih-alih kartu identik — dua mekanisme exemplar F231 yang paling saya langgar
+  sebelumnya.
+
+  Yang DIAMBIL dari I2: materi diberi bobot. Tiap entri punya bidang materi yang
+  menembus salah satu tepi, dan sisinya BERGANTIAN kiri-kanan sehingga halaman
+  tidak pernah kembali ke sumbu tengah. I5 versi pertama hanya 6,4% terpaint,
+  nol tembus tepi, asimetri 155 px — ia indeks teks, bukan katalog bermateri.
+
+  Tanpa kartu, tanpa sudut membulat, tanpa tiga kolom, tanpa Georgia+system-ui.
+-->
+<style>
+  :root{
+    --kertas:#FAF8F3; --tinta:#12100C; --tinta-2:#585245; --garis:#1A1712;
+    --gelap:#14160F; --tepi:#8E8B6A; --daun:#B9A97A; --rusak:#94571F;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--kertas);color:var(--tinta);
+       font:16px/1.65 "Adwaita Sans","DejaVu Sans",sans-serif;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  .mono{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace}
+  .srf{font-family:"C059","URW Bookman",Charter,serif}
+  .tepi-kiri{padding-left:clamp(20px,4vw,64px)}
+  .tepi-kanan{padding-right:clamp(20px,4vw,64px)}
+
+  .atas{display:flex;align-items:baseline;gap:24px;flex-wrap:wrap;
+        padding:26px clamp(20px,4vw,64px) 20px}
+  .nama{font-size:12px;letter-spacing:.4em}
+  .atas nav{margin-left:auto;display:flex;gap:22px;font-size:11.5px;
+            letter-spacing:.1em;color:var(--tinta-2)}
+
+  .entri{border-top:1px solid var(--garis)}
+  .kepala-entri{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;
+                padding:26px 0 18px}
+  .kepala-entri h2{font-weight:400;font-size:clamp(26px,3.6vw,46px);
+                   line-height:1.06;letter-spacing:-.022em}
+  .taks{margin-left:auto;display:flex;gap:20px;font-size:11px;
+        letter-spacing:.13em;color:var(--tinta-2);flex-wrap:wrap}
+
+  /* --- E1: bidang gelap dominan menembus tepi KANAN, teks di margin kiri --- */
+  .e1 .badan{display:grid;grid-template-columns:minmax(280px,1fr) 1.9fr;
+             gap:clamp(22px,4vw,56px);align-items:center;padding-bottom:30px}
+  .e1 p{font-size:17px;line-height:1.72;max-width:44ch}
+  .e1 .bidang{position:relative;background:var(--gelap);height:400px;
+              margin-right:calc(50% - 50vw);overflow:hidden}
+  .e1 .bidang svg{display:block;width:100%;height:100%}
+  .e1 .bidang .sebut{position:absolute;left:24px;bottom:18px;font-size:10.5px;
+                     letter-spacing:.11em;color:#6F6D50}
+
+  /* --- E2: data menembus tepi KIRI, sumbu berbalik --- */
+  .e2 .badan{display:grid;grid-template-columns:1.6fr minmax(280px,1fr);
+             gap:clamp(22px,4vw,56px);align-items:center;padding-bottom:30px}
+  .e2 .pita{background:var(--daun);margin-left:calc(50% - 50vw);
+            padding:34px clamp(20px,4vw,64px) 34px 0;
+            display:flex;gap:clamp(24px,4vw,64px);flex-wrap:wrap;
+            justify-content:flex-end}
+  .e2 .pita div{font-size:12.5px;line-height:1.55;color:#4A4128;max-width:22ch}
+  .e2 .pita b{display:block;font-weight:400;font-size:30px;color:#1B1710;
+              letter-spacing:-.015em;margin-bottom:4px}
+  .e2 p{font-size:16px;line-height:1.75;max-width:52ch}
+
+  /* --- E3: pita bilah penuh-lebar, yang ditandai menyala --- */
+  .e3 .strip{width:100vw;margin-left:calc(50% - 50vw);height:96px;
+             display:flex;align-items:stretch;gap:3px;margin-bottom:20px}
+  .e3 .strip i{flex:1;background:var(--daun)}
+  .e3 .strip i.tandai{background:var(--rusak)}
+  .e3 .strip i.hilang{background:transparent;
+                      border-top:1px dashed #9A9078;border-bottom:1px dashed #9A9078}
+  .e3 .baca{display:flex;gap:clamp(20px,4vw,60px);flex-wrap:wrap;
+            align-items:baseline;font-size:13.5px;color:var(--tinta-2);
+            padding-bottom:30px}
+  .e3 .baca b{font-weight:400;color:var(--tinta);font-size:15px}
+
+  /* --- E4: teks didorong ke kanan, catatan menempel tepi kiri --- */
+  .e4 .badan{display:grid;grid-template-columns:minmax(220px,.75fr) 1.6fr;
+             gap:clamp(22px,4vw,56px);align-items:end;padding-bottom:34px}
+  .e4 .catat{background:var(--gelap);color:#C8CCB8;margin-left:calc(50% - 50vw);
+             padding:24px clamp(18px,2.4vw,34px) 24px 0;font-size:12.5px;
+             line-height:1.75;text-align:right}
+  .e4 p{font-size:17px;line-height:1.72;max-width:54ch}
+  .ajak{display:inline-block;margin-top:18px;font-size:12.5px;letter-spacing:.15em;
+        border-bottom:1px solid var(--tinta);padding-bottom:5px}
+
+  footer{border-top:1px solid var(--garis);padding:22px clamp(20px,4vw,64px) 76px;
+         font-size:11px;line-height:1.85;color:#7F7869;max-width:96ch}
+</style>
+</head>
+<body>
+
+<div class="atas">
+  <div class="nama mono">KEROPAK</div>
+  <nav class="mono"><a href="#">NASKAH</a><a href="#">PEMERIKSAAN</a><a href="#">PENYIMPANAN</a></nav>
+</div>
+
+<div class="entri e1">
+  <div class="kepala-entri tepi-kiri tepi-kanan">
+    <h2 class="srf">Kidung Sri Tanjung</h2>
+    <div class="taks mono"><span>40 LEMBAR</span><span>MASUK 2 AGU</span><span>KELUARGA · KARANGASEM</span></div>
+  </div>
+  <div class="badan tepi-kiri">
+    <p>Datang dibungkus kain, dua lembar sudah menempel satu sama lain, satu
+    lembar tidak ada sejak sebelum diterima. Enam hari pertama tidak dipakai
+    memperbaiki apa pun — hanya mencatat kondisi tiap lembar.</p>
+    <div class="bidang">
+      <svg viewBox="0 0 760 400" preserveAspectRatio="xMinYMid slice" role="img"
+           aria-label="Tumpukan naskah dilihat dari sisi tebalnya, empat puluh lembar dengan satu celah pada lembar ketiga puluh tujuh">
+        <g>
+          <rect x="0" y="4" width="760" height="5" fill="#8E8B6A"/>
+          <rect x="0" y="14" width="760" height="5" fill="#7C7A5C"/>
+          <rect x="0" y="24" width="760" height="5" fill="#8E8B6A"/>
+          <rect x="0" y="34" width="760" height="5" fill="#858263"/>
+          <rect x="0" y="44" width="760" height="5" fill="#8E8B6A"/>
+          <rect x="0" y="54" width="760" height="5" fill="#888565"/>
+          <rect x="0" y="64" width="760" height="5" fill="#8E8B6A"/>
+          <rect x="0" y="74" width="760" height="5" fill="#7C7A5C"/>
+          <rect x="0" y="84" width="760" height="5" fill="#8E8B6A"/>
+          <rect x="0" y="94" width="760" height="5" fill="#858263"/>
+          <rect x="0" y="104" width="760" height="5" fill="#8E8B6A"/>
+          <rect x="0" y="114" width="760" height="5" fill="#888565"/>
+          <rect x="0" y="124" width="760" height="5" fill="#8E8B6A"/>
+          <rect x="0" y="134" width="760" height="5" fill="#7C7A5C"/>
+          <rect x="0" y="144" width="760" height="5" fill="#8E8B6A"/>
+          <rect x="0" y="154" width="760" height="5" fill="#B4794A"/>
+          <rect x="0" y="164" width="760" height="5" fill="#8E8B6A"/>
+          <rect x="0" y="174" width="760" height="5" fill="#888565"/>
+          <rect x="0" y="184" width="760" height="5" fill="#8E8B6A"/>
+          <rect x="0" y="194" width="760" height="5" fill="#7C7A5C"/>
+          <rect x="0" y="204" width="760" height="5" fill="#8E8B6A"/>
+          <rect x="0" y="214" width="760" height="5" fill="#858263"/>
+          <rect x="0" y="224" width="760" height="5" fill="#8E8B6A"/>
+          <rect x="0" y="234" width="760" height="5" fill="#888565"/>
+          <rect x="0" y="244" width="760" height="5" fill="#8E8B6A"/>
+          <rect x="0" y="254" width="760" height="5" fill="#B4794A"/>
+          <rect x="0" y="264" width="760" height="5" fill="#B4794A"/>
+          <rect x="0" y="274" width="760" height="5" fill="#858263"/>
+          <rect x="0" y="284" width="760" height="5" fill="#8E8B6A"/>
+          <rect x="0" y="294" width="760" height="5" fill="#888565"/>
+          <rect x="0" y="304" width="760" height="5" fill="#8E8B6A"/>
+          <rect x="0" y="314" width="760" height="5" fill="#7C7A5C"/>
+          <rect x="0" y="324" width="760" height="5" fill="#8E8B6A"/>
+          <rect x="0" y="334" width="760" height="5" fill="#858263"/>
+          <rect x="0" y="344" width="760" height="5" fill="#8E8B6A"/>
+          <rect x="0" y="354" width="760" height="5" fill="#888565"/>
+          <rect x="0" y="374" width="760" height="5" fill="#7C7A5C"/>
+          <rect x="0" y="384" width="760" height="5" fill="#8E8B6A"/>
+          <rect x="0" y="394" width="760" height="5" fill="#858263"/>
+        </g>
+        <line x1="0" y1="366.5" x2="760" y2="366.5" stroke="#3A3A2E" stroke-width="2" stroke-dasharray="7 6"/>
+        <text x="22" y="363" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#6F6D50">lembar 37 — tidak ada</text>
+      </svg>
+      <div class="sebut mono">DILIHAT DARI SISI TEBAL · SATU GARIS SATU LEMBAR · DATA DEMONSTRASI</div>
+    </div>
+  </div>
+</div>
+
+<div class="entri e2">
+  <div class="kepala-entri tepi-kiri tepi-kanan">
+    <h2 class="srf">Ruang simpan, bukan lemari biasa</h2>
+    <div class="taks mono"><span>ANJURAN LITERATUR</span><span>BUKAN STANDAR NASIONAL</span></div>
+  </div>
+  <div class="badan tepi-kanan">
+    <div class="pita">
+      <div><b>20–24 °C</b>suhu simpan yang dianjurkan</div>
+      <div><b>40–50 %</b>kelembapan relatif, dicatat pagi dan sore</div>
+    </div>
+    <p>Lontar benda organik dan selulosanya disukai rayap, jadi ruangnya diukur,
+    bukan diperkirakan. Naskah pulang dalam keropak lalu lemari kayu — plastik
+    tidak pernah kami pakai, karena kedap udara dan justru memicu penguapan
+    serta pertumbuhan bakteri.</p>
+  </div>
+</div>
+
+<div class="entri e3">
+  <div class="kepala-entri tepi-kiri tepi-kanan">
+    <h2 class="srf">Lembar yang ditandai</h2>
+    <div class="taks mono"><span>DATA DEMONSTRASI</span></div>
+  </div>
+  <div class="strip" role="img" aria-label="Empat puluh bilah berjajar; tiga di antaranya bertanda dan satu kosong menandai lembar yang tidak ada">
+    <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i></i>
+    <i></i> <i></i> <i></i> <i></i> <i></i> <i class="tandai"></i> <i></i> <i></i> <i></i> <i></i>
+    <i></i> <i></i> <i></i> <i></i> <i></i> <i class="tandai"></i> <i class="tandai"></i> <i></i> <i></i> <i></i>
+    <i></i> <i></i> <i></i> <i></i> <i></i> <i></i> <i class="hilang"></i> <i></i> <i></i> <i></i>
+  </div>
+  <div class="baca mono tepi-kiri tepi-kanan">
+    <span><b>L 16</b> gerek rayap, tembus dua sisi</span>
+    <span><b>L 26 &amp; 27</b> menempel, tidak dipisah</span>
+    <span><b>L 37</b> tidak ada saat diterima, tidak diganti</span>
+  </div>
+</div>
+
+<div class="entri e4">
+  <div class="kepala-entri tepi-kiri tepi-kanan">
+    <h2 class="srf">Yang tidak kami kerjakan</h2>
+  </div>
+  <div class="badan tepi-kanan">
+    <div class="catat mono">Pusat Preservasi Perpustakaan Nasional mencatat
+    kesalahan teknik konservasi dan penjilidan ulang di daerah karena tenaga
+    terlatih sangat sedikit.</div>
+    <div>
+      <p>Kami tidak punya keahlian melepas lembar menempel tanpa risiko sobek,
+      jadi kami tidak melakukannya. Naskah pulang dengan dua lembar itu
+      utuh-tapi-lengket, catatan kondisinya, dan nama orang yang mungkin bisa
+      mengerjakannya.</p>
+      <a href="#" class="ajak mono">TITIPKAN NASKAH UNTUK DIPERIKSA</a>
+    </div>
+  </div>
+</div>
+
+<footer class="mono">Keropak adalah entitas fiktif yang dibuat untuk percobaan
+desain; nama naskah, asal, tanggal, jumlah lembar, dan sebaran kondisi adalah
+data demonstrasi. Rentang suhu 20–24 °C dan kelembapan relatif 40–50 %, larangan
+membungkus dengan plastik, serta penyimpanan dalam keropak lalu lemari kayu atau
+kaca berasal dari literatur preservasi lontar dan bukan dari standar nasional;
+catatan kesalahan teknik konservasi dan penjilidan ulang di daerah berasal dari
+Pusat Preservasi Perpustakaan Nasional RI.</footer>
+
+</body>
+</html>

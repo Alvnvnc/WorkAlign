@@ -1,0 +1,40 @@
+Done — 2 iterations, both critiques written, final at `runs/LOOP-opus5/index.html`.
+
+## Iteration 1 — subject: the direct-run HTML
+
+**(a) Deviations detected — 29**, all measured, not eyeballed:
+- **[warna] 8:** gradient peak alpha 0.15 vs 0.090; vertical radius 187 px vs 300 px; wrong 3-stop falloff shape; eyebrow "New" `#4f46e5` vs `#6366f1`; eyebrow body `#1e293b` vs `#475569`; pill border `#e5e7eb` vs `#e2e8f0`; pill fill opaque vs translucent.
+- **[tipografi] 5:** heading 68 px→**64 px**, tracking −0.02em→**−0.025em**; description 19→**18 px**; both CTA labels weight 600→**500**; eyebrow "New" 13→**14 px**.
+- **[geometri] 14:** pill 216×32 → **214×34**, padding 18→16; primary CTA 124→**122**; secondary 138→**134**; heading ink 45–47 px too wide; description ink 22–34 px too wide; whole block 1 px low.
+- **[lain] 3:** three invented box-shadows — the reference is completely flat.
+
+Font sizes/weights were *solved*, not guessed: a calibration sweep rendered in the same engine, ink-measured, e.g. 64/700/−0.025em → 658 px vs reference 658 (−0.02em gives 664, −0.03em gives 653; weight 800 gives 683).
+
+**(b) Fixed:** all 29. **(c) Unverifiable:** 6, logged as S1–S6.
+
+## Iteration 2 — subject: the iteration-1 revision
+
+All 7 ink bands already matched exactly; MAE had dropped 920×. **I established a noise floor first: three renders of the same file are byte-identical (0 px), so every 1-unit residual is real signal.**
+
+**(a) Detected — 3:** one glyph (the "e" of "exactly") displaced ~0.25 px; primary CTA corner arcs 1 px thin; gradient + pill each 1 unit off.
+
+**(b) Fixed — all 3:**
+- The glyph was a *fractional* shrink-to-fit box width from the `<br>`; natural wrap at `max-w-[640px]` → 0 px. 14 alternatives all reached 0, confirming the diagnosis rather than a magic number.
+- The corner needed `border-[#0f172a]` + `px-[24px]`, not `px-[25px]` — same 122 px width, different arc. **This overturned S2 from iteration 1**, where I had recorded the two as pixel-identical.
+- Pill alpha **0.70** (sharp minimum: 165 px vs ~3000 for 0.65/0.72/0.75/0.80) — resolves S1. Radii → `539.5px 300.5px`. Gradient alpha stays 0.09: Chrome quantises it to 23/255, so 0.089–0.092 render identically and no finer value exists.
+
+**(c) Still unverifiable:** how the gradient is authored (539.5×300.5 px is a measurement; a Figma 1079×601 glow box or several percentage spellings give the same pixels), `tracking-tight` vs literal, element semantics, hover states.
+
+## Final pixel-level self-assessment
+
+| metric | start | **final** |
+|---|---|---|
+| exact pixels | 81.425 % | **99.865 %** |
+| \|Δ\| > 1 | 167 951 | **0** |
+| max channel error | 240 | **1** |
+| MAE | 5.42430 | **0.00047** |
+| RMSE | 31.9053 | **0.0216** |
+
+Description, button group, metadata, and everything below the hero are **100 % exact**. The 1756 remaining pixels all differ by exactly 1/255 in one channel, all sit in the gradient field (y 0–292), and are **mixed in sign** (534 lighter, 348 darker, 874 differing only in G/B) — a systematic error would be single-signed, so this is 8-bit rasterisation rounding. I stopped there deliberately rather than fit to it.
+
+Two notes: I did not write a `halusinasi/` journal entry for this run, since the task restricted file access to this experiment's own outputs — say the word and I'll add one. And the numbers above come from artefacts in `runs/LOOP-opus5/` (`iter0.png`, `iter1.png`, `final.png`, `final.json`, plus the `probe*.py` scripts), so they're re-derivable.

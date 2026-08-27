@@ -1,0 +1,61 @@
+{
+ "_apa": "Kunci buta BAHASA-01. JANGAN DIBUKA sebelum verdict.json tersimpan.",
+ "_benih": "BAHASA-01-blind-20260813",
+ "_diulang": "B",
+ "_susunan": [
+  "B",
+  "M",
+  "W",
+  "B"
+ ],
+ "kunci": {
+  "1A": {
+   "brief": "B",
+   "lengan": "K",
+   "perbandingan": 1,
+   "penyajian": 1
+  },
+  "1B": {
+   "brief": "B",
+   "lengan": "S",
+   "perbandingan": 1,
+   "penyajian": 1
+  },
+  "2A": {
+   "brief": "M",
+   "lengan": "S",
+   "perbandingan": 2,
+   "penyajian": 1
+  },
+  "2B": {
+   "brief": "M",
+   "lengan": "K",
+   "perbandingan": 2,
+   "penyajian": 1
+  },
+  "3A": {
+   "brief": "W",
+   "lengan": "K",
+   "perbandingan": 3,
+   "penyajian": 1
+  },
+  "3B": {
+   "brief": "W",
+   "lengan": "S",
+   "perbandingan": 3,
+   "penyajian": 1
+  },
+  "4A": {
+   "brief": "B",
+   "lengan": "S",
+   "perbandingan": 4,
+   "penyajian": 2
+  },
+  "4B": {
+   "brief": "B",
+   "lengan": "K",
+   "perbandingan": 4,
+   "penyajian": 2
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "deviations": [],
+  "noDeviationFound": [
+    "section: overall canvas 1440x900 in both images; hero content region identical",
+    "section: background base color #ffffff — identical sample values across all flat regions",
+    "section: radial gradient geometry and tint — vertical samples at x=720 (y=0,40,80,120,160,200,240,280,300) are byte-identical: [241,241,253] -> [255,255,255]; gradient terminates at the same row (y=293) in both",
+    "container: content ink bounding box identical in both images — y 163..555, x 391..1049",
+    "eyebrow: pill position, width, height, border radius, border color, background, and the New / Workalign 2.0 is here text — zero ink-pixel deviation beyond +/-2 antialias jitter",
+    "eyebrow: 'New' accent color (indigo) and label color — identical",
+    "heading: font size, weight, letter-spacing, line-height, and the 2-line break after 'work' — glyph rasters land on identical pixels; heading block spans the same rows in both",
+    "heading: color #0f172a and horizontal centering — identical",
+    "description: font size, line-height, color, 2-line wrap point ('so your' / 'team always'), and margin above — region y 293..900 diffs to exactly 0",
+    "button-group: gap, row alignment, and vertical offset — exact 0 diff",
+    "primary-cta: fill, text color, padding, border radius, and label position — exact 0 diff",
+    "secondary-cta: border color, white fill, padding, border radius, and label position — exact 0 diff",
+    "metadata: font size, color, middot separator, and margin above — exact 0 diff"
+  ],
+  "measurement": {
+    "method": "per-pixel RGB comparison of reference.png vs results/B2.png (both 1440x900)",
+    "maxPerChannelDelta": 1,
+    "pixelsDiffering": 5090,
+    "pixelsDifferingByMoreThan10": 0,
+    "diffBoundingBox": { "y": [0, 292], "x": [192, 1246] },
+    "note": "Every differing pixel lies inside the top radial-gradient field and differs by at most 1/255 per channel (R and G only, B nearly untouched). This is gradient dithering / rounding by the rasterizer, not a design deviation. The entire region below y=293 — eyebrow lower edge, heading body, description, both CTAs, and metadata — diffs to exactly 0."
+  }
+}

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sebar — penangkaran dan penyiapan lot benih padi bersertifikat</title>
+<!-- Lengan S · bahasa desain BENTUK-01. Geometri materi: kelas benih dibedakan
+     oleh LABEL BERWARNA yang benar-benar tercetak dan ditempel di karung, dan
+     kelasnya menurun satu ke yang lain. Maka warnanya sendiri jadi bidang —
+     empat pita menembus kedua tepi, menurun, dan syarat tiap kelas duduk di
+     dalam pitanya. Copy identik dengan lengan K. -->
+<style>
+  :root{
+    --paper:#F3F4EF; --tinta:#12160F; --tinta-2:#4E5747; --tinta-3:#7F8878;
+    --garis:#191E15; --padi:#3E5C24;
+    --l-bs:#D9B93C; --l-bd:#F2F0E6; --l-bp:#7A5E9C; --l-br:#3F6EA8;
+  }
+  *{box-sizing:border-box;margin:0;border-radius:0}
+  body{background:var(--paper);color:var(--tinta);
+       font:16px/1.66 "Adwaita Sans","DejaVu Sans",sans-serif;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  .mono{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace}
+  .srf{font-family:"C059","URW Bookman",Charter,serif}
+  .pad{padding-left:clamp(20px,3.6vw,58px);padding-right:clamp(20px,3.6vw,58px)}
+
+  .atas{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap;padding-top:24px}
+  .nama{font-size:11.5px;letter-spacing:.42em;text-transform:uppercase}
+  .atas nav{margin-left:auto;display:flex;gap:20px;font-size:11px;
+            letter-spacing:.12em;color:var(--tinta-3)}
+  .atas nav .cta{color:var(--tinta);border-bottom:1px solid var(--tinta);padding-bottom:3px}
+
+  h1{font-weight:400;font-size:clamp(34px,5.8vw,84px);line-height:1.02;
+     letter-spacing:-.032em;max-width:19ch;padding-top:clamp(24px,4vh,50px)}
+  .lede{margin-top:20px;font-size:17px;line-height:1.62;color:var(--tinta-2);
+        max-width:54ch}
+
+  .kepala{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;
+          padding:clamp(28px,4vh,52px) 0 14px}
+  .kepala h2{font-weight:400;font-size:clamp(19px,2.3vw,29px);line-height:1.12;
+             letter-spacing:-.02em}
+  .taks{margin-left:auto;display:flex;gap:16px;font-size:10.5px;
+        text-transform:uppercase;letter-spacing:.14em;color:var(--tinta-3);
+        flex-wrap:wrap}
+
+  /* --- empat pita label, menembus kedua tepi, menurun --- */
+  .tangga{margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}
+  .pita{display:grid;
+        grid-template-columns:minmax(230px,1fr) repeat(4,minmax(72px,.5fr));
+        gap:clamp(10px,2vw,34px);align-items:center;
+        padding:20px clamp(20px,3.6vw,58px)}
+  .pita .kls{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .pita .kls b{font-weight:400;font-size:clamp(17px,1.9vw,24px);letter-spacing:-.01em}
+  .pita .kls em{font-style:normal;font-size:10.5px;letter-spacing:.13em;
+                text-transform:uppercase;opacity:.72}
+  .pita .n{text-align:right;font-size:14.5px;font-variant-numeric:tabular-nums}
+  .p-bs{background:var(--l-bs);color:#3B300A}
+  .p-bd{background:var(--l-bd);color:#2A2A22}
+  .p-bp{background:var(--l-bp);color:#F3EFF7}
+  .p-br{background:var(--l-br);color:#EAF1F8}
+  .disini{font-size:10px;letter-spacing:.16em;border:1px solid currentColor;
+          padding:4px 7px}
+  .judul-kolom{display:grid;
+        grid-template-columns:minmax(230px,1fr) repeat(4,minmax(72px,.5fr));
+        gap:clamp(10px,2vw,34px);padding:0 clamp(20px,3.6vw,58px) 8px;
+        font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+        color:var(--tinta-3)}
+  .judul-kolom span:not(:first-child){text-align:right}
+
+  .ukur{display:grid;grid-template-columns:repeat(4,1fr);
+        gap:clamp(16px,2.6vw,44px);padding:26px 0 30px;
+        border-bottom:1px solid var(--garis)}
+  .ukur b{display:block;font-weight:400;font-size:27px;letter-spacing:-.018em}
+  .ukur b i{font-style:normal;font-size:13px;color:var(--tinta-3)}
+  .ukur .lb{font-size:13px;color:var(--tinta-2);margin-top:2px}
+  .ukur .pv{font-size:11px;line-height:1.6;color:var(--tinta-3);margin-top:7px}
+
+  .tiga{display:grid;grid-template-columns:repeat(3,1fr);
+        gap:clamp(18px,3vw,52px);padding:26px 0 30px;
+        border-bottom:1px solid var(--garis)}
+  .tiga .jd{font-size:15px;margin-bottom:8px}
+  .tiga p{font-size:13.5px;line-height:1.7;color:var(--tinta-2)}
+
+  .fr{padding:26px 0 30px;display:grid;grid-template-columns:1.1fr 1.5fr;
+      gap:clamp(20px,4vw,72px);align-items:start}
+  .fr h2{font-weight:400;font-size:clamp(20px,2.4vw,30px);line-height:1.16;
+         letter-spacing:-.02em}
+  .fr p{font-size:16px;line-height:1.76;color:var(--tinta-2);max-width:56ch}
+  .ajak{display:inline-block;margin-top:16px;font-size:11.5px;letter-spacing:.18em;
+        border-bottom:1px solid var(--tinta);padding-bottom:5px}
+  .kecil{font-size:11px;letter-spacing:.1em;color:var(--tinta-3);margin-top:14px}
+
+  footer{border-top:1px solid var(--garis);padding:18px 0 70px;font-size:10.5px;
+         line-height:1.9;color:#858E7D;max-width:98ch}
+</style>
+</head>
+<body>
+
+<div class="pad">
+  <div class="atas">
+    <div class="nama mono">Se<span>bar</span></div>
+    <nav class="mono"><a href="#">Kelas benih</a><a href="#">Jadwal tanam</a><a href="#">Hasil lot</a><a href="#" class="cta">Daftarkan lot</a></nav>
+  </div>
+
+  <h1 class="srf">Lot Anda lulus benih pokok. Naik ke benih dasar bukan soal sedikit lebih baik.</h1>
+  <p class="lede">Kelas benih tidak naik bertahap. Dari benih pokok ke benih
+  dasar, ambang campuran varietas lain berubah dari 0,2 % menjadi 0,0 % — dan
+  nol berarti nol. Kami menunjukkan di mana lot Anda berdiri sebelum Anda
+  membayar biaya sertifikasi kelas yang tidak akan tercapai.</p>
+
+  <div class="kepala">
+    <h2 class="srf">Lembar kelas — lot Ciherang 12, panen Juni, 4,2 ton</h2>
+    <div class="taks mono"><span>Nilai terukur lot terhadap syarat tiap kelas, SNI 6233:2015</span><span>SPECIMEN · NILAI DEMONSTRASI</span></div>
+  </div>
+</div>
+
+<div class="judul-kolom mono">
+  <span>Kelas benih</span><span>Benih murni min</span><span>Varietas lain maks</span><span>Kadar air maks</span><span>Daya berkecambah min</span>
+</div>
+
+<div class="tangga">
+  <div class="pita p-bs">
+    <div class="kls"><b class="srf">BS — benih penjenis</b><em class="mono">label kuning</em></div>
+    <div class="n mono">99,0 %</div><div class="n mono">0,0 %</div><div class="n mono">13 %</div><div class="n mono">80 %</div>
+  </div>
+  <div class="pita p-bd">
+    <div class="kls"><b class="srf">BD — benih dasar</b><em class="mono">label putih</em></div>
+    <div class="n mono">99,0 %</div><div class="n mono">0,0 %</div><div class="n mono">13 %</div><div class="n mono">80 %</div>
+  </div>
+  <div class="pita p-bp">
+    <div class="kls"><b class="srf">BP — benih pokok</b><em class="mono">label ungu</em><span class="disini mono">LOT ANDA</span></div>
+    <div class="n mono">98,0 %</div><div class="n mono">0,2 %</div><div class="n mono">13 %</div><div class="n mono">80 %</div>
+  </div>
+  <div class="pita p-br">
+    <div class="kls"><b class="srf">BR — benih sebar</b><em class="mono">label biru</em></div>
+    <div class="n mono">98,0 %</div><div class="n mono">0,2 %</div><div class="n mono">13 %</div><div class="n mono">80 %</div>
+  </div>
+</div>
+
+<div class="pad">
+  <div class="ukur">
+    <div><b class="mono">98,4 <i>%</i></b><div class="lb">benih murni terukur</div>
+      <div class="pv mono">Lulus BP dan BR (min 98,0) · di bawah BD dan BS (min 99,0)</div></div>
+    <div><b class="mono">0,1 <i>%</i></b><div class="lb">campuran varietas lain</div>
+      <div class="pv mono">Lulus BP dan BR (maks 0,2) · BD dan BS menuntut 0,0</div></div>
+    <div><b class="mono">12,2 <i>%</i></b><div class="lb">kadar air</div>
+      <div class="pv mono">Lulus seluruh kelas · ambang sama 13 % di keempatnya</div></div>
+    <div><b class="mono">86 <i>%</i></b><div class="lb">daya berkecambah</div>
+      <div class="pv mono">Lulus seluruh kelas · ambang sama 80 % di keempatnya</div></div>
+  </div>
+
+  <div class="tiga">
+    <div><div class="jd">Warna label bukan hiasan</div>
+      <p>Kuning penjenis, putih dasar, ungu pokok, biru sebar. Warna itu
+      identitas kelas, dan pembeli membacanya sebelum membaca apa pun.</p></div>
+    <div><div class="jd">Dua ambang sama di semua kelas</div>
+      <p>Kadar air maksimum 13 % dan daya berkecambah minimum 80 % berlaku sama
+      untuk keempatnya. Yang membedakan kelas cuma dua angka lainnya.</p></div>
+    <div><div class="jd">Label memuat lima hal</div>
+      <p>Kemurnian, kandungan benih varietas lain, daya berkecambah, kadar air,
+      dan tanggal kedaluwarsa. Semuanya wajib tercetak.</p></div>
+  </div>
+
+  <div class="fr">
+    <h2 class="srf">Nol persen tidak bisa dicapai dengan menyortir lebih rajin.</h2>
+    <div>
+      <p>Campuran varietas lain 0,1 % pada lot ini sah untuk benih pokok. Untuk
+      benih dasar ambangnya 0,0 %, dan itu bukan angka yang bisa ditekan di gudang
+      — ia ditentukan di sawah, oleh isolasi jarak, roguing, dan riwayat lahan
+      musim sebelumnya. Kami menyarankan Anda tidak mendaftarkan lot ini ke kelas
+      dasar, meski itu berarti kami menerima biaya sertifikasi yang lebih kecil.</p>
+      <a href="#" class="ajak mono">Daftarkan lot untuk diperiksa</a>
+      <div class="kecil mono">Pemeriksaan lapangan dan laboratorium terpisah</div>
+    </div>
+  </div>
+
+  <footer class="mono">Sebar adalah entitas fiktif yang dibuat untuk percobaan
+  desain; nama lot, bobot, dan seluruh nilai terukur di halaman ini adalah data
+  demonstrasi. Rujukan nyata: kelas benih BS, BD, BP, dan BR dengan label
+  kuning, putih, ungu, dan biru; benih murni minimum 99,0 % untuk BS dan BD
+  serta 98,0 % untuk BP dan BR; campuran benih varietas lain maksimum 0,0 %
+  untuk BS dan BD serta 0,2 % untuk BP dan BR; kadar air maksimum 13 % dan daya
+  berkecambah minimum 80 % untuk seluruh kelas — SNI 6233:2015, benih padi
+  inbrida, lewat laman Kementerian Pertanian.</footer>
+</div>
+
+</body>
+</html>

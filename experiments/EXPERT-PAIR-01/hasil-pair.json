@@ -1,0 +1,29 @@
+{
+  "status": "paired non-buta; mapping bocor sebelum vonis (F235)",
+  "rawFinal": {
+    "P1_authored": "B",
+    "P1_kirim": "B",
+    "P2_authored": "B",
+    "P2_kirim": "SETARA"
+  },
+  "mapping": {
+    "P1": { "A": "redesign", "B": "control" },
+    "P2": { "A": "control", "B": "redesign" }
+  },
+  "decoded": {
+    "P1": { "authored": "control", "kirim": "control" },
+    "P2": { "authored": "redesign", "kirim": "setara" }
+  },
+  "primer": {
+    "question": "lebih authored / lebih sedikit generic AI",
+    "redesignWins": 1,
+    "pairs": 2,
+    "lockedCell": "1/2 — efek bergantung materi/domain; jangan promosikan paket utuh"
+  },
+  "secondary": {
+    "question": "lebih layak dikirim",
+    "redesignWins": 0,
+    "controlWins": 1,
+    "ties": 1
+  }
+}

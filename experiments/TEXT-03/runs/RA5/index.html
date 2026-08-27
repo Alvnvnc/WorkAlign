@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  :root{
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+  }
+
+  *{ box-sizing: border-box; }
+  html, body{ margin:0; padding:0; }
+
+  body{
+    background: var(--ground);
+    color: var(--ink);
+    font-family: 'Adwaita Sans', sans-serif;
+  }
+
+  a, button{ font-family: inherit; }
+
+  .fs-13{ font-size:13px; }
+  .fs-17{ font-size:17px; }
+  .fs-26{ font-size:26px; }
+  .fs-52{ font-size:52px; }
+
+  .tr-13{ letter-spacing:0.08em; }
+  .tr-17{ letter-spacing:0em; }
+  .tr-26{ letter-spacing:-0.015em; }
+  .tr-52{ letter-spacing:-0.035em; }
+
+  [data-el="section"]{
+    min-height:900px;
+    display:flex;
+    align-items:center;
+    background:
+      radial-gradient(circle at 82% 26%, rgba(176,74,30,0.10), rgba(176,74,30,0) 60%),
+      var(--ground);
+  }
+
+  [data-el="container"]{
+    width:min(1280px, 92%);
+    margin:0 auto;
+    min-height:810px;
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    gap:78px;
+  }
+
+  .col-left{
+    flex:1 1 auto;
+    min-width:0;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    gap:24px;
+  }
+
+  [data-el="eyebrow"]{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:var(--accent);
+    text-transform:uppercase;
+    font-weight:600;
+    margin:0;
+  }
+
+  [data-el="heading"]{
+    font-family:'C059', serif;
+    font-weight:700;
+    color:var(--ink);
+    line-height:1.08;
+    max-width:760px;
+    margin:0;
+  }
+
+  [data-el="description"]{
+    color:var(--muted);
+    line-height:1.55;
+    max-width:420px;
+    margin:0;
+  }
+
+  .mechanism{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin:0;
+    padding:0;
+  }
+
+  .mechanism-title{
+    display:block;
+    color:var(--ink);
+    font-weight:600;
+    margin:0 0 6px 0;
+  }
+
+  .mechanism-list{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+  }
+
+  .mechanism-list li{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:var(--muted);
+  }
+
+  .mechanism-list svg{ flex:0 0 auto; }
+
+  [data-el="button-group"]{
+    display:flex;
+    flex-direction:row;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:18px;
+    margin:0;
+  }
+
+  [data-el="primary-cta"],
+  [data-el="secondary-cta"]{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    padding:18px 30px;
+    text-decoration:none;
+    font-weight:600;
+    line-height:1;
+  }
+
+  [data-el="primary-cta"]{
+    background:var(--accent);
+    color:var(--ground);
+    border:1px solid var(--accent);
+    border-radius:999px;
+    box-shadow:0 1px 2px rgba(28,35,30,0.28);
+  }
+
+  [data-el="secondary-cta"]{
+    background:transparent;
+    color:var(--ink);
+    border:1px solid var(--ink);
+    border-radius:5px;
+  }
+
+  [data-el="metadata"]{
+    color:var(--muted);
+    max-width:420px;
+    margin:0;
+  }
+
+  .col-right{
+    flex:0 0 460px;
+    width:460px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+  }
+
+  .stat-panel{
+    background:var(--ground);
+    border:1px solid rgba(28,35,30,0.14);
+    border-radius:5px;
+    padding:42px 30px;
+    box-shadow:0 1px 2px rgba(28,35,30,0.12);
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+  }
+
+  .stat-panel-head{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:var(--muted);
+    text-transform:uppercase;
+    font-weight:600;
+  }
+
+  .stat-grid{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:30px 24px;
+  }
+
+  .stat-item{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    padding-top:18px;
+    border-top:1px solid rgba(28,35,30,0.14);
+    min-width:0;
+  }
+
+  .stat-value{
+    color:var(--ink);
+    font-weight:700;
+  }
+
+  .stat-label{
+    color:var(--muted);
+  }
+
+  @media (max-width: 900px){
+    [data-el="container"]{
+      flex-direction:column;
+      align-items:stretch;
+      min-height:0;
+      gap:42px;
+      padding:54px 0;
+    }
+    .col-right{ width:100%; flex-basis:auto; }
+  }
+</style>
+</head>
+<body>
+
+<section data-el="section">
+  <div data-el="container">
+
+    <div class="col-left">
+
+      <p data-el="eyebrow" class="fs-13 tr-13">
+        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+          <path d="M1 12 L6 5 L9 9 L11 6 L15 12 Z" fill="rgb(176,74,30)"/>
+        </svg>
+        Pemantauan karbon tanah
+      </p>
+
+      <h1 data-el="heading" class="fs-52 tr-52">Karbon tanah kebun rakyat, terukur bukan ditaksir.</h1>
+
+      <p data-el="description" class="fs-17 tr-17">
+        Rimbun memantau cadangan karbon tanah perkebunan rakyat di Jambi dan Sumatra Selatan, dari sampel di lapangan sampai laporan yang bisa diverifikasi.
+      </p>
+
+      <div class="mechanism">
+        <span class="mechanism-title fs-13 tr-13">Cara kerja</span>
+        <ul class="mechanism-list">
+          <li class="fs-13 tr-13">
+            <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="3.5" fill="none" stroke="rgb(176,74,30)" stroke-width="1.5"/></svg>
+            Sampel inti tanah
+          </li>
+          <li class="fs-13 tr-13">
+            <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="3.5" fill="none" stroke="rgb(176,74,30)" stroke-width="1.5"/></svg>
+            Titik acak berstrata
+          </li>
+          <li class="fs-13 tr-13">
+            <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="3.5" fill="none" stroke="rgb(176,74,30)" stroke-width="1.5"/></svg>
+            Laboratorium terakreditasi
+          </li>
+          <li class="fs-13 tr-13">
+            <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="3.5" fill="none" stroke="rgb(176,74,30)" stroke-width="1.5"/></svg>
+            Kunjungan lapangan kuartalan
+          </li>
+        </ul>
+      </div>
+
+      <div data-el="button-group">
+        <a href="#audit" data-el="primary-cta" class="fs-17 tr-17">
+          Jadwalkan audit lahan
+          <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M2 8 H14 M9 3 L14 8 L9 13" fill="none" stroke="rgb(243,240,233)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a href="#metodologi" data-el="secondary-cta" class="fs-17 tr-17">Lihat metodologi</a>
+      </div>
+
+      <p data-el="metadata" class="fs-13 tr-13">
+        9.320 ha lahan kebun rakyat terpantau di Jambi dan Sumatra Selatan, beroperasi sejak 2019.
+      </p>
+
+    </div>
+
+    <div class="col-right">
+      <div class="stat-panel">
+        <div class="stat-panel-head fs-13 tr-13">
+          <svg width="20" height="12" viewBox="0 0 20 12" aria-hidden="true">
+            <path d="M1 11 V4 M6 11 V1 M11 11 V6 M16 11 V3" stroke="rgb(106,112,102)" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          Angka lapangan
+        </div>
+        <div class="stat-grid">
+          <div class="stat-item">
+            <span class="stat-value fs-26 tr-26">9.320 ha</span>
+            <span class="stat-label fs-13 tr-13">lahan kebun rakyat terpantau</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value fs-26 tr-26">1.106</span>
+            <span class="stat-label fs-13 tr-13">kebun terdaftar</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value fs-26 tr-26">±3,1%</span>
+            <span class="stat-label fs-13 tr-13">margin galat pengukuran</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value fs-26 tr-26">2019</span>
+            <span class="stat-label fs-13 tr-13">tahun mulai beroperasi</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(32, 27, 21)",
+      "backgroundColor": "rgb(236, 229, 216)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(32, 27, 21)",
+      "textAlign": "start"
+    },
+    "text": "0 cm 40 80 120 HORIZON O/A HORIZON A HORIZON B 18,2 tC/ha · 0–30 cm 2,9 tC/ha · 70–130 cm PENAMPANG PLOT TS-14 · KEDALAM"
+  },
+  "container": {
+    "box": {
+      "x": 78,
+      "y": 36,
+      "width": 1284,
+      "height": 828
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(32, 27, 21)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(32, 27, 21)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun MUSIM UKUR 2026 · 41 KEBUN AKTIF MRV KARBON TANAH · SUMATRA DAN KALIMANTAN Karbon di bawah kebun rakyat, akhirnya"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 78,
+      "y": 168,
+      "width": 420,
+      "height": 20
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "lineHeight": "19.5px",
+      "color": "rgb(91, 83, 71)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(91, 83, 71)",
+      "textAlign": "start"
+    },
+    "text": "MRV KARBON TANAH · SUMATRA DAN KALIMANTAN"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 206,
+      "width": 720,
+      "height": 110
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "400",
+      "lineHeight": "55.12px",
+      "color": "rgb(32, 27, 21)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(32, 27, 21)",
+      "textAlign": "start"
+    },
+    "text": "Karbon di bawah kebun rakyat, akhirnya punya angka."
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 340,
+      "width": 420,
+      "height": 105
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(91, 83, 71)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(91, 83, 71)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun mengambil inti tanah sampai 130 cm di kebun karet dan sawit rakyat, lalu menerbitkan neraca karbon yang bisa dite"
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 476,
+      "width": 720,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(32, 27, 21)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(32, 27, 21)",
+      "textAlign": "start"
+    },
+    "text": "Minta pengukuran plot Baca metodologi"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 476,
+      "width": 278,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "20.4px",
+      "color": "rgb(32, 27, 21)",
+      "backgroundColor": "rgb(217, 116, 58)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(217, 116, 58)",
+      "textAlign": "start"
+    },
+    "text": "Minta pengukuran plot"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 374,
+      "y": 476,
+      "width": 228,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "500",
+      "lineHeight": "20.4px",
+      "color": "rgb(32, 27, 21)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(32, 27, 21, 0.2)",
+      "textAlign": "start"
+    },
+    "text": "Baca metodologi"
+  },
+  "metadata": {
+    "box": {
+      "x": 852,
+      "y": 399,
+      "width": 510,
+      "height": 333
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(32, 27, 21)",
+      "backgroundColor": "rgb(32, 27, 21)",
+      "borderRadius": "5px",
+      "border": "1px solid rgba(236, 229, 216, 0.18)",
+      "textAlign": "start"
+    },
+    "text": "NERACA KARBON TANAH PEMBARUAN 6 AGT 2026 1.284 PLOT Inti tanah terukur sejak 2019 38,6 TC/HA Rerata simpanan 0–100 cm ±4"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

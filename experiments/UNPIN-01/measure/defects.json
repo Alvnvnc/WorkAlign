@@ -1,0 +1,172 @@
+{
+  "A1": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [
+      {
+        "kind": "wrap",
+        "parent": "span",
+        "rows": [
+          5,
+          3
+        ],
+        "items": [
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i"
+        ],
+        "text": ""
+      }
+    ],
+    "belowFoldScope": "hero",
+    "total": 1
+  },
+  "A2": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "A3": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [
+      {
+        "kind": "wrap",
+        "parent": "section",
+        "rows": [
+          2,
+          1
+        ],
+        "items": [
+          "div",
+          "div",
+          "container"
+        ],
+        "text": "Pemantauan karbon tanah · perkebunan rakyat\n\n   "
+      }
+    ],
+    "belowFoldScope": "hero",
+    "total": 1
+  },
+  "A4": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "A5": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [
+      {
+        "kind": "wrap",
+        "parent": "div",
+        "rows": [
+          2,
+          1
+        ],
+        "items": [
+          "span",
+          "span",
+          "span"
+        ],
+        "text": "75–100 cm\n          \n          9,3"
+      }
+    ],
+    "belowFoldScope": "hero",
+    "total": 1
+  },
+  "B1": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "B2": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "B3": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "B4": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [
+      {
+        "kind": "wrap",
+        "parent": "span",
+        "rows": [
+          3,
+          1
+        ],
+        "items": [
+          "i",
+          "i",
+          "i",
+          "i"
+        ],
+        "text": ""
+      },
+      {
+        "kind": "wrap",
+        "parent": "span",
+        "rows": [
+          3,
+          1
+        ],
+        "items": [
+          "i",
+          "i",
+          "i",
+          "i"
+        ],
+        "text": ""
+      }
+    ],
+    "belowFoldScope": "hero",
+    "total": 2
+  },
+  "B5": {
+    "belowFold": [],
+    "occluded": [
+      {
+        "tag": "text",
+        "dataEl": null,
+        "text": "HORIZON B",
+        "coveredShare": 0.773,
+        "blockers": [
+          "div.plate",
+          "span.micro"
+        ]
+      }
+    ],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 1
+  }
+}

@@ -1,0 +1,83 @@
+{
+ "vonis": {
+  "L01": "PERBAIKI",
+  "L02": "KIRIM",
+  "L03": "PERBAIKI",
+  "L04": "PERBAIKI",
+  "L05": "PERBAIKI",
+  "L06": "PERBAIKI",
+  "L07": "PERBAIKI",
+  "L08": "PERBAIKI",
+  "L09": "KIRIM",
+  "L10": "KIRIM",
+  "L11": "KIRIM",
+  "L12": "KIRIM",
+  "L13": "BUANG",
+  "L14": "PERBAIKI",
+  "L15": "PERBAIKI",
+  "L16": "KIRIM",
+  "L17": "KIRIM",
+  "L18": "BUANG",
+  "L19": "KIRIM",
+  "L20": "KIRIM",
+  "L21": "PERBAIKI",
+  "L22": "KIRIM",
+  "L23": "KIRIM",
+  "L24": "KIRIM",
+  "L25": "KIRIM",
+  "L26": "KIRIM",
+  "L27": "PERBAIKI",
+  "L28": "KIRIM",
+  "L29": "PERBAIKI",
+  "L30": "KIRIM"
+ },
+ "kategorikal": {
+  "kirim": 16,
+  "n": 30,
+  "wilson": [
+   0.3614229949695976,
+   0.6976761120463056
+  ]
+ },
+ "PRIMER (semua)": {
+  "kontras": {
+   "d": 0.014378125000000005,
+   "lo": -0.23343080936852284,
+   "hi": 0.2621870593685228,
+   "df": 1.3,
+   "se": 0.024611774878750443
+  },
+  "mde": 0.31271721160940313,
+  "sel": "CI memuat 0",
+  "nKirim": 16,
+  "nBuang": 2
+ },
+ "SENSITIVITAS (tanpa BT3/CW2/FT5)": {
+  "nKirim": 14,
+  "nBuang": 1,
+  "kontras": null
+ },
+ "sekunder": {
+  "persistence": {
+   "d": 0.34201875000000004,
+   "lo": -3.321661014519207,
+   "hi": 4.005698514519207,
+   "df": 1.0,
+   "se": 0.2902767305691172
+  },
+  "coverage": {
+   "d": 0.15816249999999998,
+   "lo": -0.9783044392089768,
+   "hi": 1.2946294392089768,
+   "df": 1.2,
+   "se": 0.10377036140560558
+  },
+  "gini": {
+   "d": -0.09659374999999998,
+   "lo": -1.175683907961702,
+   "hi": 0.982496407961702,
+   "df": 1.2,
+   "se": 0.09518455186668949
+  }
+ }
+}

@@ -1,0 +1,438 @@
+{
+ "_apa": "Kuitansi render JUDGE-04. Tidak memuat pemetaan kode->palet, TETAPI sha256 per gambar membocorkan pasangan kartu ulangan (dua kode dengan sha sama). Jangan dibuka sebelum sortir selesai (praregistrasi §4).",
+ "benih": "JUDGE-04-sortir-palet-buta-20260810",
+ "sumber": {
+  "registry": "experiments/COLOR-01/themes.json",
+  "registry_sha256": "b17ce88016a10a23631e56475b7c3e8fc8bc14d289951b8863e609d31fa5f206",
+  "registry_algorithm_version": "color-01-theme-search-v3-guard",
+  "stimulus_sha256": "9b55c25b776609c6f19d85cdb7fd1555932060ce0e388464a4e6ae0da2aa333d",
+  "generator_sha256": "350670d84d8e692e526b505e8845d00ae40fc782a9c4752281f99ec64bd7f45b"
+ },
+ "viewports": [
+  {
+   "id": "desktop",
+   "width": 1440,
+   "height": 900
+  },
+  {
+   "id": "mobile",
+   "width": 390,
+   "height": 844
+  }
+ ],
+ "jumlahKartu": 16,
+ "jumlahGambar": 32,
+ "jarakUlanganMinimum": 8,
+ "sisipan": [
+  {
+   "d": 8,
+   "arah": "ujung-kiri"
+  },
+  {
+   "d": 7,
+   "arah": "kanan"
+  },
+  {
+   "d": 7,
+   "arah": "kiri"
+  },
+  {
+   "d": 9,
+   "arah": "kanan"
+  }
+ ],
+ "pageErrors": [],
+ "ringkas": {
+  "invalidBukanFalse": 0,
+  "tokenTidakCocok": 0,
+  "overflowX": 0,
+  "kartuDenganBocorTeks": 0,
+  "pasanganPngIdentik": 4
+ },
+ "cek": [
+  {
+   "kode": "P01",
+   "viewport": "desktop",
+   "berkas": "buta/P01-desktop.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "bocorTeks": [],
+   "sha256": "10c9a0e3c9996cb0ece98269c9d8a0740760bdfb5a689a2d6276e30d4346b797"
+  },
+  {
+   "kode": "P01",
+   "viewport": "mobile",
+   "berkas": "buta/P01-mobile.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "bocorTeks": [],
+   "sha256": "281620317a84eaca2c502a2a2095dd33675623033d065603fe6d71bffcd9a417"
+  },
+  {
+   "kode": "P02",
+   "viewport": "desktop",
+   "berkas": "buta/P02-desktop.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "bocorTeks": [],
+   "sha256": "7473d830db7697a9bb8fe67537c3a1fe3cd6c0d052ed0471128680cc385356f5"
+  },
+  {
+   "kode": "P02",
+   "viewport": "mobile",
+   "berkas": "buta/P02-mobile.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "bocorTeks": [],
+   "sha256": "a12fadc2d2b0e6be7002a2deb3219cfabbadbf9d984a32cb1a1bc6bc4d90fec0"
+  },
+  {
+   "kode": "P03",
+   "viewport": "desktop",
+   "berkas": "buta/P03-desktop.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "bocorTeks": [],
+   "sha256": "2ad3bb2faaf5ae076a790fa8d7a659f35a9c936d49c8c93601b9d21fc67abbfe"
+  },
+  {
+   "kode": "P03",
+   "viewport": "mobile",
+   "berkas": "buta/P03-mobile.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "bocorTeks": [],
+   "sha256": "04d86d896387147fa86c07be0ca28886fa9c6325c99ab48cf435a20a7091bb68"
+  },
+  {
+   "kode": "P04",
+   "viewport": "desktop",
+   "berkas": "buta/P04-desktop.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "bocorTeks": [],
+   "sha256": "11c81bb33656cb645e2ddb5398ad299aff0eb102570995d2b6d262a9aeb751aa"
+  },
+  {
+   "kode": "P04",
+   "viewport": "mobile",
+   "berkas": "buta/P04-mobile.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "bocorTeks": [],
+   "sha256": "0ba1f96b18df98e43ea76f93890dba7276786baacd1689b9de4d8c17defb10a5"
+  },
+  {
+   "kode": "P05",
+   "viewport": "desktop",
+   "berkas": "buta/P05-desktop.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "bocorTeks": [],
+   "sha256": "5d18a55d114ea6fcefa37be03b499278fb4d5a3b600897bbfa9c5441174ddacb"
+  },
+  {
+   "kode": "P05",
+   "viewport": "mobile",
+   "berkas": "buta/P05-mobile.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "bocorTeks": [],
+   "sha256": "c18577cf047413ff1032c0765bd52e309250bef7d47358475197eb3f52e12222"
+  },
+  {
+   "kode": "P06",
+   "viewport": "desktop",
+   "berkas": "buta/P06-desktop.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "bocorTeks": [],
+   "sha256": "cc9a2be64113425ed2373f7dcd90cb6b94ab4c836a5d3693c064174d4bba31f1"
+  },
+  {
+   "kode": "P06",
+   "viewport": "mobile",
+   "berkas": "buta/P06-mobile.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "bocorTeks": [],
+   "sha256": "3c167f025705f58f7aa207d36a9767c5509ab2201b3e820391431768cab00be9"
+  },
+  {
+   "kode": "P07",
+   "viewport": "desktop",
+   "berkas": "buta/P07-desktop.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "bocorTeks": [],
+   "sha256": "4d8d83acf9fd511c015a1d7ad2d6b10bb4e622ea27c317ac7b488ac204d53148"
+  },
+  {
+   "kode": "P07",
+   "viewport": "mobile",
+   "berkas": "buta/P07-mobile.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "bocorTeks": [],
+   "sha256": "1ee169fa20a6477b8ac6bed523b2772906f6e538d49f8acab480c060bf9ddd8a"
+  },
+  {
+   "kode": "P08",
+   "viewport": "desktop",
+   "berkas": "buta/P08-desktop.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "bocorTeks": [],
+   "sha256": "0ae45c41e7e0c8d14ed7274264947063382a6925df6d7e737170810483c97c67"
+  },
+  {
+   "kode": "P08",
+   "viewport": "mobile",
+   "berkas": "buta/P08-mobile.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "bocorTeks": [],
+   "sha256": "2bd08036318c2d089f2122d0540d2a8ca7f2187e88b40e5a47a472a3a33900c3"
+  },
+  {
+   "kode": "P09",
+   "viewport": "desktop",
+   "berkas": "buta/P09-desktop.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "bocorTeks": [],
+   "sha256": "f7b8d9bc808b556732151fbca80eed8a68128dbbd13ccf9ebe4867ebc004b3ac"
+  },
+  {
+   "kode": "P09",
+   "viewport": "mobile",
+   "berkas": "buta/P09-mobile.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "bocorTeks": [],
+   "sha256": "794b270425f60b3a28043ed4887e58c7adf248286e87bb08a13b4d22077f2cce"
+  },
+  {
+   "kode": "P10",
+   "viewport": "desktop",
+   "berkas": "buta/P10-desktop.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "bocorTeks": [],
+   "sha256": "10c9a0e3c9996cb0ece98269c9d8a0740760bdfb5a689a2d6276e30d4346b797"
+  },
+  {
+   "kode": "P10",
+   "viewport": "mobile",
+   "berkas": "buta/P10-mobile.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "bocorTeks": [],
+   "sha256": "281620317a84eaca2c502a2a2095dd33675623033d065603fe6d71bffcd9a417"
+  },
+  {
+   "kode": "P11",
+   "viewport": "desktop",
+   "berkas": "buta/P11-desktop.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "bocorTeks": [],
+   "sha256": "e73b0c5bfa52abe99b4c5b07a1d215307b5e7b64bda1b0f4cd52621865f4bbf4"
+  },
+  {
+   "kode": "P11",
+   "viewport": "mobile",
+   "berkas": "buta/P11-mobile.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "bocorTeks": [],
+   "sha256": "89dc4870b2cb44e48438e65011107858998952b74621caa18097abb59947c7eb"
+  },
+  {
+   "kode": "P12",
+   "viewport": "desktop",
+   "berkas": "buta/P12-desktop.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "bocorTeks": [],
+   "sha256": "2ad3bb2faaf5ae076a790fa8d7a659f35a9c936d49c8c93601b9d21fc67abbfe"
+  },
+  {
+   "kode": "P12",
+   "viewport": "mobile",
+   "berkas": "buta/P12-mobile.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "bocorTeks": [],
+   "sha256": "04d86d896387147fa86c07be0ca28886fa9c6325c99ab48cf435a20a7091bb68"
+  },
+  {
+   "kode": "P13",
+   "viewport": "desktop",
+   "berkas": "buta/P13-desktop.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "bocorTeks": [],
+   "sha256": "11c81bb33656cb645e2ddb5398ad299aff0eb102570995d2b6d262a9aeb751aa"
+  },
+  {
+   "kode": "P13",
+   "viewport": "mobile",
+   "berkas": "buta/P13-mobile.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "bocorTeks": [],
+   "sha256": "0ba1f96b18df98e43ea76f93890dba7276786baacd1689b9de4d8c17defb10a5"
+  },
+  {
+   "kode": "P14",
+   "viewport": "desktop",
+   "berkas": "buta/P14-desktop.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "bocorTeks": [],
+   "sha256": "fe144370eddf73b4cd484467bd6b8ffcc59911ec37f6608e2db15db2e29dd2d3"
+  },
+  {
+   "kode": "P14",
+   "viewport": "mobile",
+   "berkas": "buta/P14-mobile.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "bocorTeks": [],
+   "sha256": "84cbc4cfa100ee1b67d04bc812d388bd795e60d49eb10eb970f6c074229418c7"
+  },
+  {
+   "kode": "P15",
+   "viewport": "desktop",
+   "berkas": "buta/P15-desktop.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "bocorTeks": [],
+   "sha256": "906506d9e920f7a384458e3fb95910a902a2e3befcec9d9b8f48f80dd4d96d24"
+  },
+  {
+   "kode": "P15",
+   "viewport": "mobile",
+   "berkas": "buta/P15-mobile.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "bocorTeks": [],
+   "sha256": "f7519644db4555b26c7d5251241ad965db1e3df7a73bdbfac40e920b7ccb4f70"
+  },
+  {
+   "kode": "P16",
+   "viewport": "desktop",
+   "berkas": "buta/P16-desktop.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "bocorTeks": [],
+   "sha256": "0ae45c41e7e0c8d14ed7274264947063382a6925df6d7e737170810483c97c67"
+  },
+  {
+   "kode": "P16",
+   "viewport": "mobile",
+   "berkas": "buta/P16-mobile.png",
+   "invalid": "false",
+   "tokenCocok": true,
+   "overflowX": false,
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "bocorTeks": [],
+   "sha256": "2bd08036318c2d089f2122d0540d2a8ca7f2187e88b40e5a47a472a3a33900c3"
+  }
+ ]
+}

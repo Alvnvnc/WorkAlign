@@ -1,0 +1,89 @@
+{
+ "gerbang": "G6 — kepadatan detail",
+ "versi": 2,
+ "menggantikan": {
+  "versi": 1,
+  "lantai": 0.1191,
+  "sebenarnya": "min(density) atas n=3 — dan ketiga situs itu ternyata peringkat 9, 10, 12 dari 13 (F169). Pada distribusi sesungguhnya ia persentil ~62 (F170)."
+ },
+ "_bentuk": "ATURAN atas korpus referensi, bukan konstanta. Angka di bawah adalah KELUARAN dari `compute-gate.py` pada korpus tertanggal. Wajib dihitung ulang setiap korpus berubah; jangan pernah menyalin angkanya ke tempat lain tanpa aturannya.",
+ "berikanKeAgent": false,
+ "korpus": {
+  "sumber": "CORPUS-H01/measure/detail-density.json",
+  "manifest": "CORPUS-H01/samples-density.json",
+  "n": 13,
+  "situs": [
+   "H-alethia",
+   "H-boomitra",
+   "H-cur8",
+   "H-greenly",
+   "H-pachama",
+   "H-patch",
+   "H-persefoni",
+   "H-regrow",
+   "H-sweep",
+   "H-sylvera",
+   "H-terraformation",
+   "H-varaha",
+   "H-watershed"
+  ],
+  "metodeKuantil": "exclusive",
+  "kenapaMetodeIni": "Pertanyaan gerbang adalah 'di mana situs PRODUKSI berada'. Ketigabelas ini sampel dari populasi itu, jadi penaksir populasi yang dipakai. Metode inclusive memberi Q1 0,0761 (selisih 0,0002 — di bawah resolusi apa pun) dan Q3 0,1429; jadi pilihan metode TIDAK menyentuh lantai yang menggerbang, hanya langit-langit yang tidak menggerbang."
+ },
+ "lantai": {
+  "aturan": "density >= Q1(korpus H)",
+  "nilai": 0.0759,
+  "menggagalkan": true,
+  "kenapa": "Di bawah Q1 berarti lebih lapang daripada 3 dari 4 situs produksi nyata — itu klaim 'pencilan', dan itu yang layak digagalkan. Lantai di MEDIAN ditolak: separuh situs nyata ada di bawah median menurut definisi, jadi ia akan menggagalkan hal yang normal."
+ },
+ "langitLangit": {
+  "aturan": "density <= Q3(korpus H)",
+  "nilai": 0.1815,
+  "menggagalkan": false,
+  "kenapa": "Dilaporkan sebagai posisi, TIDAK menggagalkan. Tak ada bukti bahwa lebih padat daripada Q3 adalah cacat, dan menggerbangkannya berarti menegaskan sesuatu yang belum diuji. Nilai tertinggi korpus (terraformation 0,3570) adalah foto hutan hujan full-bleed — pencilan yang tidak layak jadi sasaran maupun batas."
+ },
+ "penjagaPersistence": {
+  "aturan": "persistence >= min(persistence korpus H)",
+  "nilai": 0.1497,
+  "menggantikan": {
+   "nilai": 0.5,
+   "sebab": "F171 — ambang 0,50 menggagalkan 3 dari 13 situs referensi (patch 0,1497 · varaha 0,2522 · regrow 0,2919, ketiganya foto full-bleed). Penjaga anti-curang tidak boleh menggagalkan data referensinya sendiri."
+  },
+  "kenapa": "Prinsipnya: tak satu pun situs produksi boleh gagal pada penjaga yang dirancang menangkap kecurangan. Lantai = minimum referensi memenuhi itu menurut konstruksi, dan tetap menangkap cacat yang melahirkan penjaga ini (R5 persistence 0,078 < ambang).",
+  "dibacaBerpasangan": "Wajib dibaca bersama density, tidak pernah sendiri (F100)."
+ },
+ "distribusiPenuh": {
+  "min": 0.0612,
+  "Q1": 0.0759,
+  "median": 0.0994,
+  "Q3": 0.1815,
+  "maks": 0.357,
+  "perSitus": {
+   "H-boomitra": 0.0612,
+   "H-sweep": 0.0715,
+   "H-persefoni": 0.0757,
+   "H-sylvera": 0.0761,
+   "H-patch": 0.0899,
+   "H-greenly": 0.0917,
+   "H-cur8": 0.0994,
+   "H-varaha": 0.1166,
+   "H-pachama": 0.1191,
+   "H-watershed": 0.1429,
+   "H-regrow": 0.2201,
+   "H-alethia": 0.2452,
+   "H-terraformation": 0.357
+  }
+ },
+ "batas": [
+  "Bias seleksi tidak hilang dengan menaikkan n: ketigabelas situs dipilih dari pengetahuan domain, sama seperti ketiga yang asli (F174).",
+  "n=13 masih kecil; Q1 dan Q3 masing-masing bertumpu pada beberapa situs saja.",
+  "`density` menghitung tekstur fotografis sama dengan detail terancang (F171). Gerbang ini karena itu mengukur 'kepadatan gradien terlihat', bukan 'kekayaan yang dirancang'. Nama gerbangnya menjanjikan lebih daripada yang ia ukur.",
+  "Ambang ini ditetapkan SETELAH melihat distribusinya, atas permintaan eksplisit. Yang menjinakkannya: bentuknya aturan (bisa diaudit dan dihitung ulang), dan lantainya tidak sensitif terhadap pilihan metode kuantil."
+ ],
+ "_DIGANTIKAN": {
+  "oleh": "TASTE-01/gate-g6-v3.json",
+  "sejak": "8 Agustus 2026",
+  "sebab": "Penjaga v2 meloloskan 4 dari 9 kasus degenerat, termasuk derau seragam murni (persistence 0,9771) — salah saluran, bukan salah ambang (F209). Lantai v2 dipatok ke kuantil ekor dan CI-nya MELEBAR saat korpus diperbesar 13->17 (F211). v3 memisahkan tiga pertanyaan: kelayakan, derau, dan kegenerikan (F214/F215).",
+  "jangan": "Jangan pakai berkas ini untuk penilaian baru. Ia disimpan supaya angka F196-F208 tetap bisa ditelusuri."
+ }
+}

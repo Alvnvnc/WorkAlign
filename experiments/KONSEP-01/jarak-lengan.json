@@ -1,0 +1,13 @@
+{
+  "_note": "Jarak antar-lengan KONSEP-01 terhadap sasaran bangun SELISIH-01. Tangkapan dipakai APA ADANYA dari vet tiap lengan (1440x900). rep1 dan rep2 tiap lengan dimasukkan sebagai controlPairs supaya lantai tangkapan tercetak, bukan diklaim.",
+  "groups": {
+    "K": [{ "label": "K", "png": "runs/K/vet/rep1.png" }],
+    "P": [{ "label": "P", "png": "runs/P/vet/rep1.png" }],
+    "E": [{ "label": "E", "png": "runs/E/vet/rep1.png" }],
+    "rep-K": [{ "label": "K#2", "png": "runs/K/vet/rep2.png" }],
+    "rep-P": [{ "label": "P#2", "png": "runs/P/vet/rep2.png" }],
+    "rep-E": [{ "label": "E#2", "png": "runs/E/vet/rep2.png" }]
+  },
+  "compare": [["K","E"],["K","P"],["P","E"]],
+  "controlPairs": [["K","K#2"],["P","P#2"],["E","E#2"]]
+}

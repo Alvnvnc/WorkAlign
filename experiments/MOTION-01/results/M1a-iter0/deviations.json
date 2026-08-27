@@ -1,0 +1,13 @@
+{
+  "iteration": 0,
+  "condition": "M1a",
+  "deviations": [
+    { "element": "drift-1", "category": "amplitude/period", "observed": "ampX=10, periodX=5000, ampY=10, periodY=4000", "correction": "ampX=12, periodX=5200, ampY=8, periodY=4100, phaseY=1.3" },
+    { "element": "drift-2", "category": "amplitude/period", "observed": "ampX=10, periodX=6000, ampY=10, periodY=5000", "correction": "ampX=9, periodX=6800, ampY=14, periodY=5300, phaseX=2.1, phaseY=0.5" },
+    { "element": "drift-3", "category": "amplitude/period", "observed": "ampX=15, periodX=4000, ampY=8, periodY=6000", "correction": "ampX=16, periodX=3900, ampY=6, periodY=6100, phaseX=4.2, phaseY=2.8" },
+    { "element": "pointer-1", "category": "gain", "observed": "gainX=0.04, gainY=0.04", "correction": "gainX=0.045, gainY=0.045" },
+    { "element": "pointer-2", "category": "gain", "observed": "gainX=-0.03, gainY=-0.03", "correction": "gainX=-0.030, gainY=-0.030" },
+    { "element": "scroll-slow", "category": "ratio", "observed": "ratioY=0.12", "correction": "ratioY=0.15" },
+    { "element": "scroll-fast", "category": "ratio", "observed": "ratioY=-0.15", "correction": "ratioY=-0.20" }
+  ]
+}

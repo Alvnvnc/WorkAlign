@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — pemantauan karbon tanah untuk perkebunan rakyat</title>
+<style>
+  :root{
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+  }
+
+  *{ box-sizing: border-box; }
+
+  html, body{
+    margin: 0;
+    padding: 0;
+    background: var(--ground);
+  }
+
+  body{
+    font-family: 'Adwaita Sans', sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  section[data-el="section"]{
+    width: 100%;
+    min-height: 900px;
+    display: flex;
+    align-items: stretch;
+    background: var(--ground);
+    overflow: hidden;
+  }
+
+  div[data-el="container"]{
+    flex: 1 1 auto;
+    min-height: 900px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    column-gap: 54px;
+    padding-left: 78px;
+    padding-right: 0;
+  }
+
+  .content-col{
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 54px 0;
+  }
+
+  .art-col{
+    position: relative;
+    min-height: 900px;
+    overflow: hidden;
+    background: var(--ink);
+  }
+
+  .art-col svg{
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  [data-el="eyebrow"]{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 18px 0;
+    font-size: 13px;
+    line-height: 1.2;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  .eyebrow-dot{
+    flex: none;
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background: var(--accent);
+  }
+
+  [data-el="heading"]{
+    margin: 0 0 24px 0;
+    max-width: 760px;
+    font-family: 'C059', serif;
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    color: var(--ink);
+  }
+
+  [data-el="description"]{
+    margin: 0 0 30px 0;
+    max-width: 420px;
+    font-size: 17px;
+    line-height: 1.55;
+    letter-spacing: 0em;
+    color: var(--muted);
+  }
+
+  [data-el="button-group"]{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 0 0 42px 0;
+  }
+
+  [data-el="primary-cta"]{
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 24px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--ground);
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0em;
+    text-decoration: none;
+    border: 1px solid var(--accent);
+  }
+
+  [data-el="secondary-cta"]{
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 24px;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ink);
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0em;
+    text-decoration: none;
+    border: 1px solid rgba(28,35,30,0.35);
+  }
+
+  [data-el="metadata"]{
+    display: flex;
+    max-width: 480px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(28,35,30,0.18);
+  }
+
+  .stat{
+    padding: 0 24px;
+    border-left: 1px solid rgba(28,35,30,0.18);
+  }
+
+  .stat:first-child{
+    padding-left: 0;
+    border-left: none;
+  }
+
+  .stat-value{
+    display: block;
+    margin-bottom: 6px;
+    font-size: 26px;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .stat-label{
+    display: block;
+    font-size: 11px;
+    line-height: 1.3;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .callout{
+    position: absolute;
+    padding: 12px 18px;
+    border-radius: 5px;
+    background: var(--ink);
+    box-shadow: 0 1px 0 rgba(243,240,233,0.06) inset;
+  }
+
+  .callout-label{
+    display: block;
+    margin-bottom: 6px;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ground);
+    opacity: 0.72;
+  }
+
+  .callout-value{
+    display: block;
+    font-size: 26px;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+    color: var(--ground);
+  }
+
+  .callout-unit{
+    margin-left: 6px;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ground);
+    opacity: 0.62;
+  }
+
+  .map-tag{
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    padding: 6px 12px;
+    border-radius: 5px;
+    background: var(--ink);
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ground);
+    opacity: 0.85;
+  }
+</style>
+</head>
+<body>
+  <section data-el="section">
+    <div data-el="container">
+
+      <div class="content-col">
+        <p data-el="eyebrow"><span class="eyebrow-dot"></span>Pemantauan karbon tanah</p>
+
+        <h1 data-el="heading">Karbon di bawah kebun rakyat, sekarang terlihat dan terverifikasi</h1>
+
+        <p data-el="description">Sensor lapangan dan model satelit mengukur stok karbon tanah di kebun rakyat — datanya bisa diverifikasi pihak ketiga, bukan ditaksir.</p>
+
+        <div data-el="button-group">
+          <a data-el="primary-cta" href="#mulai">Mulai pemantauan plot</a>
+          <a data-el="secondary-cta" href="#metodologi">Lihat metodologi</a>
+        </div>
+
+        <div data-el="metadata">
+          <div class="stat">
+            <span class="stat-value">18.400 ha</span>
+            <span class="stat-label">Lahan terpantau</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">6.100+</span>
+            <span class="stat-label">Petani mitra</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">99,2%</span>
+            <span class="stat-label">Akurasi terverifikasi</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="art-col">
+        <svg viewBox="0 0 700 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="baseGrad" x1="0" y1="0" x2="0.9" y2="1">
+              <stop offset="0%" stop-color="rgb(23,29,25)"/>
+              <stop offset="52%" stop-color="rgb(41,47,37)"/>
+              <stop offset="100%" stop-color="rgb(60,42,31)"/>
+            </linearGradient>
+            <pattern id="plotGrid" width="58" height="58" patternUnits="userSpaceOnUse">
+              <path d="M58 0 L0 0 0 58" fill="none" stroke="rgba(243,240,233,0.14)" stroke-width="1"/>
+            </pattern>
+            <pattern id="halftone" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(12)">
+              <circle cx="5" cy="5" r="2.2" fill="rgba(243,240,233,0.20)"/>
+            </pattern>
+          </defs>
+
+          <rect x="0" y="0" width="700" height="900" fill="url(#baseGrad)"/>
+          <rect x="0" y="0" width="700" height="900" fill="url(#plotGrid)"/>
+          <rect x="0" y="240" width="700" height="660" fill="url(#halftone)"/>
+
+          <path d="M-20 160 Q 150 110 320 165 T 720 140" fill="none" stroke="rgba(243,240,233,0.30)" stroke-width="1.5"/>
+          <path d="M-20 230 Q 170 190 340 235 T 720 205" fill="none" stroke="rgba(243,240,233,0.24)" stroke-width="1.5"/>
+          <path d="M-20 640 Q 160 590 330 650 T 720 610" fill="none" stroke="rgba(243,240,233,0.22)" stroke-width="1.5"/>
+          <path d="M-20 720 Q 180 670 350 730 T 720 690" fill="none" stroke="rgba(243,240,233,0.18)" stroke-width="1.5"/>
+          <path d="M-20 800 Q 190 760 360 810 T 720 780" fill="none" stroke="rgba(176,74,30,0.35)" stroke-width="1.5"/>
+
+          <circle cx="150" cy="360" r="4" fill="var(--accent)" fill-opacity="0.85"/>
+          <circle cx="410" cy="470" r="4" fill="rgba(243,240,233,0.75)"/>
+          <circle cx="560" cy="330" r="4" fill="var(--accent)" fill-opacity="0.85"/>
+          <circle cx="270" cy="560" r="4" fill="rgba(243,240,233,0.75)"/>
+          <circle cx="480" cy="640" r="4" fill="rgba(243,240,233,0.75)"/>
+        </svg>
+
+        <span class="map-tag">Peta plot &middot; contoh</span>
+
+        <div class="callout" style="top:54px; right:54px;">
+          <span class="callout-label">Plot 0212 &middot; Riau</span>
+          <span class="callout-value">−4,8<span class="callout-unit">tCO₂e/ha</span></span>
+        </div>
+
+        <div class="callout" style="bottom:54px; left:54px;">
+          <span class="callout-label">Interval verifikasi</span>
+          <span class="callout-value">90<span class="callout-unit">hari</span></span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</body>
+</html>

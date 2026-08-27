@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rimbun — pemantauan karbon tanah</title>
+<style>
+  :root{
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+    --font-display: 'C059', serif;
+    --font-body: 'Adwaita Sans', sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,p,div{margin:0;}
+
+  /* type scale utilities — ratio 1.15, base 13 */
+  .t-10{ font-size:10px; letter-spacing:0.14em; }
+  .t-11{ font-size:11px; letter-spacing:0.12em; }
+  .t-13{ font-size:13px; letter-spacing:0.08em; }
+  .t-17{ font-size:17px; letter-spacing:0em; }
+  .t-26{ font-size:26px; letter-spacing:-0.015em; }
+  .t-52{ font-size:52px; letter-spacing:-0.035em; }
+
+  section[data-el="section"]{
+    width:100%;
+    min-height:900px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:0 78px;
+    background: var(--ground);
+    position:relative;
+    overflow:hidden;
+  }
+
+  div[data-el="container"]{
+    width:100%;
+    max-width:1284px;
+    height:828px;
+    display:grid;
+    grid-template-columns:528px 702px;
+    gap:54px;
+    align-items:stretch;
+  }
+
+  .text-col{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+  }
+
+  p[data-el="eyebrow"]{
+    color: var(--accent);
+    text-transform:uppercase;
+    font-weight:600;
+    margin-bottom:18px;
+    display:flex;
+    align-items:center;
+    gap:8px;
+  }
+  p[data-el="eyebrow"]::before{
+    content:"";
+    display:inline-block;
+    width:6px;
+    height:6px;
+    border-radius:999px;
+    background: var(--accent);
+  }
+
+  h1[data-el="heading"]{
+    font-family: var(--font-display);
+    color: var(--ink);
+    max-width:760px;
+    line-height:1.08;
+    font-weight:400;
+    margin-bottom:24px;
+  }
+
+  p[data-el="description"]{
+    font-family: var(--font-body);
+    color: var(--muted);
+    max-width:420px;
+    line-height:1.55;
+    margin-bottom:42px;
+  }
+
+  div[data-el="button-group"]{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin-bottom:54px;
+  }
+
+  a.btn{
+    font-family: var(--font-body);
+    text-decoration:none;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:18px 30px;
+    border-radius:999px;
+    line-height:1;
+  }
+  a[data-el="primary-cta"]{
+    background: var(--accent);
+    color: var(--ground);
+  }
+  a[data-el="secondary-cta"]{
+    background:transparent;
+    color: var(--ink);
+    border:1px solid rgba(28,35,30,0.35);
+  }
+
+  div[data-el="metadata"]{
+    display:flex;
+    border-top:1px solid rgba(28,35,30,0.14);
+    padding-top:24px;
+  }
+  .metric{
+    padding:0 24px;
+    border-left:1px solid rgba(28,35,30,0.14);
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+  }
+  .metric:first-child{ padding-left:0; border-left:none; }
+  .metric:last-child{ padding-right:0; }
+  .metric-value{
+    color: var(--ink);
+    font-weight:600;
+  }
+  .metric-caption{
+    color: var(--muted);
+    text-transform:uppercase;
+  }
+
+  .visual-panel{
+    position:relative;
+    border-radius:5px;
+    overflow:hidden;
+    background: var(--ink);
+  }
+  .visual-panel svg{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    display:block;
+  }
+
+  .plate{
+    position:absolute;
+    background: var(--ground);
+    border-radius:5px;
+    padding:6px 12px;
+    color: var(--ink);
+    white-space:nowrap;
+  }
+  .plate-caption{
+    top:54px; left:54px;
+  }
+  .plate-annotation{
+    top:192px; right:54px;
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+  }
+  .plate-annotation .unit{
+    color: var(--muted);
+    text-transform:uppercase;
+  }
+
+  .plot-grid{
+    position:absolute;
+    top:54px; right:54px;
+    display:grid;
+    grid-template-columns:repeat(4,36px);
+    grid-template-rows:repeat(3,36px);
+    gap:6px;
+  }
+  .plot-cell{
+    border:1px solid rgba(243,240,233,0.32);
+    border-radius:5px;
+    background:rgba(243,240,233,0.05);
+  }
+  .plot-cell.flagged{
+    background:rgba(176,74,30,0.55);
+    border-color:rgba(176,74,30,0.9);
+  }
+</style>
+</head>
+<body>
+
+<section data-el="section">
+  <div data-el="container">
+
+    <div class="text-col">
+      <p data-el="eyebrow" class="t-13">Pemantauan karbon tanah</p>
+
+      <h1 data-el="heading" class="t-52">Karbon tanah yang terukur, sampai ke petak kebun rakyat.</h1>
+
+      <p data-el="description" class="t-17">Rimbun memantau dan memverifikasi simpanan karbon tanah perkebunan rakyat, dari kebun hingga laporan yang bisa diaudit.</p>
+
+      <div data-el="button-group">
+        <a data-el="primary-cta" class="btn t-17" href="#mulai">Mulai pemantauan</a>
+        <a data-el="secondary-cta" class="btn t-17" href="#metodologi">Lihat metodologi</a>
+      </div>
+
+      <div data-el="metadata">
+        <div class="metric">
+          <span class="metric-value t-26">12.640</span>
+          <span class="metric-caption t-11">hektare kebun terpantau</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value t-26">3.180</span>
+          <span class="metric-caption t-11">kebun rakyat mitra</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value t-26">±3,2%</span>
+          <span class="metric-caption t-11">margin galat pengukuran</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="visual-panel">
+      <svg viewBox="0 0 702 828" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="halftone" width="10" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="5" cy="5" r="1.6" fill="rgb(243,240,233)" fill-opacity="0.35"/>
+          </pattern>
+        </defs>
+
+        <path d="M120,0 C110,120 160,220 130,340 C110,430 150,520 120,620" stroke="rgb(243,240,233)" stroke-opacity="0.22" stroke-width="1.5" fill="none"/>
+        <path d="M340,0 C330,100 380,200 350,320 C330,420 370,500 340,600" stroke="rgb(243,240,233)" stroke-opacity="0.22" stroke-width="1.5" fill="none"/>
+        <path d="M520,0 C510,110 560,210 530,330 C510,420 550,510 520,610" stroke="rgb(243,240,233)" stroke-opacity="0.22" stroke-width="1.5" fill="none"/>
+
+        <path d="M0,140 C120,90 260,170 400,120 C520,80 620,140 702,100 L702,220 C580,250 460,200 340,230 C220,260 100,210 0,240 Z" fill="rgb(243,240,233)" fill-opacity="0.16"/>
+        <path d="M0,240 C140,210 260,270 400,240 C540,210 620,260 702,230 L702,410 C580,440 460,390 340,420 C220,450 100,400 0,430 Z" fill="rgb(106,112,102)" fill-opacity="0.24"/>
+        <path d="M0,430 C140,410 260,450 400,430 C540,410 620,440 702,420 L702,540 C580,560 460,530 340,550 C220,570 100,540 0,560 Z" fill="rgb(176,74,30)" fill-opacity="0.5"/>
+        <path d="M0,560 C140,540 260,580 400,560 C540,540 660,570 702,555 L702,828 L0,828 Z" fill="rgb(106,112,102)" fill-opacity="0.1"/>
+        <path d="M0,828 L0,680 C120,640 260,700 400,660 C520,630 620,670 702,650 L702,828 Z" fill="url(#halftone)"/>
+      </svg>
+
+      <div class="plate plate-caption t-11">Lapisan karbon tanah</div>
+
+      <div class="plot-grid">
+        <div class="plot-cell"></div>
+        <div class="plot-cell"></div>
+        <div class="plot-cell flagged"></div>
+        <div class="plot-cell"></div>
+        <div class="plot-cell"></div>
+        <div class="plot-cell"></div>
+        <div class="plot-cell"></div>
+        <div class="plot-cell"></div>
+        <div class="plot-cell"></div>
+        <div class="plot-cell"></div>
+        <div class="plot-cell"></div>
+        <div class="plot-cell"></div>
+      </div>
+
+      <div class="plate plate-annotation">
+        <span class="t-10">−2,4 tCO₂e/ha</span>
+        <span class="unit t-10">Petak A-14</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

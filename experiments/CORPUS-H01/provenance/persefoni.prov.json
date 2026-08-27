@@ -1,0 +1,35 @@
+{
+  "_note": "Bukti provenans MENTAH. Alat ini tidak memvonis; aturan pelabelan dipraregistrasi terpisah.",
+  "nama": "persefoni",
+  "url": "https://www.persefoni.com/",
+  "finalUrl": "https://www.persefoni.com/",
+  "galat": null,
+  "ringkasBukti": "ALAT-BANGUN-SAJA",
+  "bukti": [
+    {
+      "kelas": "alat-bangun",
+      "builder": "webflow",
+      "nilai": "webflow"
+    }
+  ],
+  "meta": {
+    "generator": null,
+    "title": "Persefoni AI – Carbon Accounting and Sustainability Management Platform",
+    "htmlAttrs": [
+      "data-wf-domain",
+      "data-wf-page",
+      "data-wf-site",
+      "lang",
+      "class"
+    ],
+    "bodyClass": ""
+  },
+  "respHeaders": {
+    "server": "cloudflare",
+    "x-powered-by": null,
+    "status": "200"
+  },
+  "htmlBytes": 315410,
+  "htmlPath": "persefoni.html",
+  "dilabeliUlang": true
+}

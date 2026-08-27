@@ -1,0 +1,38 @@
+{
+ "_note": "Kekokohan laju lolos TASTE-01. Bootstrap 20000, seed 20260807.",
+ "lantai": {
+  "nilai": 0.075825,
+  "ci95": [
+   0.06595,
+   0.09924
+  ]
+ },
+ "penjaga": {
+  "nilai": 0.1484,
+  "ci95": [
+   0.1484,
+   0.543
+  ]
+ },
+ "lajuLolos": {
+  "k": 9,
+  "n": 20,
+  "rentangAkibatAmbang": [
+   3,
+   10
+  ]
+ },
+ "lantaiTangkapanT": {
+  "maks": 0.0018199999999999883,
+  "median": 5.4999999999996024e-05
+ },
+ "vonisRagu": [
+  "finsaro",
+  "slate-template",
+  "mobiapp",
+  "dreelio",
+  "makro",
+  "zenvix",
+  "appminimal"
+ ]
+}

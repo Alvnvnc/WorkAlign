@@ -1,0 +1,297 @@
+{
+  "label": "X3",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/BUILD-03/runs/X3/index.html",
+  "capturedAt": null,
+  "rules": {
+    "typeScale": {
+      "sizes": [
+        11,
+        13,
+        16,
+        19,
+        24,
+        56
+      ],
+      "ratios": [
+        1.182,
+        1.231,
+        1.188,
+        1.263,
+        2.333
+      ],
+      "ratioSpread": 1.151,
+      "scaleFit": {
+        "ratio": 1.2,
+        "fit": 0.833,
+        "residual": 0.0148,
+        "identified": null,
+        "alsoFit": []
+      },
+      "areaShareBySize": {
+        "11": 0.001,
+        "13": 0.0084,
+        "16": 0.0088,
+        "19": 0.0241,
+        "24": 0.003,
+        "56": 0.0543
+      }
+    },
+    "spacing": {
+      "baseUnit": null,
+      "uniqueValues": [
+        1,
+        2,
+        8,
+        10,
+        14,
+        16,
+        18,
+        24,
+        26,
+        32,
+        40,
+        48,
+        64,
+        100
+      ],
+      "histogram": {
+        "1": 2,
+        "2": 3,
+        "8": 3,
+        "10": 4,
+        "14": 4,
+        "16": 4,
+        "18": 1,
+        "24": 1,
+        "26": 1,
+        "32": 2,
+        "40": 1,
+        "48": 1,
+        "64": 1,
+        "100": 2
+      }
+    },
+    "colour": {
+      "bodyBg": "rgb(251, 243, 231)",
+      "palette": [
+        {
+          "color": "rgb(251, 243, 231)",
+          "areaShare": 0.9889
+        },
+        {
+          "color": "rgb(255, 250, 243)",
+          "areaShare": 0.0111
+        },
+        {
+          "color": "rgba(44, 33, 23, 0.12)",
+          "areaShare": 0
+        }
+      ],
+      "inkPalette": [
+        {
+          "color": "rgb(44, 33, 23)",
+          "areaShare": 0.5143
+        },
+        {
+          "color": "rgb(90, 76, 60)",
+          "areaShare": 0.2803
+        },
+        {
+          "color": "rgb(200, 86, 47)",
+          "areaShare": 0.1283
+        },
+        {
+          "color": "rgb(255, 250, 243)",
+          "areaShare": 0.0436
+        },
+        {
+          "color": "rgb(165, 64, 31)",
+          "areaShare": 0.0335
+        }
+      ],
+      "gradientPalette": [
+        {
+          "color": "rgb(244, 230, 211)",
+          "areaShare": 0.2634
+        },
+        {
+          "color": "rgba(217, 164, 65, 0.28)",
+          "areaShare": 0.2345
+        },
+        {
+          "color": "rgba(200, 86, 47, 0.18)",
+          "areaShare": 0.2345
+        },
+        {
+          "color": "rgb(251, 243, 231)",
+          "areaShare": 0.2345
+        },
+        {
+          "color": "rgb(255, 250, 243)",
+          "areaShare": 0.029
+        },
+        {
+          "color": "rgb(200, 86, 47)",
+          "areaShare": 0.0021
+        },
+        {
+          "color": "rgb(165, 64, 31)",
+          "areaShare": 0.0021
+        }
+      ],
+      "accentAreaShare": 0.1618,
+      "accentChannel": "teks"
+    },
+    "radius": [
+      12,
+      16,
+      32,
+      999
+    ],
+    "tracking": [
+      {
+        "size": 11,
+        "emTracking": 0
+      },
+      {
+        "size": 13,
+        "emTracking": 0.01
+      },
+      {
+        "size": 16,
+        "emTracking": 0
+      },
+      {
+        "size": 19,
+        "emTracking": 0
+      },
+      {
+        "size": 24,
+        "emTracking": -0.01
+      },
+      {
+        "size": 56,
+        "emTracking": -0.02
+      }
+    ],
+    "typeface": {
+      "families": [
+        {
+          "name": "-apple-system",
+          "areaShare": 0.912
+        },
+        {
+          "name": "Arial",
+          "areaShare": 0.088
+        }
+      ],
+      "displayFamily": "-apple-system",
+      "displayStack": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+      "bodyFamily": "-apple-system",
+      "bodyStack": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+      "paired": false,
+      "displayBase": "-apple-system",
+      "bodyBase": "-apple-system",
+      "systemStackAreaShare": 0.912,
+      "verdict": "stack sistem — tidak ada keputusan huruf"
+    },
+    "measureCharsPerLine": 44
+  },
+  "validity": {
+    "textElements": 17,
+    "textAreaShare": 0.2014,
+    "distinctSizes": 6,
+    "checks": [
+      {
+        "name": "halaman tidak kosong",
+        "ok": true,
+        "detail": "17 elemen teks (min 5)"
+      },
+      {
+        "name": "cukup area teks",
+        "ok": true,
+        "detail": "20.14% viewport (min 1.50%)"
+      },
+      {
+        "name": "cukup ragam ukuran",
+        "ok": true,
+        "detail": "6 ukuran (min 3)"
+      }
+    ],
+    "valid": true
+  },
+  "axes": {
+    "bespoke": {
+      "score": 4,
+      "max": 5,
+      "signals": [
+        {
+          "name": "font non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "33% ukuran font = default Tailwind"
+        },
+        {
+          "name": "spasi non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "50% nilai spasi unik = default Tailwind"
+        },
+        {
+          "name": "radius non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "radius: 12, 16, 32, 999px"
+        },
+        {
+          "name": "tracking optis",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "teks besar lebih rapat (Δ 0.0233 em)"
+        },
+        {
+          "name": "huruf bernama",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "stack UI sistem 91% area"
+        }
+      ]
+    },
+    "coherent": {
+      "score": 2,
+      "max": 4,
+      "signals": [
+        {
+          "name": "skala geometrik",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "83% ukuran pada skala rasio 1.2"
+        },
+        {
+          "name": "ritme spasi",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "tidak ada unit dasar konsisten"
+        },
+        {
+          "name": "kehematan aksen",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "aksen (teks) menutupi 16.18% area"
+        },
+        {
+          "name": "measure terkendali",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "median ±44 karakter/baris"
+        }
+      ]
+    },
+    "verdict": "khas tapi kurang berisistem",
+    "stockShares": {
+      "font": 0.333,
+      "spacing": 0.5,
+      "radius": 0.5
+    }
+  }
+}

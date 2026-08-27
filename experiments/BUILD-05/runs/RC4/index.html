@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rimbun — Pemantauan Karbon Tanah untuk Perkebunan Rakyat</title>
+<style>
+  :root{
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+
+    --fs-13: 13px;
+    --fs-17: 17px;
+    --fs-26: 26px;
+    --fs-52: 52px;
+
+    --ls-13: 0.08em;
+    --ls-17: 0em;
+    --ls-26: -0.015em;
+    --ls-52: -0.035em;
+
+    --sp-6: 6px;
+    --sp-12: 12px;
+    --sp-18: 18px;
+    --sp-24: 24px;
+    --sp-30: 30px;
+    --sp-42: 42px;
+    --sp-54: 54px;
+    --sp-78: 78px;
+
+    --r-sm: 5px;
+    --r-pill: 999px;
+  }
+
+  *{ box-sizing: border-box; margin:0; padding:0; }
+  html, body{ height:100%; }
+  body{
+    background: var(--ground);
+    color: var(--ink);
+    font-family: -apple-system, "Segoe UI", ui-sans-serif, Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a{ text-decoration:none; color:inherit; }
+
+  /* ---------------- Section ---------------- */
+  section[data-el="section"]{
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+    display: flex;
+    background: var(--ground);
+  }
+
+  /* Decorative backdrop — large field behind content, CSS gradient only */
+  .backdrop{
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background:
+      radial-gradient(ellipse 900px 760px at 76% 42%, rgba(106,112,102,0.32) 0%, rgba(106,112,102,0.14) 38%, rgba(243,240,233,0) 66%),
+      radial-gradient(ellipse 620px 620px at 92% 88%, rgba(176,74,30,0.06) 0%, rgba(176,74,30,0) 60%),
+      linear-gradient(180deg, rgba(28,35,30,0.03) 0%, rgba(28,35,30,0) 30%);
+  }
+
+  /* ---------------- Container ---------------- */
+  div[data-el="container"]{
+    position: relative;
+    z-index: 1;
+    flex: 1;
+    width: 100%;
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: var(--sp-54);
+    padding: 0 var(--sp-78);
+  }
+
+  .text-col{
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+    max-width: 560px;
+    flex: 1 1 560px;
+  }
+
+  .illustration-col{
+    align-self: stretch;
+    flex: 0 1 640px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+  }
+
+  .illustration-col svg{
+    width: 100%;
+    height: auto;
+    max-height: calc(100% - 36px);
+    margin: var(--sp-18) 0;
+  }
+
+  /* ---------------- Eyebrow ---------------- */
+  p[data-el="eyebrow"]{
+    display: flex;
+    align-items: center;
+    gap: var(--sp-12);
+    font-size: var(--fs-13);
+    letter-spacing: var(--ls-13);
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: var(--sp-18);
+  }
+
+  .eyebrow-mark{
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: var(--r-sm);
+    background: var(--accent);
+    flex: none;
+  }
+
+  /* ---------------- Heading ---------------- */
+  h1[data-el="heading"]{
+    font-size: var(--fs-52);
+    letter-spacing: var(--ls-52);
+    line-height: 1.08;
+    font-weight: 700;
+    color: var(--ink);
+    max-width: 760px;
+    margin-bottom: var(--sp-24);
+  }
+
+  /* ---------------- Description ---------------- */
+  p[data-el="description"]{
+    font-size: var(--fs-17);
+    letter-spacing: var(--ls-17);
+    line-height: 1.55;
+    color: var(--muted);
+    max-width: 420px;
+    margin-bottom: var(--sp-30);
+  }
+
+  /* ---------------- Buttons ---------------- */
+  div[data-el="button-group"]{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--sp-18);
+    margin-bottom: var(--sp-42);
+  }
+
+  a[data-el="primary-cta"]{
+    font-size: var(--fs-17);
+    letter-spacing: var(--ls-17);
+    font-weight: 600;
+    color: var(--ground);
+    background: var(--accent);
+    padding: var(--sp-18) var(--sp-30);
+    border-radius: var(--r-pill);
+    box-shadow: 0 6px 18px rgba(176,74,30,0.25);
+  }
+
+  a[data-el="secondary-cta"]{
+    font-size: var(--fs-17);
+    letter-spacing: var(--ls-17);
+    font-weight: 600;
+    color: var(--ink);
+    background: transparent;
+    padding: var(--sp-18) var(--sp-30);
+    border-radius: var(--r-pill);
+    border: 1px solid rgba(28,35,30,0.28);
+  }
+
+  /* ---------------- Metadata / credibility ---------------- */
+  div[data-el="metadata"]{
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-30);
+    padding-top: var(--sp-24);
+    border-top: 1px solid rgba(28,35,30,0.14);
+  }
+
+  .stat{
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-6);
+    flex: 1 1 140px;
+  }
+
+  .stat-value{
+    font-size: var(--fs-26);
+    letter-spacing: var(--ls-26);
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.1;
+  }
+
+  .stat-label{
+    font-size: var(--fs-13);
+    letter-spacing: var(--ls-13);
+    text-transform: uppercase;
+    color: var(--muted);
+    line-height: 1.35;
+  }
+
+  @media (max-width: 980px){
+    div[data-el="container"]{ flex-wrap: wrap; padding: var(--sp-54) var(--sp-30); }
+    .illustration-col{ flex-basis: 100%; order: -1; max-height: 320px; }
+    .text-col{ align-self: auto; }
+  }
+</style>
+</head>
+<body>
+  <section data-el="section">
+    <div class="backdrop" aria-hidden="true"></div>
+
+    <div data-el="container">
+      <div class="text-col">
+        <p data-el="eyebrow"><span class="eyebrow-mark"></span>Pemantauan Karbon Tanah</p>
+
+        <h1 data-el="heading">Karbon tanah kebun rakyat, terukur dan tepercaya.</h1>
+
+        <p data-el="description">Rimbun memantau karbon tanah di kebun sawit dan kakao rakyat secara berkala, menghasilkan data yang siap diverifikasi pembeli karbon global.</p>
+
+        <div data-el="button-group">
+          <a href="#" data-el="primary-cta">Jadwalkan Demo</a>
+          <a href="#" data-el="secondary-cta">Lihat Metodologi</a>
+        </div>
+
+        <div data-el="metadata">
+          <div class="stat">
+            <span class="stat-value">18.500 ha</span>
+            <span class="stat-label">Kebun Rakyat Terpantau</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">3 Tahun</span>
+            <span class="stat-label">Data Lapangan Berkelanjutan</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">&plusmn;4%</span>
+            <span class="stat-label">Margin Galat Pengukuran</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="illustration-col">
+        <svg viewBox="0 0 640 864" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi peta kontur lahan dengan titik pemantauan karbon tanah">
+          <defs>
+            <radialGradient id="blobGrad" cx="50%" cy="45%" r="60%">
+              <stop offset="0%" stop-color="rgb(28,35,30)" stop-opacity="0.10"/>
+              <stop offset="100%" stop-color="rgb(28,35,30)" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+
+          <ellipse cx="360" cy="420" rx="290" ry="380" fill="url(#blobGrad)"/>
+
+          <!-- garis kontur lahan -->
+          <path d="M20,150 C140,110 260,190 380,150 C470,120 560,140 620,165" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.28" stroke-width="1.5"/>
+          <path d="M10,300 C150,250 300,330 430,290 C520,262 580,280 630,305" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.22" stroke-width="1.5"/>
+          <path d="M20,470 C160,420 300,500 440,460 C520,436 580,452 625,472" fill="none" stroke="rgb(106,112,102)" stroke-opacity="0.35" stroke-width="1.5"/>
+          <path d="M15,630 C150,585 290,655 420,618 C505,594 570,610 625,632" fill="none" stroke="rgb(106,112,102)" stroke-opacity="0.28" stroke-width="1.5"/>
+          <path d="M30,780 C160,742 290,800 410,768 C490,746 560,758 615,778" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.16" stroke-width="1.5"/>
+
+          <!-- batas petak lahan, sangat halus -->
+          <polygon points="90,220 300,180 340,360 110,400" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="3 5"/>
+          <polygon points="330,470 540,430 570,610 350,650" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="3 5"/>
+
+          <!-- jaringan pemantauan -->
+          <g stroke="rgb(176,74,30)" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 6">
+            <line x1="360" y1="150" x2="150" y2="255"/>
+            <line x1="360" y1="150" x2="500" y2="300"/>
+            <line x1="360" y1="150" x2="240" y2="500"/>
+            <line x1="360" y1="150" x2="430" y2="590"/>
+            <line x1="360" y1="150" x2="300" y2="740"/>
+          </g>
+
+          <!-- cincin sinyal pada titik pusat -->
+          <g fill="none" stroke="rgb(176,74,30)">
+            <circle cx="360" cy="150" r="30" stroke-opacity="0.35" stroke-width="1.5"/>
+            <circle cx="360" cy="150" r="54" stroke-opacity="0.20" stroke-width="1.5"/>
+            <circle cx="360" cy="150" r="80" stroke-opacity="0.10" stroke-width="1.5"/>
+          </g>
+
+          <!-- titik sensor -->
+          <g fill="rgb(176,74,30)" stroke="rgb(243,240,233)" stroke-width="2">
+            <circle cx="360" cy="150" r="8"/>
+            <circle cx="150" cy="255" r="6"/>
+            <circle cx="500" cy="300" r="6"/>
+            <circle cx="240" cy="500" r="6"/>
+            <circle cx="430" cy="590" r="6"/>
+            <circle cx="300" cy="740" r="6"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

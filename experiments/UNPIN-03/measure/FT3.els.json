@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgb(243, 240, 233)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "KARBON TANAH · PERKEBUNAN RAKYAT Karbon di bawah akar, kini terhitung dan terverifikasi. Rimbun memadukan sensor lapanga"
+  },
+  "container": {
+    "box": {
+      "x": 78,
+      "y": 36,
+      "width": 1284,
+      "height": 828
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "KARBON TANAH · PERKEBUNAN RAKYAT Karbon di bawah akar, kini terhitung dan terverifikasi. Rimbun memadukan sensor lapanga"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 78,
+      "y": 36,
+      "width": 615,
+      "height": 16
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "KARBON TANAH · PERKEBUNAN RAKYAT"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 70,
+      "width": 580,
+      "height": 175
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "700",
+      "lineHeight": "58.24px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Karbon di bawah akar, kini terhitung dan terverifikasi."
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 269,
+      "width": 420,
+      "height": 79
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun memadukan sensor lapangan dan citra satelit untuk mengukur karbon tanah kebun rakyat — bukan menaksirnya."
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 378,
+      "width": 615,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan Demo Lihat Metodologi"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 378,
+      "width": 203,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "17px",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(176, 74, 30)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(176, 74, 30)",
+      "textAlign": "center"
+    },
+    "text": "Jadwalkan Demo"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 299,
+      "y": 378,
+      "width": 200,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "17px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(28, 35, 30, 0.35)",
+      "textAlign": "center"
+    },
+    "text": "Lihat Metodologi"
+  },
+  "metadata": {
+    "box": {
+      "x": 78,
+      "y": 746,
+      "width": 615,
+      "height": 118
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "BUKTI DARI LAPANGAN 42.600 hektar kebun rakyat dipantau 1,8 jt tCO₂e karbon tanah terverifikasi 96% akurasi lintas musim"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

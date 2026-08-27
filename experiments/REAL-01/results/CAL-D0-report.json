@@ -1,0 +1,288 @@
+{
+  "elements": {
+    "eyebrow": {
+      "present": true,
+      "textMatch": true,
+      "geometry": {
+        "x": {
+          "expected": 613,
+          "got": 612,
+          "delta": -1
+        },
+        "y": {
+          "expected": 163,
+          "got": 164,
+          "delta": 1
+        },
+        "width": {
+          "expected": 214,
+          "got": 215,
+          "delta": 1
+        },
+        "height": {
+          "expected": 34,
+          "got": 32,
+          "delta": -2
+        }
+      },
+      "styles": {
+        "fontSize": {
+          "expected": "14px",
+          "got": "16px"
+        },
+        "fontWeight": {
+          "expected": "500",
+          "got": "400"
+        },
+        "lineHeight": {
+          "expected": "20px",
+          "got": "24px"
+        },
+        "color": {
+          "expected": "rgb(71, 85, 105)",
+          "got": "rgb(0, 0, 0)"
+        },
+        "backgroundColor": {
+          "expected": "rgba(255, 255, 255, 0.7)",
+          "got": "rgb(255, 255, 255)"
+        },
+        "borderRadius": "MATCH"
+      }
+    },
+    "heading": {
+      "present": true,
+      "textMatch": true,
+      "geometry": {
+        "x": {
+          "expected": 387,
+          "got": 363,
+          "delta": -24
+        },
+        "y": {
+          "expected": 221,
+          "got": 220,
+          "delta": -1
+        },
+        "width": {
+          "expected": 665,
+          "got": 713,
+          "delta": 48
+        },
+        "height": {
+          "expected": 136,
+          "got": 136,
+          "delta": 0
+        }
+      },
+      "styles": {
+        "fontSize": {
+          "expected": "64px",
+          "got": "68px"
+        },
+        "fontWeight": "MATCH",
+        "lineHeight": "MATCH",
+        "color": "MATCH",
+        "backgroundColor": "MATCH",
+        "borderRadius": "MATCH"
+      }
+    },
+    "description": {
+      "present": true,
+      "textMatch": true,
+      "geometry": {
+        "x": {
+          "expected": 410,
+          "got": 400,
+          "delta": -10
+        },
+        "y": {
+          "expected": 377,
+          "got": 376,
+          "delta": -1
+        },
+        "width": {
+          "expected": 620,
+          "got": 640,
+          "delta": 20
+        },
+        "height": {
+          "expected": 56,
+          "got": 56,
+          "delta": 0
+        }
+      },
+      "styles": {
+        "fontSize": {
+          "expected": "18px",
+          "got": "19px"
+        },
+        "fontWeight": "MATCH",
+        "lineHeight": "MATCH",
+        "color": "MATCH",
+        "backgroundColor": "MATCH",
+        "borderRadius": "MATCH"
+      }
+    },
+    "button-group": {
+      "present": true,
+      "textMatch": true,
+      "geometry": {
+        "x": {
+          "expected": 586,
+          "got": 583,
+          "delta": -3
+        },
+        "y": {
+          "expected": 465,
+          "got": 464,
+          "delta": -1
+        },
+        "width": {
+          "expected": 268,
+          "got": 273,
+          "delta": 5
+        },
+        "height": {
+          "expected": 48,
+          "got": 48,
+          "delta": 0
+        }
+      },
+      "styles": {
+        "fontSize": "MATCH",
+        "fontWeight": "MATCH",
+        "lineHeight": {
+          "expected": "normal",
+          "got": "24px"
+        },
+        "color": "MATCH",
+        "backgroundColor": "MATCH",
+        "borderRadius": "MATCH"
+      }
+    },
+    "primary-cta": {
+      "present": true,
+      "textMatch": true,
+      "geometry": {
+        "x": {
+          "expected": 586,
+          "got": 583,
+          "delta": -3
+        },
+        "y": {
+          "expected": 465,
+          "got": 464,
+          "delta": -1
+        },
+        "width": {
+          "expected": 122,
+          "got": 124,
+          "delta": 2
+        },
+        "height": {
+          "expected": 48,
+          "got": 48,
+          "delta": 0
+        }
+      },
+      "styles": {
+        "fontSize": "MATCH",
+        "fontWeight": {
+          "expected": "500",
+          "got": "600"
+        },
+        "lineHeight": {
+          "expected": "24px",
+          "got": "16px"
+        },
+        "color": "MATCH",
+        "backgroundColor": "MATCH",
+        "borderRadius": "MATCH"
+      }
+    },
+    "secondary-cta": {
+      "present": true,
+      "textMatch": true,
+      "geometry": {
+        "x": {
+          "expected": 720,
+          "got": 719,
+          "delta": -1
+        },
+        "y": {
+          "expected": 465,
+          "got": 464,
+          "delta": -1
+        },
+        "width": {
+          "expected": 134,
+          "got": 138,
+          "delta": 4
+        },
+        "height": {
+          "expected": 48,
+          "got": 48,
+          "delta": 0
+        }
+      },
+      "styles": {
+        "fontSize": "MATCH",
+        "fontWeight": {
+          "expected": "500",
+          "got": "600"
+        },
+        "lineHeight": {
+          "expected": "24px",
+          "got": "16px"
+        },
+        "color": "MATCH",
+        "backgroundColor": "MATCH",
+        "borderRadius": "MATCH"
+      }
+    },
+    "metadata": {
+      "present": true,
+      "textMatch": true,
+      "geometry": {
+        "x": {
+          "expected": 583,
+          "got": 583,
+          "delta": 0
+        },
+        "y": {
+          "expected": 537,
+          "got": 536,
+          "delta": -1
+        },
+        "width": {
+          "expected": 275,
+          "got": 275,
+          "delta": 0
+        },
+        "height": {
+          "expected": 20,
+          "got": 20,
+          "delta": 0
+        }
+      },
+      "styles": {
+        "fontSize": "MATCH",
+        "fontWeight": "MATCH",
+        "lineHeight": "MATCH",
+        "color": "MATCH",
+        "backgroundColor": "MATCH",
+        "borderRadius": "MATCH"
+      }
+    }
+  },
+  "summary": {
+    "elementCompleteness": "7/7",
+    "textAccuracy": "7/7",
+    "styleAccuracy": "30/42 (71%)",
+    "geometry": {
+      "meanAbsDelta": 4.7,
+      "maxAbsDelta": 48
+    },
+    "horizontalOverflow": false
+  }
+}

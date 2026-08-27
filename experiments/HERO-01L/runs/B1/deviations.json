@@ -1,0 +1,91 @@
+{
+  "deviations": [
+    {
+      "element": "heading",
+      "property": "lineCount",
+      "observedInMyRender": "3 lines (\"Turn scattered work\" / \"into clear\" / \"momentum\") — the explicit <br> holds line 1, but \"into clear momentum\" overflows the 672px container and wraps again",
+      "observedInTarget": "2 lines (\"Turn scattered work\" / \"into clear momentum\"), line 2 ink spans x=392..1049 (658px) inside the 384..1056 container",
+      "estimatedImpactPx": 68,
+      "confidence": "high",
+      "fix": "Root cause is the missing negative tracking (next item). Adding letter-spacing:-0.025em shrinks the line advance from ~701px to ~670px so it fits 672px. Also adding whitespace-nowrap on the h1 as insurance so the line can never re-wrap; the <br> keeps the break after \"work\". This removes one 68px line box and lifts description/buttons/metadata back up by 68px."
+    },
+    {
+      "element": "heading",
+      "property": "letterSpacing",
+      "observedInMyRender": "0 (normal). Line 1 ink width 645px (x=398..1042)",
+      "observedInTarget": "approx -1.605px = -0.025em. Line 1 ink width 615px (x=414..1028)",
+      "estimatedImpactPx": 30,
+      "confidence": "high",
+      "fix": "Add tracking-[-0.025em]. Derived by least-squares fit of per-glyph left-edge displacement (target minus B0) against character index over the 17 glyphs of line 1: slope = -1.605 px/char, intercept = +15.31px which matches the predicted centering shift of 19*1.605/2 = 15.25px (trailing letter-spacing included in the line box). Font-size stays 64px: the ink band height is exactly 50px in both renders, and a scale hypothesis (0.951x) was ruled out by that."
+    },
+    {
+      "element": "heading",
+      "property": "marginTop",
+      "observedInMyRender": "32px (mt-8) -> heading box top y=230, first ink row y=239",
+      "observedInTarget": "24px (mt-6) -> heading box top y=221, first ink row y=230",
+      "estimatedImpactPx": 9,
+      "confidence": "high",
+      "fix": "Change mt-8 to mt-6 on the h1. (8px of the 9px offset is the margin; the remaining 1px comes from the eyebrow sitting 1px lower — see the eyebrow marginTop item.)"
+    },
+    {
+      "element": "description",
+      "property": "marginTop",
+      "observedInMyRender": "16px (mt-4). After correcting the heading to 2 lines this would place the description box top at y=373, first ink row y=380",
+      "observedInTarget": "20px (mt-5) -> description box top y=377, first ink row y=384",
+      "estimatedImpactPx": 4,
+      "confidence": "high",
+      "fix": "Change mt-4 to mt-5 on the description paragraph. Verified against the downstream chain: with 20px the button-group top lands exactly on y=465 (measured) via the unchanged mt-8, and metadata ink lands on y=541 (measured) via the unchanged mt-6."
+    },
+    {
+      "element": "primary-cta",
+      "property": "width / box model",
+      "observedInMyRender": "120px wide, crisp edges at x=587..706 (border box [587,707)). No border, py-3 (12px)",
+      "observedInTarget": "122px wide, crisp edges at x=586..707 (border box [586,708)). Height is still 48px, and the text ink is at the identical x=612..681 in both renders, so the content box starts at x=611 in both",
+      "estimatedImpactPx": 2,
+      "confidence": "high",
+      "fix": "Add a 1px border in the same colour as the fill (border border-[#0f172a]) and drop the vertical padding to py-[11px] so height stays 48px. That is +1px of box on every side while leaving the text where it already is — matching the secondary CTA's box model exactly. Knock-on: the whole button group grows 266->268px, so the secondary button shifts from x=719 to x=720 (group stays centred on x=720)."
+    },
+    {
+      "element": "primary-cta, secondary-cta",
+      "property": "borderRadius",
+      "observedInMyRender": "12px. Corner-area integration over the four corners of the primary button gives R = 12.06 / 12.06 / 11.97 / 12.02 (calibration check: true value is 12)",
+      "observedInTarget": "10.5px. Same integration gives R = 10.52 / 10.54 / 10.48 / 10.51. The per-row left-edge profile of the top-left corner (6,4,3,2,1,1,0) also fits a circular arc of R=10.5 exactly, and rules out 10 and 11",
+      "estimatedImpactPx": 1.5,
+      "confidence": "medium",
+      "fix": "Change rounded-[12px] to rounded-[10.5px] on both CTAs. The four-corner spread is only +/-0.03px so the measurement is solid; the 'medium' confidence is only about 10.5 being an odd design token, not about the measurement."
+    },
+    {
+      "element": "eyebrow",
+      "property": "marginTop",
+      "observedInMyRender": "164px -> pill border box occupies rows y=164..197",
+      "observedInTarget": "163px -> pill border box occupies rows y=163..196",
+      "estimatedImpactPx": 1,
+      "confidence": "high",
+      "fix": "Change mt-[164px] to mt-[163px]. Pill height (34px) and horizontal extent (x=613..826, w=214) are byte-identical between the two renders, so this is a pure 1px vertical displacement of the whole stack's origin."
+    },
+    {
+      "element": "eyebrow",
+      "property": "backgroundColor (alpha)",
+      "observedInMyRender": "opaque #ffffff — pill interior samples read (255,255,255)",
+      "observedInTarget": "translucent white, approx rgba(255,255,255,0.7) — pill interior reads (253,253,255) near x=700 and (254,254,255) near x=820, i.e. the radial gradient bleeds through. Solving the composite against the analytically reconstructed gradient (bg 249.3 and 250.2 at those points) brackets alpha to [0.69, 0.74]",
+      "estimatedImpactPx": 0.5,
+      "confidence": "medium",
+      "fix": "Change bg-white to bg-white/70. Max per-channel error today is only 2 levels over ~7000px, so this is cosmetic, but it is free to fix."
+    }
+  ],
+  "noDeviationFound": [
+    "section: 1440x720 box, white base, and the radial-gradient tint — sampled at 29 points across the gradient field (rows 0..730, columns 0..1439); every sample matches within 1 level per channel",
+    "container: 672px wide, centred on x=720 — confirmed independently by the heading line-2 extent in the target and by the identical description wrap",
+    "eyebrow: pill width 214px, height 34px, x=613..826, border-radius pill/full, 1px border #e2e8f0",
+    "eyebrow: 'New' colour #6366f1 and 'Workalign 2.0 is here' colour #475569; text ink x=631..808 identical in both renders",
+    "heading: font-size 64px (ink band height exactly 50px in both), line-height 68px (ink-top to ink-top exactly 68px in both), font-weight bold, colour #0f172a, break after 'work'",
+    "description: font-size 18px, line-height 28px, colour #475569, max-width 640px, 2-line wrap. Region diff after vertical alignment is pixel-identical (max channel delta 0)",
+    "description: letter-spacing normal — line ink widths are 606px and 389px in both renders",
+    "button-group: horizontal layout, 12px gap, centred on x=720",
+    "primary-cta: height 48px, fill #0f172a, px-6 (content box starts 25px in from the border-box edge in the target, 24px + 1px border), 'Start free' ink x=612..681 identical, text baseline row identical",
+    "secondary-cta: width 134px, height 48px, 1px #e2e8f0 border, white fill, 'View demo' ink 83px wide. Aligned region diff is clean everywhere except the four corners (the radius issue)",
+    "metadata: font-size 14px, line-height 20px, colour #94a3b8, ink x=584..855. Region diff after vertical alignment is pixel-identical (max channel delta 0)",
+    "metadata: marginTop 24px (mt-6) and button-group marginTop 32px (mt-8) — both confirmed correct once the upstream heading/description offsets are applied",
+    "system font stack / font family — every non-heading text run reproduces at identical ink widths, so the resolved face is the same"
+  ]
+}

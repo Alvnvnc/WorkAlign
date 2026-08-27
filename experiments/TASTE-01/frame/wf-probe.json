@@ -1,0 +1,242 @@
+{
+  "_note": "Bingkai sampel dipanen mekanis. Halaman daftar, pola, dan jumlah gulir dicatat supaya bisa diulang.",
+  "sumber": "https://webflow.com/templates/category/business-websites",
+  "pola": ".",
+  "scroll": 8,
+  "totalTautanDiHalaman": 66,
+  "nCocok": 58,
+  "tautan": [
+    {
+      "href": "https://webflow.com/templates#",
+      "teks": ""
+    },
+    {
+      "href": "https://webflow.com/templates#main",
+      "teks": "Skip to main content"
+    },
+    {
+      "href": "https://webflow.com/?r=0",
+      "teks": ""
+    },
+    {
+      "href": "https://webflow.com/signup",
+      "teks": "Get started — it's free"
+    },
+    {
+      "href": "https://webflow.com/dashboard",
+      "teks": "Dashboard"
+    },
+    {
+      "href": "https://webflow.com/designer?utm_source=marketplace",
+      "teks": "Designer"
+    },
+    {
+      "href": "https://webflow.com/cms?utm_source=marketplace",
+      "teks": "CMS"
+    },
+    {
+      "href": "https://webflow.com/ecommerce?utm_source=marketplace",
+      "teks": "Ecommerce"
+    },
+    {
+      "href": "https://webflow.com/interactions-animations?utm_source=marketplace",
+      "teks": "Interactions"
+    },
+    {
+      "href": "https://webflow.com/localization?utm_source=marketplace",
+      "teks": "Localization"
+    },
+    {
+      "href": "https://webflow.com/edit-mode?utm_source=marketplace",
+      "teks": "Edit mode"
+    },
+    {
+      "href": "https://webflow.com/seo?utm_source=marketplace",
+      "teks": "SEO"
+    },
+    {
+      "href": "https://webflow.com/security?utm_source=marketplace",
+      "teks": "Security"
+    },
+    {
+      "href": "https://webflow.com/hosting?utm_source=marketplace",
+      "teks": "Hosting"
+    },
+    {
+      "href": "https://webflow.com/marketplace",
+      "teks": "Overview"
+    },
+    {
+      "href": "https://webflow.com/apps?utm_source=marketplace",
+      "teks": "Apps"
+    },
+    {
+      "href": "https://webflow.com/libraries?utm_source=marketplace",
+      "teks": "Libraries"
+    },
+    {
+      "href": "https://experts.webflow.com/?utm_source=marketplace",
+      "teks": "Hire a Certified Partner"
+    },
+    {
+      "href": "https://webflow.com/templates?utm_source=marketplace",
+      "teks": "Templates"
+    },
+    {
+      "href": "https://webflow.com/made-in-webflow?utm_source=marketplace",
+      "teks": "Made in Webflow"
+    },
+    {
+      "href": "https://university.webflow.com/?utm_source=marketplace",
+      "teks": "Learn"
+    },
+    {
+      "href": "https://webflow.com/community?utm_source=marketplace",
+      "teks": "Community"
+    },
+    {
+      "href": "https://ebooks.webflow.com/?utm_source=marketplace",
+      "teks": "Ebooks"
+    },
+    {
+      "href": "https://forum.webflow.com/?utm_source=marketplace",
+      "teks": "Forum"
+    },
+    {
+      "href": "https://webflow.com/blog?utm_source=marketplace",
+      "teks": "Blog"
+    },
+    {
+      "href": "https://support.webflow.com/",
+      "teks": "Support"
+    },
+    {
+      "href": "https://airtable.com/appYyABF7TUBdgKDU/pagBKeIxt0rR0qaB9/form",
+      "teks": "Let us know"
+    },
+    {
+      "href": "https://webflow.com/templates/category/home-services-websites",
+      "teks": "Home Services"
+    },
+    {
+      "href": "https://webflow.com/templates/category/technology-websites",
+      "teks": "Technology"
+    },
+    {
+      "href": "https://webflow.com/templates/category/wellness-websites",
+      "teks": "Wellness"
+    },
+    {
+      "href": "https://webflow.com/templates/category/real-estate-websites",
+      "teks": "Real Estate"
+    },
+    {
+      "href": "https://webflow.com/templates/category/portfolio-and-agency-websites",
+      "teks": "Portfolio & Agency"
+    },
+    {
+      "href": "https://webflow.com/templates/subcategory/home-services-and-maintenance-websites",
+      "teks": "Home Services & Maintenance"
+    },
+    {
+      "href": "https://webflow.com/templates/subcategory/public-services-websites",
+      "teks": "Public services"
+    },
+    {
+      "href": "https://webflow.com/templates/subcategory/consulting-and-coaching-websites",
+      "teks": "Consulting & Coaching"
+    },
+    {
+      "href": "https://webflow.com/templates/subcategory/cleaning-websites",
+      "teks": "Cleaning"
+    },
+    {
+      "href": "https://webflow.com/templates/submission-guidelines",
+      "teks": "Get started"
+    },
+    {
+      "href": "https://webflow.com/designers/popular/?utm_source=marketplace",
+      "teks": "Designers"
+    },
+    {
+      "href": "https://university.webflow.com/courses/?utm_source=marketplace",
+      "teks": "Courses"
+    },
+    {
+      "href": "https://webflow.com/blog/?utm_source=marketplace",
+      "teks": "Blog"
+    },
+    {
+      "href": "https://webflow.com/resources",
+      "teks": "Ebooks"
+    },
+    {
+      "href": "https://developers.webflow.com/?utm_source=marketplace",
+      "teks": "Developers"
+    },
+    {
+      "href": "https://wishlist.webflow.com/?utm_source=marketplace",
+      "teks": "Wishlist"
+    },
+    {
+      "href": "https://status.webflow.com/",
+      "teks": "Status"
+    },
+    {
+      "href": "https://webflow.com/about?utm_source=marketplace",
+      "teks": "About"
+    },
+    {
+      "href": "https://webflow.com/careers?utm_source=marketplace",
+      "teks": "Careers"
+    },
+    {
+      "href": "https://webflow.com/sitemap?utm_source=marketplace",
+      "teks": "Sitemap"
+    },
+    {
+      "href": "https://webflow.com/affiliates?utm_source=marketplace",
+      "teks": "Become an affiliate"
+    },
+    {
+      "href": "https://webflow.com/legal/terms",
+      "teks": "Terms of Service"
+    },
+    {
+      "href": "https://webflow.com/legal/privacy",
+      "teks": "Privacy policy"
+    },
+    {
+      "href": "https://webflow.com/legal/cookie-policy",
+      "teks": "Cookie policy"
+    },
+    {
+      "href": "https://webflow.com/discover/popular#recent",
+      "teks": ""
+    },
+    {
+      "href": "https://www.youtube.com/webflow",
+      "teks": ""
+    },
+    {
+      "href": "https://twitter.com/webflow",
+      "teks": ""
+    },
+    {
+      "href": "https://www.facebook.com/webflow/",
+      "teks": ""
+    },
+    {
+      "href": "https://www.instagram.com/webflow/",
+      "teks": ""
+    },
+    {
+      "href": "https://www.tiktok.com/@webflow",
+      "teks": ""
+    },
+    {
+      "href": "https://help.webflow.com/hc/en-us/articles/33961343631891-Two-factor-authentication-2FA",
+      "teks": "Can't find your code?"
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah untuk Perkebunan Rakyat</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: rgb(243,240,233);
+    color: rgb(28,35,30);
+    font-family: 'Adwaita Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, p { margin: 0; }
+  a { cursor: pointer; }
+
+  [data-el="section"] {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    background: rgb(243,240,233);
+  }
+
+  [data-el="container"] {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 42px 96px;
+    gap: 48px;
+  }
+
+  .left-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 0 0 690px;
+    width: 690px;
+    min-width: 0;
+  }
+
+  .right-visual {
+    flex: 1 1 auto;
+    border-radius: 5px;
+    overflow: hidden;
+    background: rgb(40,44,34);
+    display: flex;
+  }
+  .right-visual svg { display: block; width: 100%; height: 100%; }
+
+  [data-el="eyebrow"] {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    line-height: 1;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: rgb(176,74,30);
+    margin: 0 0 18px 0;
+  }
+  .eyebrow-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    background: rgb(176,74,30);
+    flex: 0 0 auto;
+  }
+
+  [data-el="heading"] {
+    font-family: 'C059', serif;
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    color: rgb(28,35,30);
+    max-width: 668px;
+    margin: 0 0 24px 0;
+  }
+
+  [data-el="description"] {
+    font-size: 17px;
+    line-height: 1.55;
+    letter-spacing: 0em;
+    color: rgb(106,112,102);
+    max-width: 420px;
+    margin: 0 0 30px 0;
+  }
+
+  [data-el="button-group"] {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 0 0 42px 0;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 17px;
+    letter-spacing: 0em;
+    line-height: 1;
+    font-weight: 600;
+    padding: 18px 30px;
+    border-radius: 999px;
+    text-decoration: none;
+    transition: background-color .15s ease, color .15s ease, border-color .15s ease;
+  }
+
+  [data-el="primary-cta"] {
+    background: rgb(176,74,30);
+    color: rgb(243,240,233);
+    border: 1px solid rgb(176,74,30);
+  }
+  [data-el="primary-cta"]:hover { background: rgb(150,61,23); border-color: rgb(150,61,23); }
+
+  [data-el="secondary-cta"] {
+    background: transparent;
+    color: rgb(28,35,30);
+    border: 1px solid rgb(28,35,30);
+  }
+  [data-el="secondary-cta"]:hover { background: rgb(28,35,30); color: rgb(243,240,233); }
+
+  [data-el="metadata"] {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 42px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(28,35,30,0.15);
+  }
+
+  .metric-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-left: 24px;
+    border-left: 1px solid rgba(28,35,30,0.18);
+  }
+  .metric-item:first-child { padding-left: 0; border-left: none; }
+
+  .metric-value {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 26px;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+    font-weight: 600;
+    color: rgb(28,35,30);
+  }
+
+  .metric-label {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 13px;
+    line-height: 1.3;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgb(106,112,102);
+    max-width: 148px;
+  }
+
+  @media (max-width: 980px) {
+    [data-el="container"] { flex-direction: column; padding: 30px 24px; gap: 30px; }
+    .left-col { width: 100%; flex-basis: auto; }
+    [data-el="heading"] { max-width: 100%; }
+    .right-visual { min-height: 360px; }
+  }
+</style>
+</head>
+<body>
+  <section data-el="section">
+    <div data-el="container">
+      <div class="left-col">
+        <p data-el="eyebrow"><span class="eyebrow-dot"></span>Rimbun &middot; Pemantauan Karbon Tanah</p>
+
+        <h1 data-el="heading">Karbon tanah perkebunan rakyat, terukur hingga ke akar.</h1>
+
+        <p data-el="description">Sensor tanah dan verifikasi lapangan menghasilkan bukti karbon yang bisa dipercaya, dari kebun rakyat hingga laporan yang siap diaudit.</p>
+
+        <div data-el="button-group">
+          <a data-el="primary-cta" class="btn" href="#mulai">Mulai pemantauan</a>
+          <a data-el="secondary-cta" class="btn" href="#metodologi">Lihat metodologi</a>
+        </div>
+
+        <div data-el="metadata">
+          <div class="metric-item">
+            <span class="metric-value">48.200 ha</span>
+            <span class="metric-label">Lahan terpantau</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">1.240</span>
+            <span class="metric-label">Petani terhubung</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">99,2%</span>
+            <span class="metric-label">Akurasi verifikasi lapangan</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="right-visual">
+        <svg viewBox="0 0 510 816" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="rimbunSvgTitle">
+          <title id="rimbunSvgTitle">Ilustrasi lapisan tanah dan titik pemantauan karbon Rimbun</title>
+          <defs>
+            <pattern id="rimbunDots" width="22" height="22" patternUnits="userSpaceOnUse">
+              <circle cx="11" cy="11" r="2.6" fill="rgb(94,84,58)"/>
+            </pattern>
+            <pattern id="rimbunHatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+              <line x1="0" y1="0" x2="0" y2="14" stroke="rgb(100,88,62)" stroke-width="2"/>
+            </pattern>
+            <pattern id="rimbunContour" width="64" height="22" patternUnits="userSpaceOnUse">
+              <path d="M0,11 Q16,0 32,11 T64,11" fill="none" stroke="rgb(108,94,66)" stroke-width="1.6"/>
+            </pattern>
+            <pattern id="rimbunGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+              <path d="M20,0 L0,0 0,20" fill="none" stroke="rgb(70,62,46)" stroke-width="1"/>
+            </pattern>
+          </defs>
+
+          <rect x="0" y="0" width="510" height="816" fill="rgb(40,44,34)"/>
+
+          <g>
+            <rect x="251" y="96" width="8" height="34" fill="rgb(96,68,42)"/>
+            <ellipse cx="255" cy="88" rx="66" ry="42" fill="rgb(74,94,58)"/>
+            <ellipse cx="206" cy="72" rx="46" ry="34" fill="rgb(88,108,68)"/>
+            <ellipse cx="304" cy="76" rx="50" ry="36" fill="rgb(88,108,68)"/>
+          </g>
+
+          <rect x="0" y="128" width="510" height="4" fill="rgb(176,74,30)"/>
+
+          <rect x="0" y="132" width="510" height="148" fill="rgb(46,42,32)"/>
+          <rect x="0" y="132" width="510" height="148" fill="url(#rimbunDots)"/>
+
+          <rect x="0" y="280" width="510" height="180" fill="rgb(54,47,34)"/>
+          <rect x="0" y="280" width="510" height="180" fill="url(#rimbunHatch)"/>
+
+          <rect x="0" y="460" width="510" height="180" fill="rgb(60,51,36)"/>
+          <rect x="0" y="460" width="510" height="180" fill="url(#rimbunContour)"/>
+
+          <rect x="0" y="640" width="510" height="176" fill="rgb(34,31,25)"/>
+          <rect x="0" y="640" width="510" height="176" fill="url(#rimbunGrid)"/>
+
+          <g fill="none" stroke="rgb(176,74,30)" stroke-width="2" stroke-linecap="round">
+            <path d="M255,130 C232,178 205,222 178,266"/>
+            <path d="M255,130 C255,188 255,246 255,298"/>
+            <path d="M255,130 C280,178 308,222 334,268"/>
+          </g>
+          <g fill="rgb(176,74,30)">
+            <circle cx="178" cy="266" r="4.5"/>
+            <circle cx="255" cy="298" r="4.5"/>
+            <circle cx="334" cy="268" r="4.5"/>
+          </g>
+
+          <g stroke="rgb(196,192,176)" stroke-width="1">
+            <line x1="24" y1="132" x2="24" y2="808"/>
+            <line x1="18" y1="132" x2="30" y2="132"/>
+            <line x1="18" y1="280" x2="30" y2="280"/>
+            <line x1="18" y1="460" x2="30" y2="460"/>
+            <line x1="18" y1="640" x2="30" y2="640"/>
+            <line x1="18" y1="808" x2="30" y2="808"/>
+          </g>
+          <g fill="rgb(196,192,176)" font-family="'Adwaita Sans', sans-serif" font-size="11" letter-spacing="0.03em">
+            <text x="34" y="126">0 CM</text>
+            <text x="34" y="278">20 CM</text>
+            <text x="34" y="458">45 CM</text>
+            <text x="34" y="638">70 CM</text>
+          </g>
+
+          <g stroke="rgb(243,240,233)" stroke-width="1.4" fill="none">
+            <circle cx="214" cy="206" r="10"/>
+            <line x1="200" y1="206" x2="228" y2="206"/>
+            <line x1="214" y1="192" x2="214" y2="220"/>
+          </g>
+          <line x1="224" y1="197" x2="270" y2="168" stroke="rgb(243,240,233)" stroke-width="1"/>
+          <text x="274" y="164" fill="rgb(243,240,233)" font-family="'Adwaita Sans', sans-serif" font-size="13" letter-spacing="-0.015em">&minus;2,4 tCO&#8322;e/ha</text>
+          <text x="274" y="180" fill="rgb(196,192,176)" font-family="'Adwaita Sans', sans-serif" font-size="11" letter-spacing="0.04em">LAPISAN ATAS &middot; TERVERIFIKASI</text>
+
+          <g stroke="rgb(243,240,233)" stroke-width="1.4" fill="none">
+            <circle cx="304" cy="536" r="10"/>
+            <line x1="290" y1="536" x2="318" y2="536"/>
+            <line x1="304" y1="522" x2="304" y2="550"/>
+          </g>
+          <line x1="294" y1="527" x2="250" y2="498" stroke="rgb(243,240,233)" stroke-width="1"/>
+          <text x="140" y="494" fill="rgb(243,240,233)" font-family="'Adwaita Sans', sans-serif" font-size="13" letter-spacing="-0.015em">PLOT SHT-014</text>
+          <text x="140" y="510" fill="rgb(196,192,176)" font-family="'Adwaita Sans', sans-serif" font-size="11" letter-spacing="0.04em">SENSOR AKTIF &middot; 6 BULAN</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

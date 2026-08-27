@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1440">
+<title>Where Ecosystem Science and Enterprise Strategy Meet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500;600&family=Fragment+Mono&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --deep:#101E10;        /* hero background */
+    --deep2:#0F1F10;       /* ink on green chips */
+    --accent:#C6F19D;      /* signature light green */
+    --paper:#F5F4F2;       /* off-white type */
+  }
+  *{box-sizing:border-box}
+  html{background:#0B140B;}
+  body{
+    margin:0; width:1440px; min-width:1440px; overflow-x:hidden;
+    background:#0B140B; color:var(--paper);
+    font-family:'Geist',system-ui,-apple-system,'Segoe UI',sans-serif;
+    font-synthesis-weight:none;
+    -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:'Geist Mono','Fragment Mono',ui-monospace,monospace;}
+
+  /* ---------- scroll architecture: fixed stage + scroll track ---------- */
+  #track{height:2900px;width:1px;}
+  #stage{position:fixed;inset:0;overflow:hidden;}
+  .scene{position:absolute;inset:0;overflow:hidden;will-change:opacity,transform;}
+  /* every scene lays out on a 1440x900 design frame, centred in the viewport */
+  .frame{position:absolute;left:50%;top:50%;width:1440px;height:900px;transform:translate(-50%,-50%);}
+
+  /* ---------- shared type system ---------- */
+  .nav-link{font-size:13px;font-weight:500;letter-spacing:.09em;text-transform:uppercase;line-height:1;}
+  .label-mono{font-size:12px;line-height:12.5px;letter-spacing:.09em;text-transform:uppercase;}
+  .chip-mono{font-size:9.5px;line-height:12px;letter-spacing:.04em;text-transform:uppercase;}
+  .hud-mono{font-size:10px;line-height:11px;letter-spacing:.06em;text-transform:uppercase;}
+  .list-mono{font-size:16px;line-height:16px;letter-spacing:.08em;text-transform:uppercase;}
+
+  /* ---------- HERO ---------- */
+  #hero{background:var(--deep);z-index:1;}
+  .rock{position:absolute;filter:drop-shadow(0 34px 64px rgba(0,0,0,.72));}
+  .rock i{position:absolute;inset:0;display:block;
+    background:
+      radial-gradient(34% 26% at 32% 24%, rgba(255,255,255,.34), rgba(255,255,255,0) 72%),
+      radial-gradient(58% 52% at 62% 68%, #8d8250, #5a5334 58%, #33321d 100%),
+      linear-gradient(138deg,#c3af8e 0%, #b69046 22%, #79693f 52%, #3d3a20 100%);}
+  .rock b{position:absolute;inset:0;display:block;mix-blend-mode:screen;opacity:.9;
+    background:
+      radial-gradient(19% 15% at 33% 28%, #a3ab5d, rgba(163,171,93,0) 66%),
+      radial-gradient(24% 17% at 58% 22%, #798234, rgba(121,130,52,0) 68%),
+      radial-gradient(16% 13% at 74% 52%, #5b730e, rgba(91,115,14,0) 68%),
+      radial-gradient(22% 18% at 45% 64%, #4e7a24, rgba(78,122,36,0) 70%);}
+  /* fine grain so the mass does not read as an airbrushed lobe.
+     NOTE: no conic gradient here — under the macro push-in it magnifies into a
+     visible sunburst, which the reference frame at y300 does not have. */
+  .rock s{position:absolute;inset:0;display:block;opacity:.3;mix-blend-mode:overlay;text-decoration:none;
+    background:
+      repeating-linear-gradient(112deg, rgba(0,0,0,.42) 0 2px, rgba(255,255,255,.24) 2px 4px),
+      repeating-linear-gradient(28deg, rgba(0,0,0,.3) 0 3px, rgba(255,255,255,.18) 3px 6px);
+    background-size:9px 9px, 13px 13px;}
+  .rock u{position:absolute;inset:0;display:block;opacity:.62;
+    background:radial-gradient(72% 60% at 50% 122%, rgba(0,0,0,.9), rgba(0,0,0,0) 62%);}
+  .reticle{position:absolute;border:1px solid rgba(245,244,242,.45);}
+  .pill{position:absolute;height:20px;display:flex;align-items:center;justify-content:center;
+    background:var(--paper);color:#1a1a1a;border-radius:2px;
+    font-family:'Geist Mono','Fragment Mono',monospace;font-size:10px;letter-spacing:.02em;}
+
+  .h1{font-size:70px;line-height:68px;font-weight:500;letter-spacing:-.025em;color:var(--paper);margin:0;}
+  .cta{
+    display:inline-flex;align-items:center;gap:7px;
+    height:58px;padding:0 16px 0 17px;border:1px solid rgba(245,244,242,.28);border-radius:4px;
+    text-decoration:none;color:var(--paper);backdrop-filter:blur(2px);
+    transition:background .35s cubic-bezier(.2,.7,.2,1),border-color .35s;}
+  .cta:hover{background:rgba(245,244,242,.07);border-color:rgba(245,244,242,.55);}
+  .cta .sq{width:26px;height:26px;border-radius:3px;background:var(--accent);color:var(--deep2);
+    display:flex;align-items:center;justify-content:center;flex:none;}
+  .navsq{width:20px;height:20px;border-radius:3px;background:#fff;color:var(--deep2);
+    display:flex;align-items:center;justify-content:center;}
+
+  .tagchip{display:inline-block;background:var(--accent);color:var(--deep2);
+    font-family:'Geist Mono','Fragment Mono',monospace;font-size:11.2px;height:25px;line-height:25px;
+    letter-spacing:.12em;text-transform:uppercase;padding:0 8px;border-radius:2px;}
+
+  /* macro close-up ring drawn over everything while the landscape opens through it */
+  #iris{position:absolute;inset:0;pointer-events:none;opacity:0;z-index:3;will-change:opacity,transform;}
+  /* the ring box is 1.8x the viewport so it still covers when the iris is scaled
+     below 1; the hole is an explicit 403x243 ellipse = the ref aperture at y600,
+     and it is punched 8% INSIDE the vision clip so the clip edge stays hidden */
+  /* out-of-focus bark + moss field, not a flat black vignette */
+  /* Everything below lives on a 2592x1620 box (inset:-40%), so the visible frame
+     is only +/-27.8% around the centre and the aperture radius is 15.5% x 15.0%.
+     All texture therefore has to sit in the 16%-28% annulus, not near the edges. */
+  #iris .ring{position:absolute;inset:-40%;
+    background:
+      radial-gradient(7% 6% at 33% 30%, #4a3d1c, rgba(74,61,28,0) 76%),
+      radial-gradient(8% 6.5% at 67% 31%, #55461f, rgba(85,70,31,0) 76%),
+      radial-gradient(7% 6% at 30% 61%, #23350f, rgba(35,53,15,0) 76%),
+      radial-gradient(8% 7% at 70% 62%, #2c3b1a, rgba(44,59,26,0) 76%),
+      radial-gradient(6% 5% at 50% 24%, #3d3413, rgba(61,52,19,0) 76%),
+      radial-gradient(6.5% 5.5% at 50% 68%, #2a3612, rgba(42,54,18,0) 76%),
+      radial-gradient(6% 6.5% at 23% 45%, #3a3016, rgba(58,48,22,0) 76%),
+      radial-gradient(6.5% 6% at 77% 46%, #33401b, rgba(51,64,27,0) 76%),
+      radial-gradient(9% 8% at 40% 22%, #1a2209, rgba(26,34,9,0) 78%),
+      radial-gradient(9% 8% at 60% 72%, #16200a, rgba(22,32,10,0) 78%),
+      radial-gradient(46% 40% at 50% 45.6%, #0b1206 0%, #050a03 62%, #010300 100%);
+    -webkit-mask-image:radial-gradient(403px 243px at 50% 45.6%, transparent 78%, rgba(0,0,0,.5) 88%, rgba(0,0,0,.93) 98%, #000 108%);
+            mask-image:radial-gradient(403px 243px at 50% 45.6%, transparent 78%, rgba(0,0,0,.5) 88%, rgba(0,0,0,.93) 98%, #000 108%);}
+  /* offset dark lobes that bite INTO the aperture so the rim is not a clean ellipse */
+  #iris .rim{position:absolute;inset:-40%;filter:blur(7px);
+    background:
+      radial-gradient(5% 6% at 40% 33%, #0d1506, rgba(13,21,6,0) 70%),
+      radial-gradient(6% 4.5% at 62% 36%, #0b1305, rgba(11,19,5,0) 70%),
+      radial-gradient(4.5% 6% at 36% 55%, #101907, rgba(16,25,7,0) 70%),
+      radial-gradient(6% 5% at 60% 59%, #0a1204, rgba(10,18,4,0) 70%),
+      radial-gradient(4% 5% at 50% 31%, #121b08, rgba(18,27,8,0) 70%),
+      radial-gradient(5% 4% at 50% 61%, #0e1606, rgba(14,22,6,0) 70%);
+    -webkit-mask-image:radial-gradient(403px 243px at 50% 45.6%, transparent 58%, #000 84%);
+            mask-image:radial-gradient(403px 243px at 50% 45.6%, transparent 58%, #000 84%);}
+  #iris .moss{position:absolute;inset:-40%;mix-blend-mode:screen;opacity:.95;filter:blur(2.5px);
+    background:
+      radial-gradient(4.0% 3.6% at 34% 33%, #a9b513, rgba(169,181,19,0) 62%),
+      radial-gradient(4.4% 4.0% at 66% 57%, #bad516, rgba(186,213,22,0) 62%),
+      radial-gradient(4.6% 4.2% at 42% 63%, #7fa62a, rgba(127,166,42,0) 64%),
+      radial-gradient(3.4% 3.2% at 62% 30%, #6d8f24, rgba(109,143,36,0) 64%),
+      radial-gradient(3.2% 3.0% at 27% 48%, #95c018, rgba(149,192,24,0) 64%),
+      radial-gradient(3.8% 3.4% at 56% 66%, #c1c846, rgba(193,200,70,0) 64%),
+      radial-gradient(3.0% 2.8% at 40% 27%, #8fb41c, rgba(143,180,28,0) 64%),
+      radial-gradient(3.6% 3.2% at 71% 43%, #6f9a2c, rgba(111,154,44,0) 64%),
+      radial-gradient(2.8% 2.6% at 25% 39%, #86bb35, rgba(134,187,53,0) 64%),
+      radial-gradient(3.2% 3.0% at 50% 70%, #9ec232, rgba(158,194,50,0) 64%),
+      radial-gradient(2.6% 2.4% at 74% 52%, #b9dc2f, rgba(185,220,47,0) 64%),
+      radial-gradient(3.0% 2.8% at 47% 22%, #4e7a24, rgba(78,122,36,0) 64%),
+      radial-gradient(2.8% 2.6% at 30% 66%, #a9b513, rgba(169,181,19,0) 64%),
+      radial-gradient(2.4% 2.2% at 76% 34%, #7fa62a, rgba(127,166,42,0) 64%);
+    -webkit-mask-image:radial-gradient(403px 243px at 50% 45.6%, transparent 74%, #000 96%);
+            mask-image:radial-gradient(403px 243px at 50% 45.6%, transparent 74%, #000 96%);}
+
+  .fog{position:absolute;pointer-events:none;}
+  .blob{position:absolute;}
+
+  /* ---------- VISION ---------- */
+  #vision{z-index:2;}
+  .vision-title{font-size:42px;line-height:42px;font-weight:400;letter-spacing:-.015em;}
+  .vchip{position:absolute;display:flex;align-items:flex-start;gap:11px;}
+  .vdot{width:40px;height:40px;border-radius:50%;background:var(--accent);flex:none;position:relative;}
+  .vdot::before{content:'';position:absolute;width:4px;height:4px;left:18px;top:18px;
+    background:var(--deep2);border-radius:50%;
+    box-shadow:0 -7px 0 var(--deep2), 0 7px 0 var(--deep2), -7px 0 0 var(--deep2), 7px 0 0 var(--deep2);}
+
+  /* ---------- STEPS ---------- */
+  #steps{z-index:4;}
+  .steps-h{font-size:32px;line-height:30.5px;font-weight:500;letter-spacing:-.015em;color:#fff;}
+  .glass{background:rgba(20,24,16,.42);backdrop-filter:blur(14px) saturate(.9);-webkit-backdrop-filter:blur(14px);
+    border:1px solid rgba(255,255,255,.14);}
+  .steplist{border-radius:2px;overflow:hidden;
+    background:linear-gradient(105deg, rgba(198,241,157,.16), rgba(255,255,255,.06) 55%, rgba(255,255,255,.04));
+    backdrop-filter:blur(10px) saturate(1.05);-webkit-backdrop-filter:blur(10px);}
+  .steprow{display:flex;align-items:flex-start;gap:0;padding:12px 12px 13px 10px;
+    border-top:1px solid rgba(255,255,255,.22);cursor:pointer;
+    transition:background .4s cubic-bezier(.2,.7,.2,1);}
+  .steprow:first-child{border-top:0;}
+  .steprow:hover{background:rgba(198,241,157,.14);}
+  .steprow .n{width:27px;flex:none;font-family:'Geist Mono','Fragment Mono',monospace;
+    font-size:13px;line-height:16px;letter-spacing:.06em;color:rgba(255,255,255,.5);}
+  .steprow .t{width:336px;color:#fff;}
+  .steprow .p{margin-left:auto;width:16px;height:16px;position:relative;flex:none;}
+  .steprow .p::before,.steprow .p::after{content:'';position:absolute;background:#fff;}
+  .steprow .p::before{left:0;top:8px;width:15px;height:1px;}
+  .steprow .p::after{left:7px;top:1px;width:1px;height:15px;transition:opacity .3s;}
+
+  .mast{position:absolute;background:linear-gradient(90deg,#9fa3a0,#eceded 40%,#c2c4c0 70%,#8f938f);}
+  .shield{position:absolute;border-radius:6px;
+    background:repeating-linear-gradient(180deg,#fcfcfc 0 5px,#c8cac6 5px 9px);
+    box-shadow:0 8px 22px rgba(0,0,0,.45);}
+
+  /* ---------- OUTRO ---------- */
+  #outro{position:absolute;left:0;width:1440px;height:100%;background:#fff;color:var(--deep2);
+    z-index:5;will-change:transform;}
+  .outro-h{font-size:54px;line-height:53px;font-weight:500;letter-spacing:-.025em;color:var(--deep2);}
+  .solcard{position:absolute;border-radius:12px;overflow:hidden;}
+  .solcard .cap{position:absolute;left:29px;top:52px;color:#fff;}
+  .solarrow{position:absolute;right:30px;top:42px;width:34px;height:34px;border-radius:50%;
+    background:var(--accent);color:var(--deep2);display:flex;align-items:center;justify-content:center;}
+
+  @keyframes drift{0%{transform:translate3d(0,0,0) rotate(0deg)}50%{transform:translate3d(0,-18px,0) rotate(1.4deg)}100%{transform:translate3d(0,0,0) rotate(0deg)}}
+  @keyframes drift2{0%{transform:translate3d(0,0,0) rotate(0deg)}50%{transform:translate3d(10px,14px,0) rotate(-2deg)}100%{transform:translate3d(0,0,0) rotate(0deg)}}
+  .float{animation:drift 13s ease-in-out infinite;}
+  .float2{animation:drift2 17s ease-in-out infinite;}
+  @media (prefers-reduced-motion: reduce){ .float,.float2{animation:none} }
+</style>
+</head>
+<body>
+
+<div id="track"></div>
+
+<div id="stage">
+
+  <!-- ============================ SCENE 1 — HERO ============================ -->
+  <section class="scene" id="hero">
+    <div class="frame">
+
+      <!-- media placeholder: floating rock masses + HUD reticles -->
+      <div class="media" id="hero-media" style="position:absolute;inset:0;">
+        <div style="position:absolute;inset:0;background:radial-gradient(60% 55% at 52% 48%, #172a15 0%, #101E10 62%, #0b160b 100%);"></div>
+
+        <!-- the main mass is three overlapping lobes so the silhouette does not
+             read as a single egg once the macro push-in enlarges it -->
+        <div class="rock float" style="left:352px;top:186px;width:672px;height:540px;border-radius:47% 53% 58% 42% / 54% 46% 55% 45%;">
+          <i style="border-radius:inherit"></i><b style="border-radius:inherit"></b><s style="border-radius:inherit"></s><u style="border-radius:inherit"></u>
+        </div>
+        <div class="rock float" style="left:392px;top:150px;width:300px;height:250px;border-radius:56% 44% 40% 60% / 62% 50% 50% 38%;">
+          <i style="border-radius:inherit"></i><b style="border-radius:inherit;opacity:1"></b><s style="border-radius:inherit"></s>
+        </div>
+        <div class="rock float" style="left:690px;top:170px;width:330px;height:280px;border-radius:42% 58% 54% 46% / 48% 60% 40% 52%;animation-duration:15s">
+          <i style="border-radius:inherit"></i><b style="border-radius:inherit;opacity:1"></b><s style="border-radius:inherit"></s>
+        </div>
+        <div class="rock float2" style="left:470px;top:560px;width:420px;height:220px;border-radius:50% 50% 46% 54% / 40% 44% 60% 56%;animation-duration:16s">
+          <i style="border-radius:inherit"></i><b style="border-radius:inherit;opacity:.55"></b><s style="border-radius:inherit"></s><u style="border-radius:inherit"></u>
+        </div>
+        <div class="rock float2" style="left:78px;top:498px;width:212px;height:204px;border-radius:52% 48% 42% 58% / 46% 56% 44% 54%;">
+          <i style="border-radius:inherit"></i><b style="border-radius:inherit;opacity:.5"></b><s style="border-radius:inherit"></s><u style="border-radius:inherit"></u>
+        </div>
+        <div class="rock float" style="left:1108px;top:142px;width:70px;height:94px;border-radius:48% 52% 55% 45% / 52% 48% 52% 48%;animation-duration:19s">
+          <i style="border-radius:inherit"></i><b style="border-radius:inherit;opacity:.45"></b><s style="border-radius:inherit"></s>
+        </div>
+        <div class="rock float2" style="left:1112px;top:544px;width:312px;height:176px;border-radius:44% 56% 50% 50% / 56% 44% 56% 44%;animation-duration:21s">
+          <i style="border-radius:inherit"></i><b style="border-radius:inherit;opacity:.4"></b><s style="border-radius:inherit"></s><u style="border-radius:inherit"></u>
+        </div>
+
+        <!-- HUD reticles -->
+        <div class="reticle" style="left:489px;top:531px;width:78px;height:78px;"></div>
+        <div class="reticle" style="left:539px;top:419px;width:102px;height:126px;"></div>
+        <div class="reticle" style="left:866px;top:355px;width:36px;height:44px;"></div>
+        <div class="pill" style="left:490px;top:622px;width:71px;">-4.3 tCO<sub>2</sub>E</div>
+      </div>
+
+      <!-- copy -->
+      <div id="hero-copy" style="position:absolute;inset:0;">
+        <h1 class="h1 rise" data-el="hero-title" style="position:absolute;left:28px;top:141px;width:760px;">
+          Where Ecosystem<br>Science and Enterprise<br>Strategy Meet
+        </h1>
+
+        <a class="cta mono rise" data-el="hero-cta" href="#"
+           style="position:absolute;left:28px;top:386px;font-size:13px;font-weight:500;letter-spacing:.09em;text-transform:uppercase;">
+          <span>Let&rsquo;s Talk</span>
+          <span class="sq">
+            <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5h6M5.2 2 8 5 5.2 8" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg>
+          </span>
+        </a>
+
+        <!-- verified-removal counter block -->
+        <div data-el="hero-counter" class="rise" style="position:absolute;left:921px;top:353px;width:220px;">
+          <div class="pill" style="position:relative;left:0;top:0;width:71px;">-8.3 tCO<sub>2</sub>E</div>
+          <div class="mono hud-mono" style="margin-top:18px;color:rgba(245,244,242,.92);white-space:nowrap;">
+            Verified removal&nbsp;&nbsp;-1.2&nbsp;&nbsp;tCO<sub>2</sub>,
+          </div>
+          <div class="mono hud-mono" style="color:rgba(245,244,242,.78);white-space:nowrap;">
+            -2.01 tCO<sub>2</sub>, -0.57 tCO<sub>2</sub>,
+          </div>
+        </div>
+
+        <p class="rise" style="position:absolute;left:28px;top:787px;margin:0;width:660px;
+                  font-size:22.5px;line-height:24px;font-weight:400;letter-spacing:-.005em;color:var(--paper);">
+          Know your impact—precisely.<br>End-to-end environmental intelligence powered by<br>science, blockchain, and transparent data you can trust.
+        </p>
+
+        <div class="rise" style="position:absolute;left:1288px;top:842px;display:flex;align-items:center;gap:9px;
+                    font-size:13px;letter-spacing:-.005em;color:rgba(245,244,242,.92);">
+          <svg width="11" height="14" viewBox="0 0 11 14" fill="none"><path d="M5.5 1v11M1.6 8.4 5.5 12.4 9.4 8.4" stroke="currentColor" stroke-width="1" stroke-linecap="round"/></svg>
+          <span>Scroll to discover</span>
+        </div>
+      </div>
+
+      <!-- mid-scroll interstitial statement -->
+      <div id="hero-mid" style="position:absolute;inset:0;opacity:0;text-align:center;">
+        <div style="position:absolute;left:0;right:0;top:294px;">
+          <span class="tagchip">Our Vision</span>
+        </div>
+        <div style="position:absolute;left:0;right:0;top:347px;
+             font-size:62px;line-height:61px;font-weight:600;letter-spacing:-.03em;color:#fff;text-shadow:0 4px 40px rgba(0,0,0,.45);">
+          From Data Chaos to<br>Science-Backed,<br>Actionable Insights
+        </div>
+        <div style="position:absolute;left:0;right:0;top:559px;
+             font-size:22.3px;line-height:24px;color:rgba(255,255,255,.94);text-shadow:0 2px 24px rgba(0,0,0,.5);">
+          A Breakthrough In Environmental Measurement,<br>Built for Commercial Use.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ SCENE 2 — VISION ============================ -->
+  <section class="scene" id="vision" style="opacity:0;">
+    <div class="frame">
+      <!-- media placeholder: fog sky + mossy ridge + earth band -->
+      <div id="vision-media" style="position:absolute;inset:0;background:linear-gradient(180deg,#b6b7b5 0%, #adaeab 26%, #aaaba8 46%, #acacaa 62%, #a7a9a7 100%);">
+        <!-- far haze -->
+        <div class="fog" style="inset:0;background:
+             radial-gradient(66% 30% at 34% 30%, rgba(255,255,255,.28), rgba(255,255,255,0) 72%),
+             radial-gradient(52% 24% at 82% 22%, rgba(255,255,255,.18), rgba(255,255,255,0) 72%);"></div>
+
+        <!-- main ridge: dark green mass sloping left-high to right-low -->
+        <div class="blob" style="left:-8%;top:428px;width:120%;height:520px;border-radius:44% 56% 0 0 / 120px 82px 0 0;
+             background:linear-gradient(180deg,#5c7a2c 0%,#3b5a1d 34%,#25390f 72%,#16240b 100%);"></div>
+        <!-- red-brown soil band across the right half -->
+        <div class="blob" style="left:600px;top:552px;width:840px;height:164px;border-radius:50% 42% 46% 54% / 60% 46% 40% 54%;
+             background:linear-gradient(168deg,#c6ab9c 0%,#b3907f 26%,#9c7a63 52%,#7a604c 76%,#4e352a 100%);filter:blur(2px);opacity:.97;"></div>
+        <div class="blob" style="left:820px;top:588px;width:520px;height:104px;border-radius:50%;
+             background:linear-gradient(180deg,#a89a72,#6a5140);filter:blur(3px);opacity:.8;"></div>
+        <!-- grass foreground -->
+        <div class="blob" style="left:560px;top:672px;width:960px;height:300px;border-radius:44% 56% 0 0 / 110px 90px 0 0;
+             background:linear-gradient(178deg,#c6d2a6 0%,#a7b984 26%,#7d9464 58%,#4a5c3e 100%);"></div>
+        <div class="blob" style="left:-6%;top:706px;width:70%;height:280px;border-radius:52% 48% 0 0 / 96px 74px 0 0;
+             background:linear-gradient(180deg,#9aa287 0%,#63684f 42%,#2c302b 100%);"></div>
+        <!-- near-black fern silhouettes, left -->
+        <div class="blob" style="left:150px;top:238px;width:126px;height:308px;border-radius:60% 40% 46% 54%;
+             background:linear-gradient(160deg,#2f4a17,#0d150f);transform:rotate(-12deg);"></div>
+        <div class="blob" style="left:286px;top:296px;width:158px;height:262px;border-radius:52% 48% 40% 60%;
+             background:linear-gradient(200deg,#3f5c1c,#101a0d);transform:rotate(18deg);"></div>
+        <div class="blob" style="left:34px;top:352px;width:210px;height:300px;border-radius:56% 44% 44% 56%;
+             background:linear-gradient(190deg,#2a4315,#0b120a);transform:rotate(-6deg);"></div>
+        <div class="blob" style="left:404px;top:392px;width:236px;height:150px;border-radius:60% 40% 50% 50%;
+             background:linear-gradient(180deg,#4c6d1f,#12200c);transform:rotate(-6deg);"></div>
+        <!-- mid moss shelves -->
+        <div class="blob" style="left:772px;top:452px;width:300px;height:84px;border-radius:50%;
+             background:linear-gradient(180deg,#7b8b31,#3c5a1c);"></div>
+        <div class="blob" style="left:1040px;top:470px;width:360px;height:82px;border-radius:50%;
+             background:linear-gradient(180deg,#627c29,#28400f);"></div>
+        <!-- low fog bank, bottom-left -->
+        <div class="fog" style="left:-10%;top:520px;width:80%;height:400px;background:
+             radial-gradient(60% 46% at 34% 52%, rgba(255,255,255,.72), rgba(255,255,255,0) 72%);filter:blur(6px);"></div>
+        <div class="fog" style="left:0;top:0;width:100%;height:100%;background:
+             linear-gradient(180deg, rgba(214,214,212,.42) 0%, rgba(214,214,212,0) 34%);"></div>
+      </div>
+
+      <div id="vision-copy" style="position:absolute;inset:0;">
+        <div class="mono label-mono" id="vision-label" style="position:absolute;left:29px;top:122px;color:rgba(245,244,242,.9);">
+          Real-time,<br>Blockchain-backed<br>Carbon Intelligence
+        </div>
+
+        <div class="vision-title" data-el="vision-title"
+             style="position:absolute;left:502px;top:122px;width:712px;color:var(--paper);"></div>
+      </div>
+
+      <div id="vision-chips" style="position:absolute;inset:0;">
+        <div class="vchip" data-el="vision-chip-1" style="left:408px;top:527px;">
+          <div class="vdot"></div>
+          <div class="mono chip-mono" style="color:#fff;padding-top:2px;">CO<sub>2</sub> Emissions<br>Reach record high<br>in 2024</div>
+        </div>
+        <div class="vchip" data-el="vision-chip-2" style="left:1049px;top:527px;">
+          <div class="vdot"></div>
+          <div class="mono chip-mono" style="color:#fff;padding-top:2px;">CO<sub>2</sub> Emissions<br>Reach record high<br>in 2024</div>
+        </div>
+        <div class="vchip" data-el="vision-chip-3" style="left:46px;top:698px;">
+          <div class="vdot"></div>
+          <div class="mono chip-mono" style="color:#fff;padding-top:2px;">CO<sub>2</sub> Emissions<br>Reach record high<br>in 2024</div>
+        </div>
+        <div class="vchip" data-el="vision-chip-4" style="left:840px;top:749px;">
+          <div class="vdot"></div>
+          <div class="mono chip-mono" style="color:#fff;padding-top:2px;">CO<sub>2</sub> Emissions<br>Reach record high<br>in 2024</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MACRO APERTURE RING (hero → vision) ==================== -->
+  <div id="iris"><div class="ring"></div><div class="rim"></div><div class="moss"></div></div>
+
+  <!-- ============================ SCENE 3 — STEPS ============================ -->
+  <section class="scene" id="steps" style="opacity:0;">
+    <div class="frame">
+      <!-- media placeholder: cool sky + dense hedge + sensor mast + wet rock field -->
+      <div id="steps-media" style="position:absolute;inset:0;background:linear-gradient(180deg,#d2d2d3 0%, #c8c8ca 24%, #c3c3c5 44%, #c2c2c4 62%, #bbbbbd 100%);">
+        <!-- dense dark bush mass, centre -->
+        <div class="blob" style="left:318px;top:238px;width:512px;height:336px;border-radius:52% 48% 44% 56%;
+             background:radial-gradient(46% 40% at 42% 22%, #6d7434, #4a5220 42%, #2a2f12 74%, #141a08 100%);filter:blur(1.2px)"></div>
+        <div class="blob" style="left:-60px;top:376px;width:520px;height:320px;border-radius:48% 52% 40% 60%;
+             background:radial-gradient(50% 44% at 34% 24%, #626b2c, #38431a 60%, #1a230b 100%);filter:blur(1.6px)"></div>
+        <div class="blob" style="left:760px;top:300px;width:420px;height:300px;border-radius:54% 46% 46% 54%;
+             background:radial-gradient(48% 42% at 58% 24%, #5a6226, #2e3a14 62%, #141b07 100%);filter:blur(1.6px)"></div>
+        <!-- sparse acid-green catchlights on the hedge -->
+        <div class="blob" style="left:330px;top:250px;width:470px;height:300px;border-radius:52% 48% 44% 56%;
+             mix-blend-mode:screen;opacity:.5;filter:blur(3px);background:
+               radial-gradient(5% 6% at 16% 34%, #8f9442, rgba(143,148,66,0) 70%),
+               radial-gradient(5% 6% at 62% 10%, #7d8338, rgba(125,131,56,0) 70%),
+               radial-gradient(6% 7% at 78% 44%, #6d7630, rgba(109,118,48,0) 70%),
+               radial-gradient(4% 5% at 44% 60%, #83893c, rgba(131,137,60,0) 70%);"></div>
+        <!-- wet rock field, right -->
+        <div class="blob" style="left:1010px;top:372px;width:520px;height:330px;border-radius:50% 50% 42% 58%;
+             background:linear-gradient(196deg,#6e6a52,#434337 46%,#2a2718 100%);filter:blur(1px)"></div>
+        <div class="blob" style="left:1180px;top:470px;width:400px;height:290px;border-radius:46% 54% 48% 52%;
+             background:linear-gradient(206deg,#5e5940,#36342a 52%,#1d1c14 100%);filter:blur(1.4px)"></div>
+        <div class="blob" style="left:1050px;top:560px;width:260px;height:170px;border-radius:52% 48% 46% 54%;
+             background:linear-gradient(190deg,#7b7751,#3b341e 60%,#22200f 100%);filter:blur(1px);opacity:.92"></div>
+        <!-- ground band -->
+        <div class="blob" style="left:-6%;top:640px;width:112%;height:340px;border-radius:44% 56% 0 0 / 96px 74px 0 0;
+             background:linear-gradient(180deg,#5f5942 0%,#46412c 44%,#2a2614 100%);"></div>
+        <div class="blob" style="left:120px;top:700px;width:520px;height:230px;border-radius:50% 50% 0 0 / 80px 60px 0 0;
+             background:linear-gradient(180deg,#63654f,#2c3022);opacity:.9;filter:blur(1px)"></div>
+        <!-- mast -->
+        <div class="mast" style="left:715px;top:155px;width:8px;height:745px;"></div>
+        <div class="mast" style="left:600px;top:508px;width:490px;height:10px;border-radius:5px;"></div>
+        <div class="shield" style="left:415px;top:310px;width:66px;height:66px;"></div>
+        <div class="shield" style="left:492px;top:350px;width:62px;height:62px;"></div>
+        <div class="mast" style="left:424px;top:374px;width:5px;height:52px;"></div>
+        <div class="mast" style="left:516px;top:410px;width:5px;height:44px;"></div>
+        <div style="position:absolute;left:688px;top:396px;width:66px;height:26px;border-radius:5px;
+             background:linear-gradient(180deg,#eff0ee,#a9aca8);"></div>
+        <div style="position:absolute;left:690px;top:486px;width:62px;height:52px;border-radius:7px;
+             background:linear-gradient(180deg,#f4f5f2,#b3b6b1);box-shadow:0 6px 18px rgba(0,0,0,.4)"></div>
+        <div style="position:absolute;left:1024px;top:572px;width:78px;height:26px;border-radius:13px;
+             background:linear-gradient(180deg,#f0f1ee,#b9bcb7);transform:rotate(-8deg)"></div>
+        <div style="position:absolute;left:698px;top:752px;width:46px;height:26px;border-radius:4px;
+             background:linear-gradient(180deg,#e6e7e4,#a8aba7);"></div>
+        <div class="mast" style="left:658px;top:778px;width:2px;height:122px;transform:rotate(9deg);transform-origin:top center;"></div>
+        <div class="mast" style="left:782px;top:778px;width:2px;height:122px;transform:rotate(-9deg);transform-origin:top center;"></div>
+        <div class="fog" style="inset:0;background:
+             radial-gradient(56% 30% at 20% 58%, rgba(255,255,255,.42), rgba(255,255,255,0) 72%),
+             radial-gradient(46% 24% at 86% 72%, rgba(255,255,255,.28), rgba(255,255,255,0) 72%);"></div>
+      </div>
+
+      <div id="steps-copy" style="position:absolute;inset:0;">
+        <div data-el="steps-heading" style="position:absolute;left:304px;top:167px;display:flex;gap:19px;align-items:flex-start;">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" style="margin-top:9px;flex:none">
+            <path d="M2.5 11.5 11.5 2.5M4.6 2.5h6.9v6.9" stroke="#fff" stroke-width="1.3" stroke-linecap="square"/>
+          </svg>
+          <div class="steps-h" style="width:320px;">Scientific Credibility to Corporate Climate Action</div>
+        </div>
+
+        <!-- accumulated carbon balance card -->
+        <div data-el="carbon-card" class="glass"
+             style="position:absolute;left:292px;top:415px;width:312px;height:315px;border-radius:14px;padding:22px;">
+          <div style="font-size:14px;line-height:15px;font-weight:600;letter-spacing:-.01em;color:#fff;width:150px;">Accumulated carbon balance</div>
+          <div class="mono" style="margin-top:12px;font-size:8px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.62);">Yearly</div>
+          <div style="margin-top:14px;display:flex;align-items:baseline;gap:7px;">
+            <span style="font-size:28px;line-height:28px;font-weight:600;letter-spacing:-.02em;color:#fff;">24</span>
+            <span class="mono" style="font-size:10px;letter-spacing:.02em;color:rgba(255,255,255,.85)">tCO<sub>2</sub>e</span>
+          </div>
+
+          <div style="position:absolute;left:22px;top:130px;width:272px;height:118px;">
+            <div class="mono" style="position:absolute;left:172px;top:0;background:var(--accent);color:var(--deep2);
+                 font-size:8px;letter-spacing:.02em;padding:3px 6px;border-radius:3px;">2.2 tCO<sub>2</sub>e</div>
+            <svg width="272" height="118" viewBox="0 0 272 118" fill="none" style="position:absolute;left:0;top:0;overflow:visible">
+              <path d="M4 90 L49 87" stroke="#fff" stroke-width="1.6"/>
+              <path d="M49 87 L94 61 L147 61 L196 40 L262 25" stroke="rgba(255,255,255,.75)" stroke-width="1.2" stroke-dasharray="3 4"/>
+              <circle cx="4" cy="90" r="3.4" fill="#fff"/>
+              <circle cx="49" cy="87" r="3.4" fill="#fff"/>
+              <circle cx="94" cy="61" r="3.4" fill="#fff"/>
+              <circle cx="147" cy="61" r="3.4" fill="#fff"/>
+              <circle cx="196" cy="40" r="5" fill="#C6F19D"/>
+              <circle cx="262" cy="25" r="3.4" fill="#fff"/>
+            </svg>
+            <div class="mono" style="position:absolute;font-size:7px;letter-spacing:.06em;color:rgba(255,255,255,.75);left:-4px;top:100px;">JAN</div>
+            <div class="mono" style="position:absolute;font-size:7px;letter-spacing:.06em;color:rgba(255,255,255,.75);left:41px;top:104px;">FEB</div>
+            <div class="mono" style="position:absolute;font-size:7px;letter-spacing:.06em;color:rgba(255,255,255,.75);left:86px;top:76px;">MAR</div>
+            <div class="mono" style="position:absolute;font-size:7px;letter-spacing:.06em;color:rgba(255,255,255,.75);left:139px;top:76px;">APR</div>
+            <div class="mono" style="position:absolute;font-size:7px;letter-spacing:.06em;color:rgba(255,255,255,.75);left:189px;top:56px;">MAY</div>
+            <div class="mono" style="position:absolute;font-size:7px;letter-spacing:.06em;color:rgba(255,255,255,.75);left:254px;top:40px;">JUN</div>
+          </div>
+
+          <div class="mono" style="position:absolute;left:22px;top:268px;font-size:7px;letter-spacing:.1em;
+               text-transform:uppercase;color:rgba(255,255,255,.45);">Average</div>
+          <div class="mono" style="position:absolute;left:22px;top:281px;font-size:10px;letter-spacing:.02em;color:rgba(255,255,255,.9);">1.9 tCO<sub>2</sub>e</div>
+        </div>
+
+        <!-- numbered accordion -->
+        <div class="steplist" id="steplist" style="position:absolute;left:768px;top:312px;width:417px;">
+          <div class="steprow" data-el="step-01"><div class="n mono">01.</div><div class="t mono list-mono">Gold-standard observation systems</div><div class="p"></div></div>
+          <div class="steprow" data-el="step-02"><div class="n mono">02.</div><div class="t mono list-mono">World-class atmospheric monitoring (AMRV)</div><div class="p"></div></div>
+          <div class="steprow" data-el="step-03"><div class="n mono">03.</div><div class="t mono list-mono">Integrated algorithmic processing</div><div class="p"></div></div>
+          <div class="steprow" data-el="step-04"><div class="n mono">04.</div><div class="t mono list-mono">Blockchain-secured traceability</div><div class="p"></div></div>
+          <div class="steprow" data-el="step-05"><div class="n mono">05.</div><div class="t mono list-mono">Built for scale and complexity</div><div class="p"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ OUTRO (slides over STEPS) ============================ -->
+  <section id="outro" style="transform:translateY(100vh);opacity:0;">
+    <div style="position:absolute;left:50%;top:0;width:1440px;transform:translateX(-50%);">
+      <div style="position:absolute;left:28px;top:63px;"><span class="tagchip">Our Solutions</span></div>
+      <div class="outro-h" style="position:absolute;left:28px;top:137px;width:700px;">Validating What the Ecosystem Does Naturally</div>
+
+      <div class="solcard" style="left:28px;top:363px;width:682px;height:420px;
+           background:linear-gradient(150deg,#1d3a1c,#0e1c0c 70%);">
+        <div style="position:absolute;inset:0;background:
+             radial-gradient(40% 60% at 20% 30%, rgba(126,183,60,.5), rgba(0,0,0,0) 70%),
+             radial-gradient(50% 50% at 75% 80%, rgba(60,120,40,.55), rgba(0,0,0,0) 70%);"></div>
+        <div class="cap mono" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;">[Nature-based solutions]</div>
+        <div class="solarrow"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M2 6.5h8M7 3l3.5 3.5L7 10" stroke="currentColor" stroke-width="1.3" stroke-linecap="square"/></svg></div>
+      </div>
+      <div class="solcard" style="left:729px;top:363px;width:682px;height:420px;
+           background:linear-gradient(150deg,#7ea24a,#3f6a25 70%);">
+        <div style="position:absolute;inset:0;opacity:.5;background:repeating-linear-gradient(58deg,rgba(255,255,255,.16) 0 10px,rgba(0,0,0,.12) 10px 22px);"></div>
+        <div class="cap mono" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;">[Supply chain solutions]</div>
+        <div class="solarrow"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M2 6.5h8M7 3l3.5 3.5L7 10" stroke="currentColor" stroke-width="1.3" stroke-linecap="square"/></svg></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ NAV ============================ -->
+  <nav data-el="nav" style="position:absolute;left:0;top:0;width:1440px;height:70px;z-index:50;">
+    <div style="position:absolute;left:50%;top:0;width:1440px;height:70px;transform:translateX(-50%);">
+      <a href="#" style="position:absolute;left:28px;top:20px;display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--paper);">
+        <svg width="27" height="28" viewBox="0 0 27 28" fill="none">
+          <path d="M13.5 1.6 25 8.2v13.2l-11.5 6.6L2 21.4V8.2z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+          <path d="M13.5 8.4c2.6 0 4.7 2 4.7 4.6s-2.1 4.6-4.7 4.6-4.7-2-4.7-4.6 2.1-4.6 4.7-4.6z" fill="currentColor" opacity=".9"/>
+          <path d="M13.5 13v8" stroke="var(--deep)" stroke-width="1.2"/>
+        </svg>
+        <span style="font-size:22px;font-weight:500;letter-spacing:-.02em;">alethia</span>
+      </a>
+
+      <div style="position:absolute;left:520px;top:26px;display:flex;align-items:center;gap:22px;color:var(--paper);">
+        <a href="#" class="mono nav-link" style="display:flex;align-items:center;gap:9px;text-decoration:none;color:inherit;">Solutions
+          <svg width="8" height="5" viewBox="0 0 8 5" fill="none"><path d="M1 1l3 3 3-3" stroke="currentColor" stroke-width="1.1"/></svg></a>
+        <a href="#" class="mono nav-link" style="display:flex;align-items:center;gap:9px;text-decoration:none;color:inherit;">Our tech
+          <svg width="8" height="5" viewBox="0 0 8 5" fill="none"><path d="M1 1l3 3 3-3" stroke="currentColor" stroke-width="1.1"/></svg></a>
+        <a href="#" class="mono nav-link" style="text-decoration:none;color:inherit;">Company</a>
+        <a href="#" class="mono nav-link" style="display:flex;align-items:center;gap:9px;text-decoration:none;color:inherit;">Resources
+          <svg width="8" height="5" viewBox="0 0 8 5" fill="none"><path d="M1 1l3 3 3-3" stroke="currentColor" stroke-width="1.1"/></svg></a>
+      </div>
+
+      <a href="#" style="position:absolute;right:28px;top:25px;display:flex;align-items:center;gap:18px;text-decoration:none;color:var(--paper);">
+        <span class="mono nav-link">Let&rsquo;s Talk</span>
+        <span class="navsq"><svg width="9" height="9" viewBox="0 0 10 10" fill="none"><path d="M2 5h6M5.2 2 8 5 5.2 8" stroke="currentColor" stroke-width="1.3" stroke-linecap="square"/></svg></span>
+      </a>
+    </div>
+  </nav>
+
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var clamp = function(v,a,b){ return v<a?a:(v>b?b:v); };
+  var p = function(y,a,b){ return clamp((y-a)/(b-a),0,1); };
+  var easeOut = function(t){ return 1-Math.pow(1-t,3); };
+  /* piecewise-linear through measured landmark control points */
+  function track(y, pts){
+    if (y <= pts[0][0]) return pts[0][1];
+    for (var i=1;i<pts.length;i++){
+      if (y <= pts[i][0]){
+        var t = (y-pts[i-1][0])/(pts[i][0]-pts[i-1][0]);
+        return pts[i-1][1] + t*(pts[i][1]-pts[i-1][1]);
+      }
+    }
+    return pts[pts.length-1][1];
+  }
+
+  /* ---- scroll ranges, mirrored from the frozen sweep (scrollY 0..2700) ---- */
+  var R = {
+    navOut:[40,190],
+    copyOut:[60,260],
+    midIn:[110,270], midOut:[400,560],
+    heroPush:600,                     /* rock macro push-in completes at y=600 */
+    iris:[300,760], irisOut:[740,880],
+    visionIn:[430,700],
+    visionCopyIn:[700,880],
+    visionRead:[560,880],
+    visionRise:[900,1200],
+    stepsBgIn:[1250,1440],            /* ref y1200 has no trace of the steps scene */
+    outroFrom:1981                    /* white panel top == viewport bottom here, then exactly 1:1 */
+  };
+
+  /* split the vision statement into per-word spans for the scroll-read reveal */
+  var VISION_TEXT = "Our Ecosystem-Level Accounting Solutions translate complex scientific data into verifiable, compliance-ready metrics—so you can drive measurable results, not just reports.";
+  var vt = document.querySelector('[data-el="vision-title"]');
+  var words = VISION_TEXT.split(' ').map(function(w){
+    var s = document.createElement('span');
+    s.textContent = w;
+    vt.appendChild(s);
+    vt.appendChild(document.createTextNode(' '));
+    return s;
+  });
+
+  /* The document is 2900px tall (per spec), so the real scrollable range is
+     shorter than the 0..2700 range the sweep was captured over. Everything below
+     is therefore driven by a VIRTUAL scroll position vy in [0,2700], obtained by
+     normalising the real scrollY against maxScroll. */
+  var TIMELINE = 2700;
+  function maxScroll(){
+    return Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+  }
+
+  var hero      = document.getElementById('hero');
+  var heroMedia = document.getElementById('hero-media');
+  var heroCopy  = document.getElementById('hero-copy');
+  var heroMid   = document.getElementById('hero-mid');
+  var iris      = document.getElementById('iris');
+  var vision    = document.getElementById('vision');
+  var visionBg  = document.getElementById('vision-media');
+  var visionCopy= document.getElementById('vision-copy');
+  var steps     = document.getElementById('steps');
+  var stepsCopy = document.getElementById('steps-copy');
+  var stepsMedia= document.getElementById('steps-media');
+  var outro     = document.getElementById('outro');
+  var nav       = document.querySelector('[data-el="nav"]');
+
+  var visionTitleEl = vt;
+  var monoLabel = document.getElementById('vision-label');
+  var chips = [1,2,3,4].map(function(i){ return document.querySelector('[data-el="vision-chip-'+i+'"]'); });
+  var stepsHeading = document.querySelector('[data-el="steps-heading"]');
+  var carbonCard = document.querySelector('[data-el="carbon-card"]');
+  var rows = [1,2,3,4,5].map(function(i){ return document.querySelector('[data-el="step-0'+i+'"]'); });
+
+  function render(rawY){
+    var vh = window.innerHeight || 900;
+    var y  = clamp(rawY / maxScroll(), 0, 1) * TIMELINE;   /* virtual scroll position */
+
+    /* ---------------- NAV ---------------- */
+    /* ref y0300 contains no nav at all -> the bar is gone well before y=300 */
+    var navOut = easeOut(p(y, R.navOut[0], R.navOut[1]));
+    nav.style.opacity = (1-navOut).toFixed(3);
+    nav.style.transform = 'translateY(' + (-20*navOut).toFixed(2) + 'px)';
+    nav.style.pointerEvents = navOut > .6 ? 'none' : 'auto';
+
+    /* ---------------- SCENE 1 - HERO ---------------- */
+    /* The reference matrices (s2.11 at y300) are relative to an unknown intrinsic
+       size, so they were re-derived from the SILHOUETTE instead: the central rock
+       spans 478px at row 300 in y0000 and 618px in y0300 -> ~1.29x, not 2.1x.
+       Taken literally the 2.1x reading blew the mass off all four edges. */
+    var mScale = track(y, [[0,1],[300,1.32],[600,2.40]]);
+    var mRot   = track(y, [[0,0],[300,-12],[600,-18.4]]);
+    heroMedia.style.transform = 'scale(' + mScale.toFixed(3) + ') rotate(' + mRot.toFixed(2) + 'deg)';
+    heroMedia.style.filter = 'blur(' + (9*p(y,360,700)).toFixed(2) + 'px)';
+    hero.style.opacity = (1 - p(y, 700, 860)).toFixed(3);
+
+    /* ref y0300 contains no hero copy at all */
+    var copyOut = easeOut(p(y, R.copyOut[0], R.copyOut[1]));
+    heroCopy.style.opacity = (1-copyOut).toFixed(3);
+    heroCopy.style.transform = 'translateY(' + (-70*copyOut).toFixed(2) + 'px)';
+
+    /* the OUR VISION statement is fully settled at y=300 in the reference */
+    var midIn = easeOut(p(y, R.midIn[0], R.midIn[1]));
+    var midOut = easeOut(p(y, R.midOut[0], R.midOut[1]));
+    heroMid.style.opacity = (midIn * (1-midOut)).toFixed(3);
+    heroMid.style.transform = 'translateY(' + (24*(1-midIn) - 46*midOut).toFixed(2) +
+                              'px) scale(' + (0.975 + 0.025*midIn + 0.10*midOut).toFixed(3) + ')';
+
+    /* ---------------- MACRO APERTURE ---------------- */
+    /* ref y0600 = near-black macro moss ring around a large neutral-grey blurred
+       aperture; the landscape is already showing THROUGH the ring at that frame */
+    /* aperture: the ref bright hole at y600 spans x340-1150 / y130-620, i.e. an
+       ELLIPSE rx~405 ry~245 centred at (720,378) — 28% x 27% at 50% 42%.
+       The ring hole and the vision clip are driven off the same track. */
+    var ap  = track(y, [[430,1.6],[600,28],[700,48],[800,88],[880,118]]);
+    var ir = p(y, R.iris[0], R.iris[1]);
+    iris.style.opacity = (Math.min(1, ir*3.4) * (1 - p(y, R.irisOut[0], R.irisOut[1]))).toFixed(3);
+    iris.style.transform = 'scale(' + (ap/28).toFixed(3) + ')';
+
+    /* ---------------- SCENE 2 - VISION ---------------- */
+    var vIn = p(y, R.visionIn[0], R.visionIn[1]);
+    vision.style.opacity = Math.min(vIn*1.7, 1).toFixed(3);
+    vision.style.clipPath = 'ellipse(' + ap.toFixed(2) + '% ' + (ap*0.964).toFixed(2) + '% at 50% 42%)';
+    vision.style.webkitClipPath = vision.style.clipPath;
+
+    /* while the aperture is small, hold the camera on the ridge/soil band rather
+       than on empty sky — the ref y600 hole is filled with blurred leaf + earth */
+    var bgScale = track(y, [[430,2.05],[600,1.62],[760,1.16],[900,1.0]]);
+    var bgBlur  = track(y, [[430,16],[600,9],[760,4],[860,0]]);
+    var bgShift = track(y, [[430,-105],[600,-75],[760,-30],[900,0]]);
+    visionBg.style.transform = 'translateY(' + bgShift.toFixed(1) + 'px) scale(' + bgScale.toFixed(3) + ')';
+    visionBg.style.filter = 'blur(' + bgBlur.toFixed(2) + 'px)';
+    /* the whole scene loses ~7% of its value between y900 and y1200 in the ref */
+    vision.style.filter = 'brightness(' + (1 - 0.075*p(y, 900, 1250)).toFixed(3) + ')';
+
+    /* copy: settled at y900 (ink top 126), risen 52px and half faded at y1200 (ink top 74) */
+    var vc = easeOut(p(y, R.visionCopyIn[0], R.visionCopyIn[1]));
+    var rise = 52*p(y, R.visionRise[0], R.visionRise[1]) + 46*p(y, 1200, 1420);
+    var copyFade = 0.5*p(y, R.visionRise[0], R.visionRise[1]) + 0.5*p(y, 1200, 1400);
+    visionCopy.style.opacity = (vc * (1 - copyFade)).toFixed(3);
+    monoLabel.style.transform = 'translateY(' + (16*(1-vc) - rise).toFixed(2) + 'px)';
+    visionTitleEl.style.transform = 'translateY(' + (26*(1-vc) - rise).toFixed(2) + 'px)';
+
+    /* word-by-word read-in: every line is at full paper value by y=880 in the ref */
+    var readP = p(y, R.visionRead[0], R.visionRead[1]);
+    var n = words.length, span = 0.34;
+    for (var i=0;i<n;i++){
+      var start = (i/n) * (1-span);
+      var t = clamp((readP - start)/span, 0, 1);
+      words[i].style.color = 'rgba(245,244,242,' + (0.22 + 0.78*t).toFixed(3) + ')';
+    }
+
+    /* chips: all four fully settled at y900, and they do NOT move afterwards */
+    var chipsOut = p(y, 1250, 1450);
+    for (var c=0;c<4;c++){
+      /* the ref y600 aperture shows bare landscape — no chips yet */
+      var ct = easeOut(p(y, 640 + c*25, 840 + c*25));
+      chips[c].style.opacity = (ct * (1 - chipsOut)).toFixed(3);
+      chips[c].style.transform = 'translateY(' + (16*(1-ct)).toFixed(2) + 'px) scale(' + (0.88 + 0.12*ct).toFixed(3) + ')';
+    }
+
+    /* ---------------- SCENE 3 - STEPS ---------------- */
+    /* ref y1500 and y1800 are pixel-identical -> everything settled by y1460,
+       and nothing may fade afterwards (y2100 / y2400 bands are identical too) */
+    var sIn = p(y, R.stepsBgIn[0], R.stepsBgIn[1]);
+    steps.style.opacity = sIn.toFixed(3);
+    stepsMedia.style.transform = 'scale(' + (1.10 - 0.10*easeOut(sIn)).toFixed(3) + ')';
+    stepsCopy.style.opacity = 1;
+
+    var sh = easeOut(p(y, 1280, 1450));
+    stepsHeading.style.opacity = sh.toFixed(3);
+    stepsHeading.style.transform = 'translateY(' + (24*(1-sh)).toFixed(2) + 'px)';
+
+    var cardT = easeOut(p(y, 1300, 1465));
+    carbonCard.style.opacity = cardT.toFixed(3);
+    carbonCard.style.transform = 'translateY(' + (40*(1-cardT)).toFixed(2) + 'px) scale(' + (0.975+0.025*cardT).toFixed(3) + ')';
+
+    for (var r=0;r<5;r++){
+      var rt = easeOut(p(y, 1290 + r*18, 1410 + r*18));
+      rows[r].style.opacity = rt.toFixed(3);
+      rows[r].style.transform = 'translateX(' + (30*(1-rt)).toFixed(2) + 'px)';
+    }
+
+    /* ---------------- OUTRO ---------------- */
+    /* ref white-panel top: 781 / 481 / 181 at y 2100 / 2400 / 2700 - exactly 1:1
+       with scroll, entering at the viewport bottom at y = 1981 */
+    var travel = Math.max(0, y - R.outroFrom);
+    var oTop = vh - travel;
+    outro.style.transform = 'translateY(' + oTop.toFixed(1) + 'px)';
+    outro.style.opacity = travel <= 0 ? 0 : 1;
+  }
+
+  var ticking = false, lastY = -1;
+  function onScroll(){
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function(){
+      ticking = false;
+      var y = window.scrollY || window.pageYOffset || 0;
+      if (y !== lastY){ lastY = y; render(y); }
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', function(){ render(window.scrollY||0); }, {passive:true});
+  render(window.scrollY || 0);
+
+  /* ---- entrance: hero copy rises on load ---- */
+  var risers = document.querySelectorAll('#hero-copy .rise');
+  Array.prototype.forEach.call(risers, function(el, i){
+    el.style.opacity = 0;
+    el.style.transform = 'translateY(22px)';
+    el.style.transition = 'opacity .9s cubic-bezier(.2,.7,.2,1) ' + (0.08 + i*0.09) + 's, transform 1s cubic-bezier(.2,.7,.2,1) ' + (0.08 + i*0.09) + 's';
+  });
+  requestAnimationFrame(function(){
+    requestAnimationFrame(function(){
+      Array.prototype.forEach.call(risers, function(el){
+        el.style.opacity = '';
+        el.style.transform = '';
+      });
+    });
+  });
+
+  /* ---- accordion affordance on the numbered list ---- */
+  Array.prototype.forEach.call(document.querySelectorAll('.steprow'), function(row){
+    row.addEventListener('click', function(){
+      var open = row.getAttribute('data-open') === '1';
+      Array.prototype.forEach.call(document.querySelectorAll('.steprow'), function(r){
+        r.setAttribute('data-open','0');
+        r.querySelector('.p').style.transform = '';
+        r.style.background = '';
+      });
+      if (!open){
+        row.setAttribute('data-open','1');
+        row.querySelector('.p').style.transform = 'rotate(45deg)';
+        row.style.background = 'rgba(198,241,157,.18)';
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>

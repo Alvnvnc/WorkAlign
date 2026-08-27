@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah untuk Perkebunan Rakyat</title>
+<style>
+
+  /* ============================================================
+     WARNA — empat kanal, dipilih untuk Rimbun, bukan nilai stok.
+     ground   : rgb(244,238,227) — krem hangat seperti kertas arsip lapangan; sengaja bukan putih murni supaya tinta di atasnya tidak terbaca sebagai cetakan default.
+     ink      : rgb(36,30,23)    — nyaris hitam tapi condong cokelat, seperti tanah olah basah; bukan #000 karena teks di halaman tanah semestinya tidak sedingin tinta printer.
+     muted    : rgb(120,108,90)  — cokelat-abu hangat di antara ground dan ink, dipakai untuk teks sekunder supaya mundur tanpa jatuh ke abu netral.
+     accent   : rgb(178,84,32)   — terakota bakar dari warna subsoil; sengaja BUKAN pasangan hijau-gelap+lime yang klise untuk brief lingkungan.
+     ============================================================ */
+  :root{
+    --ground: rgb(244,238,227);
+    --ink: rgb(36,30,23);
+    --muted: rgb(120,108,90);
+    --accent: rgb(178,84,32);
+
+    --font-display: 'C059', serif;
+    --font-body: 'Adwaita Sans', sans-serif;
+
+    /* tangga spasi — basis 6 */
+    --sp-1: 6px;
+    --sp-2: 12px;
+    --sp-3: 18px;
+    --sp-4: 24px;
+    --sp-5: 30px;
+    --sp-6: 42px;
+    --sp-7: 54px;
+    --sp-8: 78px;
+  }
+
+  *{ box-sizing: border-box; }
+  html, body{ margin:0; padding:0; width:100%; }
+  body{
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ---------- tangga tipe: rasio 1,15 dari basis 13, tracking per-ukuran ---------- */
+  .fs-52{ font-size:52px; letter-spacing:-0.035em; line-height:1.06; }
+  .fs-26{ font-size:26px; letter-spacing:-0.015em; line-height:1.2; }
+  .fs-17{ font-size:17px; letter-spacing:0em;      line-height:1.55; }
+  .fs-13{ font-size:13px; letter-spacing:0.08em;   line-height:1.4; }
+  .fs-11{ font-size:11px; letter-spacing:0.12em;   line-height:1.4; }
+  .fs-10{ font-size:10px; letter-spacing:0.14em;   line-height:1.3; }
+
+  /* ---------- section / container : pemusatan DIHITUNG, bukan dipaku (M1) ---------- */
+  .hero{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    overflow: hidden;
+    background: var(--ground);
+  }
+
+  .backdrop{
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+  }
+  .backdrop svg{ width:100%; height:100%; display:block; }
+
+  .container{
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 var(--sp-8);
+    gap: var(--sp-8);
+  }
+
+  .col-text{
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .col-visual{
+    flex: 0 0 420px;
+    width: 420px;
+  }
+
+  /* ---------- eyebrow ---------- */
+  .eyebrow{
+    display: flex;
+    align-items: center;
+    gap: var(--sp-2);
+    margin: 0 0 var(--sp-3) 0;
+    color: var(--accent);
+    text-transform: uppercase;
+    font-family: var(--font-body);
+    font-weight: 600;
+  }
+  .eyebrow::before{
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    background: var(--accent);
+  }
+
+  /* ---------- heading: max-width sendiri, tidak bergantung pada <br> (M4) ---------- */
+  .heading{
+    font-family: var(--font-display);
+    font-weight: 400;
+    color: var(--ink);
+    max-width: 760px;
+    margin: 0 0 var(--sp-4) 0;
+  }
+
+  /* ---------- description: max-width sendiri (measure) ---------- */
+  .description{
+    font-family: var(--font-body);
+    color: var(--muted);
+    max-width: 420px;
+    margin: 0 0 var(--sp-5) 0;
+  }
+
+  /* ---------- tombol ---------- */
+  .button-group{
+    display: flex;
+    align-items: center;
+    gap: var(--sp-3);
+    margin: 0 0 var(--sp-6) 0;
+  }
+  .btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    padding: var(--sp-3) var(--sp-5);
+    font-family: var(--font-body);
+    font-weight: 600;
+    text-decoration: none;
+    white-space: normal;
+    transition: opacity .15s ease, background-color .15s ease, border-color .15s ease;
+  }
+  .btn-primary{
+    background: var(--accent);
+    color: var(--ground);
+    border: 1px solid var(--accent);
+  }
+  .btn-primary:hover{ opacity: .87; }
+  .btn-secondary{
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid rgba(36,30,23,0.32);
+  }
+  .btn-secondary:hover{ background: rgba(36,30,23,0.05); }
+
+  /* ---------- metadata: kredibilitas berangka, kolom berpembatas (D2) ---------- */
+  .metadata{
+    display: flex;
+    align-items: flex-start;
+  }
+  .metric{
+    padding: 0 var(--sp-4);
+    border-left: 1px solid rgba(120,108,90,0.35);
+  }
+  .metric:first-child{
+    padding-left: 0;
+    border-left: none;
+  }
+  .metric-value{
+    display: block;
+    font-family: var(--font-body);
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .metric-label{
+    display: block;
+    margin-top: var(--sp-1);
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+
+  /* ---------- visual: panel ilustrasi (D1) ---------- */
+  .panel{
+    width: 100%;
+    height: 780px;
+    border-radius: 5px;
+    overflow: hidden;
+    border: 1px solid rgba(244,238,227,0.08);
+  }
+  .panel svg{ display:block; width:100%; height:100%; }
+
+  .block-row{
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sp-2);
+    margin-top: var(--sp-3);
+  }
+  .capsule{
+    display: inline-flex;
+    align-items: center;
+    gap: var(--sp-1);
+    border: 1px solid rgba(36,30,23,0.2);
+    border-radius: 999px;
+    padding: var(--sp-1) var(--sp-2);
+    color: var(--ink);
+    text-transform: uppercase;
+    font-family: var(--font-body);
+    font-weight: 600;
+  }
+  .capsule .dot{
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    display: inline-block;
+  }
+  .capsule.verified .dot{ background: var(--accent); }
+  .capsule.pending .dot{ background: var(--muted); }
+
+</style>
+</head>
+<body>
+
+<section data-el="section" class="hero">
+
+  <div class="backdrop" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <pattern id="grainDots" width="11" height="11" patternUnits="userSpaceOnUse">
+          <circle cx="5.5" cy="5.5" r="1.3" fill="rgb(36,30,23)" opacity="0.5"/>
+        </pattern>
+      </defs>
+
+      <!-- kontur latar besar: struktur nyata, bukan wash gradien (D1) -->
+      <path d="M0,72 C120,58 240,90 380,70 C520,50 640,84 780,64 C920,44 1040,78 1180,58 C1300,42 1400,60 1440,52" stroke="rgb(36,30,23)" stroke-width="1" fill="none" opacity="0.09"/>
+      <path d="M0,150 C130,168 250,132 390,152 C530,172 650,138 790,158 C930,178 1050,142 1190,160 C1310,176 1400,158 1440,166" stroke="rgb(36,30,23)" stroke-width="1" fill="none" opacity="0.10"/>
+      <path d="M0,236 C125,220 245,254 385,234 C525,214 645,248 785,228 C925,208 1045,242 1185,222 C1305,206 1400,224 1440,216" stroke="rgb(36,30,23)" stroke-width="1" fill="none" opacity="0.12"/>
+      <path d="M0,320 C130,336 250,300 390,318 C530,336 650,302 790,320 C930,338 1050,304 1190,322 C1310,338 1400,322 1440,328" stroke="rgb(36,30,23)" stroke-width="1" fill="none" opacity="0.13"/>
+      <path d="M0,410 C120,394 240,428 380,408 C520,388 640,422 780,402 C920,382 1040,416 1180,396 C1300,380 1400,398 1440,390" stroke="rgb(120,108,90)" stroke-width="1" fill="none" opacity="0.16"/>
+      <path d="M0,498 C130,514 250,478 390,496 C530,514 650,480 790,498 C930,516 1050,482 1190,500 C1310,516 1400,500 1440,506" stroke="rgb(120,108,90)" stroke-width="1" fill="none" opacity="0.17"/>
+      <path d="M0,586 C125,570 245,604 385,584 C525,564 645,598 785,578 C925,558 1045,592 1185,572 C1305,556 1400,574 1440,566" stroke="rgb(120,108,90)" stroke-width="1" fill="none" opacity="0.19"/>
+      <path d="M0,676 C130,692 250,656 390,674 C530,692 650,658 790,676 C930,694 1050,660 1190,678 C1310,694 1400,678 1440,684" stroke="rgb(120,108,90)" stroke-width="1" fill="none" opacity="0.21"/>
+      <path d="M0,766 C120,750 240,784 380,764 C520,744 640,778 780,758 C920,738 1040,772 1180,752 C1300,736 1400,754 1440,746" stroke="rgb(120,108,90)" stroke-width="1" fill="none" opacity="0.23"/>
+      <path d="M0,856 C130,872 250,836 390,854 C530,872 650,838 790,856 C930,874 1050,840 1190,858 C1310,874 1400,858 1440,864" stroke="rgb(36,30,23)" stroke-width="1" fill="none" opacity="0.20"/>
+
+      <!-- serat butiran tanah, strip bawah -->
+      <rect x="0" y="862" width="1440" height="38" fill="url(#grainDots)" opacity="0.30"/>
+    </svg>
+  </div>
+
+  <div data-el="container" class="container">
+
+    <div class="col-text">
+
+      <p data-el="eyebrow" class="eyebrow fs-13">Pemantauan Karbon Tanah &middot; Perkebunan Rakyat</p>
+
+      <h1 data-el="heading" class="heading fs-52">Karbon di tanah perkebunan rakyat, terukur sampai ke akar.</h1>
+
+      <p data-el="description" class="description fs-17">Sensor lapangan dan citra satelit memetakan karbon tanah kebun rakyat, lalu diverifikasi pihak ketiga sebelum menjadi kredit karbon yang bisa diperdagangkan.</p>
+
+      <div data-el="button-group" class="button-group">
+        <a data-el="primary-cta" class="btn btn-primary fs-17" href="#demo">Jadwalkan Demo</a>
+        <a data-el="secondary-cta" class="btn btn-secondary fs-17" href="#metodologi">Lihat Metodologi</a>
+      </div>
+
+      <div data-el="metadata" class="metadata">
+        <div class="metric">
+          <span class="metric-value fs-26">18.400</span>
+          <span class="metric-label fs-11">hektare kebun terpantau</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value fs-26">6.200</span>
+          <span class="metric-label fs-11">petani terdaftar</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value fs-26">&plusmn;3,8%</span>
+          <span class="metric-label fs-11">margin verifikasi tCO&#8322;e</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="col-visual">
+
+      <div class="panel">
+        <svg viewBox="0 0 420 780" width="420" height="780">
+          <defs>
+            <linearGradient id="panelGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="rgb(52,42,32)"/>
+              <stop offset="100%" stop-color="rgb(26,20,15)"/>
+            </linearGradient>
+            <pattern id="halftoneDots" width="9" height="9" patternUnits="userSpaceOnUse">
+              <circle cx="4.5" cy="4.5" r="1.5" fill="rgb(244,238,227)" opacity="0.6"/>
+            </pattern>
+          </defs>
+
+          <rect x="0" y="0" width="420" height="780" fill="url(#panelGrad)"/>
+
+          <!-- label mikro panel: berdiri di bidang rata, sebelum kontur mulai (D3) -->
+          <text x="24" y="46" class="fs-13" font-family="Adwaita Sans, sans-serif" font-size="13" letter-spacing="0.08em" fill="rgb(244,238,227)" opacity="0.85">PETA BLOK &middot; STATUS VERIFIKASI</text>
+
+          <!-- kontur panel: struktur nyata, kontras tinggi terhadap dasar gelap (D1) -->
+          <path d="M0,102 C60,88 110,118 170,100 C230,82 280,112 340,96 C380,84 405,100 420,94" stroke="rgb(244,238,227)" stroke-width="1" fill="none" opacity="0.22"/>
+          <path d="M0,175 C50,190 100,160 160,178 C220,196 270,165 330,180 C370,190 400,175 420,182" stroke="rgb(244,238,227)" stroke-width="1" fill="none" opacity="0.20"/>
+          <path d="M0,255 C55,240 115,270 175,252 C235,234 290,262 345,248 C380,238 405,252 420,246" stroke="rgb(244,238,227)" stroke-width="1" fill="none" opacity="0.24"/>
+          <path d="M0,345 C60,332 120,358 180,340 C240,322 300,348 360,334 C390,326 408,338 420,332" stroke="rgb(244,238,227)" stroke-width="1" fill="none" opacity="0.18"/>
+          <path d="M0,415 C50,428 105,402 165,418 C225,434 280,406 340,420 C375,428 400,416 420,422" stroke="rgb(244,238,227)" stroke-width="1" fill="none" opacity="0.26"/>
+          <path d="M0,505 C55,492 115,518 175,500 C235,482 295,508 355,494 C385,486 405,498 420,492" stroke="rgb(244,238,227)" stroke-width="1" fill="none" opacity="0.20"/>
+          <path d="M0,575 C60,588 120,562 180,578 C240,594 300,566 360,580 C390,588 408,576 420,582" stroke="rgb(244,238,227)" stroke-width="1" fill="none" opacity="0.28"/>
+
+          <!-- blok kebun terpantau: batas bertitik + kanopi halftone (D1 + D2) -->
+          <polygon points="52,286 182,248 322,280 358,406 282,522 108,502 60,404" fill="url(#halftoneDots)" stroke="rgb(178,84,32)" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.92"/>
+
+          <!-- bidikan dekoratif -->
+          <circle cx="338" cy="228" r="13" stroke="rgb(178,84,32)" stroke-width="1" fill="none" opacity="0.7"/>
+          <line x1="318" y1="228" x2="358" y2="228" stroke="rgb(178,84,32)" stroke-width="1" opacity="0.7"/>
+          <line x1="338" y1="208" x2="338" y2="248" stroke="rgb(178,84,32)" stroke-width="1" opacity="0.7"/>
+
+          <path d="M0,665 C55,652 115,678 175,660 C235,642 295,668 355,654 C385,646 405,658 420,652" stroke="rgb(244,238,227)" stroke-width="1" fill="none" opacity="0.16"/>
+          <path d="M0,735 C60,748 120,722 180,738 C240,754 300,726 360,740 C390,748 408,736 420,742" stroke="rgb(244,238,227)" stroke-width="1" fill="none" opacity="0.18"/>
+
+          <!-- plat data: label mikro TIDAK PERNAH langsung di atas tekstur (D3) -->
+          <rect x="24" y="648" width="272" height="86" rx="5" fill="rgb(26,20,15)"/>
+          <text x="44" y="685" font-family="Adwaita Sans, sans-serif" font-size="13" letter-spacing="0.08em" fill="rgb(244,238,227)">&minus;4,2 tCO&#8322;e/ha &middot; 12 bln</text>
+          <text x="44" y="708" font-family="Adwaita Sans, sans-serif" font-size="10" letter-spacing="0.14em" fill="rgb(244,238,227)" opacity="0.62">PERUBAHAN KARBON TERSIMPAN,</text>
+          <text x="44" y="722" font-family="Adwaita Sans, sans-serif" font-size="10" letter-spacing="0.14em" fill="rgb(244,238,227)" opacity="0.62">TERVERIFIKASI PIHAK KETIGA</text>
+        </svg>
+      </div>
+
+      <div class="block-row">
+        <span class="capsule verified fs-10"><i class="dot"></i>Blok A</span>
+        <span class="capsule verified fs-10"><i class="dot"></i>Blok B</span>
+        <span class="capsule pending fs-10"><i class="dot"></i>Blok C</span>
+        <span class="capsule pending fs-10"><i class="dot"></i>Blok D</span>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+</body>
+</html>

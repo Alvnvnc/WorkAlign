@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rimbun — Pemantauan Karbon Tanah untuk Perkebunan Rakyat</title>
+<style>
+
+  /* ---------- reset ---------- */
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  h1, h2, h3, p, blockquote, figure { margin: 0; }
+  ul { margin: 0; padding: 0; list-style: none; }
+  a { color: inherit; }
+  img, svg { display: block; max-width: 100%; }
+  button { font: inherit; }
+
+  /* ---------- design tokens ---------- */
+  :root {
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+    --accent-ink: rgb(250,248,244);
+
+    --font-display: Georgia, "Times New Roman", serif;
+    --font-body: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+
+  html { background: var(--ground); }
+  body {
+    font-family: var(--font-body);
+    color: var(--ink);
+    background: var(--ground);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ---------- type scale (13 / 17 / 22 / 26 / 35 / 52, ratio 1.15, base 13) ---------- */
+  .t-13 { font-size: 13px; letter-spacing: 0.08em; }
+  .t-17 { font-size: 17px; letter-spacing: 0em; }
+  .t-22 { font-size: 22px; letter-spacing: -0.005em; }
+  .t-26 { font-size: 26px; letter-spacing: -0.015em; }
+  .t-35 { font-size: 35px; letter-spacing: -0.025em; }
+  .t-52 { font-size: 52px; letter-spacing: -0.035em; }
+
+  /* ---------- layout ---------- */
+  .container {
+    width: 100%;
+    max-width: 1296px;
+    margin-inline: auto;
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+
+  .scene {
+    position: relative;
+    background: var(--ground);
+    --fg: var(--ink);
+    --fg-muted: var(--muted);
+    --card-bg: rgba(255,255,255,0.55);
+    --card-border: rgba(28,35,30,0.12);
+    --panel-bg: rgb(250,248,244);
+    --panel-border: rgba(28,35,30,0.12);
+    --pill-border: rgba(28,35,30,0.28);
+    --btn-secondary-border: rgba(28,35,30,0.38);
+    --icon-bg: rgba(28,35,30,0.06);
+    --divider: rgba(28,35,30,0.14);
+    color: var(--fg);
+    overflow: hidden;
+  }
+
+  .scene--khaki {
+    background: rgb(210,206,190);
+    --fg-muted: rgb(82,88,76);
+    --card-bg: rgba(255,255,255,0.42);
+    --card-border: rgba(28,35,30,0.16);
+    --icon-bg: rgba(28,35,30,0.08);
+    --divider: rgba(28,35,30,0.18);
+    --pill-border: rgba(28,35,30,0.3);
+    --btn-secondary-border: rgba(28,35,30,0.4);
+  }
+
+  .scene--dark {
+    background-color: var(--ink);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Ccircle cx='2' cy='2' r='1' fill='%23f3f0e9' fill-opacity='0.09'/%3E%3C/svg%3E");
+    background-repeat: repeat;
+    --fg: var(--ground);
+    --fg-muted: rgba(243,240,233,0.66);
+    --card-bg: rgba(243,240,233,0.07);
+    --card-border: rgba(243,240,233,0.18);
+    --pill-border: rgba(243,240,233,0.32);
+    --btn-secondary-border: rgba(243,240,233,0.42);
+    --icon-bg: rgba(243,240,233,0.09);
+    --divider: rgba(243,240,233,0.18);
+  }
+
+  .scene--gradient {
+    background-image:
+      linear-gradient(165deg, rgb(28,35,30) 0%, rgb(50,34,24) 100%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Ccircle cx='2' cy='2' r='1' fill='%23f3f0e9' fill-opacity='0.09'/%3E%3C/svg%3E");
+    background-repeat: no-repeat, repeat;
+  }
+
+  /* ---------- pill (eyebrow / label component) ---------- */
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 18px;
+    border-radius: 999px;
+    border: 1px solid var(--pill-border);
+    font-family: var(--font-body);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--fg-muted);
+    white-space: normal;
+  }
+  .pill .dot { width: 6px; height: 6px; border-radius: 999px; background: var(--accent); flex: 0 0 auto; }
+
+  /* ---------- buttons ---------- */
+  .button-group { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-family: var(--font-body);
+    font-size: 17px;
+    letter-spacing: 0em;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+  .btn-primary { background: var(--accent); color: var(--accent-ink); border: 1px solid var(--accent); }
+  .btn-secondary { background: transparent; color: var(--fg); border: 1px solid var(--btn-secondary-border); }
+
+  /* ---------- scene head ---------- */
+  .scene-head { display: flex; flex-direction: column; gap: 18px; }
+  .scene-head.center { align-items: center; text-align: center; }
+  .scene-head.center .scene-heading, .scene-head.center .lead { margin-inline: auto; }
+  .scene-heading {
+    font-family: var(--font-display);
+    font-size: 35px;
+    letter-spacing: -0.025em;
+    color: var(--fg);
+    max-width: 720px;
+    line-height: 1.2;
+  }
+  .lead {
+    font-family: var(--font-body);
+    font-size: 22px;
+    letter-spacing: -0.005em;
+    color: var(--fg-muted);
+    max-width: 620px;
+    line-height: 1.5;
+  }
+
+  /* ---------- metric card (component) ---------- */
+  .metric-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 5px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1 1 240px;
+  }
+  .metric-value {
+    font-family: var(--font-display);
+    font-size: 26px;
+    letter-spacing: -0.015em;
+    color: var(--fg);
+  }
+  .metric-label {
+    font-family: var(--font-body);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--fg-muted);
+  }
+
+  /* ---------- feature row (component) ---------- */
+  .feature-row { display: flex; gap: 24px; align-items: flex-start; }
+  .feature-icon {
+    flex: 0 0 auto;
+    width: 48px;
+    height: 48px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--icon-bg);
+    color: var(--accent);
+  }
+  .feature-icon svg { width: 24px; height: 24px; }
+  .feature-body { display: flex; flex-direction: column; gap: 6px; }
+  .feature-title {
+    font-family: var(--font-display);
+    font-size: 22px;
+    letter-spacing: -0.005em;
+    color: var(--fg);
+    line-height: 1.3;
+  }
+  .feature-desc {
+    font-family: var(--font-body);
+    font-size: 17px;
+    letter-spacing: 0em;
+    color: var(--fg-muted);
+    max-width: 420px;
+    line-height: 1.55;
+  }
+
+  /* ---------- numbered step item (component) ---------- */
+  .step-item {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    padding-bottom: 42px;
+    margin-bottom: 42px;
+    border-bottom: 1px solid var(--divider);
+  }
+  .step-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+  .step-number {
+    font-family: var(--font-display);
+    font-size: 26px;
+    letter-spacing: -0.015em;
+    color: var(--accent);
+    flex: 0 0 auto;
+    width: 66px;
+  }
+  .step-body { display: flex; flex-direction: column; gap: 6px; }
+  .step-title { font-family: var(--font-display); font-size: 22px; letter-spacing: -0.005em; color: var(--fg); }
+  .step-desc { font-family: var(--font-body); font-size: 17px; color: var(--fg-muted); max-width: 460px; line-height: 1.55; }
+
+  /* ---------- quote / testimoni (component) ---------- */
+  .quote-text {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 22px;
+    letter-spacing: -0.005em;
+    line-height: 1.55;
+    color: var(--fg);
+    max-width: 640px;
+  }
+  .quote-attribution { display: flex; flex-direction: column; gap: 6px; }
+  .quote-name { font-family: var(--font-body); font-size: 17px; color: var(--fg); font-weight: 700; }
+  .quote-role { font-family: var(--font-body); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-muted); }
+
+  /* ---------- nav ---------- */
+  .navbar { display: flex; align-items: center; justify-content: space-between; padding-top: 24px; padding-bottom: 24px; gap: 24px; flex-wrap: wrap; }
+  .logo { display: flex; align-items: center; gap: 12px; font-family: var(--font-display); font-size: 22px; letter-spacing: -0.005em; color: var(--fg); text-decoration: none; }
+  .logo svg { width: 28px; height: 28px; color: var(--accent); }
+  .nav-links { display: flex; align-items: center; gap: 42px; flex-wrap: wrap; }
+  .nav-links a { font-family: var(--font-body); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-muted); text-decoration: none; }
+
+  /* ---------- hero ---------- */
+  .hero-body { padding-top: 42px; padding-bottom: 78px; }
+  .hero-grid { display: flex; align-items: center; gap: 78px; flex-wrap: wrap; margin-bottom: 54px; }
+  .hero-text { flex: 1 1 480px; max-width: 570px; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
+  .hero-text .pill { margin-bottom: 0; }
+  .hero-heading { font-family: var(--font-display); font-size: 52px; letter-spacing: -0.035em; line-height: 1.12; color: var(--fg); }
+  .hero-desc { font-family: var(--font-body); font-size: 17px; letter-spacing: 0em; line-height: 1.6; color: var(--fg-muted); max-width: 420px; }
+
+  .hero-visual { position: relative; flex: 1 1 420px; min-width: 348px; }
+  .panel-card {
+    background: var(--panel-bg);
+    border: 1px solid var(--panel-border);
+    border-radius: 5px;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(28,35,30,0.10);
+  }
+  .panel-header { display: flex; flex-direction: column; gap: 6px; margin-bottom: 24px; }
+  .panel-title { font-family: var(--font-display); font-size: 22px; letter-spacing: -0.005em; color: var(--fg); }
+  .panel-sub { font-family: var(--font-body); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-muted); }
+  .depth-chart { width: 100%; height: auto; color: var(--fg); }
+  .depth-chart .bar { fill: currentColor; }
+  .depth-chart .axis-label { fill: var(--fg-muted); font-family: var(--font-body); font-size: 11px; }
+  .depth-chart .value-label { fill: var(--fg); font-family: var(--font-body); font-size: 11px; font-weight: 700; }
+  .depth-chart .axis-line { stroke: var(--fg-muted); stroke-width: 1; opacity: 0.4; }
+  .panel-footer { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--panel-border); display: flex; align-items: center; gap: 6px; font-family: var(--font-body); font-size: 13px; letter-spacing: 0.02em; color: var(--accent); }
+
+  .floating-badge {
+    position: absolute;
+    top: -18px;
+    right: -18px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 18px;
+    border-radius: 999px;
+    background: var(--ink);
+    color: var(--ground);
+    font-family: var(--font-body);
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    box-shadow: 0 4px 8px rgba(28,35,30,0.22);
+    z-index: 2;
+  }
+  .floating-badge .pulse { width: 6px; height: 6px; border-radius: 999px; background: var(--accent); flex: 0 0 auto; }
+
+  .metadata-row { display: flex; gap: 24px; flex-wrap: wrap; }
+
+  /* ---------- problem scene ---------- */
+  .problem-scene .container { padding-top: 96px; padding-bottom: 96px; display: flex; flex-direction: column; gap: 54px; align-items: center; }
+  .feature-list { display: flex; flex-direction: column; gap: 42px; max-width: 900px; width: 100%; }
+
+  /* ---------- steps scene ---------- */
+  .steps-scene .container { padding-top: 96px; padding-bottom: 96px; display: flex; gap: 78px; flex-wrap: wrap; }
+  .steps-scene .scene-head { flex: 1 1 360px; max-width: 420px; }
+  .steps-list { flex: 1 1 480px; max-width: 620px; }
+
+  /* ---------- metrics scene ---------- */
+  .metrics-scene .container { padding-top: 96px; padding-bottom: 96px; display: flex; flex-direction: column; gap: 54px; align-items: center; }
+  .metrics-grid { display: flex; gap: 24px; flex-wrap: wrap; width: 100%; }
+  .metrics-grid .metric-card { padding: 30px; gap: 18px; }
+  .metrics-grid .metric-value { font-size: 26px; }
+
+  /* ---------- testimonial scene ---------- */
+  .testimonial-scene .container { padding-top: 96px; padding-bottom: 96px; display: flex; justify-content: flex-end; }
+  .testimonial-wrap { max-width: 640px; display: flex; flex-direction: column; align-items: flex-end; gap: 30px; text-align: right; }
+  .testimonial-wrap .quote-text { text-align: right; margin-left: auto; }
+  .testimonial-wrap .quote-attribution { align-items: flex-end; }
+  .leaf-mark { width: 42px; height: 42px; color: var(--accent); }
+
+  /* ---------- cta / footer scene ---------- */
+  .cta-scene .container { padding-top: 96px; padding-bottom: 54px; display: flex; flex-direction: column; gap: 66px; align-items: center; }
+  .cta-scene .scene-head { align-items: center; text-align: center; }
+  .cta-scene .cta-desc { font-family: var(--font-body); font-size: 17px; color: var(--fg-muted); max-width: 420px; line-height: 1.6; margin-inline: auto; }
+  .benefits-row { display: flex; gap: 54px; flex-wrap: wrap; justify-content: center; max-width: 1040px; }
+  .benefits-row .feature-row { flex: 1 1 260px; max-width: 300px; }
+  .benefits-row .feature-icon { width: 42px; height: 42px; }
+  .benefits-row .feature-icon svg { width: 20px; height: 20px; }
+  .benefits-row .feature-title { font-size: 17px; }
+  .benefits-row .feature-desc { font-size: 13px; letter-spacing: 0.02em; max-width: 260px; }
+
+  .site-footer { width: 100%; padding-top: 54px; border-top: 1px solid var(--divider); display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+  .footer-brand { display: flex; align-items: center; gap: 12px; }
+  .footer-brand svg { width: 22px; height: 22px; color: var(--accent); }
+  .footer-brand span { font-family: var(--font-display); font-size: 17px; color: var(--fg); }
+  .footer-copy { font-family: var(--font-body); font-size: 13px; letter-spacing: 0.02em; color: var(--fg-muted); }
+
+  /* ---------- responsive safety (keeps mechanism rules honest below 1440) ---------- */
+  @media (max-width: 860px) {
+    .hero-grid { gap: 42px; }
+    .testimonial-scene .container { justify-content: flex-start; }
+    .testimonial-wrap { align-items: flex-start; text-align: left; }
+    .testimonial-wrap .quote-text { text-align: left; margin-left: 0; }
+    .testimonial-wrap .quote-attribution { align-items: flex-start; }
+  }
+
+</style>
+</head>
+<body>
+
+  <!-- ======================= SCENE 1 — HERO ======================= -->
+  <section class="scene hero" data-el="section">
+
+    <div class="container navbar">
+      <a class="logo" href="#top">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 26 C6 14 14 6 26 6 C26 18 18 26 6 26 Z"/>
+          <path d="M6 26 C12 20 16 16 26 6"/>
+        </svg>
+        <span>Rimbun</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#masalah">Masalah</a>
+        <a href="#cara-kerja">Metodologi</a>
+        <a href="#angka">Angka</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+
+    <div class="container hero-body" data-el="container">
+      <div class="hero-grid">
+
+        <div class="hero-text">
+          <span class="pill" data-el="eyebrow"><span class="dot"></span>Pemantauan Karbon Tanah</span>
+
+          <h1 class="hero-heading" data-el="heading">Karbon tanah kebun rakyat, kini terukur.</h1>
+
+          <p class="hero-desc" data-el="description">Rimbun memadukan sensor tanah, citra satelit, dan verifikasi lapangan untuk memetakan stok karbon di kebun rakyat — petak demi petak, musim demi musim.</p>
+
+          <div class="button-group" data-el="button-group">
+            <a class="btn btn-primary" data-el="primary-cta" href="#kontak">Jadwalkan Demo</a>
+            <a class="btn btn-secondary" data-el="secondary-cta" href="#cara-kerja">Baca Metodologi</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="panel-card">
+            <div class="panel-header">
+              <span class="panel-title">Petak A-114</span>
+              <span class="panel-sub">Kebun Karet Rakyat · Muaro Jambi</span>
+            </div>
+
+            <svg class="depth-chart" viewBox="0 0 360 210" role="img" aria-label="Grafik stok karbon organik tanah menurut kedalaman: 0 sampai 10 sentimeter 24,1 ton per hektare, 10 sampai 20 sentimeter 18,6 ton per hektare, 20 sampai 30 sentimeter 12,4 ton per hektare, 30 sampai 50 sentimeter 9,8 ton per hektare">
+              <line class="axis-line" x1="96" y1="6" x2="96" y2="176"/>
+
+              <text class="axis-label" x="90" y="26" text-anchor="end">0–10 cm</text>
+              <rect class="bar" x="96" y="12" width="220" height="26" opacity="1"/>
+              <text class="value-label" x="322" y="29" text-anchor="start">24,1</text>
+
+              <text class="axis-label" x="90" y="72" text-anchor="end">10–20 cm</text>
+              <rect class="bar" x="96" y="58" width="170" height="26" opacity="0.75"/>
+              <text class="value-label" x="272" y="75" text-anchor="start">18,6</text>
+
+              <text class="axis-label" x="90" y="118" text-anchor="end">20–30 cm</text>
+              <rect class="bar" x="96" y="104" width="113" height="26" opacity="0.55"/>
+              <text class="value-label" x="215" y="121" text-anchor="start">12,4</text>
+
+              <text class="axis-label" x="90" y="164" text-anchor="end">30–50 cm</text>
+              <rect class="bar" x="96" y="150" width="90" height="26" opacity="0.4"/>
+              <text class="value-label" x="192" y="167" text-anchor="start">9,8</text>
+
+              <text class="axis-label" x="96" y="196" text-anchor="start">Stok karbon organik tanah, ton per hektare</text>
+            </svg>
+
+            <div class="panel-footer">▲ 14% dalam 3 musim tanam</div>
+          </div>
+          <div class="floating-badge"><span class="pulse"></span>Tersinkron 2 jam lalu</div>
+        </div>
+
+      </div>
+
+      <div class="metadata-row" data-el="metadata">
+        <div class="metric-card">
+          <span class="metric-value">128.400 ha</span>
+          <span class="metric-label">Luas petak terpantau</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">41.600</span>
+          <span class="metric-label">Petani mitra terdaftar</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">1,86 juta tCO2e</span>
+          <span class="metric-label">Karbon tanah terverifikasi</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">97,3%</span>
+          <span class="metric-label">Akurasi vs sampling laboratorium</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= SCENE 2 — MASALAH ======================= -->
+  <section class="scene scene--dark problem-scene" id="masalah">
+    <div class="container">
+      <div class="scene-head center">
+        <span class="pill">Tantangan Lapangan</span>
+        <h2 class="scene-heading">Kebun rakyat menyimpan karbon yang selama ini tak pernah dihitung.</h2>
+      </div>
+
+      <div class="feature-list">
+        <div class="feature-row">
+          <div class="feature-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 18 L14 10 L22 18 L14 26 Z"/>
+              <path d="M14 10 L14 4"/>
+              <circle cx="14" cy="4" r="1.4" fill="currentColor" stroke="none"/>
+              <path d="M18 14 L26 6"/>
+              <path d="M22 10 L26 6 L26 10"/>
+            </svg>
+          </div>
+          <div class="feature-body">
+            <span class="feature-title">Terlalu kecil untuk citra satelit standar</span>
+            <p class="feature-desc">Petak kebun rakyat rata-rata di bawah dua hektare — jauh di bawah resolusi yang dipakai skema karbon berbasis satelit murni.</p>
+          </div>
+        </div>
+
+        <div class="feature-row">
+          <div class="feature-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 4 H20"/>
+              <path d="M14 4 V18 L8 26 A4 4 0 0 0 12 30 H20 A4 4 0 0 0 24 26 L18 18 V4"/>
+              <path d="M10 22 H22"/>
+            </svg>
+          </div>
+          <div class="feature-body">
+            <span class="feature-title">Sampling manual mahal dan jarang berulang</span>
+            <p class="feature-desc">Uji laboratorium satu petak makan waktu berminggu-minggu, sehingga datanya cepat basi sebelum sempat dipakai.</p>
+          </div>
+        </div>
+
+        <div class="feature-row">
+          <div class="feature-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 4 H20 L25 9 V28 H9 Z"/>
+              <path d="M20 4 V9 H25"/>
+              <path d="M13 16 H21"/>
+              <path d="M13 20 H21"/>
+              <path d="M13 24 H18"/>
+            </svg>
+          </div>
+          <div class="feature-body">
+            <span class="feature-title">Tanpa data terukur, tanpa akses ke pasar karbon</span>
+            <p class="feature-desc">Koperasi dan petani kehilangan peluang kredit karbon karena tak punya bukti yang bisa diaudit pihak ketiga.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= SCENE 3 — CARA KERJA ======================= -->
+  <section class="scene scene--khaki steps-scene" id="cara-kerja">
+    <div class="container">
+      <div class="scene-head">
+        <span class="pill">Cara Kerja</span>
+        <h2 class="scene-heading">Dari tanah ke sertifikat, dalam empat langkah.</h2>
+        <p class="feature-desc">Setiap langkah menghasilkan jejak data yang bisa ditelusuri balik ke titik sampel dan waktu pengambilannya.</p>
+      </div>
+
+      <div class="steps-list">
+        <div class="step-item">
+          <span class="step-number">01</span>
+          <div class="step-body">
+            <span class="step-title">Pasang titik sensor &amp; sampel tanah</span>
+            <p class="step-desc">Tim lapangan memasang sensor kelembapan-suhu dan mengambil sampel inti tanah pada titik-titik terpilih di tiap petak.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <span class="step-number">02</span>
+          <div class="step-body">
+            <span class="step-title">Padukan dengan citra satelit resolusi tinggi</span>
+            <p class="step-desc">Pembacaan sensor dikalibrasi silang dengan citra multispektral untuk memodelkan sebaran karbon di luar titik sampel.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <span class="step-number">03</span>
+          <div class="step-body">
+            <span class="step-title">Verifikasi oleh mitra lapangan lokal</span>
+            <p class="step-desc">Penyuluh dan koperasi setempat memvalidasi data di lapangan sebelum masuk ke tahap pelaporan resmi.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <span class="step-number">04</span>
+          <div class="step-body">
+            <span class="step-title">Terbitkan laporan siap-audit</span>
+            <p class="step-desc">Hasil akhir berupa laporan stok karbon per petak, siap dipakai untuk pengajuan kredit karbon atau insentif hijau.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= SCENE 4 — ANGKA ======================= -->
+  <section class="scene metrics-scene" id="angka">
+    <div class="container">
+      <div class="scene-head center">
+        <span class="pill">Diverifikasi Dengan Angka</span>
+        <h2 class="scene-heading">Angka yang bisa diaudit, bukan estimasi kasar.</h2>
+        <p class="lead">Setiap nilai di bawah ini bisa ditelusuri balik ke data sensor dan hasil verifikasi lapangan — bukan rata-rata regional.</p>
+      </div>
+
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <span class="metric-value">6 provinsi</span>
+          <span class="metric-label">Wilayah sebaran pemantauan</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">3.240</span>
+          <span class="metric-label">Petak diverifikasi lapangan</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">18 hari</span>
+          <span class="metric-label">Rata-rata siklus verifikasi</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">±4,2%</span>
+          <span class="metric-label">Margin galat vs uji laboratorium</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= SCENE 5 — TESTIMONI ======================= -->
+  <section class="scene scene--dark testimonial-scene">
+    <div class="container">
+      <div class="testimonial-wrap">
+        <svg class="leaf-mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 26 C6 14 14 6 26 6 C26 18 18 26 6 26 Z"/>
+          <path d="M6 26 C12 20 16 16 26 6"/>
+        </svg>
+        <span class="pill">Dari Lapangan</span>
+        <blockquote class="quote-text">"Sebelum pakai Rimbun, kami hanya bisa menebak stok karbon dari faktor default nasional. Sekarang setiap koperasi anggota punya angka dari petaknya sendiri."</blockquote>
+        <div class="quote-attribution">
+          <span class="quote-name">Sarwono Hadi</span>
+          <span class="quote-role">Ketua Koperasi Tani Karet Sumber Makmur, Muaro Jambi</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= SCENE 6 — CTA & FOOTER ======================= -->
+  <section class="scene scene--dark scene--gradient cta-scene" id="kontak">
+    <div class="container">
+      <div class="scene-head">
+        <span class="pill">Mulai Sekarang</span>
+        <h2 class="scene-heading">Siap memetakan karbon di kebun Anda?</h2>
+        <p class="cta-desc">Mulai dengan satu petak percontohan. Tim kami membantu memasang sensor pertama dan menyusun laporan awal dalam waktu kurang dari sebulan.</p>
+        <div class="button-group">
+          <a class="btn btn-primary" href="mailto:halo@rimbun.id">Ajukan Petak Percontohan</a>
+          <a class="btn btn-secondary" href="mailto:halo@rimbun.id">Hubungi Tim Kami</a>
+        </div>
+      </div>
+
+      <div class="benefits-row">
+        <div class="feature-row">
+          <div class="feature-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="16" cy="16" r="11"/>
+              <path d="M16 9 V16 L21 19"/>
+            </svg>
+          </div>
+          <div class="feature-body">
+            <span class="feature-title">Onboarding 30 hari</span>
+            <p class="feature-desc">Dari titik sampel pertama sampai laporan awal.</p>
+          </div>
+        </div>
+        <div class="feature-row">
+          <div class="feature-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 18 L14 10 L22 18 L14 26 Z"/>
+              <path d="M14 10 L14 4"/>
+            </svg>
+          </div>
+          <div class="feature-body">
+            <span class="feature-title">Tanpa biaya di muka</span>
+            <p class="feature-desc">Perangkat sensor ditanggung untuk petak percontohan.</p>
+          </div>
+        </div>
+        <div class="feature-row">
+          <div class="feature-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 4 H20 L25 9 V28 H9 Z"/>
+              <path d="M20 4 V9 H25"/>
+              <path d="M13 17 H21"/>
+              <path d="M13 22 H18"/>
+            </svg>
+          </div>
+          <div class="feature-body">
+            <span class="feature-title">Siap untuk skema karbon nasional</span>
+            <p class="feature-desc">Format laporan sejalan dengan kebutuhan audit SPE-GRK dan VCS.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-footer">
+        <div class="footer-brand">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 26 C6 14 14 6 26 6 C26 18 18 26 6 26 Z"/>
+            <path d="M6 26 C12 20 16 16 26 6"/>
+          </svg>
+          <span>Rimbun</span>
+        </div>
+        <span class="footer-copy">© 2026 Rimbun. Pemantauan karbon tanah untuk perkebunan rakyat Indonesia.</span>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

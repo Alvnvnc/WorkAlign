@@ -1,0 +1,45 @@
+{
+  "method": "Programmatic comparison of reference.png and results/B1.png (both 1440x900). Whole-image diff: only 143 px differ by >10 (sum over RGB) and 217 by >3, all confined to y=465..512, x=586..853 (the two CTA corners). The remaining ~96k differing pixels are all +/-1 unit inside the background gradient. Gradient parameters were recovered by least-squares fitting tint = P*(1 - sqrt(((x-cx)/Rx)^2 + ((y-cy)/Ry)^2)) over content-free pixels; the identical fit applied to B1.png recovers its known authored values exactly (Rx=520, Ry=300, stop rgb(241,241,253)), which calibrates the method and makes the reference numbers trustworthy. Corner radii were recovered two ways (coverage-deficit area of a 20x20 corner box, and per-row sub-pixel inset fitted to a circular arc); both agree.",
+  "deviations": [
+    {
+      "element": "section",
+      "property": "backgroundImage / radial-gradient horizontal radius (Rx)",
+      "observedInMyRender": "520px",
+      "observedInTarget": "538.5px (fit minimum at 538, parabolic vertex 538.5; authored value almost certainly 540px = 37.5% of 1440)",
+      "estimatedImpactPx": 20,
+      "confidence": "high",
+      "fix": "Change the ellipse's x-radius from 520px to 540px. Evidence: RMSE of the gradient fit is minimised at Rx=538 for the reference (0.40706) versus 0.44997 at Rx=520 — a 10% worse fit — while the same scan on my own render bottoms out sharply at exactly its authored 520 (0.40750), proving the estimator is unbiased. Independent cross-check: the horizontal tint half-width at y~0 measures 515px in the target versus 495px in my render."
+    },
+    {
+      "element": "primary-cta, secondary-cta",
+      "property": "borderRadius",
+      "observedInMyRender": "10.5px authored; measures 11.184px by corner-area fit (mean of 4 corners: 11.154, 11.192, 11.186, 11.204)",
+      "observedInTarget": "measures 10.586px by the same fit (10.592, 10.612, 10.556, 10.584); after removing the renderer's +0.68px measurement bias this implies an authored ~9.9px, i.e. 10px",
+      "estimatedImpactPx": 1,
+      "confidence": "high",
+      "fix": "Change rounded-[10.5px] to rounded-[10px] on both buttons. This is the ONLY source of every one of the 143 pixels that differ by >10 in the whole image; they sit exclusively on the 8 button corners (x 586-596 / 697-707 / 720-730 / 843-853). The delta is 0.598px and is extremely consistent across all four primary-button corners (spread 0.04px). Corroborated by total button ink: 1,387,268 in the target versus 1,384,150 in my render — the target has 13.0 px^2 more fill, split across 4 corners, which back-solves to r=10.48 by an entirely separate route."
+    },
+    {
+      "element": "section",
+      "property": "backgroundImage / radial-gradient stop color (hue)",
+      "observedInMyRender": "#f1f1fd — channel deficits from white of R14.00 G14.00 B2.00 (R/G ratio 1.0000, R/B ratio 7.00)",
+      "observedInTarget": "rgba(99,102,241,0.09) — indigo-500 at 9% alpha. Fitted deficits R14.045 G13.775 B1.260; R/G = 1.0196 versus the exact 156/153 = 1.0196, R/B = 11.145 versus the exact 156/14 = 11.143, and the implied alpha is 0.0900 / 0.0900 / 0.0900 from all three channels independently.",
+      "estimatedImpactPx": 0,
+      "confidence": "high",
+      "fix": "Replace the opaque two-stop gradient (#f1f1fd -> #ffffff) with rgba(99,102,241,0.09) -> rgba(99,102,241,0) over the white background-color. My render's hue is wrong: it has equal R and G deficits, whereas the target's deficits carry the exact 156:153:14 signature of #6366f1. The composited peak of the target, rgb(240.96, 241.23, 253.74), is not expressible as an 8-bit hex, so only the alpha form reproduces it. Magnitude is sub-perceptual (max ~0.75/255 per pixel) but it is spread over the entire ~1440x550 tinted region and is unambiguous. Verified end-to-end: the model predicts the target's background at (580,181) as (250.18, 250.27, 254.57) against a measured (250.158, 250.258, 254.550)."
+    }
+  ],
+  "noDeviationFound": [
+    "eyebrow — bounding box y 174-187, x 631-808, centre 719.5: pixel-identical to the target. 'New' indigo weight/colour and the pill's rounded-full border and bg-white/70 fill all match (measured interior rgb(245.54,246.13,248.67) versus target rgb(245.46,246.18,248.67)); the 0.07% ink difference is entirely the gradient showing through at 30% opacity and resolves with the gradient fix.",
+    "heading — bounding box y 230-347, x 392-1049, centre 720.5, ink 5,737,239 versus 5,737,280 (0.0007%): pixel-identical. Font size, weight, letter-spacing, line-height, colour and the 2-line break after 'work' all match exactly; zero pixels differ by >3 anywhere in the heading.",
+    "description — bounding box y 384-429, x 417-1022: byte-identical ink (598,626 in both). Wraps onto 2 lines in both, with identical break point after 'so your'.",
+    "metadata — bounding box y 541-555, x 584-856: byte-identical ink (66,236 in both). Colour, size and the middot separator match.",
+    "button-group — outer box y 465-512, x 586-853; primary 586-707 (122x48), secondary 720-853 (134x48), 12px gap. Every edge lands on the identical pixel boundary in both images and all edges are crisp (no sub-pixel offset), so padding, gap, font size, border width and both fill colours are correct. Only the corner radius differs.",
+    "vertical rhythm — every element's top and bottom edge matches to the pixel, so the eyebrow's 163px top offset and all inter-element margins (24, 20, 32, 24px) are correct. No element is displaced.",
+    "horizontal centring — all five elements share the target's centres to within 0.5px.",
+    "gradient vertical radius (Ry) — 300px. RMSE minimised at exactly 300 for the target (0.40706 versus 0.40762 at 296 and 0.40801 at 304); unchanged.",
+    "gradient centre — 50% 0%. Scanning cx over 716-724 puts the target's minimum at cx=720; unchanged.",
+    "gradient falloff shape — a plain 2-stop linear ramp fits the target with rmse 0.407, indistinguishable from the 0.4075 the same model achieves on my own render where the ramp is known to be exactly 2-stop linear. No midpoint or extra colour stop.",
+    "page background outside the gradient — pure #ffffff in both."
+  ]
+}

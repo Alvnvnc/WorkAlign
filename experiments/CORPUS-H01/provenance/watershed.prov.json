@@ -1,0 +1,31 @@
+{
+  "_note": "Bukti provenans MENTAH. Alat ini tidak memvonis; aturan pelabelan dipraregistrasi terpisah.",
+  "nama": "watershed",
+  "url": "https://watershed.com",
+  "finalUrl": "https://watershed.com/",
+  "galat": null,
+  "ringkasBukti": "KERANGKA-SAJA",
+  "bukti": [
+    {
+      "kelas": "kerangka",
+      "builder": "next",
+      "nilai": "next"
+    }
+  ],
+  "meta": {
+    "generator": null,
+    "title": "Watershed — The sustainability AI platform",
+    "htmlAttrs": [
+      "lang"
+    ],
+    "bodyClass": "messinasans_b08c4953-module__5BCfGa__variable geistmono_157ca88a-module__lPpniG__variable mackinacpro_90afa2bf-module__v5JZ4a__variable"
+  },
+  "respHeaders": {
+    "server": "Vercel",
+    "x-powered-by": "Next.js",
+    "status": "200"
+  },
+  "htmlBytes": 672091,
+  "htmlPath": "watershed.html",
+  "dilabeliUlang": true
+}

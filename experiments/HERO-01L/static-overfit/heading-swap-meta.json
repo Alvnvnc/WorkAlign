@@ -1,0 +1,162 @@
+[
+  {
+    "artifact": "reference",
+    "i": 0,
+    "w": 760,
+    "h": 136,
+    "lines": 2,
+    "ws": "normal",
+    "ovf": false,
+    "sw": 1440
+  },
+  {
+    "artifact": "reference",
+    "i": 1,
+    "w": 760,
+    "h": 204,
+    "lines": 3,
+    "ws": "normal",
+    "ovf": false,
+    "sw": 1440
+  },
+  {
+    "artifact": "reference",
+    "i": 2,
+    "w": 325.3,
+    "h": 68,
+    "lines": 1,
+    "ws": "normal",
+    "ovf": false,
+    "sw": 1440
+  },
+  {
+    "artifact": "reference",
+    "i": 3,
+    "w": 760,
+    "h": 272,
+    "lines": 4,
+    "ws": "normal",
+    "ovf": false,
+    "sw": 1440
+  },
+  {
+    "artifact": "D2",
+    "i": 0,
+    "w": 760,
+    "h": 136,
+    "lines": 2,
+    "ws": "normal",
+    "ovf": false,
+    "sw": 1440
+  },
+  {
+    "artifact": "D2",
+    "i": 1,
+    "w": 760,
+    "h": 204,
+    "lines": 3,
+    "ws": "normal",
+    "ovf": false,
+    "sw": 1440
+  },
+  {
+    "artifact": "D2",
+    "i": 2,
+    "w": 325.3,
+    "h": 68,
+    "lines": 1,
+    "ws": "normal",
+    "ovf": false,
+    "sw": 1440
+  },
+  {
+    "artifact": "D2",
+    "i": 3,
+    "w": 760,
+    "h": 272,
+    "lines": 4,
+    "ws": "normal",
+    "ovf": false,
+    "sw": 1440
+  },
+  {
+    "artifact": "A2",
+    "i": 0,
+    "w": 1294.8,
+    "h": 68,
+    "lines": 1,
+    "ws": "normal",
+    "ovf": false,
+    "sw": 1440
+  },
+  {
+    "artifact": "A2",
+    "i": 1,
+    "w": 1440,
+    "h": 136,
+    "lines": 2,
+    "ws": "normal",
+    "ovf": false,
+    "sw": 1440
+  },
+  {
+    "artifact": "A2",
+    "i": 2,
+    "w": 325.3,
+    "h": 68,
+    "lines": 1,
+    "ws": "normal",
+    "ovf": false,
+    "sw": 1440
+  },
+  {
+    "artifact": "A2",
+    "i": 3,
+    "w": 1440,
+    "h": 136,
+    "lines": 2,
+    "ws": "normal",
+    "ovf": false,
+    "sw": 1440
+  },
+  {
+    "artifact": "B2",
+    "i": 0,
+    "w": 1294.8,
+    "h": 68,
+    "lines": 1,
+    "ws": "nowrap",
+    "ovf": false,
+    "sw": 1440
+  },
+  {
+    "artifact": "B2",
+    "i": 1,
+    "w": 1777.1,
+    "h": 68,
+    "lines": 1,
+    "ws": "nowrap",
+    "ovf": false,
+    "sw": 1440
+  },
+  {
+    "artifact": "B2",
+    "i": 2,
+    "w": 325.3,
+    "h": 68,
+    "lines": 1,
+    "ws": "nowrap",
+    "ovf": false,
+    "sw": 1440
+  },
+  {
+    "artifact": "B2",
+    "i": 3,
+    "w": 2162.8,
+    "h": 68,
+    "lines": 1,
+    "ws": "nowrap",
+    "ovf": false,
+    "sw": 1440
+  }
+]

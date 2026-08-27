@@ -1,0 +1,101 @@
+{
+  "RO1": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": []
+    }
+  },
+  "RO2": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": []
+    }
+  },
+  "RO3": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": []
+    }
+  },
+  "RO4": {
+    "failures": [
+      {
+        "kind": "terpotong",
+        "el": "text",
+        "detail": "18px dari <svg> \"0 CM\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "terpotong",
+        "el": "text",
+        "detail": "24px dari <svg> \"15 CM\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "terpotong",
+        "el": "text",
+        "detail": "27px dari <svg> \"30 CM\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "terpotong",
+        "el": "text",
+        "detail": "27px dari <svg> \"60 CM\"",
+        "escapes": [],
+        "docOverflow": false
+      }
+    ],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [
+        {
+          "tag": "text",
+          "text": "0 CM",
+          "byTag": "svg",
+          "overflowPx": 18
+        },
+        {
+          "tag": "text",
+          "text": "15 CM",
+          "byTag": "svg",
+          "overflowPx": 24
+        },
+        {
+          "tag": "text",
+          "text": "30 CM",
+          "byTag": "svg",
+          "overflowPx": 27
+        },
+        {
+          "tag": "text",
+          "text": "60 CM",
+          "byTag": "svg",
+          "overflowPx": 27
+        }
+      ]
+    }
+  },
+  "RO5": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": []
+    }
+  }
+}

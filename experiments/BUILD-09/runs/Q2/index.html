@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah untuk Kebun Rakyat</title>
+<style>
+  :root{
+    --ground:rgb(243,240,233);
+    --sand:rgb(234,225,206);
+    --ink:rgb(28,35,30);
+    --muted:rgb(106,112,102);
+    --accent:rgb(176,74,30);
+    --line:rgba(28,35,30,0.14);
+    --line-soft:rgba(28,35,30,0.08);
+    --card:rgb(250,248,242);
+    --on-dark:rgb(243,240,233);
+    --on-dark-muted:rgba(243,240,233,0.62);
+    --on-dark-line:rgba(243,240,233,0.18);
+    --on-dark-line-soft:rgba(243,240,233,0.10);
+    --on-dark-card:rgba(243,240,233,0.06);
+    --font-display:Georgia,"Times New Roman",serif;
+    --font-body:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--ground);
+    color:var(--ink);
+    font-family:var(--font-body);
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;margin:0;padding:0;}
+  svg{display:block;max-width:100%;height:auto;}
+  h1,h2,h3,p{margin:0;font-weight:400;}
+
+  /* ---- type roles ---- */
+  .eyebrow{font-family:var(--font-body);font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);font-weight:700;}
+  .eyebrow.on-dark{color:var(--on-dark-muted);}
+  .lead{font-family:var(--font-display);font-size:22px;letter-spacing:-0.005em;line-height:1.42;}
+  .metric-value{font-family:var(--font-display);font-size:26px;letter-spacing:-0.015em;line-height:1.15;}
+  .scene-title{font-family:var(--font-display);font-size:35px;letter-spacing:-0.025em;line-height:1.18;margin:0;}
+  .display{font-family:var(--font-display);font-size:52px;letter-spacing:-0.035em;line-height:1.06;margin:0;}
+  .body-text{font-size:17px;letter-spacing:0;line-height:1.6;color:var(--ink);}
+  .body-text.on-dark{color:var(--on-dark-muted);}
+  .label-13{font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);font-weight:600;}
+  .label-13.on-dark{color:var(--on-dark-muted);}
+
+  /* ---- layout helpers ---- */
+  .wrap{max-width:1240px;margin:0 auto;padding:0 54px;}
+  .cols{display:flex;gap:54px;}
+  .measure{max-width:420px;}
+
+  /* ---- components: pill ---- */
+  .pill{
+    display:inline-flex;align-items:center;
+    padding:6px 18px;
+    border-radius:999px;
+    border:1px solid var(--line);
+    font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;
+    color:var(--ink);background:var(--card);
+  }
+  .pill.on-dark{border-color:var(--on-dark-line);color:var(--on-dark);background:var(--on-dark-card);}
+  .pill-row{display:flex;flex-wrap:wrap;gap:12px;}
+
+  /* ---- components: button ---- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;
+    padding:18px 30px;
+    border-radius:999px;
+    font-family:var(--font-body);font-size:17px;letter-spacing:0;font-weight:600;
+    border:1px solid transparent;
+    cursor:pointer;
+    white-space:normal;
+  }
+  .btn-primary{background:var(--accent);color:var(--ground);}
+  .btn-primary:hover{background:rgb(154,63,23);}
+  .btn-secondary{background:transparent;color:var(--ink);border-color:var(--line);}
+  .btn-secondary:hover{border-color:var(--ink);}
+  .btn-secondary.on-dark{color:var(--on-dark);border-color:var(--on-dark-line);}
+  .btn-secondary.on-dark:hover{border-color:var(--on-dark);}
+  .btn-ghost-small{
+    display:inline-flex;align-items:center;justify-content:center;
+    padding:12px 18px;border-radius:999px;
+    font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:700;
+    background:var(--ink);color:var(--ground);border:1px solid var(--ink);
+  }
+  .btn-ghost-small:hover{background:var(--accent);border-color:var(--accent);}
+
+  /* ---- components: card / metric card ---- */
+  .metric-card{
+    padding:18px 24px;
+    border-radius:5px;
+    background:var(--card);
+    border:1px solid var(--line-soft);
+    display:flex;flex-direction:column;gap:6px;
+  }
+  .metric-card.on-dark{background:var(--on-dark-card);border-color:var(--on-dark-line-soft);}
+  .metric-card .metric-value{color:var(--ink);}
+  .metric-card.on-dark .metric-value{color:var(--on-dark);}
+
+  /* ---- components: feature row ---- */
+  .feature-row{
+    display:flex;gap:18px;
+    padding:24px 0;
+    border-top:1px solid var(--on-dark-line-soft);
+  }
+  .feature-row:first-child{border-top:1px solid var(--on-dark-line);}
+  .feature-icon{
+    flex:0 0 auto;width:36px;height:36px;
+    border-radius:5px;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--on-dark-card);
+  }
+  .feature-body{display:flex;flex-direction:column;gap:6px;min-width:0;}
+  .feature-body .lead{color:var(--on-dark);}
+  .feature-body .body-text{max-width:420px;}
+
+  /* ---- components: numbered step item ---- */
+  .step-item{
+    display:flex;gap:24px;
+    padding:24px 0;
+    border-top:1px solid var(--line);
+  }
+  .step-item:first-child{border-top:1px solid var(--ink);}
+  .step-number{
+    flex:0 0 auto;width:48px;
+    font-family:var(--font-display);font-size:26px;letter-spacing:-0.015em;
+    color:var(--accent);
+  }
+  .step-body{display:flex;flex-direction:column;gap:6px;min-width:0;}
+  .step-title{font-family:var(--font-body);font-size:17px;font-weight:700;color:var(--ink);}
+  .step-body .body-text{max-width:420px;}
+
+  /* ---- components: quote / testimonial ---- */
+  .quote-card{
+    padding:30px;
+    border-radius:5px;
+    background:var(--card);
+    border:1px solid var(--line-soft);
+    display:flex;flex-direction:column;gap:18px;
+  }
+  .quote-card .lead{font-style:italic;}
+  .quote-attrib{display:flex;flex-direction:column;gap:6px;}
+
+  /* ---- panel (chart wrapper) ---- */
+  .panel{
+    padding:24px;
+    border-radius:5px;
+    background:var(--card);
+    border:1px solid var(--line-soft);
+  }
+  .panel.on-dark{background:var(--on-dark-card);border-color:var(--on-dark-line-soft);}
+  .panel-header{margin-bottom:18px;}
+  .panel-caption{margin-top:12px;font-size:13px;color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400;}
+  .panel-caption.on-dark{color:var(--on-dark-muted);}
+  .legend{display:flex;gap:24px;margin-top:12px;flex-wrap:wrap;}
+  .legend-item{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);}
+  .legend-dot{width:8px;height:8px;border-radius:999px;flex:0 0 auto;}
+
+  /* ================= topbar ================= */
+  .topbar{background:var(--ground);border-bottom:1px solid var(--line-soft);}
+  .topbar-inner{
+    display:flex;align-items:center;justify-content:space-between;gap:24px;
+    padding:18px 0;
+  }
+  .brand{display:flex;align-items:center;gap:12px;}
+  .brand-word{font-family:var(--font-display);font-size:22px;letter-spacing:-0.005em;color:var(--ink);}
+  .topnav{display:flex;align-items:center;gap:30px;}
+  .topnav-links{display:flex;gap:24px;flex-wrap:wrap;}
+  .topnav-links a{font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);font-weight:600;}
+  .topnav-links a:hover{color:var(--ink);}
+
+  /* ================= hero ================= */
+  .hero{background:var(--ground);padding:54px 0 54px;}
+  .hero-container{display:flex;gap:54px;align-items:center;}
+  .hero-text{flex:1 1 480px;max-width:570px;text-align:left;}
+  .hero-text .eyebrow{margin-bottom:18px;display:block;}
+  .hero-text .display{margin-bottom:24px;color:var(--ink);}
+  .hero-text .description{margin-bottom:30px;color:var(--muted);}
+  .hero-visual{flex:1 1 348px;min-width:348px;max-width:460px;position:relative;}
+  .hero-visual .panel{
+    background:linear-gradient(160deg, rgb(250,248,242) 0%, rgb(236,228,212) 100%);
+    position:relative;z-index:1;
+    box-shadow:0 4px 8px rgba(28,35,30,0.10);
+  }
+  .hero-chip{
+    position:absolute;right:24px;bottom:-18px;z-index:2;
+    background:var(--ink);color:var(--ground);
+    padding:12px 18px;border-radius:5px;
+    box-shadow:0 4px 8px rgba(28,35,30,0.28);
+    display:flex;flex-direction:column;gap:6px;
+    max-width:200px;
+  }
+  .hero-chip .metric-value{font-size:22px;color:var(--ground);}
+  .hero-chip .label-13{color:var(--on-dark-muted);}
+  .metadata{
+    margin-top:42px;
+    display:flex;flex-wrap:wrap;gap:24px;
+  }
+  .metadata .metric-card{flex:1 1 220px;}
+
+  /* ================= scene 2 — context (dark) ================= */
+  .scene-context{background:var(--ink);padding:78px 0;}
+  .context-cols{align-items:center;}
+  .context-visual{flex:1 1 400px;min-width:348px;}
+  .context-text{flex:1 1 420px;max-width:570px;}
+  .context-text .eyebrow{margin-bottom:18px;display:block;}
+  .context-text .scene-title{margin-bottom:24px;color:var(--on-dark);}
+  .feature-list{margin-top:0;}
+
+  /* ================= scene 3 — how it works (sand) ================= */
+  .scene-steps{background:var(--sand);padding:78px 0;}
+  .steps-cols{align-items:center;}
+  .steps-text{flex:1 1 420px;max-width:570px;}
+  .steps-text .eyebrow{margin-bottom:18px;display:block;}
+  .steps-text .scene-title{margin-bottom:24px;}
+  .steps-visual{flex:1 1 400px;min-width:348px;position:relative;}
+  .steps-visual .panel{position:relative;z-index:1;}
+  .steps-chip{
+    position:absolute;top:-18px;left:24px;z-index:2;
+    background:var(--accent);color:var(--ground);
+    padding:6px 18px;border-radius:999px;
+    box-shadow:0 4px 8px rgba(28,35,30,0.18);
+    font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:700;
+  }
+
+  /* ================= scene 4 — credibility ================= */
+  .scene-credibility{background:var(--ground);padding:78px 0;position:relative;}
+  .credibility-inner{position:relative;}
+  .credibility-badge{
+    position:absolute;top:-18px;right:24px;z-index:2;
+    background:var(--ink);color:var(--ground);
+    padding:6px 18px;border-radius:999px;
+    font-size:13px;letter-spacing:0.08em;text-transform:uppercase;font-weight:700;
+    box-shadow:0 4px 8px rgba(28,35,30,0.20);
+  }
+  .credibility-intro{
+    max-width:640px;margin:0 auto;text-align:center;
+    display:flex;flex-direction:column;align-items:center;gap:18px;
+  }
+  .credibility-intro .scene-title{margin-top:6px;}
+  .credibility-intro .lead{color:var(--muted);max-width:520px;margin-top:6px;}
+  .metric-grid{
+    margin-top:42px;
+    display:grid;grid-template-columns:repeat(4,1fr);gap:24px;
+  }
+  .credibility-split{
+    margin-top:42px;
+    display:flex;gap:54px;align-items:stretch;
+  }
+  .credibility-split .quote-card{flex:1 1 380px;}
+  .credibility-split .chart-col{flex:1 1 380px;min-width:348px;}
+
+  /* ================= scene 5 — cta (dark) ================= */
+  .scene-cta{background:var(--ink);padding:78px 0;}
+  .cta-inner{
+    max-width:680px;margin:0 auto;text-align:center;
+    display:flex;flex-direction:column;align-items:center;gap:24px;
+  }
+  .cta-inner .scene-title{color:var(--on-dark);}
+  .cta-inner .body-text{max-width:420px;}
+  .cta-inner .button-group-cta{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin-top:6px;}
+
+  /* ================= footer ================= */
+  .footer{background:var(--ink);border-top:1px solid var(--on-dark-line-soft);padding:42px 0;}
+  .footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;}
+  .footer-brand{display:flex;flex-direction:column;gap:6px;max-width:420px;}
+  .footer-brand .brand-word{color:var(--on-dark);}
+  .footer-links{display:flex;gap:42px;flex-wrap:wrap;}
+  .footer-col{display:flex;flex-direction:column;gap:12px;}
+  .footer-col a{font-size:13px;color:var(--on-dark-muted);}
+  .footer-col a:hover{color:var(--on-dark);}
+  .footer-bottom{
+    margin-top:42px;padding-top:18px;border-top:1px solid var(--on-dark-line-soft);
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
+  }
+  .footer-bottom span{font-size:13px;color:var(--on-dark-muted);}
+
+  /* ================= responsive ================= */
+  @media (max-width:900px){
+    .hero-container,.context-cols,.steps-cols,.credibility-split{flex-direction:column;align-items:stretch;}
+    .hero-text,.hero-visual,.context-text,.context-visual,.steps-text,.steps-visual{max-width:none;}
+    .metric-grid{grid-template-columns:repeat(2,1fr);}
+    .wrap{padding:0 24px;}
+    .display{font-size:35px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="brand">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+        <path d="M10 2C6 5 3 9 3 12.5A7 7 0 0 0 10 19a7 7 0 0 0 7-6.5C17 9 14 5 10 2Z" fill="none" stroke="rgb(176,74,30)" stroke-width="1.5"/>
+        <path d="M10 6v11" fill="none" stroke="rgb(176,74,30)" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-word">Rimbun</span>
+    </div>
+    <nav class="topnav">
+      <ul class="topnav-links">
+        <li><a href="#konteks">Mengapa Tanah</a></li>
+        <li><a href="#metodologi">Metodologi</a></li>
+        <li><a href="#kredibilitas">Kredibilitas</a></li>
+        <li><a href="#mulai">Kontak</a></li>
+      </ul>
+      <a class="btn-ghost-small" href="#mulai">Jadwalkan Survei</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" data-el="section">
+    <div class="wrap">
+      <div class="hero-container" data-el="container">
+
+        <div class="hero-text">
+          <span class="eyebrow" data-el="eyebrow">Pemantauan Karbon Tanah</span>
+          <h1 class="display" data-el="heading">Karbon di bawah kebun rakyat, kini terukur.</h1>
+          <p class="body-text measure" data-el="description">Rimbun mengukur karbon organik tanah di kebun rakyat lewat sampling terstandar dan verifikasi independen — data yang selama ini luput dari skema karbon berbasis tajuk pohon saja.</p>
+          <div class="button-group" data-el="button-group">
+            <a class="btn btn-primary" data-el="primary-cta" href="#mulai">Jadwalkan Survei Lahan</a>
+            <a class="btn btn-secondary" data-el="secondary-cta" href="#metodologi">Lihat Metodologi</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="panel">
+            <div class="panel-header">
+              <span class="label-13">Profil Kedalaman — Petak A-114</span>
+            </div>
+            <svg viewBox="0 0 380 340" role="img" aria-label="Grafik profil karbon organik tanah menurut kedalaman">
+              <line x1="60" y1="20" x2="60" y2="300" stroke="rgb(106,112,102)" stroke-width="1" opacity="0.55"/>
+              <line x1="60" y1="300" x2="340" y2="300" stroke="rgb(106,112,102)" stroke-width="1" opacity="0.55"/>
+              <text x="52" y="24" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="rgb(106,112,102)">0</text>
+              <text x="52" y="117" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="rgb(106,112,102)">10</text>
+              <text x="52" y="211" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="rgb(106,112,102)">20</text>
+              <text x="52" y="304" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="rgb(106,112,102)">30</text>
+              <text x="18" y="165" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="0.04em" fill="rgb(106,112,102)" transform="rotate(-90 18 165)">kedalaman (cm)</text>
+              <text x="60" y="318" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="rgb(106,112,102)">0</text>
+              <text x="130" y="318" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="rgb(106,112,102)">1</text>
+              <text x="200" y="318" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="rgb(106,112,102)">2</text>
+              <text x="270" y="318" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="rgb(106,112,102)">3</text>
+              <text x="340" y="318" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="rgb(106,112,102)">4</text>
+              <text x="200" y="335" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="rgb(106,112,102)">% karbon organik</text>
+              <polyline points="326,20 291,67 242,113 179,207 137,300" fill="none" stroke="rgb(176,74,30)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="326" cy="20" r="4.5" fill="rgb(176,74,30)"/>
+              <circle cx="291" cy="67" r="4.5" fill="rgb(176,74,30)"/>
+              <circle cx="242" cy="113" r="4.5" fill="rgb(176,74,30)"/>
+              <circle cx="179" cy="207" r="4.5" fill="rgb(176,74,30)"/>
+              <circle cx="137" cy="300" r="4.5" fill="rgb(176,74,30)"/>
+              <text x="330" y="14" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="rgb(28,35,30)">3,8%</text>
+              <text x="105" y="304" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="rgb(28,35,30)">1,1%</text>
+            </svg>
+            <p class="panel-caption">Sampel komposit, 3 ulangan per titik, 0–30 cm.</p>
+          </div>
+          <div class="hero-chip">
+            <span class="metric-value">±4,2%</span>
+            <span class="label-13">ketidakpastian per siklus</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="metadata" data-el="metadata">
+        <div class="metric-card">
+          <span class="metric-value">18.412 ha</span>
+          <span class="label-13">luas kebun dipantau</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">3.156</span>
+          <span class="label-13">petani mitra terdaftar</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">412</span>
+          <span class="label-13">petak sampel terverifikasi</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">22</span>
+          <span class="label-13">kabupaten cakupan program</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SCENE 2 — KONTEKS ================= -->
+  <section class="scene-context" id="konteks">
+    <div class="wrap cols context-cols">
+
+      <div class="context-visual">
+        <div class="panel on-dark">
+          <div class="panel-header">
+            <span class="label-13 on-dark">Simpanan Karbon per Kolam — Petak A-114</span>
+          </div>
+          <svg viewBox="0 0 360 300" role="img" aria-label="Grafik batang simpanan karbon per kolam: tajuk, akar dan serasah, tanah">
+            <line x1="30" y1="260" x2="330" y2="260" stroke="rgba(243,240,233,0.4)" stroke-width="1"/>
+            <rect x="50" y="125" width="60" height="135" rx="2" fill="rgba(243,240,233,0.35)"/>
+            <rect x="150" y="220" width="60" height="40" rx="2" fill="rgba(243,240,233,0.35)"/>
+            <rect x="250" y="40" width="60" height="220" rx="2" fill="rgb(176,74,30)"/>
+            <text x="80" y="115" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="rgb(243,240,233)">41,6</text>
+            <text x="180" y="210" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="rgb(243,240,233)">12,4</text>
+            <text x="280" y="30" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="rgb(243,240,233)">67,9</text>
+            <text x="80" y="278" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="rgba(243,240,233,0.62)">Tajuk</text>
+            <text x="180" y="278" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="rgba(243,240,233,0.62)">Akar/serasah</text>
+            <text x="280" y="278" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="rgba(243,240,233,0.62)">Tanah 0–30cm</text>
+            <text x="180" y="295" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="rgba(243,240,233,0.4)">tCO2e / ha</text>
+          </svg>
+          <p class="panel-caption on-dark">Kolam tanah menyimpan lebih banyak karbon daripada tajuk dan akar gabungan.</p>
+        </div>
+      </div>
+
+      <div class="context-text">
+        <span class="eyebrow on-dark">Mengapa Tanah</span>
+        <h2 class="scene-title" style="color:rgb(243,240,233);">Tanah menyimpan karbon yang selama ini tak dihitung.</h2>
+        <div class="feature-list">
+          <div class="feature-row">
+            <div class="feature-icon">
+              <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2C6 5 3 9 3 12.5A7 7 0 0 0 10 19a7 7 0 0 0 7-6.5C17 9 14 5 10 2Z" fill="none" stroke="rgb(176,74,30)" stroke-width="1.5"/></svg>
+            </div>
+            <div class="feature-body">
+              <span class="lead">Bukan hanya tajuk pohon</span>
+              <p class="body-text on-dark">Kebun rakyat menyimpan karbon besar di dalam tanah, sering tak terhitung dalam skema berbasis biomassa atas permukaan saja.</p>
+            </div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-icon">
+              <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h9" fill="none" stroke="rgb(176,74,30)" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <div class="feature-body">
+              <span class="lead">Metodologi berstandar</span>
+              <p class="body-text on-dark">Protokol sampling mengikuti pedoman IPCC Tier 2 dan diselaraskan dengan standar karbon nasional.</p>
+            </div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-icon">
+              <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2 4 5v5c0 4.5 2.7 7.4 6 8 3.3-.6 6-3.5 6-8V5l-6-3Z" fill="none" stroke="rgb(176,74,30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M7 10l2 2 4-4" fill="none" stroke="rgb(176,74,30)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="feature-body">
+              <span class="lead">Terverifikasi pihak ketiga</span>
+              <p class="body-text on-dark">Setiap laporan diuji ulang oleh lembaga verifikasi independen sebelum diajukan ke pembeli karbon.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= SCENE 3 — CARA KERJA ================= -->
+  <section class="scene-steps" id="metodologi">
+    <div class="wrap cols steps-cols">
+
+      <div class="steps-text">
+        <span class="eyebrow">Cara Kerja</span>
+        <h2 class="scene-title">Empat tahap, dari peta hingga laporan siap audit.</h2>
+        <div>
+          <div class="step-item">
+            <span class="step-number">01</span>
+            <div class="step-body">
+              <span class="step-title">Pemetaan strata lahan</span>
+              <p class="body-text">Delineasi batas kebun dan strata tutupan lahan dari citra satelit resolusi tinggi.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-number">02</span>
+            <div class="step-body">
+              <span class="step-title">Sampling berlapis</span>
+              <p class="body-text">Pengambilan sampel tanah pada tiga kedalaman di titik grid acak berstrata.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-number">03</span>
+            <div class="step-body">
+              <span class="step-title">Analisis laboratorium</span>
+              <p class="body-text">Pengukuran persen karbon organik dan berat isi tanah di laboratorium terakreditasi.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-number">04</span>
+            <div class="step-body">
+              <span class="step-title">Verifikasi &amp; pelaporan</span>
+              <p class="body-text">Perhitungan stok karbon, uji ulang independen, dan laporan siap audit skema karbon.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="steps-visual">
+        <div class="panel">
+          <div class="panel-header">
+            <span class="label-13">40 Titik Sampel / 25 ha — Petak A-114</span>
+          </div>
+          <svg viewBox="0 0 380 300" role="img" aria-label="Diagram sebaran titik sampling pada petak kebun">
+            <polygon points="36,240 58,58 302,42 344,206 262,272 96,282" fill="rgba(28,35,30,0.03)" stroke="rgb(106,112,102)" stroke-width="1.4"/>
+            <g fill="rgb(106,112,102)">
+              <circle cx="95" cy="95" r="4"/><circle cx="140" cy="95" r="4"/><circle cx="185" cy="90" r="4"/><circle cx="230" cy="85" r="4"/><circle cx="275" cy="90" r="4"/>
+              <circle cx="90" cy="135" r="4"/><circle cx="135" cy="140" r="4"/><circle cx="225" cy="130" r="4"/><circle cx="270" cy="135" r="4"/><circle cx="305" cy="150" r="4"/>
+              <circle cx="95" cy="180" r="4"/><circle cx="140" cy="185" r="4"/><circle cx="185" cy="180" r="4"/><circle cx="275" cy="180" r="4"/>
+              <circle cx="110" cy="225" r="4"/><circle cx="155" cy="230" r="4"/><circle cx="200" cy="235" r="4"/><circle cx="245" cy="225" r="4"/>
+            </g>
+            <g fill="rgb(176,74,30)">
+              <circle cx="180" cy="135" r="5"/><circle cx="230" cy="180" r="5"/><circle cx="150" cy="180" r="5"/><circle cx="200" cy="90" r="5"/><circle cx="115" cy="150" r="5"/>
+            </g>
+          </svg>
+          <div class="legend">
+            <span class="legend-item"><span class="legend-dot" style="background:rgb(106,112,102);"></span>Titik sampling utama</span>
+            <span class="legend-item"><span class="legend-dot" style="background:rgb(176,74,30);"></span>Diverifikasi ulang</span>
+          </div>
+          <p class="panel-caption">Kedalaman 0–10 · 10–20 · 20–30 cm di tiap titik.</p>
+        </div>
+        <span class="steps-chip">40 titik aktif</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= SCENE 4 — KREDIBILITAS ================= -->
+  <section class="scene-credibility" id="kredibilitas">
+    <div class="wrap credibility-inner">
+      <span class="credibility-badge">Terverifikasi · Sejak 2022</span>
+
+      <div class="credibility-intro">
+        <span class="eyebrow">Kredibilitas</span>
+        <h2 class="scene-title">Angka yang bisa diperiksa ulang, bukan diklaim sendiri.</h2>
+        <p class="lead">Tiap laporan Rimbun melalui siklus verifikasi berlapis sebelum sampai ke pembeli karbon.</p>
+      </div>
+
+      <div class="metric-grid">
+        <div class="metric-card">
+          <span class="metric-value">97,3%</span>
+          <span class="label-13">akurasi lab vs uji ulang independen</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">3</span>
+          <span class="label-13">siklus verifikasi pihak ketiga</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">22</span>
+          <span class="label-13">kabupaten cakupan program</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">5,8 th</span>
+          <span class="label-13">rata-rata durasi kemitraan</span>
+        </div>
+      </div>
+
+      <div class="credibility-split">
+        <div class="quote-card">
+          <p class="lead">Sebelum ada laporan Rimbun, klaim karbon kami cuma dari hitungan pohon. Sekarang tanah kebun kami ikut tercatat, dan itu yang dilihat pembeli karbon.</p>
+          <div class="quote-attrib">
+            <span class="label-13" style="text-transform:none;letter-spacing:0;font-weight:600;color:rgb(28,35,30);">Ketua Koperasi Tani Sumber Makmur</span>
+            <span class="label-13">Muara Bungo, Jambi</span>
+          </div>
+        </div>
+        <div class="chart-col">
+          <div class="panel">
+            <div class="panel-header">
+              <span class="label-13">Tren Stok Karbon — per Siklus Verifikasi</span>
+            </div>
+            <svg viewBox="0 0 380 260" role="img" aria-label="Grafik tren stok karbon tanah per siklus verifikasi dengan rentang ketidakpastian">
+              <line x1="50" y1="220" x2="360" y2="220" stroke="rgb(106,112,102)" stroke-width="1" opacity="0.5"/>
+              <line x1="70" y1="136" x2="70" y2="210" stroke="rgb(106,112,102)" stroke-width="1.5"/>
+              <line x1="160" y1="111" x2="160" y2="181" stroke="rgb(106,112,102)" stroke-width="1.5"/>
+              <line x1="250" y1="71" x2="250" y2="133" stroke="rgb(106,112,102)" stroke-width="1.5"/>
+              <line x1="340" y1="46" x2="340" y2="104" stroke="rgb(106,112,102)" stroke-width="1.5"/>
+              <polyline points="70,173 160,146 250,102 340,75" fill="none" stroke="rgb(176,74,30)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="70" cy="173" r="4.5" fill="rgb(176,74,30)"/>
+              <circle cx="160" cy="146" r="4.5" fill="rgb(176,74,30)"/>
+              <circle cx="250" cy="102" r="4.5" fill="rgb(176,74,30)"/>
+              <circle cx="340" cy="75" r="4.5" fill="rgb(176,74,30)"/>
+              <text x="70" y="160" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="rgb(28,35,30)">67,9</text>
+              <text x="160" y="133" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="rgb(28,35,30)">70,2</text>
+              <text x="250" y="89" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="rgb(28,35,30)">73,8</text>
+              <text x="340" y="62" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="rgb(28,35,30)">76,1</text>
+              <text x="70" y="238" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="rgb(106,112,102)">Baseline</text>
+              <text x="160" y="238" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="rgb(106,112,102)">Th. 1</text>
+              <text x="250" y="238" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="rgb(106,112,102)">Th. 2</text>
+              <text x="340" y="238" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="rgb(106,112,102)">Th. 3</text>
+            </svg>
+            <p class="panel-caption">Stok karbon tanah (tCO2e/ha, 0–30cm) dengan rentang ketidakpastian pengukuran.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= SCENE 5 — CTA ================= -->
+  <section class="scene-cta" id="mulai">
+    <div class="wrap">
+      <div class="cta-inner">
+        <div class="pill-row" style="justify-content:center;">
+          <span class="pill on-dark">Kompatibel skema karbon nasional</span>
+          <span class="pill on-dark">Siap audit pihak ketiga</span>
+          <span class="pill on-dark">Untuk koperasi &amp; kelompok tani</span>
+        </div>
+        <h2 class="scene-title">Petakan karbon tanah kebun Anda, mulai kuartal ini.</h2>
+        <p class="body-text on-dark">Tim lapangan Rimbun membantu koperasi dan kelompok tani menyiapkan sampling awal dalam 3–4 minggu kerja.</p>
+        <div class="button-group-cta">
+          <a class="btn btn-primary" href="#">Jadwalkan Survei Lahan</a>
+          <a class="btn btn-secondary on-dark" href="#">Hubungi Tim Rimbun</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="brand-word">Rimbun</span>
+        <p class="body-text on-dark">Pemantauan karbon tanah untuk kebun rakyat — sampling lapangan, analisis laboratorium, dan verifikasi pihak ketiga dalam satu laporan.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <a href="#konteks">Mengapa Tanah</a>
+          <a href="#metodologi">Metodologi</a>
+          <a href="#kredibilitas">Kredibilitas</a>
+        </div>
+        <div class="footer-col">
+          <a href="#mulai">Jadwalkan Survei</a>
+          <a href="#mulai">Hubungi Tim</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Rimbun. Pemantauan karbon tanah untuk kebun rakyat.</span>
+      <span>Muara Bungo · Jambi, Indonesia</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

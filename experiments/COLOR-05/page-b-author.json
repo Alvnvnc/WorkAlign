@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "page": "experiments/COLOR-05/page-b.html",
+  "page_purpose": "A static local incident-control console for coordinating regional payment containment, telemetry review, runbook execution, and protected production commands.",
+  "holdout_attestation": {
+    "design_inputs_read": [
+      "experiments/COLOR-05/role-contract.json",
+      "experiments/COLOR-05/development-order.md"
+    ],
+    "procedural_instruction_read": "ATURAN-HARNESS.md",
+    "files_not_read": [
+      "experiments/COLOR-02/**",
+      "experiments/COLOR-03/**",
+      "experiments/COLOR-04/**",
+      "experiments/COLOR-05/page-a.html"
+    ],
+    "statement": "COLOR-02, COLOR-03, and COLOR-04 were not read. Existing color specimens and page A were not inspected. The page topology and fallback role values were independently authored from the supplied role names and checklist."
+  },
+  "roles": {
+    "canvas": ["html", "body"],
+    "surface": [".panel", ".incident-id", ".inert-layer input"],
+    "surface-low": [".rail", ".interlock"],
+    "surface-high": [".topbar", ".nav-item[aria-current=page]", ".modal", ".control.focused"],
+    "plot-bg": [".chart-wrap"],
+    "text-primary": ["body", ".page-head p", "th", "td strong", ".avatar"],
+    "text-secondary": [".muted", ".panel-head span", "td", ".modal p"],
+    "border-subtle": [".panel", ".panel-head", "td", ".status-row"],
+    "border-strong": [".topbar", ".tabs", "th", ".progress-track", ".control"],
+    "action-rest": [".brand-mark", ".control.rest", ".progress-fill"],
+    "action-hover": [".control.hover", ".control.rest:hover"],
+    "action-pressed": [".control.pressed", ".control.rest:active"],
+    "text-on-action": [".brand-mark", ".control.rest", ".control.hover", ".control.pressed"],
+    "action-disabled": [".control:disabled"],
+    "text-disabled": [".control:disabled"],
+    "focus": [".control.focused", ".control:focus-visible"],
+    "success-surface": [".status-row.success"],
+    "success-text": [".status-row.success"],
+    "warning-surface": [".status-row.warning", ".env"],
+    "warning-text": [".status-row.warning", ".env"],
+    "danger-surface": [".status-row.danger"],
+    "danger-text": [".status-row.danger", ".modal h3"],
+    "series-1": [".series-one", ".direct-one"],
+    "series-2": [".series-two", ".direct-two"],
+    "series-3": [".series-three", ".direct-three"],
+    "scrim": [".scrim"],
+    "success-solid": [".success .status-stripe"],
+    "warning-solid": [".warning .status-stripe", ".env"],
+    "danger-solid": [".danger .status-stripe", ".modal"],
+    "table-header": ["th"],
+    "row-zebra": ["tbody tr:nth-child(even)"],
+    "row-selected": ["tbody tr.selected"],
+    "tab-active-indicator": [".tab.active"],
+    "link": [".inline-link"],
+    "control-track": [".progress-track"],
+    "code-surface": ["pre"],
+    "avatar-chip": [".avatar"]
+  },
+  "structural_attestation": {
+    "all_37_roles_visibly_used": true,
+    "chart": "Three SVG polyline marks share data-color-series=regional-latency, retain direct labels and solid, dashed, and dotted stroke patterns, and remain enclosed by annotated data-color-series-group elements.",
+    "status_edges": "Each solid stripe is nested through a transparent .status-shell and sits flush against the flat left edge of its painted .status-row grandparent.",
+    "control_states": "Rest, hover, pressed, focus, and disabled states are visibly represented; the disabled control has the native disabled attribute.",
+    "inert_modal": "The obscured command section has the native inert attribute beneath a visible scrim and modal.",
+    "arm_css": "The css query parameter accepts local file URLs or paths, appends a stylesheet link, and updates data-active-css on the root element after load."
+  },
+  "prohibitions_attestation": "The page contains no network resources, animations, gradients, images, pseudo-elements, blend modes, filters, masks, canvas, or generated content."
+}

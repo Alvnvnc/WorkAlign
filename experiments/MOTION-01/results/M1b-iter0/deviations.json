@@ -1,0 +1,10 @@
+{
+  "iteration": 0,
+  "condition": "M1b",
+  "deviations": [
+    { "element": "drift-1", "category": "amplitude", "observed": "ampX=25", "correction": "ampX=12" },
+    { "element": "drift-2", "category": "period", "observed": "periodY=3500", "correction": "periodY=5300" },
+    { "element": "pointer-1", "category": "gain", "observed": "gainX=0.015, gainY=0.015", "correction": "gainX=0.045, gainY=0.045" },
+    { "element": "scroll-fast", "category": "ratio", "observed": "ratioY=-0.05", "correction": "ratioY=-0.20" }
+  ]
+}

@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedon — Registry-grade soil carbon measurement</title>
+<style>
+  :root {
+    --paper: #F3EFE7;
+    --card: #FBF8F2;
+    --ink: #211B12;
+    --ink-2: #5D5344;
+    --ink-3: #8A7E6C;
+    --line: #DDD5C6;
+    --green: #157A47;
+    --green-deep: #0E5230;
+    --blue: #3E63B8;
+    --accent: #C2571B;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 0 40px; }
+  a { color: inherit; text-decoration: none; }
+
+  /* ---------- nav ---------- */
+  nav {
+    border-bottom: 1px solid var(--line);
+    background: var(--paper);
+  }
+  .nav-in {
+    display: flex; align-items: center; gap: 32px;
+    height: 62px;
+  }
+  .mark {
+    font: 700 19px Georgia, "Times New Roman", serif;
+    letter-spacing: -0.02em;
+  }
+  .mark span { color: var(--green); }
+  .nav-links { display: flex; gap: 26px; font-size: 13.5px; color: var(--ink-2); }
+  .nav-links a:hover { color: var(--ink); }
+  .nav-cta {
+    margin-left: auto;
+    font-size: 13.5px; font-weight: 600;
+    border: 1.5px solid var(--ink); border-radius: 999px;
+    padding: 8px 18px;
+  }
+
+  /* ---------- hero ---------- */
+  .hero { padding: 44px 0 0; }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 46fr) minmax(0, 54fr);
+    gap: 56px;
+    align-items: start;
+  }
+  .kicker {
+    font-size: 12px; font-weight: 600; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--green-deep);
+    display: flex; align-items: center; gap: 10px;
+  }
+  .kicker::before {
+    content: ""; width: 22px; height: 2px; background: var(--accent);
+  }
+  h1 {
+    font: 400 72px/1.02 Georgia, "Times New Roman", serif;
+    letter-spacing: -0.022em;
+    margin: 18px 0 20px;
+  }
+  h1 em { font-style: italic; color: var(--green-deep); }
+  .sub {
+    font-size: 16.5px; color: var(--ink-2); max-width: 46ch;
+  }
+  .sub b { color: var(--ink); font-weight: 600; }
+  .cta-row { display: flex; gap: 14px; margin: 26px 0 18px; align-items: center; }
+  .btn {
+    display: inline-block; font-size: 14.5px; font-weight: 600;
+    border-radius: 8px; padding: 13px 22px;
+  }
+  .btn-1 { background: var(--ink); color: var(--paper); }
+  .btn-2 { border: 1.5px solid var(--line); color: var(--ink); background: var(--card); }
+  .micro {
+    font-size: 12.5px; color: var(--ink-3);
+  }
+  .micro b { color: var(--ink-2); font-weight: 600; }
+  .scenario-note {
+    font-size: 11.5px; color: var(--ink-3); margin-top: 10px;
+  }
+
+  /* ---------- chart card ---------- */
+  .chart-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px 22px 14px;
+    box-shadow: 0 1px 0 rgba(33,27,18,0.04), 0 12px 32px -18px rgba(33,27,18,0.22);
+  }
+  .chart-head {
+    display: flex; align-items: baseline; gap: 12px;
+    margin-bottom: 6px;
+  }
+  .chart-title { font-size: 13.5px; font-weight: 600; }
+  .chart-unit { font-size: 12px; color: var(--ink-3); }
+  .legend { margin-left: auto; display: flex; gap: 16px; font-size: 12px; color: var(--ink-2); }
+  .chip { display: inline-block; width: 14px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+  .chart-card svg { display: block; width: 100%; height: auto; }
+  .chart-foot {
+    display: flex; gap: 18px; border-top: 1px solid var(--line);
+    margin-top: 10px; padding-top: 10px;
+    font-size: 11.5px; color: var(--ink-3);
+  }
+  .chart-foot b { color: var(--green-deep); font-weight: 600; }
+
+  /* ---------- stat strip ---------- */
+  .stats {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
+    margin-top: 40px;
+    border-top: 1px solid var(--line);
+    padding-top: 22px;
+  }
+  .stat .n {
+    font: 400 30px/1.1 Georgia, "Times New Roman", serif;
+    letter-spacing: -0.01em;
+  }
+  .stat .n span { font-size: 17px; color: var(--ink-2); }
+  .stat .l { font-size: 12px; color: var(--ink-3); margin-top: 5px; max-width: 26ch; }
+
+  /* ---------- soil horizon strip ---------- */
+  .horizon { margin-top: 34px; }
+  .horizon svg { display: block; width: 100%; height: auto; border-radius: 10px 10px 0 0; }
+
+  /* ---------- sections below hero ---------- */
+  section.method { background: #EAE4D6; border-top: 1px solid var(--line); padding: 72px 0; }
+  h2 { font: 400 34px/1.15 Georgia, serif; letter-spacing: -0.015em; margin-bottom: 34px; }
+  .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .col h3 { font-size: 15px; margin-bottom: 8px; }
+  .col .no {
+    font: 400 13px Georgia, serif; color: var(--accent);
+    display: block; margin-bottom: 10px;
+  }
+  .col p { font-size: 13.5px; color: var(--ink-2); }
+  section.reg { padding: 64px 0; }
+  .reg-row {
+    display: flex; gap: 40px; flex-wrap: wrap; align-items: baseline;
+    font: 400 17px Georgia, serif; color: var(--ink-2);
+  }
+  .reg-note { font-size: 12.5px; color: var(--ink-3); margin-top: 14px; }
+  footer {
+    border-top: 1px solid var(--line); padding: 28px 0 44px;
+    font-size: 12.5px; color: var(--ink-3);
+    display: flex; gap: 24px;
+  }
+  footer .mark { font-size: 15px; color: var(--ink); }
+  .footer-in { display: flex; gap: 24px; align-items: baseline; }
+
+  /* ---------- motion: scroll-driven only, identity at scrollY=0 ---------- */
+  @supports (animation-timeline: scroll()) {
+    .hero-copy {
+      animation: lag linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 100px 500px;
+    }
+    @keyframes lag { from { transform: translateY(0); } to { transform: translateY(128px); } }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-copy { animation: none; }
+  }
+
+  @media (max-width: 1080px) {
+    h1 { font-size: 52px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .cols { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 720px) {
+    .wrap { padding: 0 20px; }
+    .nav-in { height: 58px; gap: 16px; }
+    .nav-links { display: none; }
+    .nav-cta { font-size: 12.5px; padding: 7px 13px; }
+    .hero { padding-top: 28px; }
+    h1 { font-size: clamp(40px, 12vw, 52px); }
+    .hero-grid { gap: 28px; }
+    .cta-row { align-items: stretch; flex-direction: column; }
+    .btn { text-align: center; }
+    .chart-card { padding: 16px 14px 12px; overflow: hidden; }
+    .chart-head { align-items: flex-start; flex-wrap: wrap; }
+    .chart-unit { margin-left: auto; }
+    .legend { margin-left: 0; width: 100%; }
+    .chart-foot { display: grid; grid-template-columns: 1fr; gap: 5px; }
+    .stats { gap: 22px 16px; margin-top: 30px; }
+    .stat .n { font-size: 25px; }
+    .stat .n span { font-size: 14px; }
+    section.method { padding: 52px 0; }
+    section.reg { padding: 48px 0; }
+    h2 { font-size: 30px; }
+    .reg-row { gap: 16px 24px; }
+    .footer-in { align-items: flex-start; flex-direction: column; gap: 8px; }
+    .footer-in span:last-child { margin-left: 0 !important; }
+  }
+</style>
+<link rel="stylesheet" href="treatment.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="mark" href="#">pedon<span>.</span></a>
+    <div class="nav-links">
+      <a href="#platform">Platform</a>
+      <a href="#methodology">Methodology</a>
+      <a href="#registries">Registries</a>
+      <a href="#docs">Docs</a>
+    </div>
+    <a class="nav-cta" href="#pilot">Request a pilot</a>
+  </div>
+</nav>
+
+<header class="hero" id="platform">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">Soil carbon MRV</p>
+        <h1>Prove the carbon in <em>every hectare.</em></h1>
+        <p class="sub">Pedon turns 0–30&nbsp;cm core sampling, satellite spectroscopy and
+          Tier&nbsp;3 biogeochemical modelling into <b>audit-ready SOC stock estimates</b> —
+          with uncertainty you can defend at verification, not bury in a footnote.</p>
+        <div class="cta-row">
+          <a class="btn btn-1" href="#pilot">Request a pilot</a>
+          <a class="btn btn-2" href="#methodology">Read the methodology</a>
+        </div>
+        <p class="micro">Aligned with <b>VM0042 v2.1</b> and <b>CAR SEP v1.2</b> quantification
+          options · equivalence-tested against full resampling</p>
+      </div>
+
+      <figure class="chart-card" aria-label="Illustrative SOC stock, project versus baseline" data-synthetic="true">
+        <div class="chart-head">
+          <span class="chart-title">SOC stock, project vs counterfactual</span>
+          <span class="chart-unit">tC/ha · 0–30 cm</span>
+          <span class="legend">
+            <span><span class="chip" style="background:#157A47"></span>Project fields</span>
+            <span><span class="chip" style="background:#3E63B8"></span>Baseline</span>
+          </span>
+        </div>
+        <svg viewBox="0 0 620 300" role="img" aria-label="Illustrative line chart: project SOC rises from 37.9 to 43.7 tC per hectare between 2020 and 2026; modelled baseline declines slightly to 37.1. The 90 percent confidence interval narrows from plus or minus 1.8 to plus or minus 0.9 tC per hectare.">
+          <!-- gridlines -->
+          <g stroke="#E7E0D2" stroke-width="1">
+            <line x1="46" y1="28"  x2="600" y2="28"/>
+            <line x1="46" y1="88"  x2="600" y2="88"/>
+            <line x1="46" y1="148" x2="600" y2="148"/>
+            <line x1="46" y1="208" x2="600" y2="208"/>
+            <line x1="46" y1="268" x2="600" y2="268"/>
+          </g>
+          <!-- y labels: 46/43/40/37/34 mapped to 28/88/148/208/268 -->
+          <g font-size="11" fill="#8A7E6C" text-anchor="end">
+            <text x="38" y="32">46</text>
+            <text x="38" y="92">43</text>
+            <text x="38" y="152">40</text>
+            <text x="38" y="212">37</text>
+            <text x="38" y="272">34</text>
+          </g>
+          <!-- x labels -->
+          <g font-size="11" fill="#8A7E6C" text-anchor="middle">
+            <text x="60"  y="290">2020</text>
+            <text x="149" y="290">2021</text>
+            <text x="238" y="290">2022</text>
+            <text x="327" y="290">2023</text>
+            <text x="416" y="290">2024</text>
+            <text x="505" y="290">2025</text>
+            <text x="588" y="290">2026</text>
+          </g>
+          <!-- Geometry is generated from chartData below: y = 28 + (46-value)*20. -->
+          <path id="ci-band" fill="#157A47" opacity="0.12">
+            <title>90% CI, narrows from ±1.8 to ±0.9 tC/ha across three sampling rounds</title>
+          </path>
+          <!-- baseline (modelled counterfactual), dashed -->
+          <path id="baseline-line" fill="none" stroke="#3E63B8" stroke-width="2" stroke-dasharray="6 5">
+            <title>Modelled counterfactual: 37.9 to 37.1 tC/ha</title>
+          </path>
+          <!-- project line -->
+          <path id="project-line" fill="none" stroke="#157A47" stroke-width="2.5" stroke-linejoin="round">
+            <title>Project fields: 37.9 to 43.7 tC/ha</title>
+          </path>
+          <!-- sampling rounds -->
+          <g fill="#157A47" stroke="#FBF8F2" stroke-width="2">
+            <circle id="round-1" r="4.5"><title>Round 1 — 512 cores, 2021</title></circle>
+            <circle id="round-2" r="4.5"><title>Round 2 — 617 cores, 2023</title></circle>
+            <circle id="round-3" r="4.5"><title>Round 3 — 640 cores, 2025</title></circle>
+          </g>
+          <g font-size="10.5" fill="#5D5344" text-anchor="middle">
+            <text id="round-label-1">R1</text>
+            <text id="round-label-2">R2</text>
+            <text id="round-label-3">R3</text>
+          </g>
+          <!-- delta callout -->
+          <g>
+            <line id="delta-line" x1="588" x2="588" stroke="#C2571B" stroke-width="1.5" stroke-dasharray="2 3"/>
+            <rect x="436" y="52" width="168" height="40" rx="7" fill="#211B12"/>
+            <text x="450" y="69" font-size="12.5" fill="#F3EFE7" font-weight="600">+6.6 tC/ha vs baseline</text>
+            <text x="450" y="84" font-size="10.5" fill="#BFB49E">90% CI ±0.9 · issued at p50</text>
+          </g>
+        </svg>
+        <figcaption class="chart-foot">
+          <span>Aggregated across <b>61 projects</b></span>
+          <span>Allocation: stratified, compact-support kriging</span>
+          <span>Uncertainty deduction <b>−38%</b> vs default factors</span>
+        </figcaption>
+        <p class="scenario-note">Illustrative dataset for Pedon, a fictional company. Product figures are synthetic.</p>
+      </figure>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <p class="n">412,000<span> ha</span></p>
+        <p class="l">under active measurement across 14 countries</p>
+      </div>
+      <div class="stat">
+        <p class="n">1,769<span> cores</span></p>
+        <p class="l">across three illustrated sampling rounds, 0–30 cm</p>
+      </div>
+      <div class="stat">
+        <p class="n">9<span> methodologies</span></p>
+        <p class="l">VM0042, CAR SEP, EU CRCF-ready quantification</p>
+      </div>
+      <div class="stat">
+        <p class="n">±0.9<span> tC/ha</span></p>
+        <p class="l">median stock uncertainty after round 3, 90% CI</p>
+      </div>
+    </div>
+
+    <div class="horizon" aria-hidden="true">
+      <svg viewBox="0 0 1200 96">
+        <defs>
+          <pattern id="gr1" width="14" height="10" patternUnits="userSpaceOnUse">
+            <circle cx="3" cy="4" r="1" fill="rgba(243,239,231,0.16)"/>
+            <circle cx="10" cy="8" r="0.8" fill="rgba(243,239,231,0.10)"/>
+          </pattern>
+          <pattern id="gr2" width="18" height="12" patternUnits="userSpaceOnUse">
+            <circle cx="5" cy="6" r="1.1" fill="rgba(243,239,231,0.12)"/>
+            <circle cx="14" cy="3" r="0.8" fill="rgba(33,27,18,0.18)"/>
+          </pattern>
+        </defs>
+        <!-- horizons: O / A / B / C -->
+        <rect x="0" y="0"  width="1200" height="14" fill="#2A2119"/>
+        <rect x="0" y="14" width="1200" height="30" fill="#4A3826"/>
+        <rect x="0" y="14" width="1200" height="30" fill="url(#gr1)"/>
+        <rect x="0" y="44" width="1200" height="34" fill="#7A5A33"/>
+        <rect x="0" y="44" width="1200" height="34" fill="url(#gr2)"/>
+        <rect x="0" y="78" width="1200" height="18" fill="#9C7B4F"/>
+        <!-- depth ruler -->
+        <g font-size="10" fill="#F3EFE7" opacity="0.85">
+          <line x1="34" y1="0" x2="34" y2="96" stroke="#F3EFE7" stroke-width="1" opacity="0.5"/>
+          <text x="42" y="11">0 cm</text>
+          <text x="42" y="42">10</text>
+          <text x="42" y="74">20</text>
+          <text x="42" y="93">30</text>
+        </g>
+        <!-- core slots -->
+        <g fill="#F3EFE7" opacity="0.9">
+          <rect x="300" y="0" width="7" height="96" rx="3" opacity="0.35"/>
+          <rect x="640" y="0" width="7" height="96" rx="3" opacity="0.35"/>
+          <rect x="980" y="0" width="7" height="96" rx="3" opacity="0.35"/>
+        </g>
+        <g font-size="10" fill="#F3EFE7" opacity="0.75">
+          <text x="314" y="12">core 0417</text>
+          <text x="654" y="12">core 0982</text>
+          <text x="994" y="12">core 1204</text>
+        </g>
+        <text x="1188" y="90" font-size="10" fill="#F3EFE7" opacity="0.8" text-anchor="end">O–A–B–C horizons · bulk-density corrected · ISO 23400 handling</text>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section class="method" id="methodology">
+  <div class="wrap">
+    <h2>Measurement first. Modelling second.<br>Verification without surprises.</h2>
+    <div class="cols">
+      <div class="col">
+        <span class="no">01 — Sample</span>
+        <h3>Stratified coring, 0–30 cm</h3>
+        <p>Strata drawn from soil maps, management history and spectral covariates.
+           Stock accounting follows ISO 23400 scope; bulk density is measured,
+           not assumed — a material error source in soil programmes.</p>
+      </div>
+      <div class="col">
+        <span class="no">02 — Model</span>
+        <h3>Tier 3, calibrated per stratum</h3>
+        <p>A process model calibrated against your cores, not a global default.
+           Every parameter draw is retained, so the uncertainty you report is the
+           uncertainty the model actually has.</p>
+      </div>
+      <div class="col">
+        <span class="no">03 — Verify</span>
+        <h3>Audit-ready by construction</h3>
+        <p>Registry-formatted evidence packages: stratification maps, chain of
+           custody, calibration diagnostics, and the full uncertainty decomposition
+           your VVB will ask for anyway.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reg" id="registries">
+  <div class="wrap">
+    <h2>Built for the registries you already answer to.</h2>
+    <div class="reg-row">
+      <span>Verra · VM0042</span>
+      <span>Climate Action Reserve · SEP</span>
+      <span>Label Bas-Carbone</span>
+      <span>EU CRCF (draft)</span>
+      <span>Isometric SOC (observer)</span>
+    </div>
+    <p class="reg-note" id="docs">Methodology mappings maintained per protocol version — quantification
+       options, sampling minima and deduction schedules tracked as first-class data.</p>
+  </div>
+</section>
+
+<footer id="pilot">
+  <div class="wrap footer-in">
+    <span class="mark">pedon<span style="color:#157A47">.</span></span>
+    <span>Soil carbon, measured to registry grade.</span>
+    <span style="margin-left:auto">hello@pedon.example</span>
+  </div>
+</footer>
+
+<script>
+  // One auditable source for the illustrative values and their SVG geometry.
+  const chartData = {
+    x: [60, 149, 238, 327, 416, 505, 588],
+    project: [37.9, 38.5, 39.6, 40.8, 41.95, 42.85, 43.7],
+    baseline: [37.9, 37.8, 37.75, 37.65, 37.6, 37.4, 37.1],
+    ci90: [1.8, 1.6, 1.45, 1.25, 1.1, 1.0, 0.9],
+    rounds: [1, 3, 5]
+  };
+  const y = (value) => Number((28 + (46 - value) * 20).toFixed(2));
+  const line = (values) => values.map((value, i) =>
+    `${i ? "L" : "M"}${chartData.x[i]} ${y(value)}`).join(" ");
+  const upper = chartData.project.map((value, i) => value + chartData.ci90[i]);
+  const lower = chartData.project.map((value, i) => value - chartData.ci90[i]);
+  const band = line(upper) + " " + lower.map((value, i) => {
+    const j = lower.length - 1 - i;
+    return `L${chartData.x[j]} ${y(lower[j])}`;
+  }).join(" ") + " Z";
+
+  document.getElementById("project-line").setAttribute("d", line(chartData.project));
+  document.getElementById("baseline-line").setAttribute("d", line(chartData.baseline));
+  document.getElementById("ci-band").setAttribute("d", band);
+  chartData.rounds.forEach((dataIndex, i) => {
+    const circle = document.getElementById(`round-${i + 1}`);
+    const label = document.getElementById(`round-label-${i + 1}`);
+    circle.setAttribute("cx", chartData.x[dataIndex]);
+    circle.setAttribute("cy", y(chartData.project[dataIndex]));
+    label.setAttribute("x", chartData.x[dataIndex]);
+    label.setAttribute("y", y(chartData.project[dataIndex]) - 11);
+  });
+  const delta = document.getElementById("delta-line");
+  delta.setAttribute("y1", y(chartData.project.at(-1)));
+  delta.setAttribute("y2", y(chartData.baseline.at(-1)));
+</script>
+
+</body>
+</html>

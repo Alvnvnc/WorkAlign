@@ -1,0 +1,139 @@
+{
+  "_note": "Sumber pita aturan kepadatan detail. H = hero-only (chrome dipotong, F90). Grup model memakai PNG yang sama dengan VIS-01.",
+  "samples": [
+    {
+      "label": "H-alethia",
+      "png": "../VIS-01/capture/hero/H-alethia.png"
+    },
+    {
+      "label": "H-pachama",
+      "png": "../VIS-01/capture/hero/H-pachama.png"
+    },
+    {
+      "label": "H-watershed",
+      "png": "../VIS-01/capture/hero/H-watershed.png"
+    },
+    {
+      "label": "N1",
+      "png": "../BUILD-03/measure/N1.png"
+    },
+    {
+      "label": "N2",
+      "png": "../BUILD-03/measure/N2.png"
+    },
+    {
+      "label": "N3",
+      "png": "../BUILD-03/measure/N3.png"
+    },
+    {
+      "label": "N4",
+      "png": "../BUILD-03/runs/N4/render.png"
+    },
+    {
+      "label": "N5",
+      "png": "../BUILD-03/runs/N5/render.png"
+    },
+    {
+      "label": "R1",
+      "png": "../BUILD-03/measure/R1.png"
+    },
+    {
+      "label": "R2",
+      "png": "../BUILD-03/measure/R2.png"
+    },
+    {
+      "label": "R3",
+      "png": "../BUILD-03/measure/R3.png"
+    },
+    {
+      "label": "R4",
+      "png": "../BUILD-03/runs/R4/render.png"
+    },
+    {
+      "label": "R5",
+      "png": "../BUILD-03/runs/R5/render.png"
+    },
+    {
+      "label": "S1",
+      "png": "../BUILD-04/corpus/S1.png"
+    },
+    {
+      "label": "S2",
+      "png": "../BUILD-04/corpus/S2.png"
+    },
+    {
+      "label": "S3",
+      "png": "../BUILD-04/corpus/S3.png"
+    },
+    {
+      "label": "RC1",
+      "png": "../BUILD-05/runs/RC1/render.png"
+    },
+    {
+      "label": "RC2",
+      "png": "../BUILD-05/runs/RC2/render.png"
+    },
+    {
+      "label": "RC3",
+      "png": "../BUILD-05/runs/RC3/render.png"
+    },
+    {
+      "label": "RC4",
+      "png": "../BUILD-05/runs/RC4/render.png"
+    },
+    {
+      "label": "RC5",
+      "png": "../BUILD-05/runs/RC5/render.png"
+    },
+    {
+      "label": "X1",
+      "png": "../BUILD-03/runs/X1/render.png"
+    },
+    {
+      "label": "X2",
+      "png": "../BUILD-03/runs/X2/render.png"
+    },
+    {
+      "label": "X3",
+      "png": "../BUILD-03/runs/X3/render.png"
+    }
+  ],
+  "groups": {
+    "H": [
+      "H-alethia",
+      "H-pachama",
+      "H-watershed"
+    ],
+    "N": [
+      "N1",
+      "N2",
+      "N3",
+      "N4",
+      "N5"
+    ],
+    "R": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5"
+    ],
+    "S": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "RC": [
+      "RC1",
+      "RC2",
+      "RC3",
+      "RC4",
+      "RC5"
+    ],
+    "X": [
+      "X1",
+      "X2",
+      "X3"
+    ]
+  }
+}

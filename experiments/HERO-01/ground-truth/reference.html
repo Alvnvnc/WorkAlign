@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HERO-01 Reference</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: #ffffff; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  .hero {
+    position: relative;
+    width: 1440px;
+    height: 720px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background:
+      radial-gradient(52% 58% at 50% 0%, rgba(99, 102, 241, 0.09) 0%, rgba(255, 255, 255, 0) 72%),
+      #ffffff;
+  }
+  .container {
+    width: 768px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+    color: #475569;
+  }
+  .eyebrow .accent {
+    color: #6366f1;
+    font-weight: 600;
+  }
+  .heading {
+    margin-top: 24px;
+    font-size: 64px;
+    line-height: 68px;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: #0f172a;
+    max-width: 760px;
+  }
+  .description {
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 400;
+    color: #475569;
+    max-width: 620px;
+  }
+  .buttons {
+    margin-top: 32px;
+    display: flex;
+    gap: 12px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    padding: 0 24px;
+    border-radius: 10px;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .btn-primary {
+    background: #0f172a;
+    color: #ffffff;
+    border: 1px solid #0f172a;
+  }
+  .btn-secondary {
+    background: #ffffff;
+    color: #0f172a;
+    border: 1px solid #e2e8f0;
+  }
+  .metadata {
+    margin-top: 24px;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: #94a3b8;
+  }
+</style>
+</head>
+<body>
+  <section class="hero" data-el="section">
+    <div class="container" data-el="container">
+      <span class="eyebrow" data-el="eyebrow"><span class="accent">New</span> Workalign 2.0 is here</span>
+      <h1 class="heading" data-el="heading">Turn scattered work<br>into clear momentum</h1>
+      <p class="description" data-el="description">Workalign brings your tasks, docs, and decisions into one place, so your team always knows exactly what matters next.</p>
+      <div class="buttons" data-el="button-group">
+        <a class="btn btn-primary" href="#" data-el="primary-cta">Start free</a>
+        <a class="btn btn-secondary" href="#" data-el="secondary-cta">View demo</a>
+      </div>
+      <p class="metadata" data-el="metadata">No credit card required · Setup in minutes</p>
+    </div>
+  </section>
+</body>
+</html>

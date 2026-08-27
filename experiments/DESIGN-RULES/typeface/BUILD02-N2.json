@@ -1,0 +1,297 @@
+{
+  "label": "BUILD02-N2",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/BUILD-02/runs/N2/index.html",
+  "capturedAt": null,
+  "rules": {
+    "typeScale": {
+      "sizes": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        27,
+        30,
+        58
+      ],
+      "ratios": [
+        1.091,
+        1.083,
+        1.077,
+        1.071,
+        1.067,
+        1.063,
+        1.059,
+        1.056,
+        1.421,
+        1.111,
+        1.933
+      ],
+      "ratioSpread": 0.877,
+      "scaleFit": {
+        "ratio": 1.15,
+        "fit": 0.667,
+        "residual": 0.0325,
+        "identified": null,
+        "alsoFit": []
+      },
+      "areaShareBySize": {
+        "11": 0.002,
+        "12": 0.0166,
+        "13": 0.0351,
+        "14": 0.0022,
+        "15": 0.0081,
+        "16": 0.0211,
+        "17": 0.0009,
+        "18": 0.0603,
+        "19": 0.003,
+        "27": 0.0135,
+        "30": 0.0015,
+        "58": 0.1464
+      }
+    },
+    "spacing": {
+      "baseUnit": null,
+      "uniqueValues": [
+        2,
+        4,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        26,
+        28,
+        30,
+        34,
+        36,
+        40,
+        48,
+        64,
+        128
+      ],
+      "histogram": {
+        "2": 1,
+        "4": 6,
+        "8": 4,
+        "10": 6,
+        "12": 1,
+        "14": 1,
+        "16": 5,
+        "18": 2,
+        "20": 1,
+        "22": 1,
+        "26": 1,
+        "28": 2,
+        "30": 2,
+        "34": 1,
+        "36": 1,
+        "40": 1,
+        "48": 1,
+        "64": 1,
+        "128": 1
+      }
+    },
+    "colour": {
+      "bodyBg": "rgb(15, 26, 18)",
+      "palette": [
+        {
+          "color": "rgb(15, 26, 18)",
+          "areaShare": 0.975
+        },
+        {
+          "color": "rgba(20, 32, 22, 0.92)",
+          "areaShare": 0.0166
+        },
+        {
+          "color": "rgba(111, 155, 94, 0.14)",
+          "areaShare": 0.0068
+        },
+        {
+          "color": "rgba(111, 155, 94, 0.16)",
+          "areaShare": 0.0016
+        }
+      ],
+      "accentAreaShare": 0.059,
+      "accentChannel": "teks"
+    },
+    "radius": [
+      4,
+      6,
+      9,
+      10,
+      12,
+      20,
+      50,
+      999
+    ],
+    "tracking": [
+      {
+        "size": 11,
+        "emTracking": 0.02
+      },
+      {
+        "size": 12,
+        "emTracking": 0
+      },
+      {
+        "size": 13,
+        "emTracking": 0.0055
+      },
+      {
+        "size": 14,
+        "emTracking": 0
+      },
+      {
+        "size": 15,
+        "emTracking": 0
+      },
+      {
+        "size": 16,
+        "emTracking": 0
+      },
+      {
+        "size": 17,
+        "emTracking": 0.0224
+      },
+      {
+        "size": 18,
+        "emTracking": 0
+      },
+      {
+        "size": 19,
+        "emTracking": 0.02
+      },
+      {
+        "size": 27,
+        "emTracking": -0.01
+      },
+      {
+        "size": 30,
+        "emTracking": 0
+      },
+      {
+        "size": 58,
+        "emTracking": -0.015
+      }
+    ],
+    "typeface": {
+      "families": [
+        {
+          "name": "Segoe UI",
+          "areaShare": 0.9322
+        },
+        {
+          "name": "Arial",
+          "areaShare": 0.0678
+        }
+      ],
+      "displayFamily": "Segoe UI",
+      "displayStack": "\"Segoe UI\", \"Helvetica Neue\", Arial, sans-serif",
+      "bodyFamily": "Segoe UI",
+      "bodyStack": "\"Segoe UI\", \"Helvetica Neue\", Arial, sans-serif",
+      "paired": false,
+      "systemStackAreaShare": 0.9322,
+      "verdict": "stack sistem — tidak ada keputusan huruf"
+    },
+    "measureCharsPerLine": 57
+  },
+  "validity": {
+    "textElements": 36,
+    "textAreaShare": 0.3185,
+    "distinctSizes": 12,
+    "checks": [
+      {
+        "name": "halaman tidak kosong",
+        "ok": true,
+        "detail": "36 elemen teks (min 5)"
+      },
+      {
+        "name": "cukup area teks",
+        "ok": true,
+        "detail": "31.85% viewport (min 1.50%)"
+      },
+      {
+        "name": "cukup ragam ukuran",
+        "ok": true,
+        "detail": "12 ukuran (min 3)"
+      }
+    ],
+    "valid": true
+  },
+  "axes": {
+    "bespoke": {
+      "score": 4,
+      "max": 4,
+      "signals": [
+        {
+          "name": "font non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "42% ukuran font = default Tailwind"
+        },
+        {
+          "name": "spasi non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "47% nilai spasi unik = default Tailwind"
+        },
+        {
+          "name": "radius non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "radius: 4, 6, 9, 10, 12, 20, 50, 999px"
+        },
+        {
+          "name": "tracking optis",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "teks besar lebih rapat (Δ 0.021 em)"
+        }
+      ]
+    },
+    "coherent": {
+      "score": 2,
+      "max": 4,
+      "signals": [
+        {
+          "name": "skala geometrik",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "67% ukuran pada skala rasio 1.15"
+        },
+        {
+          "name": "ritme spasi",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "tidak ada unit dasar konsisten"
+        },
+        {
+          "name": "kehematan aksen",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "aksen (teks) menutupi 5.9% area"
+        },
+        {
+          "name": "measure terkendali",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "median ±57 karakter/baris"
+        }
+      ]
+    },
+    "verdict": "khas tapi kurang berisistem",
+    "stockShares": {
+      "font": 0.417,
+      "spacing": 0.474,
+      "radius": 0.375
+    }
+  }
+}

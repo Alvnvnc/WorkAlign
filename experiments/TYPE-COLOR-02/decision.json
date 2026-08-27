@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "status": "no_single_cell_selected",
+  "scope": "one judge, one specimen, project decision only",
+  "decoded_rankings": {
+    "coherence": ["t1c0", "t0c0", "t1c1", "t0c1"],
+    "readability": ["t0c0", "t1c0", "t0c1", "t1c1"]
+  },
+  "factor_patterns": {
+    "color": {
+      "result": "c0 ranked above c1 within both type treatments on both questions",
+      "candidate": "COLOR-03 arm A1"
+    },
+    "type": {
+      "coherence": "t1 editorial pair ranked above t0 UI sans under both colors",
+      "readability": "t0 UI sans ranked above t1 editorial pair under both colors"
+    },
+    "interaction_candidate": false,
+    "reason": "the preferred type direction did not flip between color systems"
+  },
+  "selection_rule": {
+    "required": "one cell wins coherence and does not lose readability",
+    "passed": false,
+    "reason": "t1c0 won coherence but ranked below t0c0 on readability"
+  },
+  "project_guidance": {
+    "body_ui": "Adwaita Sans remains the supported body/UI choice",
+    "data_code": "JetBrains Mono remains the technically verified data/code choice",
+    "display": "unresolved tradeoff: C059 for coherence versus Adwaita Sans for readability",
+    "color": "arm A1 is the one-specimen human preference candidate, not a universal result"
+  }
+}

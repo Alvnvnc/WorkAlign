@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Rimbun — pemantauan karbon tanah untuk perkebunan rakyat</title>
+<style>
+  :root{
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+    --r-sm: 5px;
+    --r-pill: 999px;
+  }
+
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background:var(--ground);
+    color:var(--ink);
+    font-family:'Adwaita Sans', sans-serif;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+
+  /* type scale — ratio 1.15, base 13 */
+  .fs-10{ font-size:10px; letter-spacing:0.14em; }
+  .fs-11{ font-size:11px; letter-spacing:0.12em; }
+  .fs-13{ font-size:13px; letter-spacing:0.08em; }
+  .fs-17{ font-size:17px; letter-spacing:0; }
+  .fs-26{ font-size:26px; letter-spacing:-0.015em; }
+  .fs-52{ font-size:52px; letter-spacing:-0.035em; }
+
+  section[data-el="section"]{
+    width:100%;
+    min-height:900px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:var(--ground);
+    position:relative;
+    overflow:hidden;
+  }
+
+  .container{
+    width:100%;
+    max-width:1200px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns: 1.05fr 1fr;
+    column-gap:54px;
+    align-items:center;
+    position:relative;
+  }
+
+  .copy{
+    display:flex;
+    flex-direction:column;
+  }
+
+  .dot{
+    display:inline-block;
+    width:6px;
+    height:6px;
+    border-radius:var(--r-pill);
+    background:var(--accent);
+    margin-right:12px;
+    vertical-align:middle;
+  }
+
+  p[data-el="eyebrow"]{
+    font-family:'Adwaita Sans', sans-serif;
+    color:var(--accent);
+    font-weight:600;
+    text-transform:uppercase;
+    margin:0 0 18px 0;
+    line-height:1;
+  }
+
+  h1[data-el="heading"]{
+    font-family:'C059', serif;
+    font-weight:600;
+    color:var(--ink);
+    line-height:1.08;
+    max-width:760px;
+    margin:0 0 24px 0;
+  }
+
+  p[data-el="description"]{
+    font-family:'Adwaita Sans', sans-serif;
+    color:var(--muted);
+    line-height:1.55;
+    max-width:420px;
+    margin:0 0 30px 0;
+  }
+
+  div[data-el="button-group"]{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:18px;
+    margin:0 0 42px 0;
+  }
+
+  .cta{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    font-family:'Adwaita Sans', sans-serif;
+    padding:18px 30px;
+    border-radius:var(--r-pill);
+    text-decoration:none;
+    line-height:1;
+    white-space:normal;
+  }
+
+  a[data-el="primary-cta"]{
+    background:var(--accent);
+    color:var(--ground);
+    font-weight:600;
+    border:1px solid var(--accent);
+  }
+
+  a[data-el="secondary-cta"]{
+    background:transparent;
+    color:var(--ink);
+    font-weight:500;
+    border:1px solid rgba(28,35,30,0.32);
+  }
+
+  div[data-el="metadata"]{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:flex-start;
+  }
+
+  .stat{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    padding:0 24px;
+    border-left:1px solid rgba(28,35,30,0.2);
+  }
+  .stat:first-child{
+    padding-left:0;
+    border-left:none;
+  }
+  .stat-value{
+    color:var(--ink);
+    font-weight:600;
+    line-height:1;
+  }
+  .stat-label{
+    color:var(--muted);
+    text-transform:uppercase;
+    line-height:1.3;
+  }
+
+  .art{
+    width:100%;
+    height:828px;
+    border-radius:var(--r-sm);
+    overflow:hidden;
+    background:rgb(46,48,40);
+    position:relative;
+  }
+  .art svg{
+    display:block;
+    width:100%;
+    height:100%;
+  }
+  .art text{
+    font-family:'Adwaita Sans', sans-serif;
+  }
+
+  @media (max-width: 900px){
+    .container{
+      grid-template-columns: 1fr;
+      row-gap:30px;
+    }
+    .art{ height:480px; }
+  }
+</style>
+</head>
+<body>
+
+<section data-el="section">
+  <div class="container" data-el="container">
+
+    <div class="copy">
+      <p class="fs-13" data-el="eyebrow"><span class="dot"></span>RIMBUN — PEMANTAUAN KARBON TANAH</p>
+
+      <h1 class="fs-52" data-el="heading">Karbon di tanah perkebunan rakyat, sekarang terukur dan bisa dipercaya.</h1>
+
+      <p class="fs-17" data-el="description">Rimbun memasang sensor tanah murah di lahan smallholder, mengubah pembacaan lapangan menjadi kredit karbon yang bisa diverifikasi — tanpa survei manual bertahun-tahun.</p>
+
+      <div data-el="button-group">
+        <a href="#" class="cta fs-17" data-el="primary-cta">Daftarkan Lahan Anda →</a>
+        <a href="#" class="cta fs-17" data-el="secondary-cta">Lihat Cara Kerja</a>
+      </div>
+
+      <div data-el="metadata">
+        <div class="stat">
+          <span class="stat-value fs-26">18.400</span>
+          <span class="stat-label fs-11">Hektare terpantau</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value fs-26">94%</span>
+          <span class="stat-label fs-11">Akurasi vs sampel lab</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value fs-26">6</span>
+          <span class="stat-label fs-11">Provinsi jaringan aktif</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 580 860" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="p-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+            <circle cx="3" cy="4" r="1.4" fill="rgba(243,240,233,0.5)"/>
+            <circle cx="11" cy="10" r="1.1" fill="rgba(243,240,233,0.35)"/>
+            <circle cx="7" cy="13" r="1.6" fill="rgba(176,74,30,0.45)"/>
+          </pattern>
+          <pattern id="p-hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+            <line x1="0" y1="0" x2="0" y2="12" stroke="rgba(243,240,233,0.22)" stroke-width="2"/>
+          </pattern>
+          <pattern id="p-rock" width="46" height="46" patternUnits="userSpaceOnUse">
+            <polygon points="4,10 14,4 22,12 16,22 6,20" fill="rgba(243,240,233,0.14)" stroke="rgba(15,17,13,0.55)" stroke-width="1"/>
+            <polygon points="28,26 40,22 44,34 34,40 26,36" fill="rgba(243,240,233,0.10)" stroke="rgba(15,17,13,0.5)" stroke-width="1"/>
+          </pattern>
+          <pattern id="p-grid" width="58" height="58" patternUnits="userSpaceOnUse">
+            <path d="M58 0H0V58" fill="none" stroke="rgba(243,240,233,0.16)" stroke-width="1" stroke-dasharray="1 4"/>
+            <rect x="0" y="0" width="6" height="6" fill="rgba(243,240,233,0.5)" stroke="rgba(28,35,30,0.6)" stroke-width="1"/>
+          </pattern>
+        </defs>
+
+        <rect x="0" y="0" width="580" height="860" fill="rgb(46,48,40)"/>
+
+        <!-- canopy row: perkebunan rakyat -->
+        <g stroke="rgb(74,78,58)" stroke-width="3">
+          <line x1="30" y1="70" x2="30" y2="46"/>
+          <line x1="100" y1="70" x2="100" y2="40"/>
+          <line x1="170" y1="70" x2="170" y2="48"/>
+          <line x1="240" y1="70" x2="240" y2="38"/>
+          <line x1="310" y1="70" x2="310" y2="46"/>
+          <line x1="380" y1="70" x2="380" y2="40"/>
+          <line x1="450" y1="70" x2="450" y2="48"/>
+          <line x1="520" y1="70" x2="520" y2="42"/>
+        </g>
+        <g fill="rgb(61,90,55)">
+          <circle cx="30" cy="40" r="13"/>
+          <circle cx="100" cy="33" r="15"/>
+          <circle cx="170" cy="41" r="13"/>
+          <circle cx="240" cy="31" r="16"/>
+          <circle cx="310" cy="40" r="13"/>
+          <circle cx="380" cy="33" r="15"/>
+          <circle cx="450" cy="41" r="13"/>
+          <circle cx="520" cy="35" r="14"/>
+        </g>
+
+        <line x1="0" y1="70" x2="580" y2="70" stroke="rgb(28,35,30)" stroke-width="2"/>
+
+        <!-- topsoil -->
+        <rect x="0" y="70" width="580" height="190" fill="rgb(52,58,44)"/>
+        <rect x="0" y="70" width="580" height="190" fill="url(#p-dots)"/>
+
+        <!-- subsoil -->
+        <rect x="0" y="260" width="580" height="300" fill="rgb(74,78,58)"/>
+        <rect x="0" y="260" width="580" height="300" fill="url(#p-hatch)"/>
+
+        <!-- bedrock -->
+        <rect x="0" y="560" width="580" height="300" fill="rgb(46,48,40)"/>
+        <rect x="0" y="560" width="580" height="300" fill="url(#p-rock)"/>
+
+        <!-- sensor grid overlay -->
+        <rect x="0" y="70" width="580" height="790" fill="url(#p-grid)"/>
+
+        <!-- horizon labels -->
+        <text x="14" y="92" class="fs-10" fill="rgba(243,240,233,0.88)">LAPISAN ATAS · TERKAYA KARBON</text>
+        <text x="14" y="282" class="fs-10" fill="rgba(243,240,233,0.8)">LAPISAN TENGAH</text>
+        <text x="14" y="582" class="fs-10" fill="rgba(243,240,233,0.75)">BATUAN INDUK</text>
+        <text x="14" y="826" class="fs-10" fill="rgba(243,240,233,0.72)">~1,4 JUTA TITIK DATA / TAHUN</text>
+
+        <!-- emphasised sensor node -->
+        <g stroke="rgb(176,74,30)" stroke-width="1.5">
+          <line x1="286" y1="175" x2="314" y2="175"/>
+          <line x1="300" y1="161" x2="300" y2="189"/>
+        </g>
+        <circle cx="300" cy="175" r="3" fill="rgb(176,74,30)"/>
+        <text x="318" y="171" class="fs-11" fill="rgb(243,240,233)">+2,4 tC/HA</text>
+        <text x="318" y="185" class="fs-10" fill="rgba(243,240,233,0.7)">NODE 014 · 0–30CM</text>
+      </svg>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

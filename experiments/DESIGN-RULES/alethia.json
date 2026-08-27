@@ -1,0 +1,312 @@
+{
+  "label": "alethia.earth (PRODUKSI, expert)",
+  "source": "https://www.alethia.earth/",
+  "capturedAt": null,
+  "rules": {
+    "typeScale": {
+      "sizes": [
+        8,
+        10,
+        12,
+        14,
+        15,
+        16,
+        18,
+        20,
+        24,
+        32,
+        40,
+        44,
+        56,
+        64,
+        72
+      ],
+      "ratios": [
+        1.25,
+        1.2,
+        1.167,
+        1.071,
+        1.067,
+        1.125,
+        1.111,
+        1.2,
+        1.333,
+        1.25,
+        1.1,
+        1.273,
+        1.143,
+        1.125
+      ],
+      "ratioSpread": 0.266,
+      "scaleFit": {
+        "ratio": 1.15,
+        "fit": 0.733
+      },
+      "areaShareBySize": {
+        "8": 0,
+        "10": 0,
+        "12": 0.0002,
+        "14": 0.0008,
+        "15": 0.0002,
+        "16": 0.0004,
+        "18": 0.0009,
+        "20": 0.0005,
+        "24": 0.0034,
+        "32": 0.001,
+        "40": 0.0075,
+        "44": 0.0023,
+        "56": 0.0042,
+        "64": 0.0037,
+        "72": 0.0082
+      }
+    },
+    "spacing": {
+      "baseUnit": null,
+      "uniqueValues": [
+        6,
+        7,
+        8,
+        10,
+        12,
+        16,
+        18,
+        20,
+        24,
+        28,
+        30,
+        32,
+        40,
+        48,
+        56,
+        64,
+        72,
+        80,
+        104,
+        120,
+        141,
+        144,
+        200
+      ],
+      "histogram": {
+        "6": 34,
+        "7": 2,
+        "8": 23,
+        "10": 77,
+        "12": 16,
+        "16": 16,
+        "18": 7,
+        "20": 27,
+        "24": 6,
+        "28": 1,
+        "30": 1,
+        "32": 12,
+        "40": 13,
+        "48": 4,
+        "56": 1,
+        "64": 4,
+        "72": 1,
+        "80": 1,
+        "104": 1,
+        "120": 5,
+        "141": 2,
+        "144": 1,
+        "200": 4
+      }
+    },
+    "colour": {
+      "bodyBg": "rgb(15, 31, 16)",
+      "palette": [
+        {
+          "color": "rgb(15, 31, 16)",
+          "areaShare": 0.6425
+        },
+        {
+          "color": "rgb(245, 244, 242)",
+          "areaShare": 0.1135
+        },
+        {
+          "color": "rgb(32, 15, 133)",
+          "areaShare": 0.0809
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "areaShare": 0.0552
+        },
+        {
+          "color": "rgb(0, 0, 0)",
+          "areaShare": 0.0471
+        },
+        {
+          "color": "rgb(130, 130, 130)",
+          "areaShare": 0.0366
+        },
+        {
+          "color": "rgb(15, 15, 15)",
+          "areaShare": 0.0202
+        },
+        {
+          "color": "rgb(198, 241, 157)",
+          "areaShare": 0.0012
+        },
+        {
+          "color": "rgb(204, 131, 67)",
+          "areaShare": 0.001
+        },
+        {
+          "color": "rgb(232, 171, 65)",
+          "areaShare": 0.0003
+        }
+      ],
+      "accentAreaShare": 0.0846,
+      "accentChannel": "latar"
+    },
+    "radius": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      12,
+      14,
+      16,
+      24,
+      36,
+      53,
+      56,
+      99,
+      100,
+      999
+    ],
+    "tracking": [
+      {
+        "size": 8,
+        "emTracking": 0
+      },
+      {
+        "size": 10,
+        "emTracking": 0
+      },
+      {
+        "size": 12,
+        "emTracking": 0
+      },
+      {
+        "size": 14,
+        "emTracking": -0.0043
+      },
+      {
+        "size": 15,
+        "emTracking": 0
+      },
+      {
+        "size": 16,
+        "emTracking": 0
+      },
+      {
+        "size": 18,
+        "emTracking": -0.014
+      },
+      {
+        "size": 20,
+        "emTracking": -0.02
+      },
+      {
+        "size": 24,
+        "emTracking": -0.04
+      },
+      {
+        "size": 32,
+        "emTracking": -0.02
+      },
+      {
+        "size": 40,
+        "emTracking": -0.03
+      },
+      {
+        "size": 44,
+        "emTracking": -0.05
+      },
+      {
+        "size": 56,
+        "emTracking": -0.05
+      },
+      {
+        "size": 64,
+        "emTracking": -0.05
+      },
+      {
+        "size": 72,
+        "emTracking": -0.05
+      }
+    ],
+    "measureCharsPerLine": 61
+  },
+  "axes": {
+    "bespoke": {
+      "score": 4,
+      "max": 4,
+      "signals": [
+        {
+          "name": "font non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "47% ukuran font = default Tailwind"
+        },
+        {
+          "name": "spasi non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "44% nilai spasi unik = default Tailwind"
+        },
+        {
+          "name": "radius non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "radius: 3, 4, 5, 6, 8, 12, 14, 16…px"
+        },
+        {
+          "name": "tracking optis",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "teks besar lebih rapat (Δ 0.0391 em)"
+        }
+      ]
+    },
+    "coherent": {
+      "score": 2,
+      "max": 4,
+      "signals": [
+        {
+          "name": "skala geometrik",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "73% ukuran pada skala rasio 1.15"
+        },
+        {
+          "name": "ritme spasi",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "tidak ada unit dasar konsisten"
+        },
+        {
+          "name": "kehematan aksen",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "aksen (latar) menutupi 8.46% area"
+        },
+        {
+          "name": "measure terkendali",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "median ±61 karakter/baris"
+        }
+      ]
+    },
+    "verdict": "khas tapi kurang berisistem",
+    "stockShares": {
+      "font": 0.467,
+      "spacing": 0.435,
+      "radius": 0.4
+    }
+  }
+}

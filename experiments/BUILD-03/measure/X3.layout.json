@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(44, 33, 23)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(44, 33, 23)",
+      "textAlign": "start"
+    },
+    "text": "KATERING KANTOR HARIAN Makan siang kantor, matang setiap hari tanpa ribet dapur Pinggan mengantar masakan rumahan hangat"
+  },
+  "container": {
+    "box": {
+      "x": 100,
+      "y": 9,
+      "width": 1240,
+      "height": 882
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(44, 33, 23)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(44, 33, 23)",
+      "textAlign": "start"
+    },
+    "text": "KATERING KANTOR HARIAN Makan siang kantor, matang setiap hari tanpa ribet dapur Pinggan mengantar masakan rumahan hangat"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 148,
+      "y": 109,
+      "width": 257,
+      "height": 34
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "700",
+      "lineHeight": "normal",
+      "color": "rgb(165, 64, 31)",
+      "backgroundColor": "rgb(255, 250, 243)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(44, 33, 23, 0.12)",
+      "textAlign": "start"
+    },
+    "text": "KATERING KANTOR HARIAN"
+  },
+  "heading": {
+    "box": {
+      "x": 148,
+      "y": 169,
+      "width": 620,
+      "height": 181
+    },
+    "styles": {
+      "fontSize": "56px",
+      "fontWeight": "800",
+      "lineHeight": "60.48px",
+      "color": "rgb(44, 33, 23)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(44, 33, 23)",
+      "textAlign": "start"
+    },
+    "text": "Makan siang kantor, matang setiap hari tanpa ribet dapur"
+  },
+  "description": {
+    "box": {
+      "x": 148,
+      "y": 374,
+      "width": 520,
+      "height": 122
+    },
+    "styles": {
+      "fontSize": "19px",
+      "fontWeight": "400",
+      "lineHeight": "30.4px",
+      "color": "rgb(90, 76, 60)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(90, 76, 60)",
+      "textAlign": "start"
+    },
+    "text": "Pinggan mengantar masakan rumahan hangat langsung ke kantor kecil Anda, setiap hari kerja. Menu bergilir, porsi pas, dan"
+  },
+  "button-group": {
+    "box": {
+      "x": 148,
+      "y": 536,
+      "width": 468,
+      "height": 52
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(44, 33, 23)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(44, 33, 23)",
+      "textAlign": "start"
+    },
+    "text": "Coba 3 Hari Gratis Lihat Menu Minggu Ini"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 148,
+      "y": 537,
+      "width": 228,
+      "height": 50
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "lineHeight": "normal",
+      "color": "rgb(255, 250, 243)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "12px",
+      "border": "0px none rgb(255, 250, 243)",
+      "textAlign": "center"
+    },
+    "text": "Coba 3 Hari Gratis"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 394,
+      "y": 536,
+      "width": 223,
+      "height": 52
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "lineHeight": "normal",
+      "color": "rgb(44, 33, 23)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "12px",
+      "border": "1px solid rgba(44, 33, 23, 0.12)",
+      "textAlign": "center"
+    },
+    "text": "Lihat Menu Minggu Ini"
+  },
+  "metadata": {
+    "box": {
+      "x": 148,
+      "y": 636,
+      "width": 620,
+      "height": 155
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(44, 33, 23)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "140+ kantor berlangganan tiap bulan 4.8/5 dari 960 ulasan pelanggan 98% pesanan tiba sebelum 11.30"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

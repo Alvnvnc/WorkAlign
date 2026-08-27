@@ -1,0 +1,698 @@
+{
+  "t-navigate-the-lunar-surface-a": {
+    "pos": "static",
+    "role": "text",
+    "label": "navigate the lunar surface and explore t",
+    "samples": [
+      {
+        "y": 0,
+        "i": 0,
+        "x": 408,
+        "vy": 504,
+        "w": 624,
+        "h": 44,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 312,
+        "oy": 22
+      }
+    ]
+  },
+  "t-21hrs-on-the": {
+    "pos": "static",
+    "role": "text",
+    "label": "21hrs on the",
+    "samples": [
+      {
+        "y": 0,
+        "i": 1,
+        "x": 600.015625,
+        "vy": 185.20001220703125,
+        "w": 239.96875,
+        "h": 31,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 119.984,
+        "oy": 15.5
+      }
+    ]
+  },
+  "t-apollo-11": {
+    "pos": "static",
+    "role": "text",
+    "label": "apollo 11",
+    "samples": [
+      {
+        "y": 0,
+        "i": 2,
+        "x": 200,
+        "vy": 526,
+        "w": 208,
+        "h": 22,
+        "op": 0.4,
+        "ownOp": 0.4,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 104,
+        "oy": 11
+      }
+    ]
+  },
+  "t-1969": {
+    "pos": "static",
+    "role": "text",
+    "label": "1969",
+    "samples": [
+      {
+        "y": 0,
+        "i": 3,
+        "x": 1032,
+        "vy": 526,
+        "w": 208,
+        "h": 22,
+        "op": 0.4,
+        "ownOp": 0.4,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 104,
+        "oy": 11
+      }
+    ]
+  },
+  "t-mission": {
+    "pos": "relative",
+    "role": "text",
+    "label": "mission",
+    "samples": [
+      {
+        "y": 0,
+        "i": 4,
+        "x": 200,
+        "vy": 513,
+        "w": 208,
+        "h": 13,
+        "op": 0.6,
+        "ownOp": 0.6,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 104,
+        "oy": 6.5
+      }
+    ]
+  },
+  "t-year": {
+    "pos": "relative",
+    "role": "text",
+    "label": "year",
+    "samples": [
+      {
+        "y": 0,
+        "i": 5,
+        "x": 1032,
+        "vy": 513,
+        "w": 208,
+        "h": 13,
+        "op": 0.6,
+        "ownOp": 0.6,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 104,
+        "oy": 6.5
+      }
+    ]
+  },
+  "t-best-experienced-with-sound": {
+    "pos": "absolute",
+    "role": "text",
+    "label": "best experienced with sound",
+    "samples": [
+      {
+        "y": 0,
+        "i": 6,
+        "x": 637.640625,
+        "vy": 822,
+        "w": 164.703125,
+        "h": 13,
+        "op": 0.3,
+        "ownOp": 0.3,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 82.3516,
+        "oy": 6.5
+      }
+    ]
+  },
+  "t-scroll-to-land": {
+    "pos": "absolute",
+    "role": "text",
+    "label": "scroll to land",
+    "samples": [
+      {
+        "y": 0,
+        "i": 7,
+        "x": 668.6171875,
+        "vy": 730.5,
+        "w": 102.765625,
+        "h": 15,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": -51.3828,
+        "f": -7.5,
+        "ox": 51.3828,
+        "oy": 7.5
+      }
+    ]
+  },
+  "m-canvas": {
+    "pos": "absolute",
+    "role": "media",
+    "label": "canvas-",
+    "samples": [
+      {
+        "y": 0,
+        "i": 8,
+        "x": 0,
+        "vy": 0,
+        "w": 1440,
+        "h": 900,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 720,
+        "oy": 450
+      }
+    ]
+  },
+  "m-svg": {
+    "pos": "absolute",
+    "role": "media",
+    "label": "svg-",
+    "samples": [
+      {
+        "y": 0,
+        "i": 9,
+        "x": 626,
+        "vy": 708,
+        "w": 188,
+        "h": 60,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 94,
+        "oy": 30
+      }
+    ]
+  },
+  "m-canvas-2": {
+    "pos": "absolute",
+    "role": "media",
+    "label": "canvas-",
+    "samples": [
+      {
+        "y": 0,
+        "i": 10,
+        "x": 70,
+        "vy": 30,
+        "w": 30,
+        "h": 30,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 15,
+        "oy": 15
+      }
+    ]
+  },
+  "m-canvas-3": {
+    "pos": "absolute",
+    "role": "media",
+    "label": "canvas-",
+    "samples": [
+      {
+        "y": 0,
+        "i": 11,
+        "x": 110,
+        "vy": 30,
+        "w": 30,
+        "h": 30,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 15,
+        "oy": 15
+      }
+    ]
+  },
+  "m-canvas-4": {
+    "pos": "absolute",
+    "role": "media",
+    "label": "canvas-",
+    "samples": [
+      {
+        "y": 0,
+        "i": 12,
+        "x": 30,
+        "vy": 30,
+        "w": 30,
+        "h": 30,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 15,
+        "oy": 15
+      }
+    ]
+  },
+  "m-svg-2": {
+    "pos": "static",
+    "role": "media",
+    "label": "svg-",
+    "samples": [
+      {
+        "y": 0,
+        "i": 13,
+        "x": 72,
+        "vy": 32,
+        "w": 26,
+        "h": 26,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 13,
+        "oy": 13
+      }
+    ]
+  },
+  "m-svg-3": {
+    "pos": "static",
+    "role": "media",
+    "label": "svg-",
+    "samples": [
+      {
+        "y": 0,
+        "i": 14,
+        "x": 112,
+        "vy": 32,
+        "w": 26,
+        "h": 26,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 13,
+        "oy": 13
+      }
+    ]
+  },
+  "m-svg-4": {
+    "pos": "static",
+    "role": "media",
+    "label": "svg-",
+    "samples": [
+      {
+        "y": 0,
+        "i": 15,
+        "x": 32,
+        "vy": 32,
+        "w": 26,
+        "h": 26,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 13,
+        "oy": 13
+      }
+    ]
+  },
+  "m-svg-5": {
+    "pos": "absolute",
+    "role": "media",
+    "label": "svg-",
+    "samples": [
+      {
+        "y": 0,
+        "i": 16,
+        "x": 620,
+        "vy": 702,
+        "w": 15,
+        "h": 15,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 7.5,
+        "oy": 7.5
+      }
+    ]
+  },
+  "m-svg-6": {
+    "pos": "absolute",
+    "role": "media",
+    "label": "svg-",
+    "samples": [
+      {
+        "y": 0,
+        "i": 17,
+        "x": 805,
+        "vy": 702,
+        "w": 15,
+        "h": 15,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 7.5,
+        "oy": 7.5
+      }
+    ]
+  },
+  "m-svg-7": {
+    "pos": "absolute",
+    "role": "media",
+    "label": "svg-",
+    "samples": [
+      {
+        "y": 0,
+        "i": 18,
+        "x": 805,
+        "vy": 759,
+        "w": 15,
+        "h": 15,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 7.5,
+        "oy": 7.5
+      }
+    ]
+  },
+  "m-svg-8": {
+    "pos": "absolute",
+    "role": "media",
+    "label": "svg-",
+    "samples": [
+      {
+        "y": 0,
+        "i": 19,
+        "x": 620,
+        "vy": 759,
+        "w": 15,
+        "h": 15,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 7.5,
+        "oy": 7.5
+      }
+    ]
+  },
+  "m-svg-9": {
+    "pos": "static",
+    "role": "media",
+    "label": "svg-",
+    "samples": [
+      {
+        "y": 0,
+        "i": 20,
+        "x": 120.5,
+        "vy": 40,
+        "w": 9,
+        "h": 10,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 4.5,
+        "oy": 5
+      }
+    ]
+  },
+  "c-div-21hrs-on-the": {
+    "pos": "relative",
+    "role": "carrier",
+    "label": "div-21hrs-on-the",
+    "samples": [
+      {
+        "y": 0,
+        "i": 21,
+        "x": 0,
+        "vy": 185.20001220703125,
+        "w": 1440,
+        "h": 331,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": 0,
+        "f": -264.8,
+        "ox": 720,
+        "oy": 165.5
+      }
+    ]
+  },
+  "c-div-0hr-21hr-gal": {
+    "pos": "absolute",
+    "role": "carrier",
+    "label": "div-0hr-21hr-gal",
+    "samples": [
+      {
+        "y": 0,
+        "i": 22,
+        "x": 185,
+        "vy": 806,
+        "w": 1070,
+        "h": 82,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": -535,
+        "f": 0,
+        "ox": 535,
+        "oy": 41
+      }
+    ]
+  },
+  "c-div-mission-apol": {
+    "pos": "absolute",
+    "role": "carrier",
+    "label": "div-mission-apol",
+    "samples": [
+      {
+        "y": 0,
+        "i": 23,
+        "x": 200,
+        "vy": 504,
+        "w": 1040,
+        "h": 76,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": -520,
+        "f": 0,
+        "ox": 520,
+        "oy": 38
+      }
+    ]
+  },
+  "c-div-x": {
+    "pos": "absolute",
+    "role": "carrier",
+    "label": "div-x",
+    "samples": [
+      {
+        "y": 0,
+        "i": 24,
+        "x": 1280,
+        "vy": 10,
+        "w": 150,
+        "h": 150,
+        "op": 0.4,
+        "ownOp": 0.4,
+        "cv": true,
+        "a": 0,
+        "b": 1,
+        "e": 0,
+        "f": 0,
+        "ox": 75,
+        "oy": 75
+      }
+    ]
+  },
+  "c-div-x-2": {
+    "pos": "absolute",
+    "role": "carrier",
+    "label": "div-x",
+    "samples": [
+      {
+        "y": 0,
+        "i": 25,
+        "x": 10,
+        "vy": 740,
+        "w": 150,
+        "h": 150,
+        "op": 0.4,
+        "ownOp": 0.4,
+        "cv": true,
+        "a": 0,
+        "b": -1,
+        "e": 0,
+        "f": 0,
+        "ox": 75,
+        "oy": 75
+      }
+    ]
+  },
+  "c-div-x-3": {
+    "pos": "absolute",
+    "role": "carrier",
+    "label": "div-x",
+    "samples": [
+      {
+        "y": 0,
+        "i": 26,
+        "x": 1280,
+        "vy": 740,
+        "w": 150,
+        "h": 150,
+        "op": 0.4,
+        "ownOp": 0.4,
+        "cv": true,
+        "a": -1,
+        "b": 0,
+        "e": 0,
+        "f": 0,
+        "ox": 75,
+        "oy": 75
+      }
+    ]
+  },
+  "c-div-scroll-to-la": {
+    "pos": "absolute",
+    "role": "carrier",
+    "label": "div-scroll-to-la",
+    "samples": [
+      {
+        "y": 0,
+        "i": 27,
+        "x": 570,
+        "vy": 702,
+        "w": 300,
+        "h": 72,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": -150,
+        "f": -36,
+        "ox": 150,
+        "oy": 36
+      }
+    ]
+  },
+  "c-div-x-4": {
+    "pos": "absolute",
+    "role": "carrier",
+    "label": "div-x",
+    "samples": [
+      {
+        "y": 0,
+        "i": 28,
+        "x": 120.5,
+        "vy": 40,
+        "w": 9,
+        "h": 10,
+        "op": 1,
+        "ownOp": 1,
+        "cv": true,
+        "a": 1,
+        "b": 0,
+        "e": -4.5,
+        "f": -5,
+        "ox": 4.5,
+        "oy": 5
+      }
+    ]
+  }
+}

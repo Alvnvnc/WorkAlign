@@ -1,0 +1,471 @@
+{
+ "_apa": "Kunci buta JUDGE-03. Dikunci SEBELUM hakim jalan. Hakim tidak pernah melihat berkas ini.",
+ "_benih": "JUDGE-03-provenans-20260809",
+ "_ulanganTestRetest": "hakim A dijalankan dua kali dengan urutan identik",
+ "kunci": {
+  "G01": {
+   "sumber": "TASTE-01/capture-v3/neg/fintechx-wbs.png",
+   "nama": "fintechx-wbs",
+   "provenans": "T"
+  },
+  "G02": {
+   "sumber": "TASTE-01/capture-v3/neg/strand.png",
+   "nama": "strand",
+   "provenans": "T"
+  },
+  "G03": {
+   "sumber": "TASTE-01/capture-v3/neg/scaleflow.png",
+   "nama": "scaleflow",
+   "provenans": "T"
+  },
+  "G04": {
+   "sumber": "TASTE-01/capture-v3/neg/antaris.png",
+   "nama": "antaris",
+   "provenans": "T"
+  },
+  "G05": {
+   "sumber": "TASTE-01/capture-v3/neg/lateral.png",
+   "nama": "lateral",
+   "provenans": "T"
+  },
+  "G06": {
+   "sumber": "TASTE-01/capture-v3/pos/pachama.png",
+   "nama": "pachama",
+   "provenans": "H"
+  },
+  "G07": {
+   "sumber": "TASTE-01/capture-v3/neg/jet.png",
+   "nama": "jet",
+   "provenans": "T"
+  },
+  "G08": {
+   "sumber": "TASTE-01/capture-v3/pos/patch.png",
+   "nama": "patch",
+   "provenans": "H"
+  },
+  "G09": {
+   "sumber": "TASTE-01/capture-v3/neg/appminimal.png",
+   "nama": "appminimal",
+   "provenans": "T"
+  },
+  "G10": {
+   "sumber": "TASTE-01/capture-v3/neg/sunbeam.png",
+   "nama": "sunbeam",
+   "provenans": "T"
+  },
+  "G11": {
+   "sumber": "TASTE-01/capture-v3/pos/isometric.png",
+   "nama": "isometric",
+   "provenans": "H"
+  },
+  "G12": {
+   "sumber": "TASTE-01/capture-v3/neg/reson.png",
+   "nama": "reson",
+   "provenans": "T"
+  },
+  "G13": {
+   "sumber": "TASTE-01/capture-v3/neg/salix.png",
+   "nama": "salix",
+   "provenans": "T"
+  },
+  "G14": {
+   "sumber": "TASTE-01/capture-v3/pos/varaha.png",
+   "nama": "varaha",
+   "provenans": "H"
+  },
+  "G15": {
+   "sumber": "TASTE-01/capture-v3/pos/sylvera.png",
+   "nama": "sylvera",
+   "provenans": "H"
+  },
+  "G16": {
+   "sumber": "TASTE-01/capture-v3/neg/planar-saas-software-template.png",
+   "nama": "planar-saas-software-template",
+   "provenans": "T"
+  },
+  "G17": {
+   "sumber": "TASTE-01/capture-v3/neg/hypersonic.png",
+   "nama": "hypersonic",
+   "provenans": "T"
+  },
+  "G18": {
+   "sumber": "TASTE-01/capture-v3/pos/alethia.png",
+   "nama": "alethia",
+   "provenans": "H"
+  },
+  "G19": {
+   "sumber": "TASTE-01/capture-v3/pos/persefoni.png",
+   "nama": "persefoni",
+   "provenans": "H"
+  },
+  "G20": {
+   "sumber": "TASTE-01/capture-v3/neg/perpetualx.png",
+   "nama": "perpetualx",
+   "provenans": "T"
+  },
+  "G21": {
+   "sumber": "TASTE-01/capture-v3/pos/regrow.png",
+   "nama": "regrow",
+   "provenans": "H"
+  },
+  "G22": {
+   "sumber": "TASTE-01/capture-v3/pos/watershed.png",
+   "nama": "watershed",
+   "provenans": "H"
+  },
+  "G23": {
+   "sumber": "TASTE-01/capture-v3/neg/swiper-fintech.png",
+   "nama": "swiper-fintech",
+   "provenans": "T"
+  },
+  "G24": {
+   "sumber": "TASTE-01/capture-v3/neg/makro.png",
+   "nama": "makro",
+   "provenans": "T"
+  },
+  "G25": {
+   "sumber": "TASTE-01/capture-v3/pos/sweep.png",
+   "nama": "sweep",
+   "provenans": "H"
+  },
+  "G26": {
+   "sumber": "TASTE-01/capture-v3/neg/zenvix.png",
+   "nama": "zenvix",
+   "provenans": "T"
+  },
+  "G27": {
+   "sumber": "TASTE-01/capture-v3/neg/slate-template.png",
+   "nama": "slate-template",
+   "provenans": "T"
+  },
+  "G28": {
+   "sumber": "TASTE-01/capture-v3/neg/openlist.png",
+   "nama": "openlist",
+   "provenans": "T"
+  },
+  "G29": {
+   "sumber": "TASTE-01/capture-v3/neg/calories.png",
+   "nama": "calories",
+   "provenans": "T"
+  },
+  "G30": {
+   "sumber": "TASTE-01/capture-v3/pos/charm.png",
+   "nama": "charm",
+   "provenans": "H"
+  },
+  "G31": {
+   "sumber": "TASTE-01/capture-v3/neg/drospecta.png",
+   "nama": "drospecta",
+   "provenans": "T"
+  },
+  "G32": {
+   "sumber": "TASTE-01/capture-v3/neg/verseo.png",
+   "nama": "verseo",
+   "provenans": "T"
+  },
+  "G33": {
+   "sumber": "TASTE-01/capture-v3/neg/corekits.png",
+   "nama": "corekits",
+   "provenans": "T"
+  },
+  "G34": {
+   "sumber": "TASTE-01/capture-v3/neg/agenio.png",
+   "nama": "agenio",
+   "provenans": "T"
+  },
+  "G35": {
+   "sumber": "TASTE-01/capture-v3/neg/saazai.png",
+   "nama": "saazai",
+   "provenans": "T"
+  },
+  "G36": {
+   "sumber": "TASTE-01/capture-v3/neg/qarin.png",
+   "nama": "qarin",
+   "provenans": "T"
+  },
+  "G37": {
+   "sumber": "TASTE-01/capture-v3/pos/perennial.png",
+   "nama": "perennial",
+   "provenans": "H"
+  },
+  "G38": {
+   "sumber": "TASTE-01/capture-v3/neg/kero-ai.png",
+   "nama": "kero-ai",
+   "provenans": "T"
+  },
+  "G39": {
+   "sumber": "TASTE-01/capture-v3/neg/mobiapp.png",
+   "nama": "mobiapp",
+   "provenans": "T"
+  },
+  "G40": {
+   "sumber": "TASTE-01/capture-v3/neg/spenth.png",
+   "nama": "spenth",
+   "provenans": "T"
+  },
+  "G41": {
+   "sumber": "TASTE-01/capture-v3/neg/payer.png",
+   "nama": "payer",
+   "provenans": "T"
+  },
+  "G42": {
+   "sumber": "TASTE-01/capture-v3/pos/boomitra.png",
+   "nama": "boomitra",
+   "provenans": "H"
+  },
+  "G43": {
+   "sumber": "TASTE-01/capture-v3/neg/agen-ai.png",
+   "nama": "agen-ai",
+   "provenans": "T"
+  },
+  "G44": {
+   "sumber": "TASTE-01/capture-v3/pos/agreena.png",
+   "nama": "agreena",
+   "provenans": "H"
+  },
+  "G45": {
+   "sumber": "TASTE-01/capture-v3/neg/monoshift.png",
+   "nama": "monoshift",
+   "provenans": "T"
+  },
+  "G46": {
+   "sumber": "TASTE-01/capture-v3/neg/qorvia.png",
+   "nama": "qorvia",
+   "provenans": "T"
+  },
+  "G47": {
+   "sumber": "TASTE-01/capture-v3/neg/lynai.png",
+   "nama": "lynai",
+   "provenans": "T"
+  },
+  "G48": {
+   "sumber": "TASTE-01/capture-v3/pos/cur8.png",
+   "nama": "cur8",
+   "provenans": "H"
+  },
+  "G49": {
+   "sumber": "TASTE-01/capture-v3/neg/orchestrix.png",
+   "nama": "orchestrix",
+   "provenans": "T"
+  },
+  "G50": {
+   "sumber": "TASTE-01/capture-v3/pos/terraformation.png",
+   "nama": "terraformation",
+   "provenans": "H"
+  },
+  "G51": {
+   "sumber": "TASTE-01/capture-v3/neg/vslelevate.png",
+   "nama": "vslelevate",
+   "provenans": "T"
+  },
+  "G52": {
+   "sumber": "TASTE-01/capture-v3/neg/astracon.png",
+   "nama": "astracon",
+   "provenans": "T"
+  },
+  "G53": {
+   "sumber": "TASTE-01/capture-v3/neg/dreelio.png",
+   "nama": "dreelio",
+   "provenans": "T"
+  },
+  "G54": {
+   "sumber": "TASTE-01/capture-v3/pos/greenly.png",
+   "nama": "greenly",
+   "provenans": "H"
+  },
+  "G55": {
+   "sumber": "TASTE-01/capture-v3/neg/payflowio.png",
+   "nama": "payflowio",
+   "provenans": "T"
+  },
+  "G56": {
+   "sumber": "TASTE-01/capture-v3/neg/waitlistkit.png",
+   "nama": "waitlistkit",
+   "provenans": "T"
+  },
+  "G57": {
+   "sumber": "TASTE-01/capture-v3/neg/finsaro.png",
+   "nama": "finsaro",
+   "provenans": "T"
+  }
+ },
+ "urutanPerHakim": {
+  "A": [
+   "G18",
+   "G49",
+   "G10",
+   "G23",
+   "G47",
+   "G42",
+   "G03",
+   "G31",
+   "G05",
+   "G52",
+   "G50",
+   "G20",
+   "G11",
+   "G28",
+   "G29",
+   "G33",
+   "G02",
+   "G39",
+   "G45",
+   "G37",
+   "G22",
+   "G19",
+   "G09",
+   "G25",
+   "G24",
+   "G48",
+   "G36",
+   "G13",
+   "G32",
+   "G51",
+   "G55",
+   "G15",
+   "G06",
+   "G04",
+   "G21",
+   "G26",
+   "G38",
+   "G08",
+   "G27",
+   "G57",
+   "G30",
+   "G56",
+   "G41",
+   "G53",
+   "G12",
+   "G40",
+   "G07",
+   "G46",
+   "G44",
+   "G17",
+   "G54",
+   "G14",
+   "G35",
+   "G43",
+   "G16",
+   "G01",
+   "G34"
+  ],
+  "B": [
+   "G44",
+   "G48",
+   "G30",
+   "G08",
+   "G31",
+   "G04",
+   "G05",
+   "G57",
+   "G02",
+   "G28",
+   "G45",
+   "G14",
+   "G26",
+   "G07",
+   "G16",
+   "G53",
+   "G23",
+   "G01",
+   "G13",
+   "G29",
+   "G52",
+   "G47",
+   "G46",
+   "G17",
+   "G11",
+   "G51",
+   "G15",
+   "G21",
+   "G32",
+   "G42",
+   "G09",
+   "G12",
+   "G19",
+   "G35",
+   "G10",
+   "G27",
+   "G06",
+   "G43",
+   "G25",
+   "G39",
+   "G41",
+   "G36",
+   "G24",
+   "G20",
+   "G55",
+   "G03",
+   "G54",
+   "G34",
+   "G56",
+   "G40",
+   "G18",
+   "G38",
+   "G50",
+   "G33",
+   "G22",
+   "G37",
+   "G49"
+  ],
+  "C": [
+   "G54",
+   "G36",
+   "G06",
+   "G31",
+   "G04",
+   "G41",
+   "G14",
+   "G17",
+   "G26",
+   "G52",
+   "G07",
+   "G44",
+   "G49",
+   "G05",
+   "G53",
+   "G13",
+   "G57",
+   "G18",
+   "G28",
+   "G43",
+   "G39",
+   "G11",
+   "G27",
+   "G12",
+   "G15",
+   "G01",
+   "G56",
+   "G29",
+   "G45",
+   "G23",
+   "G22",
+   "G10",
+   "G32",
+   "G20",
+   "G16",
+   "G55",
+   "G51",
+   "G21",
+   "G34",
+   "G33",
+   "G40",
+   "G35",
+   "G50",
+   "G30",
+   "G42",
+   "G02",
+   "G19",
+   "G09",
+   "G46",
+   "G24",
+   "G03",
+   "G08",
+   "G25",
+   "G47",
+   "G48",
+   "G38",
+   "G37"
+  ]
+ }
+}

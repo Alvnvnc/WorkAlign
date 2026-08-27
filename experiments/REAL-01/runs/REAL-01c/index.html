@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GN.D — Creative Space</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 1440px;
+    height: 900px;
+    overflow: hidden;
+    background: #FFFFFF;
+  }
+
+  /* system stack only (variable freezer) */
+  .sans {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  .serif {
+    font-family: Times, "Times New Roman", "Liberation Serif", serif;
+  }
+
+  /* nav ------------------------------------------------------------------ */
+  .nav-band {
+    position: absolute;
+    left: 0;
+    top: 16px;
+    width: 1440px;
+    height: 27px;
+  }
+
+  .nav-cluster {
+    position: absolute;
+    left: 608px;
+    top: 0;
+    width: 224px;
+    height: 27px;
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+  }
+
+  .logo {
+    width: 38px;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 27px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #000000;
+    font-style: normal;
+    white-space: nowrap;
+    margin-right: 12px; /* logo -> pillGroup */
+  }
+
+  .pill-group {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 4px; /* pill -> pill */
+  }
+
+  .pill {
+    background: #F6F6F6;
+    border-radius: 4px;
+    border: none;
+    height: 27px;
+    padding-top: 0;
+    padding-bottom: 0;
+    display: inline-flex;
+    align-items: center;
+    box-sizing: border-box;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 27px;
+    letter-spacing: 0;
+    color: #000000;
+    white-space: nowrap;
+  }
+
+  .pill-1 { width: 125px; padding-left: 12px; padding-right: 12px; }
+  .pill-2 { width: 20px; padding-left: 7px; padding-right: 7px; justify-content: center; }
+  .pill-3 { width: 20px; padding-left: 7px; padding-right: 7px; justify-content: center; }
+
+  .pill sup {
+    font-size: 0.8333em;   /* 12.5px at 15px */
+    line-height: 0;
+    vertical-align: super;
+    font-weight: 400;
+    letter-spacing: 0;
+  }
+  .pill-1 sup { margin-left: 4px; } /* layout gap label-advance -> sup-advance */
+
+  .nav-dot {
+    position: absolute;
+    left: 1417px;
+    top: 28px;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: #000000;
+  }
+
+  /* collage -------------------------------------------------------------- */
+  .stage {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 464px;
+    height: 446px;
+  }
+
+  .tile {
+    position: absolute;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    opacity: 1;
+  }
+</style>
+</head>
+<body>
+
+  <!-- NAV ------------------------------------------------------------------
+       band x0 y16 w1440 h27; cluster centred at 720 (x608 w224)            -->
+  <div class="nav-band" data-el="nav">
+
+    <div class="nav-cluster">
+      <div class="logo sans" data-el="logo">GN.D</div>
+
+      <div class="pill-group">
+        <span class="pill pill-1 serif" data-el="nav-pill">Creative Space<sup>1</sup></span>
+        <span class="pill pill-2 serif" data-el="nav-pill"><sup>2</sup></span>
+        <span class="pill pill-3 serif" data-el="nav-pill"><sup>3</sup></span>
+      </div>
+    </div>
+
+    <div class="nav-dot" data-el="nav-dot"></div>
+  </div>
+
+  <!-- COLLAGE --------------------------------------------------------------
+       18 tiles, stage-local coords = page coords minus (489, 226).
+       Paint order below = ascending zOrder, so later tiles sit on top.
+       Fill = neutral gray at the spec's luminance tone.                    -->
+  <div class="stage">
+
+    <!-- z1  T01  page 629,226 50x67  tone 227 -->
+    <div class="tile" data-el="item-01" style="left:140px; top:0px;   width:50px; height:67px; background:rgb(227,227,227);"></div>
+
+    <!-- z2  T03  page 788,231 55x73  tone 241 -->
+    <div class="tile" data-el="item-02" style="left:299px; top:5px;   width:55px; height:73px; background:rgb(241,241,241);"></div>
+
+    <!-- z3  T02  page 585,265 61x80  tone 9   (over T01) -->
+    <div class="tile" data-el="item-03" style="left:96px;  top:39px;  width:61px; height:80px; background:rgb(9,9,9);"></div>
+
+    <!-- z4  T04  page 679,297 43x56  tone 10  -->
+    <div class="tile" data-el="item-04" style="left:190px; top:71px;  width:43px; height:56px; background:rgb(10,10,10);"></div>
+
+    <!-- z5  T05  page 856,323 47x63  tone 83  -->
+    <div class="tile" data-el="item-05" style="left:367px; top:97px;  width:47px; height:63px; background:rgb(83,83,83);"></div>
+
+    <!-- z6  T08  page 762,394 41x54  tone 8   (under T07) -->
+    <div class="tile" data-el="item-06" style="left:273px; top:168px; width:41px; height:54px; background:rgb(8,8,8);"></div>
+
+    <!-- z7  T07  page 771,338 65x86  tone 245 (over T08) -->
+    <div class="tile" data-el="item-07" style="left:282px; top:112px; width:65px; height:86px; background:rgb(245,245,245);"></div>
+
+    <!-- z8  T06  page 551,349 45x60  tone 225 -->
+    <div class="tile" data-el="item-08" style="left:62px;  top:123px; width:45px; height:60px; background:rgb(225,225,225);"></div>
+
+    <!-- z9  T09  page 489,402 55x74  tone 197 -->
+    <div class="tile" data-el="item-09" style="left:0px;   top:176px; width:55px; height:74px; background:rgb(197,197,197);"></div>
+
+    <!-- z10 T10  page 899,427 54x72  tone 195 -->
+    <div class="tile" data-el="item-10" style="left:410px; top:201px; width:54px; height:72px; background:rgb(195,195,195);"></div>
+
+    <!-- z11 T11  page 620,448 41x54  tone 228 (under T12) -->
+    <div class="tile" data-el="item-11" style="left:131px; top:222px; width:41px; height:54px; background:rgb(228,228,228);"></div>
+
+    <!-- z12 T12  page 630,483 65x87  tone 215 (over T11) -->
+    <div class="tile" data-el="item-12" style="left:141px; top:257px; width:65px; height:87px; background:rgb(215,215,215);"></div>
+
+    <!-- z13 T13  page 832,488 44x58  tone 170 -->
+    <div class="tile" data-el="item-13" style="left:343px; top:262px; width:44px; height:58px; background:rgb(170,170,170);"></div>
+
+    <!-- z14 T14  page 530,514 48x65  tone 185 -->
+    <div class="tile" data-el="item-14" style="left:41px;  top:288px; width:48px; height:65px; background:rgb(185,185,185);"></div>
+
+    <!-- z15 T15  page 705,543 42x56  tone 227 -->
+    <div class="tile" data-el="item-15" style="left:216px; top:317px; width:42px; height:56px; background:rgb(227,227,227);"></div>
+
+    <!-- z16 T16  page 810,558 58x78  tone 208 -->
+    <div class="tile" data-el="item-16" style="left:321px; top:332px; width:58px; height:78px; background:rgb(208,208,208);"></div>
+
+    <!-- z17 T18  page 605,599 55x73  tone 192 -->
+    <div class="tile" data-el="item-17" style="left:116px; top:373px; width:55px; height:73px; background:rgb(192,192,192);"></div>
+
+    <!-- z18 T17  page 760,608 50x63  tone 248  (raw measurement, not the 3:4 correction) -->
+    <div class="tile" data-el="item-18" style="left:271px; top:382px; width:50px; height:63px; background:rgb(248,248,248);"></div>
+
+  </div>
+
+</body>
+</html>

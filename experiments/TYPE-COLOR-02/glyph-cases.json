@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "sample": "Il1|0OQMW@#{}[] / Bakau 2026 — garis air",
+  "cases": [
+    {
+      "id": "negative-missing-mono",
+      "kind": "negative",
+      "declared_stack": "\"Definitely Missing TYPE COLOR 02\", monospace",
+      "generic": "monospace"
+    },
+    {
+      "id": "positive-c059",
+      "kind": "positive",
+      "family": "C059",
+      "declared_stack": "\"C059\", serif",
+      "generic": "serif",
+      "font_path": "/usr/share/fonts/gsfonts/C059-Roman.otf",
+      "font_sha256": "e00cc7b88f0cf25ae43f0e48de39d0043fe042b55719a3ac32669ab3369542ec"
+    },
+    {
+      "id": "positive-adwaita",
+      "kind": "positive",
+      "family": "Adwaita Sans",
+      "declared_stack": "\"Adwaita Sans\", sans-serif",
+      "generic": "sans-serif",
+      "font_path": "/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf",
+      "font_sha256": "8381c33b9a44f066f2b99dba3d416a2342891e28c956a35dfd8d16ee2987e6d4"
+    },
+    {
+      "id": "positive-jetbrains-mono",
+      "kind": "positive",
+      "family": "JetBrains Mono",
+      "declared_stack": "\"JetBrains Mono\", monospace",
+      "generic": "monospace",
+      "font_path": "/usr/share/fonts/TTF/JetBrainsMono-Regular.ttf",
+      "font_sha256": "a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f"
+    }
+  ]
+}

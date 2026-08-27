@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgb(243, 240, 233)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH Karbon di bawah akar, kini punya angka. Rimbun mengambil sampel inti tanah dari kebun s"
+  },
+  "container": {
+    "box": {
+      "x": 78,
+      "y": 169,
+      "width": 1284,
+      "height": 562
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH Karbon di bawah akar, kini punya angka. Rimbun mengambil sampel inti tanah dari kebun s"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 156,
+      "y": 169,
+      "width": 570,
+      "height": 18
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "18.2px",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH"
+  },
+  "heading": {
+    "box": {
+      "x": 156,
+      "y": 205,
+      "width": 570,
+      "height": 112
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "400",
+      "lineHeight": "56.16px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Karbon di bawah akar, kini punya angka."
+  },
+  "description": {
+    "box": {
+      "x": 156,
+      "y": 342,
+      "width": 420,
+      "height": 105
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun mengambil sampel inti tanah dari kebun sawit, karet, dan kopi rakyat, lalu memverifikasi cadangan karbonnya langs"
+  },
+  "button-group": {
+    "box": {
+      "x": 156,
+      "y": 477,
+      "width": 570,
+      "height": 64
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan Survei Petak Lihat Metodologi"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 156,
+      "y": 477,
+      "width": 283,
+      "height": 64
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "26.35px",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(176, 74, 30)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(0, 0, 0, 0)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan Survei Petak"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 457,
+      "y": 477,
+      "width": 198,
+      "height": 64
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "26.35px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(28, 35, 30, 0.22)",
+      "textAlign": "start"
+    },
+    "text": "Lihat Metodologi"
+  },
+  "metadata": {
+    "box": {
+      "x": 156,
+      "y": 595,
+      "width": 1128,
+      "height": 136
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "1.240 PETAK TANI TERPANTAU 6 provinsi SENTRA SAWIT & KARET RAKYAT ±0,3% PRESISI INTI TANAH 30 CM 2019 MULAI RISET LAPANG"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

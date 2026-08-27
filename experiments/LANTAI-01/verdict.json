@@ -1,0 +1,11 @@
+{
+ "_apa": "Vonis LANTAI-01, disimpan SEBELUM board-key.json dibaca.",
+ "_mentah": "LANTAI-01 — 1: 1B · 2: 2B · 3: 3A · 4: 4A · 5: 5B · 6: 6A · 7: 7A · 8: 8A · 9: 9A · 10: 10B",
+ "_penilai": "Alvn",
+ "_tanggal": "2026-08-18",
+ "pilihan": {
+  "1": "1B", "2": "2B", "3": "3A", "4": "4A", "5": "5B",
+  "6": "6A", "7": "7A", "8": "8A", "9": "9A", "10": "10B"
+ },
+ "_catatan": "Kode belum didekode saat berkas ini ditulis."
+}

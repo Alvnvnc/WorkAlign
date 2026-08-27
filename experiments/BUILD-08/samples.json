@@ -1,0 +1,101 @@
+{
+  "_": "BUILD-08: RO (nilai+komposisi+huruf+ornamen) vs RT vs N.",
+  "composition": "BUILD-08/composition.json",
+  "groups": {
+    "N(A)": [
+      {
+        "label": "N1",
+        "rules": "BUILD-03/measure/N1.json",
+        "layout": "BUILD-03/measure/N1.layout.json"
+      },
+      {
+        "label": "N2",
+        "rules": "BUILD-03/measure/N2.json",
+        "layout": "BUILD-03/measure/N2.layout.json"
+      },
+      {
+        "label": "N3",
+        "rules": "BUILD-03/measure/N3.json",
+        "layout": "BUILD-03/measure/N3.layout.json"
+      },
+      {
+        "label": "N4",
+        "rules": "BUILD-03/measure/N4.json",
+        "layout": "BUILD-03/measure/N4.layout.json"
+      },
+      {
+        "label": "N5",
+        "rules": "BUILD-03/measure/N5.json",
+        "layout": "BUILD-03/measure/N5.layout.json"
+      }
+    ],
+    "RT": [
+      {
+        "label": "RT1",
+        "rules": "BUILD-06/measure/RT1.json",
+        "layout": "BUILD-06/measure/RT1.layout.json"
+      },
+      {
+        "label": "RT2",
+        "rules": "BUILD-06/measure/RT2.json",
+        "layout": "BUILD-06/measure/RT2.layout.json"
+      },
+      {
+        "label": "RT3",
+        "rules": "BUILD-06/measure/RT3.json",
+        "layout": "BUILD-06/measure/RT3.layout.json"
+      },
+      {
+        "label": "RT4",
+        "rules": "BUILD-06/measure/RT4.json",
+        "layout": "BUILD-06/measure/RT4.layout.json"
+      },
+      {
+        "label": "RT5",
+        "rules": "BUILD-06/measure/RT5.json",
+        "layout": "BUILD-06/measure/RT5.layout.json"
+      }
+    ],
+    "RO": [
+      {
+        "label": "RO1",
+        "rules": "BUILD-08/measure/RO1.json",
+        "layout": "BUILD-08/measure/RO1.layout.json"
+      },
+      {
+        "label": "RO2",
+        "rules": "BUILD-08/measure/RO2.json",
+        "layout": "BUILD-08/measure/RO2.layout.json"
+      },
+      {
+        "label": "RO3",
+        "rules": "BUILD-08/measure/RO3.json",
+        "layout": "BUILD-08/measure/RO3.layout.json"
+      },
+      {
+        "label": "RO4",
+        "rules": "BUILD-08/measure/RO4.json",
+        "layout": "BUILD-08/measure/RO4.layout.json"
+      },
+      {
+        "label": "RO5",
+        "rules": "BUILD-08/measure/RO5.json",
+        "layout": "BUILD-08/measure/RO5.layout.json"
+      }
+    ]
+  },
+  "compare": [
+    [
+      "RO",
+      "N(A)"
+    ],
+    [
+      "RO",
+      "RT"
+    ],
+    [
+      "RT",
+      "N(A)"
+    ]
+  ]
+}

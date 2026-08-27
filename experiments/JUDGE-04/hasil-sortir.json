@@ -1,0 +1,130 @@
+{
+ "sumber": {
+  "vonis": "/home/alvn/Documents/Riset/Workalign/experiments/JUDGE-04/vonis.txt",
+  "kunci": "/home/alvn/Documents/Riset/Workalign/experiments/JUDGE-04/kunci-buta.json",
+  "registry_sha256": "b17ce88016a10a23631e56475b7c3e8fc8bc14d289951b8863e609d31fa5f206",
+  "registry_algorithm_version": "color-01-theme-search-v3-guard"
+ },
+ "vonisPerKode": {
+  "P01": "KUAT",
+  "P02": "BUANG",
+  "P03": "LEMAH",
+  "P04": "LEMAH",
+  "P05": "LEMAH",
+  "P06": "LEMAH",
+  "P07": "LEMAH",
+  "P08": "LEMAH",
+  "P09": "LEMAH",
+  "P10": "LEMAH",
+  "P11": "LEMAH",
+  "P12": "LEMAH",
+  "P13": "LEMAH",
+  "P14": "LEMAH",
+  "P15": "LEMAH",
+  "P16": "LEMAH"
+ },
+ "lantaiDerau": {
+  "sepakat": 3,
+  "pasangan": 4,
+  "kesepakatanKebetulan": 0.7734375,
+  "marginal": {
+   "KUAT": 1,
+   "BUANG": 1,
+   "LEMAH": 14
+  },
+  "selTafsir": "zona abu; setiap klaim per-palet wajib membawa angka ulangan dan kesepakatan kebetulan di kalimat yang sama",
+  "detail": {
+   "mineral-1": {
+    "kode": [
+     "P01",
+     "P10"
+    ],
+    "laci": [
+     "KUAT",
+     "LEMAH"
+    ],
+    "sepakat": false
+   },
+   "mineral-3": {
+    "kode": [
+     "P03",
+     "P12"
+    ],
+    "laci": [
+     "LEMAH",
+     "LEMAH"
+    ],
+    "sepakat": true
+   },
+   "mineral-2": {
+    "kode": [
+     "P04",
+     "P13"
+    ],
+    "laci": [
+     "LEMAH",
+     "LEMAH"
+    ],
+    "sepakat": true
+   },
+   "tide-3": {
+    "kode": [
+     "P08",
+     "P16"
+    ],
+    "laci": [
+     "LEMAH",
+     "LEMAH"
+    ],
+    "sepakat": true
+   }
+  }
+ },
+ "laciPerPalet": {
+  "KUAT": [],
+  "LEMAH": [
+   "grove-1",
+   "grove-2",
+   "grove-3",
+   "mineral-2",
+   "mineral-3",
+   "orchid-1",
+   "orchid-3",
+   "tide-1",
+   "tide-2",
+   "tide-3"
+  ],
+  "BUANG": [
+   "orchid-2"
+  ]
+ },
+ "tidakStabil": {
+  "mineral-1": [
+   "KUAT",
+   "LEMAH"
+  ]
+ },
+ "perTema": {
+  "mineral": {
+   "TIDAK STABIL": 1,
+   "LEMAH": 2
+  },
+  "orchid": {
+   "BUANG": 1,
+   "LEMAH": 2
+  },
+  "tide": {
+   "LEMAH": 3
+  },
+  "grove": {
+   "LEMAH": 3
+  }
+ },
+ "peringkat": [],
+ "batasKlaim": [
+  "satu penilai, satu duduk, satu spesimen — bukan preferensi pengguna atau pasar",
+  "berlaku hanya untuk token registry pada sha256 di atas",
+  "tidak ada skor gabungan; laci adalah kategori, bukan angka mutu",
+  "gerbang/skor generator tidak dipakai memilih apa pun di sini"
+ ]
+}

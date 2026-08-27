@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "phase": "B-locked-before-first-capture",
+  "locked_at": "2026-08-11T16:06:26.811Z",
+  "command": "node experiments/THEME-TYPE-02/freeze.js",
+  "freezer_sha256": "a659db68b82f2f58910187efffc89337e21cdccef295e463a64b19ecbd3daabe",
+  "frozen_files_sha256": {
+    "experiments/THEME-TYPE-02/protocol.md": "d09329b54c3b259ec4affa994e2ee152dc2770725269883b52fadc0d0f805865",
+    "experiments/THEME-TYPE-02/treatments.json": "9b919143153e7938dcf64f89b58286d7a002425a9f264be7350841dac464063b",
+    "experiments/THEME-TYPE-02/capture.js": "35135e05e6824c38369942f0702c6c331031b940d3ce6859986aef1e6d481680",
+    "experiments/THEME-TYPE-01/lock.json": "18ad75b3bc55d9aaee7ec160fd15120beebbaa1fc54b3c7514fe0d9b9667d159",
+    "experiments/THEME-TYPE-01/verdict.json": "a48e61261d4a8b0f04bbf7eb170764de7f88b514de0fded741b9e7fe72e11e89",
+    "experiments/THEME-TYPE-01/blind-key.json": "4bf7c54d4c75426830d757c3078e654cc8b265c973660e1398ff888d443bc4ea",
+    "experiments/THEME-TYPE-01/decision.json": "2d0504b2712fcc91fcc85af284b880b24683bbeb92ffe18dd1ff9d08ac4d389a",
+    "experiments/THEME-TYPE-01/themes.json": "abb668c0a166ff8ba452064df246a448652a57a07660b219fd20b03c8047e778",
+    "experiments/THEME-TYPE-01/themes.css": "3a0c21a5be9991e18c7076fd8046b5769ff4cf2b00170870e42d18b097cdda9e",
+    "experiments/THEME-TYPE-01/specimen.html": "2d4f90ddcba97ad50a8a1c9e691fbea629ce5cbc49d7b093ba8a04d7aa617878",
+    "experiments/THEME-TYPE-01/vet/vet-verdict.json": "15dd4b01078724472214e96eb09c069e1d252f0a90ce52090b104c6265761f3a",
+    "experiments/TYPE-COLOR-01/treatments.json": "1d170c69a0791bb665d7f360deffe3d6e468dd825414e6f1c304b096a748fb19",
+    "experiments/TYPE-COLOR-02/glyph-receipt.json": "8f96570120a965dd1ba6ee0699844df45f6df4256381a42418d6a93ad7185094",
+    "/usr/share/fonts/gsfonts/C059-Roman.otf": "e00cc7b88f0cf25ae43f0e48de39d0043fe042b55719a3ac32669ab3369542ec",
+    "/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf": "8381c33b9a44f066f2b99dba3d416a2342891e28c956a35dfd8d16ee2987e6d4",
+    "/usr/share/fonts/TTF/JetBrainsMono-Regular.ttf": "a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f"
+  },
+  "outputs_absent": true
+}

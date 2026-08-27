@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"><title>PADAT-01 — board buta</title>
+<style>
+ body{margin:0;background:#15181A;color:#E6EAEC;
+      font:15px/1.6 system-ui,-apple-system,sans-serif}
+ header{padding:22px 28px;border-bottom:1px solid #2C3134}
+ h1{font-size:19px;margin:0 0 8px}
+ header p{margin:0 0 8px;color:#9AA4A9;max-width:96ch;font-size:14px}
+ header b{color:#E6EAEC}
+ .kel{padding:26px 28px}
+ .tab{display:flex;gap:10px;margin-bottom:14px}
+ button{font:600 14px system-ui;color:#E6EAEC;background:#22282B;
+        border:1px solid #394044;padding:9px 20px;border-radius:3px;cursor:pointer}
+ button.on{background:#E6EAEC;color:#15181A;border-color:#E6EAEC}
+ iframe{width:1440px;height:900px;border:1px solid #394044;background:#fff;
+        display:block}
+ footer{padding:24px 28px;color:#9AA4A9;font-size:13.5px;max-width:96ch}
+</style></head>
+<body>
+<header>
+ <h1>PADAT-01 — board buta</h1>
+ <p>Lima kartu dari satu brief yang sama. Perbedaannya <b>sengaja kecil</b>:
+ kelimanya memakai kata yang sama persis, dan yang berbeda hanya ukuran huruf,
+ jarak, atau lebar kolom. Beberapa pasangan mungkin terasa nyaris sama — itu
+ diharapkan, dan menjawab &ldquo;nyaris sama&rdquo; adalah jawaban yang sah.</p>
+ <p>Beri <b>dua urutan lengkap dari 1 sampai 5</b>:
+ <b>(1) mana yang paling authored / paling sedikit terasa generic AI</b>, dan
+ <b>(2) mana yang paling layak dikirim</b>. Bila urutan kedua sama dengan yang
+ pertama, cukup katakan sama.</p>
+ <p>Lihat pada jendela selebar minimal 1440 px; render sengaja tidak diperkecil
+ karena ukuran huruf dan jarak justru yang sedang diuji.</p>
+</header>
+  <section class="kel">
+    <div class="tab">
+      <button data-src="kartu/S01/index.html" data-kode="S01">S01</button>
+      <button data-src="kartu/S02/index.html" data-kode="S02">S02</button>
+      <button data-src="kartu/S03/index.html" data-kode="S03">S03</button>
+      <button data-src="kartu/S04/index.html" data-kode="S04">S04</button>
+      <button data-src="kartu/S05/index.html" data-kode="S05">S05</button>
+    </div>
+    <iframe title="kartu"></iframe>
+  </section>
+<footer>Sebutkan urutannya sebagai kode, contoh
+ &ldquo;authored: S03 &gt; S01 &gt; S05 &gt; S02 &gt; S04; kirim: sama&rdquo;.</footer>
+<script>
+ document.querySelectorAll('.kel').forEach(function (kel) {
+   var f = kel.querySelector('iframe');
+   var t = kel.querySelectorAll('button');
+   function pilih(b) {
+     t.forEach(function (x) { x.classList.remove('on'); });
+     b.classList.add('on');
+     f.src = b.dataset.src;
+   }
+   t.forEach(function (b) { b.onclick = function () { pilih(b); }; });
+   pilih(t[0]);
+ });
+</script>
+</body></html>

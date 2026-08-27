@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "locked_on": "2026-08-10",
+  "inherit": "../COLOR-02/ramp-spec.json",
+  "overrides": {},
+  "note": "COLOR-03 memakai ramp primitif COLOR-02 TANPA satu pun perubahan. Berkas ini sengaja tidak menyalin nilainya: generator membaca berkas COLOR-02 langsung. Menyalin akan membuka celah bagi ramp yang menyimpang diam-diam, dan penjaga 'hex lengan B wajib identik byte dengan COLOR-02' tidak akan lagi berarti apa-apa. Kotak overrides sengaja kosong dan wajib tetap kosong; kalau sebuah eksperimen perlu mengubah ramp, itu protokol baru dengan jurnal dan temuannya sendiri."
+}

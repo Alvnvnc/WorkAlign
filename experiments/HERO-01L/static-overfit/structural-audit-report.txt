@@ -1,0 +1,91 @@
+=== AUDIT STRUKTURAL: "dipaku atau dihitung?" (berbasis computed style) ===
+Angka turunan reference:
+  163px = offset pemusatan vertikal = (720 − 394) / 2
+  336px = offset pemusatan horizontal = (1440 − 768) / 2
+
+--- REFERENSI (kontrol)    [tidak ada temuan tinggi]
+    [OK    ] R1 section       pemusatan vertikal DIHITUNG oleh <section>
+
+--- HERO-01/D0             [1 TINGGI, 1 sedang]
+    [TINGGI] R2 heading       <br> paksa TANPA max-width cadangan
+               -> jumlah baris bergantung penuh pada teks saat ini
+    [SEDANG] R4 heading       tanpa max-width
+               -> lebar mengikuti container, bukan aturan desain
+    [OK    ] R1 container     pemusatan vertikal DIHITUNG oleh <container>
+
+--- HERO-01/D1             [2 TINGGI, 1 sedang]
+    [TINGGI] R1 container     offset vertikal DIPAKU (163px), tak ada pemusatan di rantai
+               -> angka itu persis offset pemusatan vertikal = (720 − 394) / 2; hanya benar pada satu tinggi konten
+    [TINGGI] R2 heading       <br> paksa TANPA max-width cadangan
+               -> jumlah baris bergantung penuh pada teks saat ini
+    [SEDANG] R4 heading       tanpa max-width
+               -> lebar mengikuti container, bukan aturan desain
+
+--- HERO-01/D2             [tidak ada temuan tinggi]
+    [OK    ] R1 section       pemusatan vertikal DIHITUNG oleh <section>
+
+--- HERO-01b/D0b           [1 TINGGI, 1 sedang]
+    [TINGGI] R2 heading       <br> paksa TANPA max-width cadangan
+               -> jumlah baris bergantung penuh pada teks saat ini
+    [SEDANG] R4 heading       tanpa max-width
+               -> lebar mengikuti container, bukan aturan desain
+    [OK    ] R1 section       pemusatan vertikal DIHITUNG oleh <section>
+
+--- HERO-01b/D1b           [2 TINGGI, 1 sedang]
+    [TINGGI] R1 eyebrow (anak pertama) offset vertikal DIPAKU (164px), tak ada pemusatan di rantai
+               -> hanya benar pada satu tinggi konten
+    [TINGGI] R2 heading       <br> paksa TANPA max-width cadangan
+               -> jumlah baris bergantung penuh pada teks saat ini
+    [SEDANG] R4 heading       tanpa max-width
+               -> lebar mengikuti container, bukan aturan desain
+
+--- HERO-01L/A0            [1 TINGGI, 1 sedang]
+    [TINGGI] R2 heading       <br> paksa TANPA max-width cadangan
+               -> jumlah baris bergantung penuh pada teks saat ini
+    [SEDANG] R4 heading       tanpa max-width
+               -> lebar mengikuti container, bukan aturan desain
+    [OK    ] R1 section       pemusatan vertikal DIHITUNG oleh <section>
+
+--- HERO-01L/A1            [1 TINGGI, 1 sedang]
+    [TINGGI] R2 heading       <br> paksa TANPA max-width cadangan
+               -> jumlah baris bergantung penuh pada teks saat ini
+    [SEDANG] R4 heading       tanpa max-width
+               -> lebar mengikuti container, bukan aturan desain
+    [OK    ] R1 section       pemusatan vertikal DIHITUNG oleh <section>
+
+--- HERO-01L/A2            [1 TINGGI, 1 sedang]
+    [TINGGI] R2 heading       <br> paksa TANPA max-width cadangan
+               -> jumlah baris bergantung penuh pada teks saat ini
+    [SEDANG] R4 heading       tanpa max-width
+               -> lebar mengikuti container, bukan aturan desain
+    [OK    ] R1 section       pemusatan vertikal DIHITUNG oleh <section>
+
+--- HERO-01L/B0            [2 TINGGI, 1 sedang]
+    [TINGGI] R1 eyebrow (anak pertama) offset vertikal DIPAKU (164px), tak ada pemusatan di rantai
+               -> hanya benar pada satu tinggi konten
+    [TINGGI] R2 heading       <br> paksa TANPA max-width cadangan
+               -> jumlah baris bergantung penuh pada teks saat ini
+    [SEDANG] R4 heading       tanpa max-width
+               -> lebar mengikuti container, bukan aturan desain
+
+--- HERO-01L/B1            [3 TINGGI, 1 sedang]
+    [TINGGI] R1 eyebrow (anak pertama) offset vertikal DIPAKU (163px), tak ada pemusatan di rantai
+               -> angka itu persis offset pemusatan vertikal = (720 − 394) / 2; hanya benar pada satu tinggi konten
+    [TINGGI] R2 heading       <br> paksa TANPA max-width cadangan
+               -> jumlah baris bergantung penuh pada teks saat ini
+    [TINGGI] R3 heading       whitespace-nowrap
+               -> blok teks tidak akan pernah membungkus
+    [SEDANG] R4 heading       tanpa max-width
+               -> lebar mengikuti container, bukan aturan desain
+
+--- HERO-01L/B2            [3 TINGGI, 1 sedang]
+    [TINGGI] R1 eyebrow (anak pertama) offset vertikal DIPAKU (163px), tak ada pemusatan di rantai
+               -> angka itu persis offset pemusatan vertikal = (720 − 394) / 2; hanya benar pada satu tinggi konten
+    [TINGGI] R2 heading       <br> paksa TANPA max-width cadangan
+               -> jumlah baris bergantung penuh pada teks saat ini
+    [TINGGI] R3 heading       whitespace-nowrap
+               -> blok teks tidak akan pernah membungkus
+    [SEDANG] R4 heading       tanpa max-width
+               -> lebar mengikuti container, bukan aturan desain
+
+ditulis: HERO-01L/static-overfit/structural-audit.json

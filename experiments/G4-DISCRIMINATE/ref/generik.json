@@ -1,0 +1,230 @@
+{
+  "label": "kontrol-generik",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/DESIGN-RULES/generic-control.html",
+  "capturedAt": null,
+  "rules": {
+    "typeScale": {
+      "sizes": [
+        14,
+        16,
+        18,
+        20,
+        48
+      ],
+      "ratios": [
+        1.143,
+        1.125,
+        1.111,
+        2.4
+      ],
+      "ratioSpread": 1.289,
+      "scaleFit": {
+        "ratio": 1.125,
+        "fit": 0.8,
+        "residual": 0.0175,
+        "identified": null,
+        "alsoFit": []
+      },
+      "areaShareBySize": {
+        "14": 0.0019,
+        "16": 0.0551,
+        "18": 0.0296,
+        "20": 0.0232,
+        "48": 0.0507
+      }
+    },
+    "spacing": {
+      "baseUnit": 8,
+      "uniqueValues": [
+        8,
+        16,
+        32,
+        96
+      ],
+      "histogram": {
+        "8": 2,
+        "16": 9,
+        "32": 9,
+        "96": 4
+      }
+    },
+    "colour": {
+      "bodyBg": "rgb(255, 255, 255)",
+      "palette": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "areaShare": 0.9905
+        },
+        {
+          "color": "rgb(79, 70, 229)",
+          "areaShare": 0.0076
+        },
+        {
+          "color": "rgb(224, 231, 255)",
+          "areaShare": 0.0019
+        }
+      ],
+      "inkPalette": [
+        {
+          "color": "rgb(15, 23, 42)",
+          "areaShare": 0.5089
+        },
+        {
+          "color": "rgb(71, 85, 105)",
+          "areaShare": 0.4321
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "areaShare": 0.0471
+        },
+        {
+          "color": "rgb(79, 70, 229)",
+          "areaShare": 0.0119
+        }
+      ],
+      "gradientPalette": [],
+      "accentAreaShare": 0.0119,
+      "accentChannel": "teks"
+    },
+    "radius": [
+      8
+    ],
+    "tracking": [
+      {
+        "size": 14,
+        "emTracking": 0
+      },
+      {
+        "size": 16,
+        "emTracking": 0
+      },
+      {
+        "size": 18,
+        "emTracking": 0
+      },
+      {
+        "size": 20,
+        "emTracking": 0
+      },
+      {
+        "size": 48,
+        "emTracking": 0
+      }
+    ],
+    "typeface": {
+      "families": [
+        {
+          "name": "ui-sans-serif",
+          "areaShare": 1
+        }
+      ],
+      "displayFamily": "ui-sans-serif",
+      "displayStack": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "bodyFamily": "ui-sans-serif",
+      "bodyStack": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "paired": false,
+      "displayBase": "ui-sans-serif",
+      "bodyBase": "ui-sans-serif",
+      "systemStackAreaShare": 1,
+      "verdict": "stack sistem — tidak ada keputusan huruf"
+    },
+    "measureCharsPerLine": 65
+  },
+  "validity": {
+    "textElements": 11,
+    "textAreaShare": 0.1426,
+    "distinctSizes": 5,
+    "checks": [
+      {
+        "name": "halaman tidak kosong",
+        "ok": true,
+        "detail": "11 elemen teks (min 5)"
+      },
+      {
+        "name": "cukup area teks",
+        "ok": true,
+        "detail": "14.26% viewport (min 1.50%)"
+      },
+      {
+        "name": "cukup ragam ukuran",
+        "ok": true,
+        "detail": "5 ukuran (min 3)"
+      }
+    ],
+    "valid": true
+  },
+  "axes": {
+    "bespoke": {
+      "score": 0,
+      "max": 5,
+      "signals": [
+        {
+          "name": "font non-stok",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "100% ukuran font = default Tailwind"
+        },
+        {
+          "name": "spasi non-stok",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "100% nilai spasi unik = default Tailwind"
+        },
+        {
+          "name": "radius non-stok",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "radius: 8px"
+        },
+        {
+          "name": "tracking optis",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "teks besar TIDAK lebih rapat (Δ 0 em)"
+        },
+        {
+          "name": "huruf bernama",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "stack UI sistem 100% area"
+        }
+      ]
+    },
+    "coherent": {
+      "score": 4,
+      "max": 4,
+      "signals": [
+        {
+          "name": "skala geometrik",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "80% ukuran pada skala rasio 1.125"
+        },
+        {
+          "name": "ritme spasi",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "≥72% spasi kelipatan 8px"
+        },
+        {
+          "name": "kehematan aksen",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "aksen (teks) menutupi 1.19% area"
+        },
+        {
+          "name": "measure terkendali",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "median ±65 karakter/baris"
+        }
+      ]
+    },
+    "verdict": "berisistem tapi memakai nilai stok (generik rapi)",
+    "stockShares": {
+      "font": 1,
+      "spacing": 1,
+      "radius": 1
+    }
+  }
+}

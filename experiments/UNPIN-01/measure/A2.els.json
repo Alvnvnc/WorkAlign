@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "27.2px",
+      "color": "rgb(242, 238, 228)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(242, 238, 228)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN PEMANTAUAN KARBON TANAH SOC · 0–100 CM ISO 14064-2 6 PROVINSI MRV KARBON TANAH · SEJAK 2019 Karbon di bawah kebun"
+  },
+  "container": {
+    "box": {
+      "x": 78,
+      "y": 36,
+      "width": 1284,
+      "height": 828
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "27.2px",
+      "color": "rgb(242, 238, 228)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(242, 238, 228)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN PEMANTAUAN KARBON TANAH SOC · 0–100 CM ISO 14064-2 6 PROVINSI MRV KARBON TANAH · SEJAK 2019 Karbon di bawah kebun"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 78,
+      "y": 177,
+      "width": 291,
+      "height": 30
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "500",
+      "lineHeight": "15.6px",
+      "color": "rgb(168, 209, 74)",
+      "backgroundColor": "rgb(19, 34, 24)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(168, 209, 74, 0.24)",
+      "textAlign": "start"
+    },
+    "text": "MRV KARBON TANAH · SEJAK 2019"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 230,
+      "width": 690,
+      "height": 168
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "400",
+      "lineHeight": "56.16px",
+      "color": "rgb(242, 238, 228)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(242, 238, 228)",
+      "textAlign": "start"
+    },
+    "text": "Karbon di bawah kebun rakyat, terukur sampai kedalaman satu meter."
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 423,
+      "width": 420,
+      "height": 109
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "27.2px",
+      "color": "rgb(185, 196, 174)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(185, 196, 174)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun menyatukan sampel inti tanah, sensor lengas, dan citra multispektral menjadi satu angka stok karbon yang bisa dia"
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 556,
+      "width": 472,
+      "height": 50
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "27.2px",
+      "color": "rgb(242, 238, 228)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(242, 238, 228)",
+      "textAlign": "start"
+    },
+    "text": "Minta demo lapangan Baca metodologi"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 556,
+      "width": 250,
+      "height": 50
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "500",
+      "lineHeight": "23.8px",
+      "color": "rgb(10, 19, 14)",
+      "backgroundColor": "rgb(168, 209, 74)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(168, 209, 74)",
+      "textAlign": "start"
+    },
+    "text": "Minta demo lapangan"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 340,
+      "y": 556,
+      "width": 210,
+      "height": 50
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "500",
+      "lineHeight": "23.8px",
+      "color": "rgb(242, 238, 228)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(242, 238, 228, 0.16)",
+      "textAlign": "start"
+    },
+    "text": "Baca metodologi"
+  },
+  "metadata": {
+    "box": {
+      "x": 78,
+      "y": 751,
+      "width": 1284,
+      "height": 113
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "27.2px",
+      "color": "rgb(242, 238, 228)",
+      "backgroundColor": "rgb(19, 34, 24)",
+      "borderRadius": "5px",
+      "border": "1px solid rgba(168, 209, 74, 0.24)",
+      "textAlign": "start"
+    },
+    "text": "KEBUN TERPANTAU 1.240 UNIT USAHA RAKYAT LUAS TERPETAKAN 18.400 HEKTARE GALAT PENGUKURAN ±0,9 TC PER HEKTARE SIKLUS AUDIT"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

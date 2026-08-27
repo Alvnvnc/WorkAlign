@@ -1,0 +1,112 @@
+{
+  "_blok": "motion — koreografi scroll pada hero",
+  "_versi": "v2 (7 Agustus 2026, MOTION-RULES-01). v1 dicabut sebagian: lihat `_koreksiV1`.",
+  "derivedFrom": ["alethia.earth", "pachama.com", "watershed.com"],
+  "_ukuranSumber": "hero-scoped 1440x900, scrollY 0-2000 langkah 50 + 0-200 langkah 10; MOTION-RULES-01/analysis.json dan <situs>-rep1|rep2|fine/",
+  "_kenapaBlokIniAda": "Lima blok aturan yang ada semuanya bicara tentang halaman DIAM. Sebuah halaman bisa lulus KHAS 5/5 + BERISISTEM 4/4 dan tetap bergerak seperti template. Blok ini menutup sumbu itu. Temuan intinya: dari 46 elemen isi hero di tiga situs produksi expert, 33 (pachama + watershed, dua situs penuh) tidak memakai SATU PUN gerak terkendali-scroll pada kelima kanal yang diukur — rasio, skala, rotasi, opacity, posisi mendatar. Isi heronya tergulir, titik. Sisanya 13 milik alethia, yang arsitekturnya scroll-story dan memakai empat dari lima kanal itu.",
+  "_lingkup": "HERO SAJA — elemen yang pada scrollY=0 kotaknya beririsan dengan pita [0,900). Blok ini TIDAK mengatur scene non-hero, dan F99 mencatat aturan berlingkup hero berhenti bekerja di scene kedua. Jangan diperluas tanpa pengukuran baru.",
+
+  "_polaYangDipilih": "M1, M2b, dan M4 semuanya 2 dari 3, dan penyimpangnya SELALU alethia. Itu bukan tiga lemparan koin yang kebetulan searah melainkan SATU pilihan arsitektur: halaman biasa (pachama, watershed) versus scroll-story (alethia). Blok ini memilih pola halaman biasa, dan alasannya disebut di M4. Kalau kelak proyek memilih scroll-story, ketiganya gugur bersama — bukan satu per satu.",
+
+  "agentFacing": {
+    "_catatan": "Blok ini yang diberikan ke agent. Ia berisi KEPUTUSAN, bukan metrik. Ambang pengukuran ada di `gate`, yang TIDAK diberikan ke agent.",
+    "prinsip": "Hero pada dua dari tiga situs expert tidak beranimasi saat digulir sama sekali. Ia PERGI. Yang ketiga beranimasi karena seluruh halamannya memang scroll-story. Kalau halaman Anda bukan scroll-story, gerak terkendali-scroll di hero adalah tambahan yang tidak ada padanannya di referensi mana pun.",
+    "keputusan": [
+      {
+        "id": "M1",
+        "rule": "Setiap elemen isi hero bergerak vertikal PERSIS pada laju scroll (rasio -1,00) atau tidak bergerak sama sekali (0,00) — pada SETIAP rentang scroll, bukan hanya rata-ratanya. Jangan pasang scroll listener, `transform: translateY(scrollY * k)`, atau scroll-linked animation pada isi hero.",
+        "provenance": "pilihan",
+        "why": "2 dari 3. pachama (10 elemen) dan watershed (23 elemen): nol rasio antara pada seluruh segmen. alethia: 5 elemen dengan rasio antara pada rentang panjang (0,41 · 0,90 · 1,40 · −0,20 · −0,55). Parallax adalah hiasan gerak yang paling sering ditambahkan dan, di luar scroll-story, tidak dipakai oleh referensi mana pun.",
+        "ujiSendiri": "Hapus semua kode gerak dari hero — listener, library animasi, `animation-timeline`. Kalau hero masih membaca benar, geraknya memang dekorasi. Kalau ada elemen hero yang transform-nya berubah sebagai fungsi scrollY, sebutkan referensi mana yang melakukan hal sama dan apakah halaman Anda juga scroll-story.",
+        "cacatYangDitiru": "Panel visual hero melayang pada 0,3–0,6x sementara teksnya bergerak 1x — 'hero parallax'. Ia terasa canggih dan menandai halaman sebagai buatan orang yang menyalin efek, bukan membuat keputusan."
+      },
+      {
+        "id": "M2a",
+        "rule": "Isi hero TIDAK BOLEH punya rotasi yang terikat scrollY.",
+        "provenance": "data",
+        "why": "3 dari 3, nol dari 46 elemen isi. Yang penting untuk dibaca: alethia MEMANG punya ornamen yang berputar — dan rotasinya digerakkan WAKTU, bukan scroll (terus berputar saat halaman diam: dscale 0,0072–0,0345, satu ornamen melayang 86,41px mendatar tanpa satu piksel pun digulir). Gerak berbasis waktu boleh. Mengikat rotasi ke scrollY yang tidak dilakukan satu pun dari ketiganya.",
+        "ujiSendiri": "Diamkan halaman 3 detik tanpa menyentuh apa pun. Apa yang berubah adalah gerak berbasis waktu — itu sah. Lalu gulir 200px dan bandingkan sudut rotasinya: tak boleh ada elemen isi hero yang berbeda."
+      },
+      {
+        "id": "M2b",
+        "rule": "Isi hero TIDAK BOLEH membesar atau mengecil mengikuti scrollY. Push-in (`scale(1 -> 1,6)` saat digulir) dilarang — termasuk bila skalanya dipasang pada wrapper dan anak-anaknya ikut terbawa.",
+        "provenance": "pilihan",
+        "why": "2 dari 3. pachama dan watershed: nol. alethia: 5 elemen tumbuh mengikuti scroll (laju lebar-kotak 0,0018–0,0112 per px). Klausul 'termasuk bila dipasang pada wrapper' ada karena begitulah cara alethia melakukannya, dan alat versi pertama kami tidak melihatnya.",
+        "ujiSendiri": "Catat `getBoundingClientRect().width` setiap elemen isi hero pada scrollY 0 dan 400. Rasionya wajib 1,000 — mengukur elemennya sendiri tidak cukup, karena skala pada leluhur tidak muncul di matriks anaknya."
+      },
+      {
+        "id": "M3",
+        "rule": "Chrome (bar pengumuman + nav) menyelesaikan seluruh transisinya di dalam 50px pertama scroll, lalu TIDAK PERNAH bergerak lagi selama ia masih terlihat.",
+        "provenance": "data",
+        "why": "3 dari 3, tiga mekanisme berbeda satu hasil sama: alethia bergeser 74px selesai pada <=10px; pachama 152px selesai pada <=10px; watershed tergulir 1:1 sampai 40px lalu berlabuh. Ketiganya diam total sesudahnya.",
+        "ujiSendiri": "Baca `nav.getBoundingClientRect().top` pada scrollY = 50, 200, 900, 2000. Keempatnya wajib angka yang sama persis. Elemen yang sudah keluar layar tidak dihitung — pergi bukan bergerak.",
+        "cacatYangDitiru": "Nav yang terus menjawab scroll: mengecil saat turun, sembunyi saat digulir turun lalu muncul lagi saat digulir naik, latarnya memburam bertahap. Tak satu pun dari ketiganya melakukan itu setelah 50px pertama."
+      },
+      {
+        "id": "M4",
+        "rule": "Isi hero keluar dengan TERGULIR habis, bukan dengan memudar dan bukan dengan melayang menyamping. Opacity isi hero tetap 1 sepanjang ia masih di layar; posisi horizontalnya tidak berubah.",
+        "provenance": "pilihan",
+        "why": "2 dari 3 pada kedua kanal. pachama dan watershed: nol perubahan opacity dan nol pergerakan mendatar pada 33 elemen isi sepanjang 0–2000px. alethia: 8 elemen memudar (judul hero padam linear 1 -> 0 dalam 54px scroll sambil bergerak 1:1) dan 3 melayang mendatar. Kami memilih pola 2/3 dengan alasan yang disebut: silang-pudar alethia adalah arsitektur scroll-story yang menuntut SELURUH halaman dibangun begitu, bukan efek hero yang bisa ditempelkan. Menempelkannya menghasilkan hero yang padam tanpa alasan.",
+        "ujiSendiri": "Pada scrollY 0, 100, 200, 400: opacity efektif setiap elemen isi hero (hasil kali opacity seluruh leluhurnya, bukan opacity elemennya sendiri) wajib tetap 1 selama sebagian elemen itu masih di layar."
+      },
+      {
+        "id": "M5",
+        "rule": "Nyatakan keadaan akhir chrome secara eksplisit, dan capai lewat `position: sticky/fixed` + `top`, bukan lewat scroll handler yang menulis `translateY`.",
+        "provenance": "pilihan",
+        "why": "Dua keadaan akhir teramati dan keduanya sah: parkir habis di luar layar (alethia, pachama — tidak ada nav yang tersisa di hero) atau berlabuh sebagai bar yang tetap terlihat (watershed, 69px). Besar pergeserannya TIDAK konvergen — 40 / 74 / 152px — jadi tidak ada nilai yang bisa diturunkan dari data; nilainya keputusan proyek. Yang wajib turunan mekanisme, bukan angka yang dipaku, sesuai blok `mechanism`."
+      }
+    ],
+    "yangTidakDiaturBlokIni": [
+      "Animasi masuk (entrance) saat halaman dimuat — tidak terukur: instrumen menyampel setelah networkidle + 6 detik, saat animasi sekali-jalan sudah selesai.",
+      "Gerak akibat interaksi (hover, klik, kursor) — tidak diukur sama sekali.",
+      "Perilaku pada viewport selain 1440x900.",
+      "`prefers-reduced-motion` — tak satu pun angka di sini bicara tentangnya. Tetap sediakan jalur reduced-motion; itu kewajiban aksesibilitas, bukan temuan data."
+    ]
+  },
+
+  "gate": {
+    "berikanKeAgent": false,
+    "_catatan": "Ambang pemeriksa. Memberikannya ke agent mengubah tugas dari mendesain jadi mengoptimalkan angka.",
+    "alat": "tools/scroll-eyes-hero.js <artefak> <outdir> --step 50 --max 2000 ; lalu tools/motion-compliance.js <outdir> --chrome <tinggi pita chrome>",
+    "kalibrasi": {
+      "positif": "MOTION-RULES-01/control/hero-plain.html — M1 M2 M3 M4 LULUS; pachama dan watershed juga LULUS keempatnya",
+      "negatif": "MOTION-RULES-01/control/hero-motion-heavy.html — DOM dan gaya identik dengan kontrol positif, hanya blok <script> yang berbeda. M1 GAGAL 4 elemen · M2 GAGAL 4 · M3 GAGAL 6 · M4 MENYIMPANG 3; laju push-in terpulihkan 0,00025/px, persis nilai yang disuntikkan",
+      "_kenapaKontrolNegatifWajib": "Dua kebutaan alat hanya muncul di sana: (1) elemen yang membawa transform terkendali-scroll berada pada IDENTITAS di scrollY=0 dan tidak pernah terpilih; (2) `hypot(a,b)` hanya membaca matriks elemen sendiri, sehingga push-in yang dipasang pada leluhur tak terlihat. Keduanya mengubah hasil pada data referensi."
+    },
+    "wajibDidahului": {
+      "tahanDiam": "hold.json -> timeDriven kosong, atau setiap elemen di dalamnya dikeluarkan dari penilaian. Gerak berbasis waktu bukan pelanggaran M1/M2.",
+      "replikat": "dua jalan dengan muat ulang penuh; selisih parameter antar-replikat adalah lantai, dan selisih apa pun di bawahnya bukan temuan."
+    },
+    "periksa": [
+      { "id": "M1", "ukur": "seg.cy SETIAP segmen >=100px pada zona `content`", "lulus": "|slope+1| < 0,05 ATAU |slope| < 0,05", "referensi": "pachama 10/10 · watershed 23/23 lulus; alethia 5 elemen gagal" },
+      { "id": "M2a", "ukur": "seg.rot, elemen berbasis waktu dikeluarkan", "lulus": "|slope| <= 0,002", "referensi": "46/46 lulus" },
+      { "id": "M2b", "ukur": "seg.scale DAN seg.wscale (lebar kotak relatif ke lebar awal)", "lulus": "|slope| <= 0,0002 pada SETIAP segmen (tanpa lantai panjang segmen — lihat results.md §8)", "referensi": "pachama + watershed 33/33 lulus; alethia 5 elemen gagal" },
+      { "id": "M3", "ukur": "sampel mentah `vy` elemen zona `chrome` pada scrollY >= 50, hanya selama elemen masih di layar", "lulus": "sebaran <= 1px", "referensi": "3/3 situs lulus" },
+      { "id": "M4", "ukur": "seg.op (opacity EFEKTIF) dan seg.cx pada zona `content`", "lulus": "|slope op| <= 0,001 dan |slope cx| <= 0,02", "referensi": "pachama + watershed 33/33 lulus; alethia 11 elemen menyimpang (8 op, 3 cx)" },
+      { "id": "M5", "ukur": "—", "lulus": "TIDAK DAPAT DIPERIKSA dari render (LOOP-PROTOCOL §3): mekanisme butuh saluran audit struktural" }
+    ]
+  },
+
+  "_koreksiV1": {
+    "apa": "v1 menyatakan 3/3 dan NOL pada parallax maupun scale untuk 45 elemen isi. Salah pada dua kanal.",
+    "sebab": "(a) konvergensi dibaca dari segmen TERPANJANG saja, sehingga rasio antara di sub-rentang tak terlihat; (b) skala dibaca dari matriks elemen sendiri, sehingga push-in pada leluhur tak terlihat. Keduanya ditemukan oleh kontrol negatif, bukan oleh pemeriksaan ulang data.",
+    "sesudahDikoreksi": "Q1 (parallax) 3/3 -> 2/3 · Q3 (skala) 3/3 -> 2/3. Yang bertahan 3/3: tidak ada rotasi terkendali-scroll, dan chrome beku sesudah 50px. Penyimpangnya selalu alethia.",
+    "pelajaran": "Kontrol negatif bukan formalitas penutup. Ia mengubah angka referensi — dan tanpa ia, blok ini akan menyatakan sebagai hukum data apa yang sebenarnya pilihan arsitektur."
+  },
+
+  "_dissent": {
+    "_catatan": "TIDAK diberikan ke agent. Yang satu referensi lakukan sendirian, disimpan supaya tidak hilang, bukan supaya ditiru.",
+    "alethia": {
+      "arsitektur": "scroll-story: scene bersilang pudar di dalam pita hero, bukan halaman yang tergulir.",
+      "silangPudarScene": "Judul hero padam linear 1 -> 0 dalam ~54px scroll (laju -1/54 per px, terukur pada langkah 10) sambil cy tetap -1,00. Delapan elemen isi memudar, sebagian besar berbagi ramp itu lewat satu wrapper — satu keputusan, bukan delapan. Total penyimpangan M4 (pudar + melayang) 11 elemen.",
+      "rasioAntara": "5 elemen isi bergerak pada 0,41 · 0,90 · 1,40 · −0,20 · −0,55 pada rentang >=100px.",
+      "tumbuhMengikutiScroll": "5 elemen, laju lebar-kotak 0,0018-0,0112 per px, dipasang pada wrapper.",
+      "ornamenBerbasisWaktu": "Tiga pembawa membesar/berputar terus-menerus tanpa scroll; satu melayang 86,41px mendatar saat halaman diam.",
+      "histeresis": "12-14 elemen tidak kembali ke keadaan awal setelah digulir balik ke 0 (Δy maks 74px). Untuk chrome alethia, `state(scrollY)` — asumsi dasar SPEC-v5 — tidak berlaku."
+    }
+  },
+
+  "_aturanYangDitolakData": {
+    "isiHeroTidakBolehLewatDiBawahChrome": "Diduga di protokol §8 sebagai titik potong `motion` x `composition.verticalFill`. Diukur: pada scrollY 200 judul hero watershed MEMANG lewat di bawah bar 69px-nya, dan watershed adalah 5/5 KHAS · 3/4 BERISISTEM. Aturan ini akan menggagalkan referensinya sendiri — pola F108 untuk keempat kalinya. Tidak ditulis."
+  }
+}

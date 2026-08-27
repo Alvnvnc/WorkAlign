@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1440">
+<title>Workalign — Turn scattered work into clear momentum</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          sans: ['system-ui', '-apple-system', '"Segoe UI"', 'Roboto', '"Helvetica Neue"', 'Arial', 'sans-serif']
+        }
+      }
+    }
+  }
+</script>
+<style>
+  /* Soft indigo glow anchored to the top-centre of the hero (not expressible with Tailwind utilities) */
+  .hero-glow {
+    background-image: radial-gradient(ellipse 550px 310px at 50% -2px,
+      rgba(73, 77, 232, 0.08) 0%,
+      rgba(73, 77, 232, 0) 100%);
+  }
+</style>
+</head>
+<body class="bg-white font-sans">
+
+  <section
+    data-el="section"
+    class="hero-glow relative w-[1440px] h-[720px] overflow-hidden bg-white flex items-center justify-center">
+
+    <div
+      data-el="container"
+      class="flex flex-col items-center text-center">
+
+      <!-- eyebrow pill -->
+      <div
+        data-el="eyebrow"
+        class="mb-[23px] inline-flex items-center gap-2 rounded-full border border-[#e2e8f0] bg-white/70 px-4 py-1.5 text-[14px] leading-5">
+        <span class="font-bold text-[#6366f1]">New</span>
+        <span class="font-medium text-[#475569]">Workalign 2.0 is here</span>
+      </div>
+
+      <!-- heading -->
+      <h1
+        data-el="heading"
+        class="mb-[21px] text-[64px] leading-[68px] font-bold tracking-[-0.03em] text-[#0f172a]">
+        Turn scattered work<br>into clear momentum
+      </h1>
+
+      <!-- description -->
+      <p
+        data-el="description"
+        class="mb-8 max-w-[640px] text-[18px] leading-7 font-normal text-[#475569]">
+        Workalign brings your tasks, docs, and decisions into one place, so your team always knows exactly what matters next.
+      </p>
+
+      <!-- CTAs -->
+      <div
+        data-el="button-group"
+        class="mb-6 flex items-center gap-3">
+        <a
+          data-el="primary-cta"
+          href="#"
+          class="inline-flex h-12 items-center justify-center rounded-[10px] border border-[#0f172a] bg-[#0f172a] px-6 text-[16px] leading-6 font-medium text-white">
+          Start free
+        </a>
+        <a
+          data-el="secondary-cta"
+          href="#"
+          class="inline-flex h-12 items-center justify-center rounded-[10px] border border-[#e2e8f0] bg-white px-6 text-[16px] leading-6 font-medium text-[#0f172a]">
+          View demo
+        </a>
+      </div>
+
+      <!-- metadata -->
+      <p
+        data-el="metadata"
+        class="text-[14px] leading-5 font-normal text-[#94a3b8]">
+        No credit card required · Setup in minutes
+      </p>
+
+    </div>
+  </section>
+
+</body>
+</html>

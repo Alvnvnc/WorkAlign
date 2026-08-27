@@ -1,0 +1,65 @@
+{
+  "label": "RA4",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/TEXT-03/runs/RA4/index.html",
+  "structure": {
+    "containerDisplay": "flex",
+    "gridTemplateColumns": null,
+    "topLevelBlocks": 2,
+    "sideBySidePairs": 1,
+    "columnSplit": true,
+    "textBBox": {
+      "l": 138,
+      "r": 1271,
+      "widthShare": 0.7868
+    },
+    "textSide": "tengah",
+    "visualBlocks": 2,
+    "visualBBox": {
+      "l": 0,
+      "r": 1440,
+      "areaShare": 1.1599
+    },
+    "visualSide": "tengah",
+    "docHeightViewports": 1
+  },
+  "depth": {
+    "partialOverlapPairs": 0,
+    "maxOverlapFraction": 0,
+    "explicitZLevels": [],
+    "absolutePositioned": 0,
+    "transformed": 0,
+    "is3D": 0,
+    "maxNesting": 9
+  },
+  "decoration": {
+    "gradients": {
+      "count": 1,
+      "types": [
+        "radial-gradient"
+      ],
+      "areaShare": 1
+    },
+    "textures": {
+      "count": 0
+    },
+    "shadows": {
+      "count": 2,
+      "medianBlurPx": 2
+    },
+    "textShadows": 0,
+    "filters": 0,
+    "backdropFilters": 0,
+    "mixBlend": 0,
+    "svg": {
+      "count": 6,
+      "areaShare": 0.0009
+    },
+    "translucent": 0,
+    "radiusVariety": 2,
+    "radii": [
+      5,
+      999
+    ],
+    "borders": 3
+  }
+}

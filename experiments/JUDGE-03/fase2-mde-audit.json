@@ -1,0 +1,11 @@
+{
+ "_status": "AUDIT PASCA-DATA; menutup kewajiban MDE, bukan analisis terkunci",
+ "source": "fase2-hakim-{A,B,C}.json + JUDGE-02/vonis.txt",
+ "nKirim": 16,
+ "nBuang": 2,
+ "seExact": 5.955039882318168,
+ "dfExact": 1.0859755660051917,
+ "mdeInterpolatedDf": 71.36250221544857,
+ "mdeConservativeJudge02Convention": 75.66473674473464,
+ "note": "Konvensi kedua meniru analyze-laci.py: t975(round(df))*SE."
+}

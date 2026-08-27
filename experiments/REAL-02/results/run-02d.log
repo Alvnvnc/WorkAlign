@@ -1,0 +1,65 @@
+PROBE: Tidak — saya tidak mengenali situs ini dari training data. Nama brand-nya (alethia.earth) saya baca dari `sweep-log.json` di pack (URL video `s.alethia.earth/framer/videos/…`), bukan dari ingatan. Yang saya kenali hanya *idiom*-nya (situs Framer, pinned scroll scenes, Geist + label mono, aksen lime di atas hijau hutan pekat) sebagai pola umum climate-tech 2024–25, bukan halaman spesifik ini. Semua keputusan di bawah berasal dari pengukuran piksel pada frame referensi.
+
+---
+
+## Iterasi 1
+
+**(a) Deviasi terdeteksi** — `deviations-iter1.json` (38 entri, termasuk yang dicek-dan-BENAR)
+
+| kelas | temuan utama |
+|---|---|
+| koreografi | outro doc-top 2880 vs **2881** (tepi putih 780/480/180 vs ref 781/481/181); parallax teks vision −53 vs **−54** (korelasi profil baris r=0.94); vision-title terlalu terang di y1200 (peak 220 vs 198) |
+| tone | **CTA border saya putih 34%, referensi lime @30%** (piksel ref (70,92,57) = `#c6f19d` α.30 di atas `#101e10`); CTA punya isian `rgba(255,255,255,.03)`, ref murni background; **kotak panah nav referensi PUTIH, bukan lime**; hijau saya over-saturated di *semua* scene (G melebihi R 8–20 unit; tile ref hampir netral, R≈G) |
+| tipografi | hero H1 2.4% terlalu lebar pada tinggi ink identik → tracking; hero-sub 19% terlalu kecil; steps-heading 8–10% terlalu kecil; **line-height `.m-list` 17px tidak berlaku — strut `.srow` memaksa pitch 24px vs ref 16px**; outro h2 2.7% terlalu lebar |
+| geometri | logo 105×23 vs 121×27; CTA box 156×50 vs 158×58; pill 75×18 vs 71×19; chip-4 (841,750,⌀38) vs (840,749,⌀40); carbon-card 310×308 vs 311×311; kartu outro 680/gap21 vs 682/gap20 |
+| komposisi | y0300 t01 **+66** (massa tengah jauh terlalu terang) & t20 −33 (massa terang kiri-bawah hilang); y0900 t20 **+60** (bawah-kiri harusnya bayangan bawah pulau, saya taruh kabut terang); y0600 seluruh cincin −23 |
+| lain | protokol sweep hanya me-resolve **3 dari 13 anchor** — `<br>`/`<sub>`/span-per-kata memecah node teks, dan apostrof lurus `'` bukan `’` |
+| BENAR | `#101e10` persis; outro `#fff` persis; steps scene statis 1500↔1800 (MAE 0.00 vs ref 0.06); posisi chip 1–3 & pinning-nya; nav mid-links dalam 3px; row-pitch 58px |
+
+**(b) Diperbaiki** — semua item di atas. Perubahan geometri yang saling berinteraksi dikerjakan **satu per satu** dengan render verifikasi di antaranya (pelajaran F16): ukuran font dulu → ukur → baru koreksi `top`. Contoh hasilnya: hero-sub baris ink jatuh tepat di 791/815/839 (identik ref), list rows 325/341/383/400/442/458/500/516/560 cocok ≤1px. `<br>` diganti wrapping alami dengan lebar terukur, sehingga break baris tetap identik **dan** node teks jadi leaf.
+
+**(c) Dicurigai, tak terverifikasi**
+- Hero H1 mungkin weight **400**, bukan 500 — lebar +2.4% pada tinggi ink sama bisa dijelaskan tracking *atau* weight; dari raster saya tidak bisa memisahkan. Saya pilih tracking.
+- Paragraf vision tampak punya *word-by-word reveal* (kata "metrics" di baris 4 terlihat lebih putih dari sisa barisnya di frame y900) — saya pertahankan, tapi tidak pernah mengisolasinya secara numerik.
+- Tepi kiri/kanan panel steps-list semi-transparan tidak punya jump kontras yang andal; tidak terukur.
+- hero-sub: pada lebar yang sudah cocok persis (324 vs 325), tinggi ink tetap 19 vs 21 — dugaan beda cut font, bukan beda ukuran.
+
+---
+
+## Iterasi 2
+
+**(a) Deviasi terdeteksi** — `deviations-iter2.json` (30 entri)
+
+- **koreografi**: tepi outro & pinning steps → **BENAR, tanpa perubahan**; fade vision-title masih 207 vs 198.
+- **geometri sisa (kecil)**: kotak nav 21px@1394 vs 20px@1392; logo 1px terlalu tinggi; jarak antar-item nav 25 vs 23; cue (1293,847) vs (1291,844); h2 outro 3px terlalu rendah → kartu 10px terlalu rendah; row-pitch saya rata 58 sedangkan ref 58/59/58/60.
+- **tipografi sisa**: vision-title kurang 6px (0.5%); steps-heading lebih 2–3px per baris.
+- **tone**: cast hijau sistemik **hilang** (y1500 mean +2.7/+5.9/+6.3 → −0.3/+2.6/+3.9; y0900 +13.0/+21.6/+14.5 → −5.6/−0.7/+0.9); tersisa biru portal +10…+16 (efek samping desaturasi pada hijau jenuh), y0900/y1200 t20 sekarang **overshoot ke −24** (sebelumnya +60).
+- **lain**: anchor 3 → **12/13**; sisa `nav` gagal karena `<a>` memuat `<svg>` chevron sehingga bukan leaf.
+
+**(b) Diperbaiki** — semua di atas, plus `<span>` pembungkus label nav. Hasil akhir terverifikasi:
+
+```
+              iter1  → iter2  → final        anchors 13/13, data-el 16/16
+y0    MAE     24.59  → 17.23  → 17.14        docHeight 4211 (range 3311 ≥ 2700)
+y300          29.88  → 22.05  → 22.29        tepi outro 781/481/181  = ref
+y600          36.40  → 33.70  → 33.02        steps statis 1500↔1800  MAE 0.00
+y900          34.44  → 27.14  → 26.89        tanpa overflow-x, lebar 1440
+y1200         24.05  → 22.93  → 22.27
+y1500/1800    33.6   → 29.98  → 29.85        Σ MAE 286.4 → 232.9 (−18.7%)
+y2100/2400    29.0/21.4 → …   → 25.62/14.95
+y2700         19.36  → 14.24  → 10.97
+```
+
+**(c) Dicurigai, tak terverifikasi**
+- Hero H1 baris 2–3 mulai di x=31, ref 33 (baris 1 cocok persis di 30). Dugaan: side-bearing 'S' pada Geist versi Google Fonts ≠ cut referensi. Tidak bisa dibetulkan tanpa merusak kecocokan baris 1.
+- Untuk menyamai penurunan luminansi per-band 900→1200 (−21 atas / −35 tengah / −1 bawah) wash saya harus **non-monoton** (13%/44%/20%). Itu sinyal bahwa referensi bukan wash datar melainkan elemen kabut yang ikut bergerak — tidak terverifikasi.
+- t12 di y1200 −19.6 padahal di y900 hanya −2.7: mengindikasikan komponen **horizontal/scale** pada transisi 900→1200 referensi yang saya modelkan sebagai opacity murni.
+- `videoFreezeT: 1` pada sweep-log referensi berarti media 3D adalah video yang dibekukan di t=1s; gerak sebenarnya tidak dapat diperiksa dari pack.
+- Apakah `+` pada baris steps punya state hover/expanded — tidak dapat diuji dari sweep statis.
+
+---
+
+**File akhir**: `REAL-02/runs/REAL-02d/index.html` (617 baris) 
+Pendukung: `deviations-iter1.json`, `deviations-iter2.json`, `iter1/`, `iter2/` (sweep protokol), `final-check/` (verifikasi artefak akhir — bukan iterasi ketiga: tidak ada daftar deviasi atau revisi setelahnya), `probe.py` + `quick.js` (alat sampling piksel & render antara milik saya sendiri).
+
+Catatan jujur: sisa MAE didominasi selisih *konten* placeholder-vs-render-3D, yang secara eksplisit di luar penilaian menurut kebijakan pembeku variabel. Tone dan komposisi — yang dinilai — kini dalam ±5 unit pada mayoritas tile.

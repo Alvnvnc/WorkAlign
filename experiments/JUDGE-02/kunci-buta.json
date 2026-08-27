@@ -1,0 +1,335 @@
+{
+ "_apa": "Kunci buta JUDGE-02. DIKUNCI SEBELUM satu vonis pun masuk. JANGAN DIBUKA sebelum sortir selesai.",
+ "_benih": "JUDGE-02-sortir-tiga-laci-20260809",
+ "_aturanUndian": "sha256(nama+benih) atas seluruh 91 artefak terukur, ambil 30 pertama; urutan tampil = sha256(nama+benih+\"-tampil\"); kode L01..L30 mengikuti urutan tampil",
+ "_penyimpanganDariF201": "populasi 91 artefak TERUKUR, bukan 107 terender — 16 sisanya tak punya density sehingga tak bisa masuk kontras; dinyatakan, bukan disembunyikan",
+ "_komposisi": {
+  "gagalGerbangV3": 3,
+  "lolos": 27,
+  "perLengan": {
+   "RF": 2,
+   "BT": 4,
+   "R": 1,
+   "BR": 1,
+   "HC": 3,
+   "FT": 3,
+   "B": 3,
+   "RE": 2,
+   "A": 2,
+   "N": 1,
+   "RT": 2,
+   "X": 1,
+   "CW": 2,
+   "HN": 1,
+   "S": 1,
+   "RD": 1
+  },
+  "tumpangTindihJUDGE01": [
+   "BT3",
+   "CW2",
+   "FT5"
+  ]
+ },
+ "kunci": {
+  "L01": {
+   "artefak": "RF5",
+   "exp": "DETAIL-04",
+   "png": "DETAIL-04/../DETAIL-04/runs/RF5/render.png",
+   "density": 0.08334,
+   "gini": 0.497,
+   "gerbangV3": "lolos",
+   "persistence": 0.9509,
+   "coverage": 0.6563
+  },
+  "L02": {
+   "artefak": "RF3",
+   "exp": "DETAIL-04",
+   "png": "DETAIL-04/../DETAIL-04/runs/RF3/render.png",
+   "density": 0.07637,
+   "gini": 0.5196,
+   "gerbangV3": "lolos",
+   "persistence": 0.9467,
+   "coverage": 0.6458
+  },
+  "L03": {
+   "artefak": "BT1",
+   "exp": "UNPIN-03",
+   "png": "UNPIN-03/runs/BT1/render.png",
+   "density": 0.06853,
+   "gini": 0.5532,
+   "gerbangV3": "lolos",
+   "persistence": 0.9554,
+   "coverage": 0.6146
+  },
+  "L04": {
+   "artefak": "R3",
+   "exp": "DETAIL-01",
+   "png": "DETAIL-01/../BUILD-03/measure/R3.png",
+   "density": 0.03567,
+   "gini": 0.8345,
+   "gerbangV3": "gagal",
+   "persistence": 0.9649,
+   "coverage": 0.2292
+  },
+  "L05": {
+   "artefak": "BR4",
+   "exp": "CORPUS-H01",
+   "png": "CORPUS-H01/../UNPIN-02/runs/BR4/render.png",
+   "density": 0.05919,
+   "gini": 0.621,
+   "gerbangV3": "gagal",
+   "persistence": 0.9502,
+   "coverage": 0.5104
+  },
+  "L06": {
+   "artefak": "HC5",
+   "exp": "HARN-01",
+   "png": "HARN-01/runs/HC5/render.png",
+   "density": 0.0688,
+   "gini": 0.4976,
+   "gerbangV3": "lolos",
+   "persistence": 0.9322,
+   "coverage": 0.7188
+  },
+  "L07": {
+   "artefak": "FT2",
+   "exp": "UNPIN-03",
+   "png": "UNPIN-03/runs/FT2/render.png",
+   "density": 0.07503,
+   "gini": 0.5031,
+   "gerbangV3": "lolos",
+   "persistence": 0.9328,
+   "coverage": 0.7188
+  },
+  "L08": {
+   "artefak": "B2",
+   "exp": "CORPUS-H01",
+   "png": "CORPUS-H01/../UNPIN-01/runs/B2/render.png",
+   "density": 0.19287,
+   "gini": 0.4027,
+   "gerbangV3": "lolos",
+   "persistence": 0.867,
+   "coverage": 0.7708
+  },
+  "L09": {
+   "artefak": "BT5",
+   "exp": "UNPIN-03",
+   "png": "UNPIN-03/runs/BT5/render.png",
+   "density": 0.08059,
+   "gini": 0.4896,
+   "gerbangV3": "lolos",
+   "persistence": 0.9416,
+   "coverage": 0.75
+  },
+  "L10": {
+   "artefak": "BT2",
+   "exp": "UNPIN-03",
+   "png": "UNPIN-03/runs/BT2/render.png",
+   "density": 0.10916,
+   "gini": 0.5212,
+   "gerbangV3": "lolos",
+   "persistence": 0.6367,
+   "coverage": 0.6771
+  },
+  "L11": {
+   "artefak": "RE5",
+   "exp": "DETAIL-03",
+   "png": "DETAIL-03/../DETAIL-03/runs/RE5/render.png",
+   "density": 0.11968,
+   "gini": 0.337,
+   "gerbangV3": "lolos",
+   "persistence": 0.9684,
+   "coverage": 0.8125
+  },
+  "L12": {
+   "artefak": "HC4",
+   "exp": "HARN-01",
+   "png": "HARN-01/runs/HC4/render.png",
+   "density": 0.07471,
+   "gini": 0.5238,
+   "gerbangV3": "lolos",
+   "persistence": 0.9166,
+   "coverage": 0.6771
+  },
+  "L13": {
+   "artefak": "BT3",
+   "exp": "UNPIN-03",
+   "png": "UNPIN-03/runs/BT3/render.png",
+   "density": 0.10601,
+   "gini": 0.4719,
+   "gerbangV3": "lolos",
+   "persistence": 0.848,
+   "coverage": 0.6667
+  },
+  "L14": {
+   "artefak": "A1",
+   "exp": "UNPIN-01",
+   "png": "UNPIN-01/runs/A1/render.png",
+   "density": 0.13579,
+   "gini": 0.3947,
+   "gerbangV3": "lolos",
+   "persistence": 0.8905,
+   "coverage": 0.8333
+  },
+  "L15": {
+   "artefak": "N4",
+   "exp": "CORPUS-H01",
+   "png": "CORPUS-H01/../BUILD-03/runs/N4/render.png",
+   "density": 0.0654,
+   "gini": 0.6579,
+   "gerbangV3": "lolos",
+   "persistence": 0.8862,
+   "coverage": 0.4688
+  },
+  "L16": {
+   "artefak": "B5",
+   "exp": "CORPUS-H01",
+   "png": "CORPUS-H01/../UNPIN-01/runs/B5/render.png",
+   "density": 0.18818,
+   "gini": 0.4115,
+   "gerbangV3": "lolos",
+   "persistence": 0.9044,
+   "coverage": 0.8229
+  },
+  "L17": {
+   "artefak": "RT2",
+   "exp": "DETAIL-02",
+   "png": "DETAIL-02/../BUILD-06/runs/RT2/render.png",
+   "density": 0.06571,
+   "gini": 0.5515,
+   "gerbangV3": "lolos",
+   "persistence": 0.851,
+   "coverage": 0.6667
+  },
+  "L18": {
+   "artefak": "X1",
+   "exp": "DETAIL-01",
+   "png": "DETAIL-01/../BUILD-03/runs/X1/render.png",
+   "density": 0.06005,
+   "gini": 0.6552,
+   "gerbangV3": "lolos",
+   "persistence": 0.2689,
+   "coverage": 0.4688
+  },
+  "L19": {
+   "artefak": "B3",
+   "exp": "CORPUS-H01",
+   "png": "CORPUS-H01/../UNPIN-01/runs/B3/render.png",
+   "density": 0.14657,
+   "gini": 0.3678,
+   "gerbangV3": "lolos",
+   "persistence": 0.9249,
+   "coverage": 0.8229
+  },
+  "L20": {
+   "artefak": "CW2",
+   "exp": "WHY-01",
+   "png": "WHY-01/runs/CW2/render.png",
+   "density": 0.13891,
+   "gini": 0.2486,
+   "gerbangV3": "lolos",
+   "persistence": 0.8015,
+   "coverage": 1
+  },
+  "L21": {
+   "artefak": "RE4",
+   "exp": "DETAIL-03",
+   "png": "DETAIL-03/../DETAIL-03/runs/RE4/render.png",
+   "density": 0.1292,
+   "gini": 0.492,
+   "gerbangV3": "lolos",
+   "persistence": 0.7358,
+   "coverage": 0.6667
+  },
+  "L22": {
+   "artefak": "HC1",
+   "exp": "HARN-01",
+   "png": "HARN-01/runs/HC1/render.png",
+   "density": 0.07154,
+   "gini": 0.5386,
+   "gerbangV3": "lolos",
+   "persistence": 0.912,
+   "coverage": 0.5625
+  },
+  "L23": {
+   "artefak": "FT5",
+   "exp": "UNPIN-03",
+   "png": "UNPIN-03/runs/FT5/render.png",
+   "density": 0.09446,
+   "gini": 0.4749,
+   "gerbangV3": "lolos",
+   "persistence": 0.9712,
+   "coverage": 0.6667
+  },
+  "L24": {
+   "artefak": "HN3",
+   "exp": "HARN-01",
+   "png": "HARN-01/runs/HN3/render.png",
+   "density": 0.09761,
+   "gini": 0.3505,
+   "gerbangV3": "lolos",
+   "persistence": 0.9088,
+   "coverage": 0.8646
+  },
+  "L25": {
+   "artefak": "RT3",
+   "exp": "DETAIL-02",
+   "png": "DETAIL-02/../BUILD-06/runs/RT3/render.png",
+   "density": 0.06071,
+   "gini": 0.6367,
+   "gerbangV3": "lolos",
+   "persistence": 0.9281,
+   "coverage": 0.5208
+  },
+  "L26": {
+   "artefak": "CW4",
+   "exp": "WHY-01",
+   "png": "WHY-01/runs/CW4/render.png",
+   "density": 0.06756,
+   "gini": 0.5784,
+   "gerbangV3": "lolos",
+   "persistence": 0.9402,
+   "coverage": 0.6146
+  },
+  "L27": {
+   "artefak": "S3",
+   "exp": "DETAIL-01",
+   "png": "DETAIL-01/../BUILD-04/corpus/S3.png",
+   "density": 0.05051,
+   "gini": 0.6812,
+   "gerbangV3": "gagal",
+   "persistence": 0.8211,
+   "coverage": 0.4167
+  },
+  "L28": {
+   "artefak": "RD2",
+   "exp": "DETAIL-02",
+   "png": "DETAIL-02/../DETAIL-02/runs/RD2/render.png",
+   "density": 0.07743,
+   "gini": 0.5074,
+   "gerbangV3": "lolos",
+   "persistence": 0.9497,
+   "coverage": 0.6771
+  },
+  "L29": {
+   "artefak": "A5",
+   "exp": "UNPIN-01",
+   "png": "UNPIN-01/runs/A5/render.png",
+   "density": 0.13616,
+   "gini": 0.3421,
+   "gerbangV3": "lolos",
+   "persistence": 0.9044,
+   "coverage": 0.8229
+  },
+  "L30": {
+   "artefak": "FT1",
+   "exp": "UNPIN-03",
+   "png": "UNPIN-03/runs/FT1/render.png",
+   "density": 0.08934,
+   "gini": 0.4142,
+   "gerbangV3": "lolos",
+   "persistence": 0.9057,
+   "coverage": 0.8333
+  }
+ }
+}

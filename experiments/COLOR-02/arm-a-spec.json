@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "locked_on": "2026-08-10",
+  "note": "Resep dua lengan pembanding, dikunci sebelum generator ditulis dan sebelum satu warna hasil pun terlihat.",
+
+  "token_source": {
+    "file": "experiments/COLOR-01/themes.json",
+    "theme": "mineral",
+    "palette": "mineral-1",
+    "tokens": ["ground", "surface", "ink", "muted", "accent", "support"],
+    "note": "hex TIDAK disalin ke berkas ini; generator membacanya dari sumber"
+  },
+
+  "mix_semantics": {
+    "form": "mix(A, B, p) = per-kanal sRGB terkode-gamma: round(A*(1-p) + B*p) pada byte 0..255",
+    "equivalent_css": "color-mix(in srgb, A calc(100% - p), B p)",
+    "note": "SENGAJA di sRGB, bukan Oklab. Inilah praktik yang dilaporkan menghasilkan ramp kusam dan tidak rata (Stripe, F242); lengan A1 ada untuk mengukur akibatnya, bukan untuk memenangkannya."
+  },
+
+  "fairness_limits": [
+    "A1 adalah mekanisasi praktik umum yang dikunci di berkas, BUKAN pengukuran atas apa yang seorang expert tertentu akan lakukan.",
+    "Persentase campur di bawah adalah pilihan yang lazim (hover 12%, pressed 24%, border halus 82% ke ground). Tidak satu pun diturunkan dari data.",
+    "success/warning/danger di A1 hanya bisa dibentuk dari accent dan support karena enam token tidak memuat hue lain. Konsekuensi ini DEFINISIONAL, bukan bukti tambahan, dan tidak boleh dihitung dua kali."
+  ],
+
+  "a0_mapping": {
+    "note": "tanpa derivasi apa pun — tiap peran menerima salah satu dari enam token apa adanya",
+    "canvas": "ground",
+    "surface": "surface",
+    "surface-low": "surface",
+    "surface-high": "ground",
+    "plot-bg": "ground",
+    "text-primary": "ink",
+    "text-secondary": "muted",
+    "border-subtle": "muted",
+    "border-strong": "ink",
+    "action-rest": "accent",
+    "action-hover": "accent",
+    "action-pressed": "accent",
+    "text-on-action": "ground",
+    "action-disabled": "surface",
+    "text-disabled": "muted",
+    "focus": "accent",
+    "success-surface": "surface",
+    "success-text": "support",
+    "warning-surface": "surface",
+    "warning-text": "accent",
+    "danger-surface": "surface",
+    "danger-text": "accent",
+    "series-1": "accent",
+    "series-2": "support",
+    "series-3": "muted",
+    "scrim": "ink"
+  },
+
+  "a1_recipe": {
+    "note": "enam token + derivasi sRGB; ekspresi ['mix', A, B, p] memakai mix_semantics di atas",
+    "canvas": "ground",
+    "surface": "surface",
+    "surface-low": ["mix", "surface", "black", 0.08],
+    "surface-high": ["mix", "ground", "white", 0.55],
+    "plot-bg": ["mix", "ground", "white", 0.4],
+    "text-primary": "ink",
+    "text-secondary": "muted",
+    "border-subtle": ["mix", "ink", "ground", 0.82],
+    "border-strong": ["mix", "ink", "ground", 0.55],
+    "action-rest": "accent",
+    "action-hover": ["mix", "accent", "black", 0.12],
+    "action-pressed": ["mix", "accent", "black", 0.24],
+    "text-on-action": "ground",
+    "action-disabled": ["mix", "accent", "ground", 0.65],
+    "text-disabled": ["mix", "muted", "ground", 0.55],
+    "focus": "accent",
+    "success-surface": ["mix", "support", "ground", 0.86],
+    "success-text": ["mix", "support", "black", 0.25],
+    "warning-surface": ["mix", "accent", "ground", 0.86],
+    "warning-text": ["mix", "accent", "black", 0.2],
+    "danger-surface": ["mix", "accent", "ground", 0.86],
+    "danger-text": ["mix", "accent", "black", 0.35],
+    "series-1": "accent",
+    "series-2": "support",
+    "series-3": "muted",
+    "scrim": "ink"
+  },
+
+  "shared_structure": {
+    "scrim_alpha": 0.55,
+    "glass_alpha": 0.72,
+    "provenance": "pilihan",
+    "note": "Alpha panel tembus pandang dan scrim IDENTIK di ketiga lengan supaya rintangan compositing-nya sama. Nilai ini milik specimen, bukan milik satu sistem warna."
+  }
+}

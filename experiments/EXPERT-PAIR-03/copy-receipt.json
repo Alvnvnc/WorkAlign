@@ -1,0 +1,48 @@
+{
+ "_apa": "kuitansi identitas copy antar-lengan EXPERT-PAIR-03",
+ "_protocol_sha256": "8a7049d9849c19f4072b62f7dfc09c517270a323e430e37b6c695f5f4622c4a5",
+ "_briefs_sha256": "d65155fbec84bd6e75deae277fab5bacfa0b7e089c30250898830b2677eac110",
+ "per_brief": {
+  "T": {
+   "copy_multiset_identik": true,
+   "aria_identik": true,
+   "sha256": {
+    "K": "b8295555f8bd4ebfcfcecbac00608aa722af374fd8122ef04dbc19910b03fb37",
+    "E": "a72934153673661e28ea7b609397dec5a5b6626a2c9ddb8821ba4b54dad7918e"
+   },
+   "vet_sha_cocok": {
+    "K": true,
+    "E": true
+   },
+   "lulus": true
+  },
+  "G": {
+   "copy_multiset_identik": true,
+   "aria_identik": true,
+   "sha256": {
+    "K": "4760d8bcd18d058196c44d4b23c5042c2ac8f91f9a6c4b616903346f2b8248cd",
+    "E": "f6f1e2c3d5fdb589c7cb0fd57325ef888a587b86566cc8b4f5a8e6b7e0a10c62"
+   },
+   "vet_sha_cocok": {
+    "K": true,
+    "E": true
+   },
+   "lulus": true
+  },
+  "K": {
+   "copy_multiset_identik": true,
+   "aria_identik": true,
+   "sha256": {
+    "K": "f9a2ef0751f16e1a9470bddfadbaa972d19356806bcbb1cf6f90725a301d9557",
+    "E": "92fd15a70ed845638453e5ec4d8f6ff642716256b3844785c5b5978875c752eb"
+   },
+   "vet_sha_cocok": {
+    "K": true,
+    "E": true
+   },
+   "lulus": true
+  }
+ },
+ "lulus_semua": true,
+ "_catatan": "Lulus berarti kata-kata kedua lengan identik sebagai multiset dan vonis vet segar terhadap berkas final. Ia tidak menyatakan apa pun tentang mutu."
+}

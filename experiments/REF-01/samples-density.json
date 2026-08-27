@@ -1,0 +1,37 @@
+{
+ "_note": "REF-01 referensi Alvn. Instrumen identik TASTE-01 v3.",
+ "samples": [
+  {
+   "label": "REF-wembi",
+   "png": "capture/wembi.png"
+  },
+  {
+   "label": "REF-wembi#2",
+   "png": "capture/wembi-rep2.png"
+  },
+  {
+   "label": "REF-podium",
+   "png": "capture/podium.png"
+  },
+  {
+   "label": "REF-podium#2",
+   "png": "capture/podium-rep2.png"
+  },
+  {
+   "label": "REF-21hrs",
+   "png": "capture/21hrs.png"
+  },
+  {
+   "label": "REF-21hrs#2",
+   "png": "capture/21hrs-rep2.png"
+  },
+  {
+   "label": "REF-2xa",
+   "png": "capture/2xa.png"
+  },
+  {
+   "label": "REF-2xa#2",
+   "png": "capture/2xa-rep2.png"
+  }
+ ]
+}

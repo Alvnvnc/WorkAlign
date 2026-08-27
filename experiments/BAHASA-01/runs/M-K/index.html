@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sarang — pengujian mutu madu untuk peternak dan pemburu madu hutan</title>
+<style>
+  :root{
+    --paper:#F6F2E9; --card:#FCFAF4; --ink:#1C1710; --ink-2:#5A4F3C;
+    --ink-3:#8C8069; --line:#E2D9C6; --madu:#9A6314; --madu-deep:#4A2F0B;
+    --warn:#9C4A1E; --lulus:#3E6B3A;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--paper);color:var(--ink);
+       font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;
+       -webkit-font-smoothing:antialiased}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 40px}
+  a{color:inherit;text-decoration:none}
+
+  nav{border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;gap:32px;height:62px}
+  .mark{font:700 19px Georgia,"Times New Roman",serif;letter-spacing:-.02em}
+  .mark span{color:var(--madu)}
+  .nav-links{display:flex;gap:26px;font-size:13.5px;color:var(--ink-2)}
+  .nav-cta{margin-left:auto;font-size:13.5px;border:1px solid var(--line);
+           padding:8px 16px;border-radius:3px}
+
+  .hero{padding:52px 0 40px}
+  h1{font:600 40px/1.16 Georgia,"Times New Roman",serif;letter-spacing:-.015em;
+     max-width:20ch}
+  .lede{margin-top:16px;font-size:17px;line-height:1.5;color:var(--ink-2);
+        max-width:60ch}
+
+  .sheet{margin-top:34px;background:var(--card);border:1px solid var(--line);
+         border-radius:4px;overflow:hidden}
+  .sheet-head{display:flex;align-items:baseline;gap:14px;padding:16px 22px;
+              border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .sheet-title{font-weight:600;font-size:14.5px}
+  .sheet-sub{font-size:12.5px;color:var(--ink-3)}
+  .spec{margin-left:auto;font:600 10.5px/1 system-ui;letter-spacing:.09em;
+        color:var(--warn);border:1px solid var(--warn);padding:5px 8px;
+        border-radius:2px}
+
+  .uji{padding:6px 22px 16px}
+  .baris{display:grid;grid-template-columns:190px 1fr 150px;gap:20px;
+         align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+  .baris:last-child{border-bottom:0}
+  .nama-uji{font-size:13.5px;font-weight:600}
+  .nama-uji em{display:block;font-style:normal;font-weight:400;font-size:11.5px;
+               color:var(--ink-3);margin-top:2px}
+  .track{position:relative;height:26px;background:#EFE7D6;border-radius:2px}
+  .isi{position:absolute;left:0;top:0;bottom:0;background:var(--madu);
+       border-radius:2px 0 0 2px;opacity:.82}
+  .ambang{position:absolute;top:-5px;bottom:-5px;width:2px;background:var(--warn)}
+  .ambang b{position:absolute;left:6px;top:-16px;font:600 10.5px/1 system-ui;
+            color:var(--warn);white-space:nowrap}
+  .hasil{font-size:15px;font-weight:600;text-align:right}
+  .hasil em{display:block;font-style:normal;font-weight:400;font-size:11px;
+            color:var(--lulus);margin-top:2px;letter-spacing:.04em}
+
+  .sheet-foot{padding:14px 22px;border-top:1px solid var(--line);
+              font-size:11.5px;color:var(--ink-3);line-height:1.6}
+
+  .band{display:flex;margin-top:34px;border-top:1px solid var(--line)}
+  .band>div{flex:1;padding:20px 24px 0 0}
+  .band h3{font-size:13px;font-weight:600;margin-bottom:7px}
+  .band p{font-size:13.5px;color:var(--ink-2);line-height:1.5;max-width:38ch}
+
+  .friction{margin-top:44px;background:var(--madu-deep);color:#F2E9D8;
+            border-radius:4px;padding:28px 30px}
+  .friction h2{font:600 20px/1.3 Georgia,serif;margin-bottom:10px}
+  .friction p{font-size:14.5px;line-height:1.6;color:#D6C3A2;max-width:66ch}
+
+  .act{display:flex;align-items:center;gap:18px;margin:34px 0 60px}
+  .btn{background:var(--madu);color:#fff;font-size:14.5px;font-weight:500;
+       padding:12px 22px;border-radius:3px}
+  .act small{font-size:12.5px;color:var(--ink-3)}
+
+  footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:12px;
+         color:var(--ink-3);line-height:1.6}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap nav-in">
+  <div class="mark">Sa<span>rang</span></div>
+  <div class="nav-links"><a href="#">Cara uji</a><a href="#">Tarif</a><a href="#">Hasil lot</a></div>
+  <a href="#" class="nav-cta">Kirim contoh</a>
+</div></nav>
+
+<div class="wrap hero">
+  <h1>Madu Anda lulus keempat parameter, dan satu di antaranya nyaris tidak.</h1>
+  <p class="lede">Kami menguji kadar air, HMF, gula pereduksi, dan aktivitas
+  diastase terhadap SNI 8664:2018, lalu menyerahkan angkanya apa adanya —
+  termasuk yang tipis, karena angka tipis itulah yang menentukan berapa lama
+  madu Anda aman disimpan.</p>
+
+  <div class="sheet">
+    <div class="sheet-head">
+      <div>
+        <div class="sheet-title">Lembar uji — lot Rimbu 4, madu hutan, panen Juli</div>
+        <div class="sheet-sub">Nilai terukur terhadap ambang SNI 8664:2018</div>
+      </div>
+      <div class="spec">SPECIMEN · NILAI DEMONSTRASI</div>
+    </div>
+
+    <div class="uji">
+      <div class="baris">
+        <div class="nama-uji">Kadar air<em>maksimum 22 % b/b</em></div>
+        <div class="track">
+          <div class="isi" style="width:72.00%"></div>
+          <div class="ambang" style="left:73.33%"><b>maks 22</b></div>
+        </div>
+        <div class="hasil">21,6 %<em>LULUS TIPIS</em></div>
+      </div>
+      <div class="baris">
+        <div class="nama-uji">Hidroksimetilfurfural<em>maksimum 40 mg/kg</em></div>
+        <div class="track">
+          <div class="isi" style="width:20.00%"></div>
+          <div class="ambang" style="left:66.67%"><b>maks 40</b></div>
+        </div>
+        <div class="hasil">12 mg/kg<em>LULUS</em></div>
+      </div>
+      <div class="baris">
+        <div class="nama-uji">Gula pereduksi<em>minimum 65 % b/b</em></div>
+        <div class="track">
+          <div class="isi" style="width:68.30%"></div>
+          <div class="ambang" style="left:65.00%"><b>min 65</b></div>
+        </div>
+        <div class="hasil">68,3 %<em>LULUS</em></div>
+      </div>
+      <div class="baris">
+        <div class="nama-uji">Aktivitas diastase<em>minimum 1 DN</em></div>
+        <div class="track">
+          <div class="isi" style="width:42.50%"></div>
+          <div class="ambang" style="left:12.50%"><b>min 1</b></div>
+        </div>
+        <div class="hasil">3,4 DN<em>LULUS</em></div>
+      </div>
+    </div>
+
+    <div class="sheet-foot">Skala tiap parameter berbeda karena satuannya berbeda:
+    kadar air 0–30 %, HMF 0–60 mg/kg, gula pereduksi 0–100 %, diastase 0–8 DN.
+    Ambang dan satuan dari SNI 8664:2018; nilai terukur data demonstrasi.</div>
+  </div>
+
+  <div class="band">
+    <div><h3>Empat parameter, empat arah</h3>
+      <p>Kadar air dan HMF punya batas atas; gula pereduksi dan diastase punya
+      batas bawah. Lulus berarti berada di sisi yang benar dari keempatnya.</p></div>
+    <div><h3>HMF menandai panas dan umur</h3>
+      <p>Angkanya naik bila madu dipanaskan atau disimpan lama. Nilai rendah
+      menandakan madu belum lama keluar dari sarang.</p></div>
+    <div><h3>Diastase menandai madu hidup</h3>
+      <p>Enzim ini rusak oleh pemanasan. SNI menetapkan minimum 1 DN, dan kami
+      melaporkan angkanya, bukan sekadar lulus.</p></div>
+  </div>
+
+  <div class="friction">
+    <h2>Kadar air 21,6 % lulus, dan tetap kami sebut berisiko.</h2>
+    <p>Ambangnya 22 %, jadi lot ini sah disebut memenuhi standar. Tetapi madu
+    dengan kadar air setinggi itu lebih cepat berfermentasi, terutama madu hutan
+    panen musim hujan. Kami menuliskannya di lembar dan menyarankan lot ini
+    dijual lebih dulu daripada lot yang lebih kering — meski itu berarti Anda
+    tidak menyimpannya menunggu harga naik.</p>
+  </div>
+
+  <div class="act">
+    <a href="#" class="btn">Kirim contoh untuk diuji</a>
+    <small>Hasil keempat parameter keluar dalam tiga hari kerja</small>
+  </div>
+</div>
+
+<footer><div class="wrap">
+  Sarang adalah entitas fiktif yang dibuat untuk percobaan desain; nama lot dan
+  seluruh nilai terukur di halaman ini adalah data demonstrasi.
+  Rujukan nyata: kadar air maksimum 22 % b/b, hidroksimetilfurfural maksimum
+  40 mg/kg, gula pereduksi minimum 65 % b/b dihitung sebagai glukosa, dan
+  aktivitas enzim diastase minimum 1 DN — seluruhnya dari SNI 8664:2018, madu.
+</div></footer>
+
+</body>
+</html>

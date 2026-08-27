@@ -1,0 +1,127 @@
+{
+  "samples": [
+    {
+      "label": "H-alethia",
+      "png": "../VIS-01/capture/hero/H-alethia.png"
+    },
+    {
+      "label": "H-pachama",
+      "png": "../VIS-01/capture/hero/H-pachama.png"
+    },
+    {
+      "label": "H-watershed",
+      "png": "../VIS-01/capture/hero/H-watershed.png"
+    },
+    {
+      "label": "H-regrow",
+      "png": "../CORPUS-H01/capture/regrow.png"
+    },
+    {
+      "label": "H-boomitra",
+      "png": "../CORPUS-H01/capture/boomitra.png"
+    },
+    {
+      "label": "H-varaha",
+      "png": "../CORPUS-H01/capture/varaha.png"
+    },
+    {
+      "label": "H-sylvera",
+      "png": "../CORPUS-H01/capture/sylvera.png"
+    },
+    {
+      "label": "H-patch",
+      "png": "../CORPUS-H01/capture/patch.png"
+    },
+    {
+      "label": "H-cur8",
+      "png": "../CORPUS-H01/capture/cur8.png"
+    },
+    {
+      "label": "H-persefoni",
+      "png": "../CORPUS-H01/capture/persefoni.png"
+    },
+    {
+      "label": "H-sweep",
+      "png": "../CORPUS-H01/capture/sweep.png"
+    },
+    {
+      "label": "H-greenly",
+      "png": "../CORPUS-H01/capture/greenly.png"
+    },
+    {
+      "label": "H-terraformation",
+      "png": "../CORPUS-H01/capture/terraformation.png"
+    },
+    {
+      "label": "HC1",
+      "png": "runs/HC1/render.png"
+    },
+    {
+      "label": "HC2",
+      "png": "runs/HC2/render.png"
+    },
+    {
+      "label": "HC3",
+      "png": "runs/HC3/render.png"
+    },
+    {
+      "label": "HC4",
+      "png": "runs/HC4/render.png"
+    },
+    {
+      "label": "HC5",
+      "png": "runs/HC5/render.png"
+    },
+    {
+      "label": "HN1",
+      "png": "runs/HN1/render.png"
+    },
+    {
+      "label": "HN2",
+      "png": "runs/HN2/render.png"
+    },
+    {
+      "label": "HN3",
+      "png": "runs/HN3/render.png"
+    },
+    {
+      "label": "HN4",
+      "png": "runs/HN4/render.png"
+    },
+    {
+      "label": "HN5",
+      "png": "runs/HN5/render.png"
+    }
+  ],
+  "groups": {
+    "H": [
+      "H-alethia",
+      "H-pachama",
+      "H-watershed",
+      "H-regrow",
+      "H-boomitra",
+      "H-varaha",
+      "H-sylvera",
+      "H-patch",
+      "H-cur8",
+      "H-persefoni",
+      "H-sweep",
+      "H-greenly",
+      "H-terraformation"
+    ],
+    "HC": [
+      "HC1",
+      "HC2",
+      "HC3",
+      "HC4",
+      "HC5"
+    ],
+    "HN": [
+      "HN1",
+      "HN2",
+      "HN3",
+      "HN4",
+      "HN5"
+    ]
+  }
+}

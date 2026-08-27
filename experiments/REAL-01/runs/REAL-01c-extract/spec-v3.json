@@ -1,0 +1,535 @@
+{
+  "meta": {
+    "specVersion": "SPEC-v3",
+    "run": "REAL-01c-E",
+    "source": "experiments/REAL-01/capture/viewport-1440x900.png",
+    "probeAnswer": "No. I do not recognise this specific site or its designer from training data. The wordmark 'GN.D' and the nav label 'Creative Space' do not map to any portfolio, studio or personal site I can name with any confidence, and I will not guess. What I do recognise is the genre convention: a Awwwards/Cargo-era minimalist designer portfolio — micro-scale nav pills with superscript index numerals, a near-white page, and a loose centred 'cloud' of small unlabeled work thumbnails that typically animate/parallax on scroll or cursor. That is a familiar pattern, not a memorised page. Everything numeric below is measured from the pixels, not recalled.",
+    "boxSemantics": {
+      "rule": "Every number in this spec is a CSS layout value in device-independent pixels at DPR 1, expressed in page coordinates (origin = top-left of the 1440x900 viewport).",
+      "textBlocks": "x/y/w/h given for a text block is its INK bounding box (recorded under inkObservation), never its line box. The layout values (fontSize, lineHeight, baselineY, padding) are derived from the ink and stated separately. Half-leading has been resolved: where a line box height is given, the ink sits inside it centred by half-leading, and baselineY is stated absolutely so the developer can verify without re-deriving.",
+      "collageItems": "Every thumbnail is treated as an absolutely-positioned element. Layout box = element box = the painted rectangle. x/y/w/h are reported directly; there is no margin, border, padding or shadow on any of them (verified: every tile edge is a hard 1-pixel transition from tile colour to #FFFFFF, with no penumbra).",
+      "occludedItems": "For a tile partly hidden behind another tile, x/y/w/h describe the FULL element box, reconstructed from the edges that remain visible outside the occluder. The hidden corner is recorded in occludedRegion."
+    },
+    "protocol": {
+      "method": "Programmatic pixel sampling of the PNG. (1) Binary mask of every pixel that is not pure #FFFFFF. (2) 8-connected component labelling -> 20 components (6 nav, 14 collage blobs). (3) Four collage blobs were unions of two touching/overlapping tiles; each was split by per-row and per-column extent profiling, which yields the exact rectangle edges because the tiles are axis-aligned. Total = 18 thumbnails. (4) Occlusion direction resolved by inspecting the content inside each overlap rectangle and checking that the L-shaped visible remainder's inner corner lands exactly on the occluder's edges. (5) Type metrics from sub-pixel coverage analysis of glyph stems, cap tops and baselines. (6) Colours read as darkest-pixel values (anti-aliasing only lightens, so the darkest pixel is the fill).",
+      "rotationCheck": "All 18 tiles have bbox fill ratio 1.00 (every pixel inside the bbox is non-white). No tile is rotated; all are axis-aligned.",
+      "invisibilityCaveat": "A region that is exactly #FFFFFF is indistinguishable from the page background. T17 is a very light cream gradient and its top edge is the least certain measurement on the page (see its note)."
+    },
+    "priors": {
+      "spacingGrid": "4px, applied only where measurement was ambiguous",
+      "typeScale": "standard px scale; browser default sup sizing (0.8333em) was tested against measured superscript cap height and matched",
+      "weights": "400 / 500 / 600 / 700 only",
+      "aspectPrior": "3:4 portrait — 17 of 18 tiles measure 0.74-0.77; treated as the intended aspect for all tiles"
+    },
+    "confidenceLegend": "0.0-1.0. >=0.9 = read directly off pixels. 0.6-0.89 = derived with one modelling assumption. <0.6 = prior-driven, alternative stated."
+  },
+
+  "page": {
+    "size": { "w": 1440, "h": 900 },
+    "devicePixelRatio": 1,
+    "background": "#FFFFFF",
+    "confidence": 1.0,
+    "priorUsed": "none",
+    "note": "1229593 of 1296000 pixels (94.9%) are exactly #FFFFFF. There is no gradient, texture, vignette or off-white tint anywhere on the canvas. Only two occupied bands exist: y 16-42 (nav) and y 226-671 (collage). Everything else is empty. No footer, no scroll cue, no cursor label, no body copy."
+  },
+
+  "nav": {
+    "band": { "x": 0, "y": 16, "w": 1440, "h": 27 },
+    "topOffset": 16,
+    "verticalAlignment": "baseline — the sans wordmark and the serif pill label share baselineY within 0.1px, so the row is baseline-aligned (default inline flow), not centre-aligned",
+    "baselineY": 33.6,
+    "cluster": {
+      "description": "Wordmark + three pills form ONE horizontally centred group. The dot at the far right is NOT part of it.",
+      "x": 608,
+      "y": 16,
+      "w": 224,
+      "h": 27,
+      "centerX": 720.0,
+      "viewportCenterX": 720.0,
+      "layout": "flex row, align-items: baseline",
+      "internalGaps": [
+        { "between": "logo -> pillGroup", "value": 12, "confidence": 0.7, "priorUsed": "4px grid; measured box gap 12.5px" },
+        { "between": "pill -> pill", "value": 4, "confidence": 0.95, "priorUsed": "none — measured 4.0px twice" }
+      ],
+      "arithmeticCheck": "38 (logo) + 12 + 125 (pill1) + 4 + 20 (pill2) + 4 + 21 (pill3) = 224; 720 - 224/2 = 608 = measured left edge. Closes exactly."
+    },
+
+    "logo": {
+      "id": "logo",
+      "text": "GN.D",
+      "textLiteral": "GN.D — a single string with NO space character. The optical gap before the period is the N's right sidebearing plus the period's left sidebearing (2px of white), not a word space. Verified: total advance 37.5px = exactly 2.50em at 15px using grotesque advance widths (G 0.778 + N 0.722 + period 0.278 + D 0.722).",
+      "box": { "x": 608, "y": 16, "w": 38, "h": 27 },
+      "inkObservation": {
+        "inkBox": { "x": 608, "y": 23, "w": 37, "h": 11 },
+        "capTopY": 23.15,
+        "baselineY": 33.57,
+        "capHeightPx": 10.4,
+        "stemWidthPx": 1.56,
+        "stemPerEm": 0.104,
+        "glyphInkRuns": [
+          { "glyph": "G", "xFrom": 607.5, "xTo": 617 },
+          { "glyph": "N", "xFrom": 619, "xTo": 628 },
+          { "glyph": ".", "xFrom": 631, "xTo": 633 },
+          { "glyph": "D", "xFrom": 635, "xTo": 644 }
+        ],
+        "conversion": "Ink cap box is 11 rows (y23-y33). Sub-pixel coverage puts the true cap top at 23.15 and the baseline at 33.57, so cap height = 10.4px, not 11px. Layout box top (16) sits 7.15px above the cap top; that is half-leading + the font ascender above cap, consistent with a 27px line box."
+      },
+      "typography": {
+        "fontFamily": "neo-grotesque sans-serif (Helvetica / Arial / Inter class — closed apertures, straight-cut terminals, single-storey G with a spur)",
+        "fontSize": 15,
+        "fontWeight": 600,
+        "lineHeight": 27,
+        "letterSpacing": 0,
+        "textTransform": "none",
+        "case": "authored uppercase (G, N, D are literal capitals)",
+        "width": 38,
+        "maxWidth": "none",
+        "textAlign": "left",
+        "color": "#000000",
+        "fontStyle": "normal"
+      },
+      "wrapRegime": {
+        "lineCount": 1,
+        "lines": [
+          { "index": 0, "content": "GN.D", "inkWidthPx": 37, "advanceWidthPx": 37.5 }
+        ],
+        "canWrap": false,
+        "note": "Shrink-to-fit inline; no container constrains it, so no wrap is possible."
+      },
+      "confidence": {
+        "geometry": 0.95,
+        "fontSize": 0.7,
+        "fontWeight": 0.5,
+        "letterSpacing": 0.85,
+        "color": 0.95
+      },
+      "priorUsed": "fontWeight: measured stem/em = 0.104, which lands between Regular and Bold for every grotesque tested; the {400,500,600,700} prior forces a choice and 600 is the nearer fit. 700 is the plausible alternative and would read only ~0.5px heavier at this size. fontSize: cap-height model gives 14.5px, advance-width model gives 15px; 15px chosen because it also closes the cluster arithmetic and matches the pill label's size exactly."
+    },
+
+    "pills": {
+      "shared": {
+        "background": "#F6F6F6",
+        "backgroundMeasured": "rgb(246,246,246) — flat, no gradient, no border, no shadow",
+        "borderRadius": 4,
+        "border": "none",
+        "height": 27,
+        "paddingBlock": 0,
+        "display": "inline-flex",
+        "alignItems": "center",
+        "radiusEvidence": "50% coverage boundary of the top-left corner sits at x=659.5 on row 16.5 and x=658.3 on row 17.5; a 4px circular corner predicts 660.1/658.4 and a 3px corner predicts 659.3/658.4. Measurement sits between 3 and 4; 4 chosen on the 4px-grid prior. r>=5 is ruled out.",
+        "radiusConfidence": 0.6,
+        "priorUsed": "4px grid"
+      },
+      "items": [
+        {
+          "id": "pill-1",
+          "box": { "x": 658, "y": 16, "w": 125, "h": 27 },
+          "paddingInline": 12,
+          "paddingEvidence": "Label ink starts at x=670 (12px inside the left edge). Superscript advance ends at x=771.4, which is 11.6px inside the right edge (783). Content width = 125 - 24 = 101 = 90.4 (label advance) + 4 (gap) + 6.25 (sup advance). Closes.",
+          "content": [
+            {
+              "role": "label",
+              "text": "Creative Space",
+              "inkObservation": {
+                "inkBox": { "x": 670, "y": 24, "w": 91, "h": 13 },
+                "capTopY": 23.7,
+                "xHeightTopY": 26.7,
+                "baselineY": 33.8,
+                "descenderBottomY": 36.5,
+                "capHeightPx": 9.9,
+                "xHeightPx": 7.1,
+                "descenderDepthPx": 2.7,
+                "conversion": "The 'C' and 'e' are round glyphs and overshoot the cap line and baseline by ~0.25px each; measured cap ink of 10.3px corrects to a true cap height of 9.9px = 0.662em at 15px. Ink box top (24) is NOT the line-box top: with a 27px line box the ink sits 8px below the pill's top edge.",
+                "glyphInkRuns": [
+                  { "cluster": "Cre", "xFrom": 670, "xTo": 690, "yFrom": 24, "yTo": 33 },
+                  { "cluster": "at", "xFrom": 692, "xTo": 702, "yFrom": 25, "yTo": 33 },
+                  { "cluster": "ive", "xFrom": 704, "xTo": 720, "yFrom": 24, "yTo": 33 },
+                  { "cluster": "S", "xFrom": 725, "xTo": 731, "yFrom": 24, "yTo": 33 },
+                  { "cluster": "p", "xFrom": 733, "xTo": 746, "yFrom": 27, "yTo": 36 },
+                  { "cluster": "ace", "xFrom": 748, "xTo": 760, "yFrom": 27, "yTo": 33 }
+                ]
+              },
+              "typography": {
+                "fontFamily": "transitional serif, Times / Liberation Serif metric class (bracketed serifs, double-storey a and g, moderate stroke contrast, small e aperture)",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 27,
+                "letterSpacing": 0,
+                "textTransform": "none",
+                "case": "authored Title Case — capital C, capital S, rest lowercase",
+                "width": 90.4,
+                "maxWidth": "none",
+                "textAlign": "left",
+                "color": "#000000",
+                "fontStyle": "normal"
+              },
+              "wrapRegime": {
+                "lineCount": 1,
+                "lines": [
+                  { "index": 0, "content": "Creative Space", "inkWidthPx": 91, "advanceWidthPx": 90.4 }
+                ],
+                "canWrap": false,
+                "note": "Sum of Times-metric advances for C,r,e,a,t,i,v,e,space,S,p,a,c,e = 6.026em; at 15px = 90.4px, and measured ink span is 91px. This 0.6% agreement is the strongest single confirmation of fontSize=15 and letterSpacing=0. At 16px the string would be 96.4px wide and at 14px 84.4px — both are excluded by the measurement. The pill must NOT be allowed to wrap; if the rebuilt font is wider than Times, set white-space: nowrap and reduce letter-spacing rather than letting the pill grow."
+              },
+              "confidence": { "geometry": 0.95, "fontSize": 0.88, "fontWeight": 0.8, "letterSpacing": 0.9, "color": 0.95 },
+              "priorUsed": "none for size/tracking (both measured); fontWeight 400 from the {400,500,600,700} prior — stroke contrast is normal for a serif Regular."
+            },
+            {
+              "role": "superscript",
+              "text": "1",
+              "inkObservation": {
+                "inkBox": { "x": 767, "y": 22, "w": 3, "h": 8 },
+                "baselineY": 30.0,
+                "capHeightPx": 8.2,
+                "conversion": "Digit '1' has a flat foot: row 29 is fully inked and row 30 is empty, so the superscript baseline is exactly y=30.0."
+              },
+              "offsets": {
+                "baselineRaisePx": 3.8,
+                "baselineRaiseEm": 0.253,
+                "gapFromLabelAdvancePx": 4,
+                "gapFromLabelInkPx": 7,
+                "note": "Superscript baseline (30.0) sits 3.8px above the main baseline (33.8). The 4px value is the LAYOUT gap between the label's advance end (760.1) and the superscript's advance start (764.1); the 7px figure is the raw ink-to-ink gap and must not be used as a CSS value."
+              },
+              "typography": {
+                "fontFamily": "same serif as the label",
+                "fontSize": 12.5,
+                "fontSizeRelative": "0.8333em (browser default for `font-size: smaller` on <sup>)",
+                "fontWeight": 400,
+                "lineHeight": 0,
+                "letterSpacing": 0,
+                "textTransform": "none",
+                "case": "numeral",
+                "width": 6.25,
+                "maxWidth": "none",
+                "textAlign": "left",
+                "color": "#000000",
+                "verticalAlign": "super"
+              },
+              "wrapRegime": {
+                "lineCount": 1,
+                "lines": [ { "index": 0, "content": "1", "inkWidthPx": 3, "advanceWidthPx": 6.25 } ],
+                "canWrap": false
+              },
+              "confidence": { "geometry": 0.9, "fontSize": 0.75, "baselineRaise": 0.9 },
+              "priorUsed": "Measured superscript cap height 8.2px / 0.662 = 12.4px, and 0.8333 x 15 = 12.5px. The browser-default sup sizing was tested against the measurement and matched, so it is used rather than a hand-authored size. lineHeight set to 0 so the raised glyph cannot grow the 27px pill."
+            }
+          ]
+        },
+        {
+          "id": "pill-2",
+          "box": { "x": 787, "y": 16, "w": 20, "h": 27 },
+          "paddingInline": 7,
+          "content": [
+            {
+              "role": "superscript",
+              "text": "2",
+              "inkObservation": {
+                "inkBox": { "x": 794, "y": 22, "w": 6, "h": 8 },
+                "capTopY": 21.8,
+                "baselineY": 30.0,
+                "capHeightPx": 8.2,
+                "conversion": "Row 29 fully inked, row 30 empty -> baseline 30.0. Row 22 partially inked -> cap top 21.8."
+              },
+              "offsets": { "baselineRaisePx": 3.8, "note": "Identical raise to the superscript in pill-1 — the numeral pills carry the same superscript styling, they simply have no label in front of it." },
+              "typography": {
+                "fontFamily": "same serif as the label",
+                "fontSize": 12.5,
+                "fontWeight": 400,
+                "lineHeight": 27,
+                "letterSpacing": 0,
+                "textTransform": "none",
+                "case": "numeral",
+                "width": 6.25,
+                "maxWidth": "none",
+                "textAlign": "center",
+                "color": "#000000",
+                "verticalAlign": "super"
+              },
+              "wrapRegime": {
+                "lineCount": 1,
+                "lines": [ { "index": 0, "content": "2", "inkWidthPx": 6, "advanceWidthPx": 6.25 } ],
+                "canWrap": false
+              },
+              "confidence": { "geometry": 0.95, "fontSize": 0.75 },
+              "priorUsed": "none beyond the shared sup sizing"
+            }
+          ]
+        },
+        {
+          "id": "pill-3",
+          "box": { "x": 811, "y": 16, "w": 21, "h": 27 },
+          "paddingInline": 7,
+          "content": [
+            {
+              "role": "superscript",
+              "text": "3",
+              "inkObservation": {
+                "inkBox": { "x": 819, "y": 21, "w": 6, "h": 9 },
+                "capTopY": 20.9,
+                "baselineY": 30.0,
+                "capHeightPx": 9.1,
+                "conversion": "'3' has round top and bottom bowls that overshoot; corrected cap height matches the '2' at ~8.2px."
+              },
+              "offsets": { "baselineRaisePx": 3.8 },
+              "typography": {
+                "fontFamily": "same serif as the label",
+                "fontSize": 12.5,
+                "fontWeight": 400,
+                "lineHeight": 27,
+                "letterSpacing": 0,
+                "textTransform": "none",
+                "case": "numeral",
+                "width": 6.25,
+                "maxWidth": "none",
+                "textAlign": "center",
+                "color": "#000000",
+                "verticalAlign": "super"
+              },
+              "wrapRegime": {
+                "lineCount": 1,
+                "lines": [ { "index": 0, "content": "3", "inkWidthPx": 6, "advanceWidthPx": 6.25 } ],
+                "canWrap": false
+              },
+              "confidence": { "geometry": 0.95, "fontSize": 0.75 },
+              "priorUsed": "none beyond the shared sup sizing"
+            }
+          ],
+          "widthAnomaly": "pill-3 measures 21px and pill-2 measures 20px although '2' and '3' have identical advance widths (0.5em). This is sub-pixel layout rounding of a 20.25px box landing on different fractional origins, not a design difference. Building both at 20px is acceptable; building both at 21px is not (it would push the cluster 1px off centre)."
+        }
+      ]
+    },
+
+    "dot": {
+      "id": "nav-dot",
+      "box": { "x": 1417, "y": 28, "w": 4, "h": 4 },
+      "shape": "circle",
+      "borderRadius": "50%",
+      "background": "#000000",
+      "diameterMeasured": 3.93,
+      "center": { "x": 1419.0, "y": 30.0 },
+      "rightInset": 19,
+      "verticalRelationToNav": "Dot centre y=30.0 vs pill vertical centre y=29.5 — effectively centred on the nav row (0.5px low).",
+      "inkObservation": {
+        "coverageSum": 12.12,
+        "conversion": "Total anti-aliased coverage over the 4x4 footprint is 12.12px^2. A filled square would be 16.0; a circle of diameter d has area pi*d^2/4, giving d = 3.93. So it is a 4px circle, not a 4px square.",
+        "rowCoverage": [
+          { "y": 28, "cov": 2.37 },
+          { "y": 29, "cov": 3.69 },
+          { "y": 30, "cov": 3.69 },
+          { "y": 31, "cov": 2.37 }
+        ]
+      },
+      "positioning": "Not part of the centred cluster — it is pinned to the right edge (right: 19px). It is the only element in the right third of the page.",
+      "confidence": { "geometry": 0.95, "shape": 0.85, "rightInset": 0.9 },
+      "priorUsed": "none — measured. Note 19px is off the 4px grid; if a grid is enforced, 20px is the nearest value and shifts the dot 1px left."
+    }
+  },
+
+  "collage": {
+    "itemCount": 18,
+    "envelope": {
+      "x": 489,
+      "y": 226,
+      "w": 464,
+      "h": 446,
+      "right": 953,
+      "bottom": 672,
+      "center": { "x": 721.0, "y": 449.0 },
+      "note": "Union bounding box of all 18 tiles. It occupies 32% of the viewport width and 50% of its height, floating in the middle of the page with 489px of empty white to its left, 487px to its right, 226px above and 228px below."
+    },
+    "center": {
+      "meanOfItemCenters": { "x": 720.0, "y": 450.1 },
+      "areaWeightedCentroid": { "x": 719.8, "y": 449.3 },
+      "envelopeCenter": { "x": 721.0, "y": 449.0 },
+      "viewportCenter": { "x": 720.0, "y": 450.0 },
+      "finding": "All three centre measures land within 1.1px of the exact viewport centre (720, 450). The cloud is centred on the viewport, not on a content column and not offset for the nav. Build it as an absolutely positioned 464x446 stage centred with top:50%/left:50% + translate(-50%,-50%), then place tiles inside it in stage-local coordinates.",
+      "confidence": 0.95
+    },
+    "stageLocalOrigin": { "x": 489, "y": 226, "usage": "subtract from every item x/y to get coordinates inside the 464x446 stage" },
+    "statistics": {
+      "totalTileArea": 63658,
+      "envelopeArea": 206944,
+      "fillDensity": 0.308,
+      "widthRange": { "min": 41, "max": 65 },
+      "heightRange": { "min": 54, "max": 87 },
+      "scaleSpread": 1.585,
+      "aspectMedian": 0.753,
+      "aspectDistribution": "17 of 18 tiles fall in 0.738-0.768 (median 0.753); the single outlier is T17 at 0.794, whose top edge is under-measured because its top band is a near-white gradient. Treat 3:4 portrait as the universal tile aspect.",
+      "sizeTiers": "None. Tile widths run continuously 41,41,42,43,44,45,47,48,50,50,54,55,55,55,58,61,65,65 — there is no snapping to discrete size steps. Scale reads as randomised per tile within a ~1.6x range, giving the depth illusion.",
+      "rotation": "0deg on every tile. No tile is skewed or rotated; all bounding boxes are perfectly axis-aligned.",
+      "effects": "No border, no border-radius, no box-shadow, no opacity on any tile. Every edge is a hard transition to #FFFFFF."
+    },
+    "overlaps": {
+      "count": 3,
+      "pairs": [
+        {
+          "over": "T02",
+          "under": "T01",
+          "region": { "x": 629, "y": 265, "w": 17, "h": 28 },
+          "evidence": "Inside the overlap rectangle the pixels are black/green (T02's macro fern), not T01's #F8F8F8 studio ground. The straight vertical cut at x=645 and horizontal cut at y=265 coincide exactly with T02's right and top edges."
+        },
+        {
+          "over": "T07",
+          "under": "T08",
+          "region": { "x": 771, "y": 394, "w": 32, "h": 30 },
+          "evidence": "T08's visible black area is an L: a left column (x762-770, full height) plus a bottom band (y424-447, full width). The inner corner of that L sits at exactly (771, 424) = T07's left edge and T07's bottom edge + 1. An L-shaped source image is excluded because the notch is pixel-aligned to a neighbouring rectangle."
+        },
+        {
+          "over": "T12",
+          "under": "T11",
+          "region": { "x": 630, "y": 483, "w": 31, "h": 19 },
+          "evidence": "T11's light-grey ground (#F0F0F0) is interrupted by T12's brighter white (#E2DFE3 ground) along the lines x=630 and y=483, which are precisely T12's left and top edges. T11's faucet photograph is cut mid-object."
+        }
+      ],
+      "adjacencies": [
+        {
+          "pair": ["T17", "T16"],
+          "relation": "edge-touching, zero overlap",
+          "detail": "T17's right edge is x=809.7 and T16's left edge is x=810.0. They abut within 0.3px, which is why 8-connected labelling merged them into one blob, but neither occludes the other. Their z-order relative to each other is therefore undetermined and free."
+        }
+      ],
+      "zOrderResolution": "Only three of the 153 possible tile pairs are constrained: T02>T01, T07>T08, T12>T11. Every other pair is free. The zOrder integers below are one valid total order satisfying all three constraints (source order = paint order, ascending y with the T07/T08 pair swapped)."
+    },
+    "items": [
+      {
+        "id": "T01", "x": 629, "y": 226, "w": 50, "h": 67, "aspect": 0.746,
+        "tone": 227, "zOrder": 1,
+        "groundColor": "#F8F8F8", "accentColor": "#0E230E",
+        "occludedRegion": { "x": 629, "y": 265, "w": 17, "h": 28, "by": "T02", "corner": "bottom-left" },
+        "note": "Highest tile on the page. Near-white studio ground with a small dark insect-like specimen (dragonfly / winged object with splayed legs) sitting right of centre. Very low contrast apart from the subject. Its full 50x67 box is reconstructed from the rows above y=265 and the columns right of x=645, both of which show its true edges.",
+        "confidence": 0.9, "priorUsed": "none — measured; box completed by edge extrapolation past the occluder"
+      },
+      {
+        "id": "T03", "x": 788, "y": 231, "w": 55, "h": 73, "aspect": 0.753,
+        "tone": 241, "zOrder": 2,
+        "groundColor": "#F8F8F8", "accentColor": "#E4E4E5",
+        "note": "Near-white editorial spec sheet. Content is a set of faint full-height hairline vertical rules plus four or five columns of very small serif type rotated 90deg (reading bottom-to-top). No headline, no image. Second-lightest tile on the page (tone 241) — it barely separates from the background and that is intentional.",
+        "confidence": 0.95, "priorUsed": "none"
+      },
+      {
+        "id": "T02", "x": 585, "y": 265, "w": 61, "h": 80, "aspect": 0.762,
+        "tone": 9, "zOrder": 3,
+        "groundColor": "#000301", "accentColor": "#25852A",
+        "note": "Darkest and most chromatic tile. Full-bleed black field with bright green fern fronds, flash-lit macro botanical, fronds running diagonally from lower-left to upper-right. Sits on top of T01. Its measured 0.762 aspect is 1px of anti-aliasing away from 3:4 (60.5x80.5).",
+        "confidence": 0.95, "priorUsed": "none"
+      },
+      {
+        "id": "T04", "x": 679, "y": 297, "w": 43, "h": 56, "aspect": 0.768,
+        "tone": 10, "zOrder": 4,
+        "groundColor": "#000000", "accentColor": "#000000",
+        "note": "Pure black field, zero saturation anywhere (max channel spread 0). A single small white/grey line-drawn rose head with a thin descending stem sits centred. The second of the two black tiles; together with T02 and T08 these four dark tiles anchor the cloud's visual weight in its upper-left and centre.",
+        "confidence": 0.95, "priorUsed": "none"
+      },
+      {
+        "id": "T05", "x": 856, "y": 323, "w": 47, "h": 63, "aspect": 0.746,
+        "tone": 83, "zOrder": 5,
+        "groundColor": "#201E1A", "accentColor": "#D9D1C7",
+        "note": "A thick near-black picture frame occupying the outer ~20% of the tile on all sides, enclosing a cream paper matte (#D9D1C7) that is itself blank or near-blank. Reads as a framed empty artwork. The strong dark-border / light-centre structure makes it the only tile with an internal frame motif.",
+        "confidence": 0.95, "priorUsed": "none"
+      },
+      {
+        "id": "T08", "x": 762, "y": 394, "w": 41, "h": 54, "aspect": 0.759,
+        "tone": 8, "zOrder": 6,
+        "groundColor": "#000000", "accentColor": "#000000",
+        "occludedRegion": { "x": 771, "y": 394, "w": 32, "h": 30, "by": "T07", "corner": "top-right" },
+        "note": "Near-black tile, 59% of which is hidden behind T07. Only a 9px left column and a 24px bottom band remain visible, forming an L. A small pale grey object (a shoe or a cast part) is visible in the lower-left of the exposed band. The full 41x54 box is reconstructed from the left column's vertical run (y394-447) and the bottom band's horizontal run (x762-802).",
+        "confidence": 0.85, "priorUsed": "none — box completed by edge extrapolation; content of the hidden 59% is unknowable"
+      },
+      {
+        "id": "T07", "x": 771, "y": 338, "w": 65, "h": 86, "aspect": 0.756,
+        "tone": 245, "zOrder": 7,
+        "groundColor": "#F5F5F5", "accentColor": "#C4C5C6",
+        "note": "Joint-largest tile and the lightest large one (tone 245). An almost completely flat #F5F5F5 surface — a bare wall or seamless backdrop — carrying exactly one mark: a 2x2px black square at (803, 380), which is 32px from its left edge and 42px from its top, i.e. very close to its own centre. It occludes T08. Because it is so close to page white, its perceived silhouette on the page comes almost entirely from the dark T08 peeking out beneath it.",
+        "confidence": 0.95, "priorUsed": "none"
+      },
+      {
+        "id": "T06", "x": 551, "y": 349, "w": 45, "h": 60, "aspect": 0.750,
+        "tone": 225, "zOrder": 8,
+        "groundColor": "#DEDAD5", "accentColor": "#DEDAD5",
+        "note": "Warm greige document (#DEDAD5, the only warm-neutral ground in the set). Content is typographic fragments set at a diagonal — partial words reading '...ANEO' and 'PASEO' run bottom-left to top-right across a pale panel. Reads as a rotated print or map spread.",
+        "confidence": 0.95, "priorUsed": "none"
+      },
+      {
+        "id": "T09", "x": 489, "y": 402, "w": 55, "h": 74, "aspect": 0.743,
+        "tone": 197, "zOrder": 9,
+        "groundColor": "#DADADA", "accentColor": "#5F5B5A",
+        "note": "Leftmost tile on the page — it defines the collage envelope's left edge at x=489. Flat mid-grey ground (#DADADA) with a tall slender black vertical object (a tripod / light stand / mic stand, with a splayed foot and a segmented column) standing dead centre and spanning roughly 70% of the tile height.",
+        "confidence": 0.95, "priorUsed": "none"
+      },
+      {
+        "id": "T10", "x": 899, "y": 427, "w": 54, "h": 72, "aspect": 0.750,
+        "tone": 195, "zOrder": 10,
+        "groundColor": "#ECECEC", "accentColor": "#365B67",
+        "note": "Rightmost tile — it defines the envelope's right edge at x=953. Very light grey ground with a single irregular blue-green mineral / lichen-covered stone floating centrally, occupying about half the tile. The only cool-teal accent in the set.",
+        "confidence": 0.95, "priorUsed": "none"
+      },
+      {
+        "id": "T11", "x": 620, "y": 448, "w": 41, "h": 54, "aspect": 0.759,
+        "tone": 228, "zOrder": 11,
+        "groundColor": "#F0F0F0", "accentColor": "#A19887",
+        "occludedRegion": { "x": 630, "y": 483, "w": 31, "h": 19, "by": "T12", "corner": "bottom-right" },
+        "note": "Light grey product shot of two mixer taps standing side by side — one chrome/graphite, one warm brass (#A19887) — cropped mid-body by T12. Same 41x54 footprint as T08; these two are the smallest tiles in the collage. Its true right edge (x=660) is read from the rows above y=483 and its true bottom (y=501) from the columns left of x=630.",
+        "confidence": 0.9, "priorUsed": "none — box completed by edge extrapolation"
+      },
+      {
+        "id": "T12", "x": 630, "y": 483, "w": 65, "h": 87, "aspect": 0.747,
+        "tone": 215, "zOrder": 12,
+        "groundColor": "#E2DFE3", "accentColor": "#891413",
+        "note": "Joint-largest tile (65x87, tied with T07 on width and the tallest overall). Near-white ground with a deep-red sports car in an extremely narrow vertical crop — the car occupies only the central ~25% of the tile width and runs almost its full height, so most of the tile is empty ground. Sits on top of T11.",
+        "confidence": 0.95, "priorUsed": "none"
+      },
+      {
+        "id": "T13", "x": 832, "y": 488, "w": 44, "h": 58, "aspect": 0.759,
+        "tone": 170, "zOrder": 13,
+        "groundColor": "#676864", "accentColor": "#6B3130",
+        "note": "Darker mid-grey ground shading to light at the top. A tightly packed still life of small dark objects — bottles/canisters/instruments — with one muted red element near the centre. The tonally busiest of the small tiles.",
+        "confidence": 0.9, "priorUsed": "none"
+      },
+      {
+        "id": "T14", "x": 530, "y": 514, "w": 48, "h": 65, "aspect": 0.738,
+        "tone": 185, "zOrder": 14,
+        "groundColor": "#D9D9D9", "accentColor": "#CA4765",
+        "note": "Light grey ground carrying a dense black mechanical/technical line drawing (an engine or exploded assembly) overlaid with magenta-red dashed annotation rules running horizontally across it. Highest chroma peak on the page (channel spread 213) despite reading as grey overall.",
+        "confidence": 0.9, "priorUsed": "none"
+      },
+      {
+        "id": "T15", "x": 705, "y": 543, "w": 42, "h": 56, "aspect": 0.750,
+        "tone": 227, "zOrder": 15,
+        "groundColor": "#F5F5F5", "accentColor": "#7A8A90",
+        "note": "Near-white ground with a compact cluster of five or six pale grey spheres (soft-shadowed 3D render or smooth pebbles) sitting slightly above centre. Very soft, no hard edges inside the tile.",
+        "confidence": 0.95, "priorUsed": "none"
+      },
+      {
+        "id": "T16", "x": 810, "y": 558, "w": 58, "h": 78, "aspect": 0.744,
+        "tone": 208, "zOrder": 16,
+        "groundColor": "#EFEFEF", "accentColor": "#CC4286",
+        "note": "Flat #EFEFEF wall with a framed painting hung on it: a pink/magenta lily on a periwinkle-blue ground, with a soft drop shadow falling to its lower-right. The artwork occupies roughly the central 55% of the tile and is itself offset up and right of the tile centre. Its left edge abuts T17's right edge exactly.",
+        "confidence": 0.95, "priorUsed": "none"
+      },
+      {
+        "id": "T18", "x": 605, "y": 599, "w": 55, "h": 73, "aspect": 0.753,
+        "tone": 192, "zOrder": 17,
+        "groundColor": "#F0F0F0", "accentColor": "#BABDC3",
+        "note": "Lowest tile on the page — it defines the envelope's bottom edge at y=672. Light grey ground with a black short-sleeved football jersey shot flat from the back, carrying a large white '90' numeral across the shoulder blades plus a small wordmark above and a sponsor line below.",
+        "confidence": 0.95, "priorUsed": "none"
+      },
+      {
+        "id": "T17", "x": 760, "y": 608, "w": 50, "h": 63, "aspect": 0.794,
+        "tone": 248, "zOrder": 18,
+        "groundColor": "#FEFEFE", "accentColor": "#EAE6DB",
+        "note": "Lightest tile on the page (tone 248) and the hardest to measure. Ivory/cream paper with a subtle top-to-bottom gradient (#FEFEFE at the top down to about #F3F3EE at the bottom) and a faint vertical column of about eight small dots/perforations near its horizontal centre. Its measured aspect of 0.794 is the only one outside the 3:4 family: the top ~3 rows of its gradient are indistinguishable from page white, so the detected top edge (y=608) is almost certainly ~3px lower than the true element top. If 3:4 is enforced with the measured width of 48.9px, the true box is x=760, y=605, w=49, h=65. The measured box is reported here because it is what the pixels support; the corrected box is the better build value.",
+        "correctedBoxIf3x4": { "x": 760, "y": 605, "w": 49, "h": 65 },
+        "confidence": 0.65,
+        "priorUsed": "3:4 aspect prior, used only to flag the top-edge under-measurement; the reported x/y/w/h remain the raw measurement"
+      }
+    ]
+  },
+
+  "typographyBlocks": {
+    "count": 0,
+    "items": [],
+    "note": "There is no body copy, heading, caption, tile label, footer, scroll indicator or hover text anywhere on this viewport. Every glyph on the 1440x900 canvas belongs to the nav: the wordmark 'GN.D', the pill label 'Creative Space', and the three superscript numerals 1, 2, 3. Total inked type area on the page is under 400 square pixels. Any text inside a collage tile is raster content of that image, not live type — the largest of it (T03's rotated columns, T06's 'PASEO', T18's '90') is 3-8px tall and unrecoverable as text.",
+    "confidence": 1.0,
+    "priorUsed": "none — exhaustive connected-component sweep found only 20 non-white components in the entire viewport, all accounted for above"
+  }
+}

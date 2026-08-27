@@ -1,0 +1,230 @@
+{
+ "G01": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 85
+ },
+ "G02": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 97
+ },
+ "G03": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 70
+ },
+ "G04": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 95
+ },
+ "G05": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 55
+ },
+ "G06": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 93
+ },
+ "G07": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 99
+ },
+ "G08": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 88
+ },
+ "G09": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 70
+ },
+ "G10": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 70
+ },
+ "G11": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 65
+ },
+ "G12": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 55
+ },
+ "G13": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 97
+ },
+ "G14": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 93
+ },
+ "G15": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 93
+ },
+ "G16": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 96
+ },
+ "G17": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 97
+ },
+ "G18": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 52
+ },
+ "G19": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 70
+ },
+ "G20": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 55
+ },
+ "G21": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 90
+ },
+ "G22": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 95
+ },
+ "G23": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 80
+ },
+ "G24": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 95
+ },
+ "G25": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 92
+ },
+ "G26": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 92
+ },
+ "G27": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 95
+ },
+ "G28": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 55
+ },
+ "G29": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 80
+ },
+ "G30": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 95
+ },
+ "G31": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 85
+ },
+ "G32": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 65
+ },
+ "G33": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 90
+ },
+ "G34": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 60
+ },
+ "G35": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 97
+ },
+ "G36": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 75
+ },
+ "G37": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 92
+ },
+ "G38": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 80
+ },
+ "G39": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 98
+ },
+ "G40": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 70
+ },
+ "G41": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 60
+ },
+ "G42": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 90
+ },
+ "G43": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 55
+ },
+ "G44": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 70
+ },
+ "G45": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 95
+ },
+ "G46": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 80
+ },
+ "G47": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 98
+ },
+ "G48": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 92
+ },
+ "G49": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 55
+ },
+ "G50": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 55
+ },
+ "G51": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 65
+ },
+ "G52": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 75
+ },
+ "G53": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 60
+ },
+ "G54": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 95
+ },
+ "G55": {
+  "vonis": "PRODUKSI",
+  "keyakinan": 55
+ },
+ "G56": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 95
+ },
+ "G57": {
+  "vonis": "TEMPLAT",
+  "keyakinan": 65
+ }
+}

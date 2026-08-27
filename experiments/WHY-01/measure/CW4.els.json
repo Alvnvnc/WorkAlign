@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgb(243, 240, 233)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "TITIK PANTAU · PLOT 214 −2,4 tCO₂e/ha/th terverifikasi RIMBUN · PEMANTAUAN KARBON TANAH PERKEBUNAN RAKYAT Karbon tanah y"
+  },
+  "container": {
+    "box": {
+      "x": 78,
+      "y": 169,
+      "width": 680,
+      "height": 562
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH PERKEBUNAN RAKYAT Karbon tanah yang bisa dipercaya, dari kebun rakyat ke pasar dunia. R"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 78,
+      "y": 169,
+      "width": 464,
+      "height": 16
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(176, 74, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(176, 74, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH PERKEBUNAN RAKYAT"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 203,
+      "width": 680,
+      "height": 175
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "400",
+      "lineHeight": "58.24px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah yang bisa dipercaya, dari kebun rakyat ke pasar dunia."
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 402,
+      "width": 420,
+      "height": 79
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun mengukur, memverifikasi, dan melaporkan stok karbon tanah kebun rakyat — dari sensor lapangan sampai kredit yang "
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 523,
+      "width": 430,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Mulai pemantauan Baca metodologi"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 524,
+      "width": 212,
+      "height": 53
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "17px",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(176, 74, 30)",
+      "borderRadius": "5px",
+      "border": "0px none rgb(243, 240, 233)",
+      "textAlign": "start"
+    },
+    "text": "Mulai pemantauan"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 308,
+      "y": 523,
+      "width": 200,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "17px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Baca metodologi"
+  },
+  "metadata": {
+    "box": {
+      "x": 78,
+      "y": 632,
+      "width": 640,
+      "height": 99
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "DATA LAPANGAN — DIPERBARUI HARIAN 48.200 HA KEBUN TERPANTAU 1.860 KEBUN RAKYAT TERDAFTAR ±4% MARGIN KETIDAKPASTIAN"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

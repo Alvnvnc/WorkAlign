@@ -1,0 +1,77 @@
+{
+  "label": "H-alethia",
+  "source": "https://alethia.earth",
+  "boxes": {
+    "total": 43,
+    "text": 17,
+    "visual": 26
+  },
+  "frame": {
+    "left": 0,
+    "right": 1421,
+    "top": 0,
+    "bottom": 900,
+    "widthShare": 0.9869,
+    "heightShare": 1,
+    "marginLeft": 0,
+    "marginRight": 19,
+    "gapAbove": 0,
+    "gapBelow": 0,
+    "verticalBias": 0,
+    "sidedness": 0.0131
+  },
+  "frameCore": {
+    "left": 0,
+    "right": 1374,
+    "top": 14,
+    "bottom": 860,
+    "widthShare": 0.9542,
+    "marginLeft": 0,
+    "marginRight": 66
+  },
+  "halves": {
+    "rightAreaShare": 0.3372,
+    "rightBoxShare": 0.3488
+  },
+  "rows": {
+    "count": 1,
+    "gaps": []
+  },
+  "columns": {
+    "count": 1,
+    "gutters": [],
+    "list": [
+      {
+        "xStart": 0,
+        "xEnd": 1421,
+        "widthShare": 0.9869,
+        "boxes": 43,
+        "textBoxes": 17,
+        "areaShare": 1
+      }
+    ]
+  },
+  "alignment": {
+    "dominantLeft": 0,
+    "sharedLeftEdge": 0.2558
+  },
+  "textBand": {
+    "widestTextBox": 731,
+    "bodyMaxWidth": 272,
+    "headingMaxWidth": 731
+  },
+  "visualMass": {
+    "areaShare": 0.3496,
+    "largest": 0.0802
+  },
+  "excluded": {
+    "backdropBoxes": 6,
+    "fullWidthBands": 0,
+    "contentAtoms": 43
+  },
+  "backdrop": {
+    "count": 6,
+    "largestViewportShare": 1,
+    "fullBleed": true
+  }
+}

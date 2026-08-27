@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(34, 39, 31)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(34, 39, 31)",
+      "textAlign": "start"
+    },
+    "text": "PUNCAK · 62–74 CM PEMANTAUAN KARBON TANAH · PERKEBUNAN RAKYAT Karbon tanah kebun rakyat, terukur petak demi petak, musim"
+  },
+  "container": {
+    "box": {
+      "x": 78,
+      "y": 24,
+      "width": 1284,
+      "height": 852
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(34, 39, 31)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(34, 39, 31)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · PERKEBUNAN RAKYAT Karbon tanah kebun rakyat, terukur petak demi petak, musim demi musim. Rimbu"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 78,
+      "y": 130,
+      "width": 636,
+      "height": 18
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "lineHeight": "18.2px",
+      "color": "rgb(94, 100, 89)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(94, 100, 89)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · PERKEBUNAN RAKYAT"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 178,
+      "width": 636,
+      "height": 165
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "400",
+      "lineHeight": "55.12px",
+      "color": "rgb(34, 39, 31)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(34, 39, 31)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah kebun rakyat, terukur petak demi petak, musim demi musim."
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 374,
+      "width": 420,
+      "height": 109
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "27.2px",
+      "color": "rgb(94, 100, 89)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(94, 100, 89)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun menyatukan inti tanah, citra satelit, dan catatan panen menjadi satu angka stok karbon per petak — cukup ketat un"
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 524,
+      "width": 636,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(34, 39, 31)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(34, 39, 31)",
+      "textAlign": "start"
+    },
+    "text": "Minta survei percontohan Baca metodologi"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 524,
+      "width": 285,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "20.4px",
+      "color": "rgb(238, 235, 227)",
+      "backgroundColor": "rgb(180, 71, 31)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(0, 0, 0, 0)",
+      "textAlign": "start"
+    },
+    "text": "Minta survei percontohan"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 375,
+      "y": 524,
+      "width": 197,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "20.4px",
+      "color": "rgb(34, 39, 31)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(34, 39, 31, 0.22)",
+      "textAlign": "start"
+    },
+    "text": "Baca metodologi"
+  },
+  "metadata": {
+    "box": {
+      "x": 78,
+      "y": 695,
+      "width": 636,
+      "height": 75
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(34, 39, 31)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(34, 39, 31)",
+      "textAlign": "start"
+    },
+    "text": "1.284 Kebun terdaftar RERATA 1,9 HA 46.310HA Lahan dipantau 6 PROVINSI ±4,1% Galat baku N = 2.960 INTI 31 Koperasi mitra"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(36, 31, 25)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(36, 31, 25)",
+      "textAlign": "start"
+    },
+    "text": "cm 0 20 40 60 80 100 PEMANTAUAN KARBON TANAH UNTUK PERKEBUNAN RAKYAT Karbon tanah kebun rakyat, terukur sampai lapisan k"
+  },
+  "container": {
+    "box": {
+      "x": 78,
+      "y": 42,
+      "width": 1284,
+      "height": 816
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(36, 31, 25)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(36, 31, 25)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH UNTUK PERKEBUNAN RAKYAT Karbon tanah kebun rakyat, terukur sampai lapisan ketiga. Rimbun mengamb"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 78,
+      "y": 42,
+      "width": 420,
+      "height": 34
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "lineHeight": "16.9px",
+      "color": "rgb(95, 87, 73)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(95, 87, 73)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH UNTUK PERKEBUNAN RAKYAT"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 239,
+      "width": 600,
+      "height": 165
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "400",
+      "lineHeight": "55.12px",
+      "color": "rgb(36, 31, 25)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(36, 31, 25)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah kebun rakyat, terukur sampai lapisan ketiga."
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 429,
+      "width": 420,
+      "height": 105
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(95, 87, 73)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(95, 87, 73)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun mengambil inti tanah 0–100 cm di tiap blok kebun, membacanya dengan spektrometer lapangan, lalu menguji ulang sat"
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 558,
+      "width": 600,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(36, 31, 25)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(36, 31, 25)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan survei blok Baca protokol pengukuran"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 558,
+      "width": 272,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "20.4px",
+      "color": "rgb(234, 228, 216)",
+      "backgroundColor": "rgb(158, 69, 32)",
+      "borderRadius": "5px",
+      "border": "1px solid rgba(0, 0, 0, 0)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan survei blok"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 368,
+      "y": 558,
+      "width": 274,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "20.4px",
+      "color": "rgb(36, 31, 25)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "5px",
+      "border": "1px solid rgba(36, 31, 25, 0.34)",
+      "textAlign": "start"
+    },
+    "text": "Baca protokol pengukuran"
+  },
+  "metadata": {
+    "box": {
+      "x": 78,
+      "y": 761,
+      "width": 615,
+      "height": 97
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(36, 31, 25)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "LAHAN TERPANTAU 14.280 HA 248 desa · 9 provinsi SELISIH UJI LAB ±0,11 %C 1.904 contoh ulang BERJALAN SEJAK 2019 6 MUSIM "
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

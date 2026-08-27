@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  :root{
+    --ground:rgb(243,240,233);
+    --ink:rgb(28,35,30);
+    --muted:rgb(106,112,102);
+    --accent:rgb(176,74,30);
+    --font-display:'C059',serif;
+    --font-body:'Adwaita Sans',sans-serif;
+  }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background:var(--ground);
+    color:var(--ink);
+    font-family:var(--font-body);
+    -webkit-font-smoothing:antialiased;
+  }
+
+  [data-el="section"]{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height:900px;
+    width:100%;
+    padding:0 96px;
+    background:var(--ground);
+  }
+
+  [data-el="container"]{
+    display:flex;
+    align-items:stretch;
+    justify-content:center;
+    gap:54px;
+    width:100%;
+    max-width:1248px;
+    height:828px;
+  }
+
+  .content-col{
+    flex:0 0 660px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    height:100%;
+  }
+
+  [data-el="eyebrow"]{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-family:var(--font-body);
+    font-size:13px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    font-weight:600;
+    color:var(--accent);
+    margin:0 0 18px 0;
+  }
+  [data-el="eyebrow"]::before{
+    content:"";
+    width:6px;
+    height:6px;
+    border-radius:999px;
+    background:var(--accent);
+    display:inline-block;
+    flex:0 0 auto;
+  }
+
+  [data-el="heading"]{
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:52px;
+    line-height:1.08;
+    letter-spacing:-0.035em;
+    color:var(--ink);
+    max-width:760px;
+    margin:0 0 24px 0;
+  }
+
+  [data-el="description"]{
+    font-family:var(--font-body);
+    font-size:17px;
+    line-height:1.55;
+    letter-spacing:0;
+    color:var(--muted);
+    max-width:420px;
+    margin:0 0 30px 0;
+  }
+
+  [data-el="button-group"]{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin:0 0 54px 0;
+  }
+
+  [data-el="primary-cta"],
+  [data-el="secondary-cta"]{
+    font-family:var(--font-body);
+    font-size:17px;
+    letter-spacing:0;
+    font-weight:600;
+    padding:18px 30px;
+    border-radius:999px;
+    text-decoration:none;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+  }
+  [data-el="primary-cta"]{
+    background:var(--accent);
+    color:var(--ground);
+  }
+  [data-el="secondary-cta"]{
+    background:transparent;
+    color:var(--ink);
+    border:1px solid rgba(28,35,30,0.35);
+  }
+
+  [data-el="metadata"]{
+    display:flex;
+    align-items:stretch;
+  }
+  .metric{
+    padding:0 24px;
+    border-left:1px solid rgba(28,35,30,0.16);
+  }
+  .metric:first-child{
+    padding-left:0;
+    border-left:none;
+  }
+  .metric-value{
+    font-family:var(--font-body);
+    font-size:26px;
+    letter-spacing:-0.015em;
+    font-weight:700;
+    color:var(--ink);
+    margin:0 0 6px 0;
+  }
+  .metric-label{
+    font-family:var(--font-body);
+    font-size:11px;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    font-weight:600;
+    color:var(--muted);
+    line-height:1.4;
+    max-width:120px;
+  }
+
+  .illustration{
+    flex:0 0 534px;
+    height:100%;
+    position:relative;
+    border-radius:5px;
+    overflow:hidden;
+    background:var(--ink);
+  }
+  .illustration svg{
+    display:block;
+    width:100%;
+    height:100%;
+  }
+</style>
+</head>
+<body>
+<section data-el="section">
+  <div data-el="container">
+
+    <div class="content-col">
+      <p data-el="eyebrow">Rimbun · Pemantauan Karbon Tanah</p>
+
+      <h1 data-el="heading">Karbon tanah kebun rakyat, terukur dan bisa dipercaya.</h1>
+
+      <p data-el="description">Sensor tanah dan citra satelit mengukur simpanan karbon di kebun rakyat secara berkala, menghasilkan data yang dapat diverifikasi untuk pasar karbon.</p>
+
+      <div data-el="button-group">
+        <a data-el="primary-cta" href="#mulai">Mulai Pemantauan</a>
+        <a data-el="secondary-cta" href="#cara-kerja">Lihat Cara Kerja</a>
+      </div>
+
+      <div data-el="metadata">
+        <div class="metric">
+          <div class="metric-value">14.200</div>
+          <div class="metric-label">Ha kebun rakyat terpantau</div>
+        </div>
+        <div class="metric">
+          <div class="metric-value">±0,4</div>
+          <div class="metric-label">tCO₂e/ha presisi pengukuran</div>
+        </div>
+        <div class="metric">
+          <div class="metric-value">98%</div>
+          <div class="metric-label">Akurasi terverifikasi pihak ketiga</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="illustration">
+      <svg viewBox="0 0 534 828" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="topsoil" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="rgb(106,112,102)" stop-opacity="0.4"/>
+            <stop offset="55%" stop-color="rgb(106,112,102)" stop-opacity="0.08"/>
+            <stop offset="100%" stop-color="rgb(106,112,102)" stop-opacity="0"/>
+          </linearGradient>
+          <pattern id="grain" width="20" height="20" patternUnits="userSpaceOnUse">
+            <circle cx="4" cy="4" r="1.4" fill="rgb(243,240,233)" fill-opacity="0.3"/>
+            <circle cx="13" cy="12" r="0.9" fill="rgb(243,240,233)" fill-opacity="0.18"/>
+          </pattern>
+        </defs>
+
+        <rect x="0" y="0" width="534" height="828" fill="rgb(28,35,30)"/>
+        <rect x="0" y="0" width="534" height="500" fill="url(#topsoil)"/>
+        <rect x="0" y="0" width="534" height="828" fill="url(#grain)" opacity="0.55"/>
+
+        <path d="M-10,150 C120,128 300,168 544,142" fill="none" stroke="rgb(176,74,30)" stroke-opacity="0.55" stroke-width="1.6"/>
+        <path d="M-10,265 C140,240 320,285 544,255" fill="none" stroke="rgb(243,240,233)" stroke-opacity="0.22" stroke-width="1.4"/>
+        <path d="M-10,380 C130,410 310,360 544,395" fill="none" stroke="rgb(243,240,233)" stroke-opacity="0.18" stroke-width="1.4"/>
+        <path d="M-10,495 C150,470 330,510 544,480" fill="none" stroke="rgb(243,240,233)" stroke-opacity="0.15" stroke-width="1.4"/>
+        <path d="M-10,610 C120,635 300,595 544,625" fill="none" stroke="rgb(243,240,233)" stroke-opacity="0.13" stroke-width="1.4"/>
+        <path d="M-10,725 C140,700 320,745 544,715" fill="none" stroke="rgb(243,240,233)" stroke-opacity="0.11" stroke-width="1.4"/>
+
+        <g>
+          <circle cx="80" cy="140" r="8" fill="rgb(243,240,233)" stroke="rgb(28,35,30)" stroke-width="1.5"/>
+          <circle cx="80" cy="140" r="2.6" fill="rgb(176,74,30)"/>
+          <circle cx="330" cy="190" r="8" fill="rgb(243,240,233)" stroke="rgb(28,35,30)" stroke-width="1.5"/>
+          <circle cx="330" cy="190" r="2.6" fill="rgb(176,74,30)"/>
+          <circle cx="200" cy="360" r="8" fill="rgb(243,240,233)" stroke="rgb(28,35,30)" stroke-width="1.5"/>
+          <circle cx="200" cy="360" r="2.6" fill="rgb(176,74,30)"/>
+          <circle cx="410" cy="460" r="8" fill="rgb(243,240,233)" stroke="rgb(28,35,30)" stroke-width="1.5"/>
+          <circle cx="410" cy="460" r="2.6" fill="rgb(176,74,30)"/>
+          <circle cx="140" cy="610" r="8" fill="rgb(243,240,233)" stroke="rgb(28,35,30)" stroke-width="1.5"/>
+          <circle cx="140" cy="610" r="2.6" fill="rgb(176,74,30)"/>
+        </g>
+
+        <g>
+          <rect x="28" y="28" width="220" height="28" rx="5" fill="rgb(28,35,30)" fill-opacity="0.88"/>
+          <text x="40" y="46" fill="rgb(243,240,233)" style="font-family:'Adwaita Sans',sans-serif;font-size:10px;letter-spacing:0.14em;font-weight:600;">CITRA SATELIT + SENSOR TANAH</text>
+
+          <rect x="350" y="170" width="170" height="50" rx="5" fill="rgb(28,35,30)" fill-opacity="0.9"/>
+          <text x="362" y="190" fill="rgb(243,240,233)" style="font-family:'Adwaita Sans',sans-serif;font-size:11px;letter-spacing:0.12em;font-weight:600;">−0,6 M</text>
+          <text x="362" y="208" fill="rgb(243,240,233)" fill-opacity="0.75" style="font-family:'Adwaita Sans',sans-serif;font-size:10px;letter-spacing:0.14em;font-weight:600;">5,4% C ORGANIK</text>
+
+          <rect x="160" y="628" width="200" height="28" rx="5" fill="rgb(28,35,30)" fill-opacity="0.88"/>
+          <text x="172" y="646" fill="rgb(243,240,233)" style="font-family:'Adwaita Sans',sans-serif;font-size:10px;letter-spacing:0.14em;font-weight:600;">TERVERIFIKASI · PLOT 114</text>
+        </g>
+      </svg>
+    </div>
+
+  </div>
+</section>
+</body>
+</html>

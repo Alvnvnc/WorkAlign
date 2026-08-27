@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah untuk Perkebunan Rakyat</title>
+<style>
+  :root{
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+
+    --fs-13: 13px;
+    --fs-17: 17px;
+    --fs-26: 26px;
+    --fs-52: 52px;
+
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --font-serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+  }
+
+  *{ box-sizing: border-box; }
+  html, body{ margin:0; padding:0; }
+  body{
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a{ text-decoration:none; }
+
+  [data-el="section"]{
+    min-height: 100vh;
+    display: flex;
+    align-items: stretch;
+    background: var(--ground);
+    padding: 24px 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  [data-el="container"]{
+    width: 100%;
+    max-width: 1284px;
+    margin: 0 auto;
+    display: flex;
+    align-items: stretch;
+    gap: 54px;
+  }
+
+  .hero-copy{
+    flex: 0 0 700px;
+    max-width: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+  }
+
+  [data-el="eyebrow"]{
+    font-size: var(--fs-13);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  [data-el="eyebrow"]::before{
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    background: var(--accent);
+    display: inline-block;
+    flex-shrink: 0;
+  }
+
+  [data-el="heading"]{
+    font-family: var(--font-serif);
+    font-weight: 500;
+    font-size: var(--fs-52);
+    line-height: 1.14;
+    letter-spacing: -0.035em;
+    color: var(--ink);
+    max-width: 760px;
+    margin-top: 18px;
+  }
+
+  [data-el="description"]{
+    font-size: var(--fs-17);
+    letter-spacing: 0em;
+    line-height: 1.55;
+    color: var(--muted);
+    max-width: 420px;
+    margin-top: 24px;
+  }
+
+  [data-el="button-group"]{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 30px;
+  }
+
+  [data-el="primary-cta"]{
+    font-family: var(--font-sans);
+    font-size: var(--fs-17);
+    letter-spacing: 0em;
+    font-weight: 600;
+    color: var(--ground);
+    background: var(--accent);
+    padding: 18px 30px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: normal;
+    border: 1px solid var(--accent);
+  }
+
+  [data-el="secondary-cta"]{
+    font-family: var(--font-sans);
+    font-size: var(--fs-17);
+    letter-spacing: 0em;
+    font-weight: 600;
+    color: var(--ink);
+    background: transparent;
+    padding: 18px 30px;
+    border-radius: 999px;
+    border: 1px solid rgba(28,35,30,0.22);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: normal;
+  }
+
+  [data-el="metadata"]{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 42px;
+    margin-top: 42px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(28,35,30,0.14);
+  }
+
+  .stat{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .stat-value{
+    font-family: var(--font-sans);
+    font-size: var(--fs-26);
+    letter-spacing: -0.015em;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .stat-label{
+    font-size: var(--fs-13);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .hero-backdrop{
+    flex: 1;
+    min-width: 0;
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px;
+    background-color: var(--ink);
+    background-image:
+      radial-gradient(circle at 78% 20%, rgba(176,74,30,0.38), transparent 42%),
+      radial-gradient(circle at 18% 88%, rgba(106,112,102,0.30), transparent 46%);
+  }
+
+  .hero-backdrop svg{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  @media (max-width: 980px){
+    [data-el="container"]{
+      flex-direction: column;
+      gap: 42px;
+    }
+    .hero-copy{
+      flex: none;
+      max-width: none;
+    }
+    .hero-backdrop{
+      min-height: 360px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<section data-el="section">
+  <div data-el="container">
+
+    <div class="hero-copy">
+      <div data-el="eyebrow">Rimbun — Karbon Tanah Perkebunan Rakyat</div>
+
+      <h1 data-el="heading">Karbon di tanah kebun rakyat, kini terukur sampai ke akar.</h1>
+
+      <p data-el="description">Rimbun memadukan sensor tanah dan citra satelit untuk mengukur stok karbon organik di kebun sawit dan karet rakyat, menghasilkan data yang bisa diverifikasi untuk pasar karbon.</p>
+
+      <div data-el="button-group">
+        <a href="#petakan" data-el="primary-cta">Petakan Kebun Anda</a>
+        <a href="#metodologi" data-el="secondary-cta">Lihat Metodologi</a>
+      </div>
+
+      <div data-el="metadata">
+        <div class="stat">
+          <span class="stat-value">18.400 ha</span>
+          <span class="stat-label">Lahan Terpantau</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">4.100</span>
+          <span class="stat-label">Petani Mitra</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">±4%</span>
+          <span class="stat-label">Akurasi Lapangan</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-backdrop" aria-hidden="true">
+      <svg viewBox="0 0 530 852" preserveAspectRatio="xMidYMid slice">
+        <g fill="none" stroke="rgb(243,240,233)" stroke-opacity="0.16" stroke-width="1.5">
+          <path d="M40 80 L180 40 L260 120 L220 240 L90 220 Z" />
+          <path d="M220 240 L260 120 L400 100 L460 220 L360 320 Z" />
+          <path d="M90 220 L220 240 L360 320 L300 460 L120 420 Z" />
+          <path d="M-20 420 L120 420 L300 460 L260 600 L60 620 Z" />
+          <path d="M260 600 L300 460 L460 220 L560 380 L520 560 Z" />
+          <path d="M60 620 L260 600 L520 560 L480 760 L180 800 Z" />
+          <path d="M-30 620 L60 620 L180 800 L60 852 L-30 800 Z" />
+        </g>
+        <g fill="rgb(176,74,30)">
+          <circle cx="180" cy="40" r="4" />
+          <circle cx="400" cy="100" r="4" />
+          <circle cx="300" cy="460" r="4" />
+          <circle cx="480" cy="760" r="4" />
+          <circle cx="60" cy="620" r="4" />
+          <circle cx="220" cy="240" r="3.5" />
+        </g>
+      </svg>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

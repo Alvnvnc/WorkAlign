@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GN .D — Creative Space</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  /* system stacks only — font identity is not the variable under test */
+  html, body { margin: 0; padding: 0; overflow: hidden; background: #fff; }
+  .face-sans {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue",
+                 Arial, "Liberation Sans", sans-serif;
+  }
+  .face-serif {
+    font-family: "Times New Roman", Times, "Liberation Serif", "Nimbus Roman", serif;
+    font-variant-numeric: lining-nums;
+  }
+  /* the micro-typography move: every nav label carries a raised index figure.
+     main baseline sits at y=34; the figure baseline sits at y=29.5 */
+  .idx {
+    font-size: 12px;
+    line-height: 0;
+    position: relative;
+    bottom: 4.5px;
+  }
+  .idx-sp { margin-left: 3.5px; }   /* word-space before the index on the wide pill */
+</style>
+</head>
+
+<body>
+<div class="relative w-[1440px] h-[900px] bg-white overflow-hidden">
+
+  <!-- ─── nav bar: logo + pill cluster optically centred on the 1440 axis, lone dot flushed right ─── -->
+  <nav data-el="nav" class="absolute left-0 top-[16px] w-[1440px] h-[27px]">
+
+    <div data-el="logo"
+         class="face-sans absolute left-[607px] top-0 h-[27px] leading-[27px]
+                text-[15px] font-bold tracking-[-0.01em] text-black whitespace-nowrap">GN&#8201;.D</div>
+
+    <div data-el="nav-pill"
+         class="face-serif absolute left-[658px] top-0 w-[125px] h-[27px] rounded-[3px]
+                bg-[#f6f6f6] pl-[12px] leading-[27px] text-[15px] text-black whitespace-nowrap"
+      >Creative Space<span class="idx idx-sp">1</span></div>
+
+    <div data-el="nav-pill"
+         class="face-serif absolute left-[787px] top-0 w-[20px] h-[27px] rounded-[3px]
+                bg-[#f6f6f6] leading-[27px] text-[15px] text-black text-center"
+      ><span class="idx">2</span></div>
+
+    <div data-el="nav-pill"
+         class="face-serif absolute left-[811px] top-0 w-[21px] h-[27px] rounded-[3px]
+                bg-[#f6f6f6] leading-[27px] text-[15px] text-black text-center"
+      ><span class="idx">3</span></div>
+
+    <span data-el="nav-dot"
+          class="absolute left-[1417px] top-[12px] w-[4px] h-[4px] rounded-full bg-black"></span>
+  </nav>
+
+  <!-- ─── collage cloud: 464×446 field, centred on both page axes (x 489–952, y 226–671) ───
+       every tile is a flat neutral placeholder whose value = the mean luminance of the
+       source thumbnail it stands in for, so the tonal rhythm of the cluster survives. -->
+  <div class="absolute left-[489px] top-[226px] w-[464px] h-[446px]">
+
+    <div data-el="item-01" class="absolute left-[140px] top-[0px]   w-[50px] h-[67px] bg-[#e4e4e4]"></div>
+    <div data-el="item-02" class="absolute left-[299px] top-[5px]   w-[55px] h-[73px] bg-[#f1f1f1]"></div>
+    <div data-el="item-03" class="absolute left-[96px]  top-[39px]  w-[61px] h-[80px] bg-[#121212]"></div>
+    <div data-el="item-04" class="absolute left-[190px] top-[71px]  w-[43px] h-[56px] bg-[#101010]"></div>
+    <div data-el="item-05" class="absolute left-[367px] top-[97px]  w-[47px] h-[63px] bg-[#545454]"></div>
+    <!-- 06 sits over 08: the dark block tucks behind this pale card in the source -->
+    <div data-el="item-06" class="absolute left-[282px] top-[112px] w-[65px] h-[86px] bg-[#f5f5f5] z-10"></div>
+    <div data-el="item-07" class="absolute left-[62px]  top-[123px] w-[45px] h-[60px] bg-[#e1e1e1]"></div>
+    <div data-el="item-08" class="absolute left-[273px] top-[168px] w-[41px] h-[54px] bg-[#151515]"></div>
+    <div data-el="item-09" class="absolute left-[0px]   top-[176px] w-[55px] h-[74px] bg-[#c6c6c6]"></div>
+    <div data-el="item-10" class="absolute left-[410px] top-[201px] w-[54px] h-[72px] bg-[#c6c6c6]"></div>
+    <div data-el="item-11" class="absolute left-[131px] top-[222px] w-[41px] h-[54px] bg-[#e5e5e5]"></div>
+    <div data-el="item-12" class="absolute left-[141px] top-[257px] w-[61px] h-[87px] bg-[#d6d6d6]"></div>
+    <div data-el="item-13" class="absolute left-[343px] top-[262px] w-[44px] h-[58px] bg-[#adadad]"></div>
+    <div data-el="item-14" class="absolute left-[41px]  top-[288px] w-[48px] h-[65px] bg-[#bcbcbc]"></div>
+    <div data-el="item-15" class="absolute left-[216px] top-[317px] w-[42px] h-[56px] bg-[#e5e5e5]"></div>
+    <div data-el="item-16" class="absolute left-[321px] top-[332px] w-[58px] h-[78px] bg-[#d0d0d0]"></div>
+    <div data-el="item-17" class="absolute left-[116px] top-[373px] w-[55px] h-[73px] bg-[#c3c3c3]"></div>
+    <div data-el="item-18" class="absolute left-[271px] top-[386px] w-[50px] h-[59px] bg-[#f6f6f6]"></div>
+
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,109 @@
+{
+ "_apa": "Pagar rubrik JUDGE-05 — rubrik wajib meloloskan referensinya sendiri",
+ "_rubrik_sha256": "40b403384d4037ead9239713f5dc28550745a9715791ccd82dcf7e10bacd488d",
+ "_protocol_sha256": "be4bed1548d8b19d9ea980394313719a70c46b812b10b890aaa7e8e125d30c6c",
+ "_ambang": "skor >= 4 dari 6, WAJIB pada ketujuh referensi",
+ "_penilai": "satu invokasi agent buta terhadap nama situs (berkas dinamai ref-1..ref-7)",
+ "nama_asli": {
+  "ref-1": "noomo",
+  "ref-2": "dontboardme",
+  "ref-3": "chungiyoo",
+  "ref-4": "lisa-locomotive-ca",
+  "ref-5": "instrument",
+  "ref-6": "pentagram",
+  "ref-7": "koto"
+ },
+ "skor": {
+  "ref-1": {
+   "R1": true,
+   "R2": false,
+   "R3": true,
+   "R4": true,
+   "R5": false,
+   "R6": true,
+   "skor": 4,
+   "catatan": "Judul raksasa tiga baris memimpin sendirian di atas gradien lembut; objek 3D krom memang menembus huruf tapi terlalu kecil untuk menguasai layar, dan tak ada yang terpotong tepi.",
+   "situs": "noomo"
+  },
+  "ref-2": {
+   "R1": true,
+   "R2": false,
+   "R3": false,
+   "R4": true,
+   "R5": false,
+   "R6": true,
+   "skor": 3,
+   "catatan": "Satu kalimat perintah dalam sans kondensat berat yang jelas dipilih, tetapi ia melayang di tengah bidang merah muda polos dengan bola kuning kecil yang cuma bersebelahan, semuanya muat rapi di dalam bingkai.",
+   "situs": "dontboardme"
+  },
+  "ref-3": {
+   "R1": true,
+   "R2": true,
+   "R3": true,
+   "R4": true,
+   "R5": true,
+   "R6": true,
+   "skor": 6,
+   "catatan": "Huruf 'Art' merah muda berukuran raksasa jadi bidang yang menguasai layar dan terpotong tepi bawah, sementara serif display bersulur hitam menindihnya dan lingkaran-lingkaran menembus huruf.",
+   "situs": "chungiyoo"
+  },
+  "ref-4": {
+   "R1": true,
+   "R2": true,
+   "R3": true,
+   "R4": false,
+   "R5": true,
+   "R6": true,
+   "skor": 5,
+   "catatan": "Render figur berkepala monitor CRT menguasai seluruh layar dan terpotong tepi bawah dengan teks '[CLIC' tertanam di layar tabungnya, namun satu-satunya tipe yang terlihat adalah grotesk kecil yang tak terbedakan dari sans sistem.",
+   "situs": "lisa-locomotive-ca"
+  },
+  "ref-5": {
+   "R1": true,
+   "R2": true,
+   "R3": false,
+   "R4": true,
+   "R5": true,
+   "R6": true,
+   "skor": 5,
+   "catatan": "Bidang hijau limau raksasa (tampaknya video yang belum termuat, hanya menyisakan tombol putar) mengisi layar diapit wordmark ultra-tebal yang terpotong tepi atas dan bawah, tetapi tipe dan bidang tetap tinggal di pita masing-masing.",
+   "situs": "instrument"
+  },
+  "ref-6": {
+   "R1": false,
+   "R2": true,
+   "R3": true,
+   "R4": false,
+   "R5": true,
+   "R6": true,
+   "skor": 4,
+   "catatan": "Gambar karya full-bleed dengan kubus 3D terpotong tepi memang memimpin dan tipe menumpang di atasnya, tapi layar pertama memuat tiga pesan bersaing dalam grotesk netral yang terbaca seperti sans default.",
+   "situs": "pentagram"
+  },
+  "ref-7": {
+   "R1": true,
+   "R2": false,
+   "R3": false,
+   "R4": true,
+   "R5": false,
+   "R6": true,
+   "skor": 3,
+   "catatan": "Layar tampak setengah termuat — hampir seluruhnya kekosongan hitam dengan tombol jeda video di pojok — sehingga hanya tersisa dua baris tipe grotesk pilihan di sudut kiri bawah tanpa materi apa pun untuk ditembus atau dipotong.",
+   "situs": "koto"
+  }
+ },
+ "gagal": [
+  {
+   "kode": "ref-2",
+   "situs": "dontboardme",
+   "skor": 3
+  },
+  {
+   "kode": "ref-7",
+   "situs": "koto",
+   "skor": 3
+  }
+ ],
+ "pagar_lolos": false,
+ "vonis": "LENGAN B GUGUR sebelum menilai apa pun (rubrik.md §Pagar). Ambang TIDAK dilonggarkan."
+}

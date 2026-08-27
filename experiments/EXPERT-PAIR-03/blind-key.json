@@ -1,0 +1,61 @@
+{
+ "_apa": "Kunci buta EXPERT-PAIR-03. JANGAN DIBUKA sebelum verdict.json tersimpan.",
+ "_benih": "ac158d8679dcea17836426a4c646ec3dac699696f66db6b09e73db7d27b96568",
+ "_diulang": "G",
+ "_susunan": [
+  "G",
+  "K",
+  "G",
+  "T"
+ ],
+ "kunci": {
+  "1A": {
+   "brief": "G",
+   "lengan": "E",
+   "perbandingan": 1,
+   "penyajian": 1
+  },
+  "1B": {
+   "brief": "G",
+   "lengan": "K",
+   "perbandingan": 1,
+   "penyajian": 1
+  },
+  "2A": {
+   "brief": "K",
+   "lengan": "K",
+   "perbandingan": 2,
+   "penyajian": 1
+  },
+  "2B": {
+   "brief": "K",
+   "lengan": "E",
+   "perbandingan": 2,
+   "penyajian": 1
+  },
+  "3A": {
+   "brief": "G",
+   "lengan": "K",
+   "perbandingan": 3,
+   "penyajian": 2
+  },
+  "3B": {
+   "brief": "G",
+   "lengan": "E",
+   "perbandingan": 3,
+   "penyajian": 2
+  },
+  "4A": {
+   "brief": "T",
+   "lengan": "E",
+   "perbandingan": 4,
+   "penyajian": 1
+  },
+  "4B": {
+   "brief": "T",
+   "lengan": "K",
+   "perbandingan": 4,
+   "penyajian": 1
+  }
+ }
+}

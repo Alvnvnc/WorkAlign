@@ -1,0 +1,35 @@
+{
+ "_apa": "kuitansi board buta — sengaja TANPA pemetaan kode ke versi",
+ "_benih": "EXPERT-PAIR-02-blind-20260813",
+ "jumlah_kartu": 9,
+ "kelompok": [
+  {
+   "kelompok": "A",
+   "kode": [
+    "P07",
+    "P04",
+    "P06"
+   ]
+  },
+  {
+   "kelompok": "B",
+   "kode": [
+    "P01",
+    "P03",
+    "P09"
+   ]
+  },
+  {
+   "kelompok": "C",
+   "kode": [
+    "P02",
+    "P08",
+    "P05"
+   ]
+  }
+ ],
+ "protocol_sha256": "df318408458645008bd1c02e0e43524f6140ab6f51518e6c7d37d0f130021b54",
+ "briefs_sha256": "449732d850303f013ebfe361ea400168dbbe69b9376714b5eefa8eea7cca4418",
+ "board_sha256": "987486b1f3ae26fea0f3f5a6f508bdf36226eee06e5865da1dace85fcad6888d",
+ "_catatan": "Render 1:1, tidak diperkecil, karena keterbacaan adalah salah satu sumbu treatment."
+}

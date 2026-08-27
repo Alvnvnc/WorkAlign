@@ -1,0 +1,160 @@
+{
+  "iteration": 2,
+  "base": "output of iteration 1",
+  "render": "runs/REAL-02b/iter2 (scale 0.740741, maxScroll 2000, docHeight 2900)",
+  "method": "programmatic pixel sampling of pack/frames/y*.png vs iter2/frames/y*.png + sweep-log dataEl diff; every geometry change targets one independently measurable quantity and was re-rendered before the next was judged",
+  "deviations": [
+    {
+      "element": "hero-media (.rock grain layer)",
+      "class": "lain",
+      "observed": "REGRESSION introduced in iteration 1: the repeating-conic-gradient grain I added is anchored at 30%/40% of the rock, so the macro push-in magnified it into a full-frame sunburst at y300",
+      "expected": "ref y0300 shows an irregular mossy boulder on a plain dark-green field, no radial banding",
+      "action": "dropped the conic layer; grain is now two crossed repeating-linear-gradients at 9px/13px background-size, which stay fine under magnification"
+    },
+    {
+      "element": "hero-media (push-in amount)",
+      "class": "koreografi",
+      "observed": "REGRESSION introduced in iteration 1: taking the reference matrix scale(2.11) at y300 literally blew the rock cluster off all four edges (bounds -56..1361)",
+      "expected": "the ref matrices are relative to an unknown intrinsic media size. Re-derived from the SILHOUETTE instead: the central rock spans 478px at row 300 in y0000 and 618px in y0300 (441-1009 vs 332-1006 at row 450) -> ~1.19-1.29x, and the mass still sits fully inside the frame with background visible on all sides",
+      "action": "scale track [0,1] [300,1.32] [600,2.40]; rot track [0,0] [300,-12] [600,-18.4]. Measured result at y300: mass spans ~223-1130 x 94-823 vs ref ~165-1050 x 90-870."
+    },
+    {
+      "element": "steps scene (background)",
+      "class": "koreografi",
+      "observed": "REGRESSION introduced in iteration 1: stepsBgIn started at y1150, so at y1200 the steps media (mast, sensor shields, hedge) was 20% visible on top of the vision scene",
+      "expected": "ref y1200 contains no trace of the steps scene at all",
+      "action": "stepsBgIn [1150,1400] -> [1250,1440]; heading [1280,1450], card [1300,1465], rows [1290+r*18, 1410+r*18] so everything is still fully settled before y1500"
+    },
+    {
+      "element": "iris / vision aperture",
+      "class": "komposisi",
+      "observed": "iteration 1 produced a perfect CIRCLE (34% at 50% 45%) that was too tall, an olive-brown ring instead of a near-black one, a hard bright rim, and isolated glowing dots on a flat black field",
+      "expected": "ref y0600: bright hole spans x340-1150 / y130-620 -> an ELLIPSE rx~405 ry~245 at (720,378); the surround is a continuous out-of-focus bark+moss field, not black-with-dots, and the rim is ragged",
+      "action": "clip-path -> ellipse(28% 27% at 50% 42%) at y600 (measured result x317-1123 / y135-621); ring rebuilt as bark/moss gradients concentrated in the 16-28% annulus of the 2592x1620 iris box (the earlier gradients sat at 22%/80% and fell outside the viewport entirely); added a blurred .rim layer whose mask opens at 58% so dark lobes bite into the aperture; 14 moss speckles instead of 6"
+    },
+    {
+      "element": "vision-media (camera at small aperture)",
+      "class": "komposisi",
+      "observed": "at y600 the aperture was filled with a clean sky/green split; the first bgShift I tried was +110px which pushed the ground further OUT of the hole",
+      "expected": "ref y600 hole is filled with blurred leaf, moss and a red-brown earth band",
+      "action": "bgShift sign flipped: track [430,-105] [600,-75] [760,-30] [900,0]; blur eased 13 -> 9 at y600 so structure survives"
+    },
+    {
+      "element": "vision-chip-1..4",
+      "class": "koreografi",
+      "observed": "chips faded in from y520, so they were ~70% visible inside the y600 aperture",
+      "expected": "ref y0600 aperture shows bare landscape; all four chips are full at y900",
+      "action": "stagger [520+c*40, 760+c*40] -> [640+c*25, 840+c*25]. Verified: op 0/0/0/0 at y600, 1/1/1/1 at y900."
+    },
+    {
+      "element": "hero-cta",
+      "class": "geometri",
+      "observed": "box 28-190 (176 wide) with gap 12px",
+      "expected": "ref box 28-185 x 386-443",
+      "action": "gap 12 -> 7px. Verified EXACT: 28-185 x 386-443."
+    },
+    {
+      "element": "hero paragraph",
+      "class": "geometri",
+      "observed": "ink rows 790 / 814 / 838",
+      "expected": "ref 791 / 815 / 839",
+      "action": "top 786 -> 787. Verified EXACT: 791 / 815 / 839; widths 324/540/592 vs ref 325/540/592."
+    },
+    {
+      "element": "vision-title + vision label",
+      "class": "geometri",
+      "observed": "title ink top 125, label ink tops 121 / 134 / 146 at y900",
+      "expected": "ref title ink 127, label 123 / 136 / 148",
+      "action": "both tops 120 -> 122. Verified: label 123/136/148 EXACT; title 128 (ref 127)."
+    },
+    {
+      "element": "steps-heading",
+      "class": "geometri",
+      "observed": "ink rows 167 / 198 / 228, text x0 = 341",
+      "expected": "ref 169 / 199 / 230, text x0 = 339",
+      "action": "left 306 -> 304, top 165 -> 167. Verified: 169 / 200 / 230, x0 339."
+    },
+    {
+      "element": "steplist rows",
+      "class": "geometri",
+      "observed": "row pitch 57px (text tops 325 / 382 / 439 / ...)",
+      "expected": "ref pitch 58/59/58/60 (325 / 383 / 442 / 500 / 560)",
+      "action": "steprow padding-bottom 12 -> 13. Verified: 325 / 383 / 441 / 499 / 557 (max residual 3px on row 5)."
+    },
+    {
+      "element": "hero-mid heading + subcopy",
+      "class": "geometri",
+      "observed": "heading ink 351 / 412 / 473, subcopy 561 / 585",
+      "expected": "ref 353 / 414 / 476 and 562 / 586",
+      "action": "heading top 344 -> 347, subcopy top 558 -> 559. Verified: 354 / 415 / 476 and 562 / 586."
+    },
+    {
+      "element": "tagchip",
+      "class": "tipografi",
+      "observed": "124px wide at font-size 11.5px",
+      "expected": "ref chip box 28-148 = 121px",
+      "action": "font-size 11.5 -> 11.2px. Verified EXACT: 28-148, 245-269 at y2700; 672-767 x 294-317 at y300."
+    },
+    {
+      "element": "outro cards",
+      "class": "geometri",
+      "observed": "I over-corrected to top 366 on the strength of a max-gradient edge detector that read the ref card top as 547; the first-dark-pixel detector run identically on both images reads ref 544",
+      "expected": "cards top = outro panel top + 363",
+      "action": "reverted 366 -> 363. Verified EXACT: 544 at y2700 in both."
+    },
+    {
+      "element": "outro heading",
+      "class": "geometri",
+      "observed": "ink top 322 at y2700",
+      "expected": "ref 324",
+      "action": "top 135 -> 137. Verified EXACT: bbox (30,324)-(654,422) vs ref (30,324)-(657,424)."
+    },
+    {
+      "element": "vision media tone",
+      "class": "tone",
+      "observed": "sky 197 (ref 183), soil (135,119,87) vs ref (160,129,113), grass (117,145,82) vs ref (164,184,136), lower-left (88,103,68) vs ref (87,87,87)",
+      "expected": "ref values above",
+      "action": "sky base darkened ~5% and the white haze cut from .50/.34 to .28/.18; soil band lightened/pinkened; grass ramp lightened; lower-left foreground desaturated. Verified: sky 188, soil (150,129,98), grass (149,169,118), lower-left (87,92,73)."
+    },
+    {
+      "element": "steps media tone",
+      "class": "tone",
+      "observed": "sky 195 (ref 206), hedge (140,146,61) vs ref (67,73,43), ground (33,40,20) vs ref (64,58,38)",
+      "expected": "ref values above",
+      "action": "sky base lightened; hedge radial ramps darkened by ~35% with a separate low-opacity acid-catchlight layer instead of a bright core; ground band lightened. Verified: sky 207, hedge (95,103,44), ground (61,56,36)."
+    },
+    {
+      "element": "hero rock silhouette",
+      "class": "komposisi",
+      "observed": "under the push-in the main mass read as a single smooth egg",
+      "expected": "ref mass is a cluster of angular lobes with mossy caps",
+      "action": "main rock split into 4 overlapping lobes (2 upper mossy caps + 1 lower shelf). Still visibly smoother than the reference — see suspected_unverified."
+    }
+  ],
+  "checked_and_correct": [
+    { "element": "outro panel travel", "check": "white-panel top 780 / 481 / 181 at y2100 / 2400 / 2700 vs ref 781 / 481 / 181", "verdict": "OK (1px at y2100 from virtual-timeline rounding: raw 1556 -> vy 2100.6)" },
+    { "element": "outro chip", "check": "(28,245)-(148,268) vs ref (28,245)-(148,269); offset from the panel top is 64 at all three landmarks in both", "verdict": "OK" },
+    { "element": "outro heading wrap", "check": "'Validating What the / Ecosystem Does Naturally' at 54px/53; ink widths 465 and 621 vs ref 464 and 624", "verdict": "OK" },
+    { "element": "hero-title", "check": "ink tops 149 / 217 / 285 vs ref 149 / 216 / 285", "verdict": "OK" },
+    { "element": "hero paragraph size", "check": "22.5px/24 reproduces ref line widths 325/540/592 to within 1px", "verdict": "OK" },
+    { "element": "nav square", "check": "(1392,25)-(1411,44) white, exact match", "verdict": "OK" },
+    { "element": "hero-mid chip", "check": "(672,294)-(767,317/318) vs ref (672,294)-(767,317)", "verdict": "OK" },
+    { "element": "vision-chip dots", "check": "chip1 (408,527)-(447,566) and chip4 (840,749)-(879,788), both EXACT vs ref, and identical at y900 and y1200 (they do not move while the copy rises)", "verdict": "OK" },
+    { "element": "vision copy rise", "check": "vision-title element vy 148 -> 122 (y900) -> 70 (y1200) -> 24; ref ink 127 -> 73, ours 128 -> ~76", "verdict": "OK" },
+    { "element": "vision word reveal", "check": "all five lines reach p99.5 luminance 244 (full paper) at y900, as in the ref", "verdict": "OK" },
+    { "element": "steps pinning", "check": "our y1500 vs y1800 max per-channel diff = 0; heading-band mean identical at y1500 / y1800 / y2100 (193.9), i.e. no fade or blur during the outro slide, matching the ref's constant 179.5", "verdict": "OK" },
+    { "element": "steps-heading / carbon-card / step-01..05", "check": "all at opacity 1 from y1500 through y2700, 0 at y1200", "verdict": "OK" },
+    { "element": "carbon-card box", "check": "left edge 293 (ref 293), top 415 (ref 415/416), bottom 729 (ref 730)", "verdict": "OK" },
+    { "element": "nav / hero copy exit", "check": "nav op 0 and hero copy invisible at y300, matching the empty ref y0300 frame", "verdict": "OK" },
+    { "element": "page", "check": "width 1440, docHeight 2900, no horizontal overflow, maxScroll 2000, sweep scale 0.740741 lands exactly on 2000 at y2700; all 16 data-el present at every landmark; text anchors matched 9/13 (up from 8 after switching to the curly apostrophe in 'Let's Talk')", "verdict": "OK" }
+  ],
+  "suspected_unverified": [
+    "The reference y1500 and y1800 frames are NOT byte-identical (max per-channel diff > 2) even though every band I sampled has an identical mean — most likely a frozen-video decode difference rather than motion. Our page is exactly identical there, which may be marginally 'too' pinned.",
+    "The steps heading-band mean is still 193.9 for us vs 179.5 for the reference: the hedge placeholder is ~40% too bright ((95,103,44) vs (67,73,43)) even after darkening. Darkening further would have pushed the sky and ground off their now-matching values, so this was left as a single-variable residual rather than chased with a second interacting change.",
+    "The y1200 copy alpha (~0.4-0.5) is still an inference from a two-layer composite model (a ~7% global scene dim plus a copy-specific fade); I matched the measured glyph-vs-background contrast, not a directly observed opacity.",
+    "The macro aperture at y600 is modelled as a smooth ellipse plus offset dark lobes. The reference edge is a genuinely ragged moss silhouette; the geometry (extent, centre, aperture value ~#a5a5a5) matches but the edge character does not.",
+    "The reference page is far taller than 2700 and is not a single pinned stage (elements in the states log move 1:1 with scroll at y0-y600, e.g. idx84 vy 852 -> 552 -> 252). Our fixed-stage + virtual-timeline architecture reproduces all ten landmarks but is a different scroll model, so intermediate positions between landmarks are unconstrained by any evidence.",
+    "Reference rock transforms at y900+ (scale 2.76, 2.57, then a constant 3.20 from y1500) belong to elements whose parent opacity is 0; I never established whether they are still the hero rocks, so they were excluded from the silhouette-based re-derivation.",
+    "The carbon-card micro-labels ('YEARLY', month ticks) measure ~5px cap height in the reference, implying ~7px type. I set 7-8px on that basis but the reference glyphs are too small to confirm by shape."
+  ]
+}

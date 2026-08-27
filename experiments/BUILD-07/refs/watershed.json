@@ -1,0 +1,412 @@
+{
+  "label": "watershed",
+  "source": "https://watershed.com/",
+  "page": {
+    "docHeightViewports": 9.97,
+    "sceneCount": 10,
+    "wrapperTag": "div"
+  },
+  "scenes": [
+    {
+      "index": 0,
+      "tag": "div",
+      "top": 0,
+      "height": 909,
+      "heightViewports": 1.01,
+      "sceneBg": "rgba(0, 0, 0, 0.7)",
+      "dominantBg": null,
+      "sizes": [],
+      "spacingUnique": [],
+      "textCount": 0,
+      "mediaBlocks": 0,
+      "textSide": null,
+      "textWidthShare": null
+    },
+    {
+      "index": 1,
+      "tag": "div",
+      "top": 826,
+      "height": 637,
+      "heightViewports": 0.71,
+      "sceneBg": "rgb(245, 248, 255)",
+      "dominantBg": "rgb(245, 248, 255)",
+      "sizes": [
+        12,
+        14,
+        32,
+        72
+      ],
+      "spacingUnique": [
+        8,
+        12,
+        16,
+        24,
+        26,
+        48
+      ],
+      "textCount": 23,
+      "mediaBlocks": 1,
+      "textSide": "tengah",
+      "textWidthShare": 0.67
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "top": 1511,
+      "height": 1008,
+      "heightViewports": 1.12,
+      "sceneBg": "rgb(4, 19, 48)",
+      "dominantBg": "rgb(4, 19, 48)",
+      "sizes": [
+        12,
+        16,
+        18,
+        48
+      ],
+      "spacingUnique": [
+        1,
+        4,
+        6,
+        8,
+        10,
+        16,
+        24,
+        48,
+        96,
+        128
+      ],
+      "textCount": 12,
+      "mediaBlocks": 1,
+      "textSide": "tengah",
+      "textWidthShare": 0.79
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "top": 2519,
+      "height": 640,
+      "heightViewports": 0.71,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": "rgb(255, 255, 255)",
+      "sizes": [
+        16,
+        21,
+        35
+      ],
+      "spacingUnique": [
+        8,
+        10,
+        16,
+        24,
+        48
+      ],
+      "textCount": 11,
+      "mediaBlocks": 5,
+      "textSide": "kanan",
+      "textWidthShare": 1.32
+    },
+    {
+      "index": 4,
+      "tag": "section",
+      "top": 3159,
+      "height": 980,
+      "heightViewports": 1.09,
+      "sceneBg": "rgb(255, 255, 255)",
+      "dominantBg": "color(srgb 0.0431373 0.141176 0.443137 / 0.42)",
+      "sizes": [
+        14,
+        16,
+        18,
+        20,
+        21,
+        36
+      ],
+      "spacingUnique": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        16,
+        20,
+        24,
+        32,
+        48,
+        96
+      ],
+      "textCount": 15,
+      "mediaBlocks": 1,
+      "textSide": "tengah",
+      "textWidthShare": 0.8
+    },
+    {
+      "index": 5,
+      "tag": "section",
+      "top": 4139,
+      "height": 827,
+      "heightViewports": 0.92,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": "rgb(255, 255, 255)",
+      "sizes": [
+        14,
+        16,
+        18,
+        36,
+        72
+      ],
+      "spacingUnique": [
+        4,
+        16,
+        24,
+        32,
+        48,
+        96
+      ],
+      "textCount": 12,
+      "mediaBlocks": 1,
+      "textSide": "tengah",
+      "textWidthShare": 0.78
+    },
+    {
+      "index": 6,
+      "tag": "section",
+      "top": 4966,
+      "height": 790,
+      "heightViewports": 0.88,
+      "sceneBg": "rgb(255, 255, 255)",
+      "dominantBg": "rgb(245, 248, 255)",
+      "sizes": [
+        14,
+        20,
+        35
+      ],
+      "spacingUnique": [
+        4,
+        16,
+        20,
+        24,
+        64
+      ],
+      "textCount": 4,
+      "mediaBlocks": 1,
+      "textSide": "kiri",
+      "textWidthShare": 0.36
+    },
+    {
+      "index": 7,
+      "tag": "section",
+      "top": 5756,
+      "height": 960,
+      "heightViewports": 1.07,
+      "sceneBg": "rgb(4, 19, 48)",
+      "dominantBg": "rgb(18, 19, 26)",
+      "sizes": [
+        14,
+        18,
+        36
+      ],
+      "spacingUnique": [
+        4,
+        16,
+        24,
+        36,
+        48,
+        96,
+        192
+      ],
+      "textCount": 4,
+      "mediaBlocks": 1,
+      "textSide": "kiri",
+      "textWidthShare": 0.36
+    },
+    {
+      "index": 8,
+      "tag": "section",
+      "top": 6716,
+      "height": 678,
+      "heightViewports": 0.75,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": "rgb(229, 233, 240)",
+      "sizes": [
+        14,
+        18,
+        21,
+        35
+      ],
+      "spacingUnique": [
+        8,
+        16,
+        24,
+        32,
+        48,
+        56
+      ],
+      "textCount": 11,
+      "mediaBlocks": 3,
+      "textSide": "tengah",
+      "textWidthShare": 0.8
+    },
+    {
+      "index": 9,
+      "tag": "footer",
+      "top": 7548,
+      "height": 1423,
+      "heightViewports": 1.58,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": "rgb(15, 23, 42)",
+      "sizes": [
+        12,
+        14,
+        16,
+        24,
+        48
+      ],
+      "spacingUnique": [
+        5,
+        6,
+        8,
+        10,
+        12,
+        14,
+        15,
+        16,
+        32,
+        48,
+        60,
+        80,
+        84
+      ],
+      "textCount": 53,
+      "mediaBlocks": 0,
+      "textSide": "tengah",
+      "textWidthShare": 0.57
+    }
+  ],
+  "crossScene": {
+    "allSizes": [
+      12,
+      14,
+      16,
+      18,
+      20,
+      21,
+      24,
+      32,
+      35,
+      36,
+      48,
+      72
+    ],
+    "consecutiveTypeJaccard": [
+      0,
+      0.143,
+      0.167,
+      0.286,
+      0.571,
+      0.143,
+      0.2,
+      0.4,
+      0.125
+    ],
+    "medianConsecutiveJaccard": 0.167,
+    "distinctBackgrounds": 7,
+    "backgrounds": [
+      "rgb(245, 248, 255)",
+      "rgb(4, 19, 48)",
+      "rgb(255, 255, 255)",
+      "color(srgb 0.0431373 0.141176 0.443137 / 0.42)",
+      "rgb(18, 19, 26)",
+      "rgb(229, 233, 240)"
+    ],
+    "sideSequence": [
+      null,
+      "tengah",
+      "tengah",
+      "kanan",
+      "tengah",
+      "tengah",
+      "kiri",
+      "kiri",
+      "tengah",
+      "tengah"
+    ],
+    "alternations": 5,
+    "sceneHeights": [
+      1.01,
+      0.71,
+      1.12,
+      0.71,
+      1.09,
+      0.92,
+      0.88,
+      1.07,
+      0.75,
+      1.58
+    ],
+    "heightSpread": 0.87
+  },
+  "components": {
+    "candidates": 350,
+    "distinctSignatures": 141,
+    "repeatedComponents": 37,
+    "repeatedInstances": 246,
+    "reuseRate": 0.703,
+    "spanningMultipleScenes": 8,
+    "top": [
+      {
+        "signature": "div|img|20|0|0|0|nobg|nb|ns|flex",
+        "instances": 29,
+        "scenes": [
+          1,
+          5,
+          6
+        ]
+      },
+      {
+        "signature": "li|a|20|0|0|0|nobg|nb|ns|list-item",
+        "instances": 29,
+        "scenes": [
+          9
+        ]
+      },
+      {
+        "signature": "div|div|20|0|0|0|nobg|nb|ns|flex",
+        "instances": 27,
+        "scenes": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          8,
+          9
+        ]
+      },
+      {
+        "signature": "div|div|20|0|0|0|nobg|nb|ns|block",
+        "instances": 25,
+        "scenes": [
+          4,
+          6,
+          9
+        ]
+      },
+      {
+        "signature": "article|div|20|0|0|0|bg|nb|ns|flex",
+        "instances": 12,
+        "scenes": [
+          1
+        ]
+      },
+      {
+        "signature": "div|div|20|12|18|0|nobg|nb|ns|flex",
+        "instances": 12,
+        "scenes": [
+          1
+        ]
+      }
+    ]
+  }
+}

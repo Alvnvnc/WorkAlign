@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(242, 238, 226)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(0, 0, 0)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, sekarang punya angka yang bisa dipercaya. Rimbun memantau ka"
+  },
+  "container": {
+    "box": {
+      "x": 54,
+      "y": 36,
+      "width": 1332,
+      "height": 828
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(0, 0, 0)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, sekarang punya angka yang bisa dipercaya. Rimbun memantau ka"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 54,
+      "y": 208,
+      "width": 720,
+      "height": 16
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(193, 87, 29)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(193, 87, 29)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH"
+  },
+  "heading": {
+    "box": {
+      "x": 54,
+      "y": 242,
+      "width": 700,
+      "height": 168
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "700",
+      "lineHeight": "56.16px",
+      "color": "rgb(32, 28, 20)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(32, 28, 20)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah kebun rakyat, sekarang punya angka yang bisa dipercaya."
+  },
+  "description": {
+    "box": {
+      "x": 54,
+      "y": 434,
+      "width": 420,
+      "height": 79
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(119, 111, 94)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(119, 111, 94)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun memantau karbon tanah kebun rakyat lewat sensor dan sampling lapangan, lalu memverifikasi setiap ton sebelum masu"
+  },
+  "button-group": {
+    "box": {
+      "x": 54,
+      "y": 543,
+      "width": 720,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(0, 0, 0)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan demo lapangan Baca metodologi verifikasi"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 54,
+      "y": 543,
+      "width": 283,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(242, 238, 226)",
+      "backgroundColor": "rgb(193, 87, 29)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(193, 87, 29)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan demo lapangan"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 355,
+      "y": 543,
+      "width": 279,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(32, 28, 20)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(32, 28, 20, 0.28)",
+      "textAlign": "start"
+    },
+    "text": "Baca metodologi verifikasi"
+  },
+  "metadata": {
+    "box": {
+      "x": 54,
+      "y": 643,
+      "width": 720,
+      "height": 49
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(0, 0, 0)",
+      "textAlign": "start"
+    },
+    "text": "18.400 ha KEBUN RAKYAT TERPANTAU 2.300 PETANI MITRA TERDAFTAR ±3% PRESISI VS UJI LAB TANAH"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

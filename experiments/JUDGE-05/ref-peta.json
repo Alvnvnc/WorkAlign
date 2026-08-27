@@ -1,0 +1,21 @@
+{
+ "_apa": "peta nama netral referensi untuk pagar rubrik JUDGE-05",
+ "peta": {
+  "ref-1": "EXPERT-REF-02/captures/noomo-full-rep1.png",
+  "ref-2": "EXPERT-REF-02/captures/dontboardme-full-rep1.png",
+  "ref-3": "EXPERT-REF-02/captures/chungiyoo-full-rep1.png",
+  "ref-4": "KONSEP-01/exemplar/captures/lisa-locomotive-ca-rep1.png",
+  "ref-5": "EXPERT-REF-01/captures/instrument-full-rep1.png",
+  "ref-6": "EXPERT-REF-01/captures/pentagram-full-rep1.png",
+  "ref-7": "EXPERT-REF-01/captures/koto-full-rep1.png"
+ },
+ "sha256": {
+  "ref-1": "5e05b170a8dbeb53f56390e5493db868845759a4f674ddb7ced32f2342bfacc8",
+  "ref-2": "e9e20a3059c3e4a707c2e812161da83556f887e3200130d22ed2de359959e42b",
+  "ref-3": "496647df12986f5c0516cfe1a846cc9115a7d536caeec696d3e8ed653d472e5f",
+  "ref-4": "32fb0031c83987c44f2f7fb9bfea0c4f51500fa2a4ddbd7b944c8456bd921c0d",
+  "ref-5": "0cf461f89cc3720610a99bdfbe16dc8372b96c91946c9f78319385699d8c7ac3",
+  "ref-6": "53d8e623ff07fb5d6969ef96ea84bdff40920055707c80a9c4069060de448fc2",
+  "ref-7": "f2049d5dab1b5e631efc94e71e85f3e5d3c55ac787bf4ec2ebbfd64ed053a160"
+ }
+}

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah untuk Perkebunan Rakyat</title>
+<style>
+  :root {
+    --ground: rgb(243, 240, 233);
+    --ink: rgb(28, 35, 30);
+    --muted: rgb(106, 112, 102);
+    --accent: rgb(176, 74, 30);
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    background: var(--ground);
+  }
+
+  body {
+    font-family: 'Adwaita Sans', sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { text-decoration: none; }
+
+  section[data-el="section"] {
+    position: relative;
+    width: 100%;
+    min-height: 900px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: var(--ground);
+  }
+
+  .rimbun-backdrop {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  div[data-el="container"] {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1248px;
+    margin: 0 auto;
+    padding: 0 96px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  p[data-el="eyebrow"] {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+    font-size: 13px;
+    line-height: 1;
+    letter-spacing: 0.08em;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--muted);
+    max-width: 480px;
+  }
+
+  .eyebrow-dot {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    background: var(--accent);
+    flex: none;
+  }
+
+  h1[data-el="heading"] {
+    margin: 18px 0 0 0;
+    font-family: 'C059', serif;
+    font-weight: 400;
+    font-size: 52px;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    max-width: 760px;
+    color: var(--ink);
+  }
+
+  p[data-el="description"] {
+    margin: 24px 0 0 0;
+    font-size: 17px;
+    line-height: 1.55;
+    letter-spacing: 0;
+    max-width: 420px;
+    color: var(--ink);
+  }
+
+  div[data-el="button-group"] {
+    margin: 30px 0 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 18px;
+  }
+
+  a[data-el="primary-cta"] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 30px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--ground);
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0;
+    max-width: 280px;
+    border: none;
+  }
+
+  a[data-el="secondary-cta"] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 30px;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ink);
+    border: 1.5px solid var(--ink);
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0;
+    max-width: 280px;
+  }
+
+  div[data-el="metadata"] {
+    margin: 42px 0 0 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .metadata-intro {
+    margin: 0 0 12px 0;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  .metric-row {
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .metric {
+    padding: 0 24px;
+  }
+  .metric:first-child {
+    padding-left: 0;
+  }
+  .metric:not(:first-child) {
+    border-left: 1px solid rgba(28, 35, 30, 0.25);
+  }
+
+  .metric-value {
+    display: block;
+    margin: 0 0 6px 0;
+    font-size: 26px;
+    letter-spacing: -0.015em;
+    font-weight: 600;
+    color: var(--ink);
+    max-width: 180px;
+  }
+
+  .metric-label {
+    display: block;
+    margin: 0;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    max-width: 150px;
+    line-height: 1.35;
+  }
+</style>
+</head>
+<body>
+  <section data-el="section">
+    <svg class="rimbun-backdrop" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <defs>
+        <pattern id="plotDots" width="24" height="24" patternUnits="userSpaceOnUse">
+          <circle cx="4" cy="4" r="1.8" fill="rgb(28,35,30)" fill-opacity="0.55" />
+        </pattern>
+        <linearGradient id="legibilityFade" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="rgb(243,240,233)" stop-opacity="1" />
+          <stop offset="0.3" stop-color="rgb(243,240,233)" stop-opacity="0.92" />
+          <stop offset="0.5" stop-color="rgb(243,240,233)" stop-opacity="0.35" />
+          <stop offset="0.66" stop-color="rgb(243,240,233)" stop-opacity="0" />
+        </linearGradient>
+      </defs>
+
+      <rect x="0" y="0" width="1440" height="900" fill="rgb(243,240,233)" />
+
+      <path d="M -40 210 C 220 150, 480 260, 760 190 S 1300 140, 1480 200" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.22" stroke-width="1.5" />
+      <path d="M -40 380 C 260 340, 520 430, 820 360 S 1320 330, 1480 380" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.26" stroke-width="1.6" />
+      <path d="M -40 560 C 300 520, 560 610, 900 540 S 1340 500, 1480 560" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.24" stroke-width="1.5" />
+      <path d="M -40 730 C 320 700, 600 770, 940 710 S 1360 670, 1480 730" fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.28" stroke-width="1.7" />
+
+      <rect x="470" y="0" width="970" height="900" fill="url(#plotDots)" />
+
+      <rect x="0" y="0" width="1440" height="900" fill="url(#legibilityFade)" />
+
+      <rect x="760" y="196" width="14" height="14" fill="rgb(176,74,30)" />
+      <rect x="932" y="268" width="14" height="14" fill="rgb(176,74,30)" />
+      <rect x="1118" y="182" width="14" height="14" fill="rgb(176,74,30)" />
+      <rect x="842" y="436" width="14" height="14" fill="rgb(176,74,30)" />
+      <rect x="1042" y="524" width="14" height="14" fill="rgb(176,74,30)" />
+      <rect x="1224" y="462" width="14" height="14" fill="rgb(176,74,30)" />
+      <rect x="902" y="654" width="14" height="14" fill="rgb(176,74,30)" />
+      <rect x="1150" y="702" width="14" height="14" fill="rgb(176,74,30)" />
+
+      <g>
+        <rect x="1074" y="120" width="248" height="76" rx="5" fill="rgb(28,35,30)" />
+        <text x="1096" y="148" font-family="'Adwaita Sans',sans-serif" font-size="10" letter-spacing="0.14em" fill="rgb(243,240,233)">SENSOR TANAH · PLOT 114</text>
+        <text x="1096" y="172" font-family="'Adwaita Sans',sans-serif" font-size="17" letter-spacing="0" fill="rgb(243,240,233)">-6,4 tCO₂e/ha</text>
+      </g>
+
+      <g>
+        <rect x="1176" y="612" width="196" height="40" rx="5" fill="rgb(243,240,233)" stroke="rgb(28,35,30)" stroke-opacity="0.3" />
+        <text x="1192" y="637" font-family="'Adwaita Sans',sans-serif" font-size="10" letter-spacing="0.14em" fill="rgb(28,35,30)">0–30 CM · LAPISAN TANAH</text>
+      </g>
+    </svg>
+
+    <div data-el="container">
+      <p data-el="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Pemantauan Karbon Tanah</p>
+
+      <h1 data-el="heading">Karbon tanah perkebunan rakyat, terukur dan terlihat.</h1>
+
+      <p data-el="description">Sensor tanah dan citra satelit memetakan simpanan karbon di kebun sawit dan karet rakyat — bukti terverifikasi untuk tiap hektare, bukan taksiran kasar.</p>
+
+      <div data-el="button-group">
+        <a href="#demo" data-el="primary-cta">Pesan Demo Pemantauan</a>
+        <a href="#metodologi" data-el="secondary-cta">Baca Metodologi</a>
+      </div>
+
+      <div data-el="metadata">
+        <p class="metadata-intro">Diverifikasi Lapangan</p>
+        <div class="metric-row">
+          <div class="metric">
+            <span class="metric-value">12.400 ha</span>
+            <span class="metric-label">Kebun Rakyat Terpantau</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">3.100+</span>
+            <span class="metric-label">Petani Terhubung</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">±3,2%</span>
+            <span class="metric-label">Margin Verifikasi Lapangan</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "status": "human-verdict-recorded-before-key-open",
+  "judge": "Alvn",
+  "recorded_date": "2026-08-12",
+  "coherence_choice": "P01",
+  "readability_hierarchy_choice": "P02",
+  "human_defect_report": "ada bagian terpotong di antara keduanya",
+  "aggregate_score": null
+}

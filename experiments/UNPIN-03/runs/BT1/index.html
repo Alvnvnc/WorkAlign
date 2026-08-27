@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  /* ============================================================
+     RIMBUN — hero landing page
+     Tangga tipe 1,15 dari basis 13. Tangga spasi kelipatan 6.
+     Empat warna proyek, masing-masing dipilih dengan alasannya
+     sendiri (lihat komentar pada :root di bawah).
+     ============================================================ */
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+
+  :root {
+    /* ground: krem lontar bertekstur kertas survei tanah, bukan putih stok —
+       tetap tenang menampung teks panjang di sebelah panel data gelap. */
+    --ground: #F2EEE2;
+    --ground-rgb: 242, 238, 226;
+
+    /* ink: cokelat umber gelap tak-jenuh diambil dari warna inti sampel
+       tanah kering — gelap dan terbaca tanpa dinginnya hitam murni. */
+    --ink: #201C14;
+    --ink-rgb: 32, 28, 20;
+
+    /* muted: taupe tak-jenuh diturunkan dari ink — cukup redup untuk teks
+       sekunder, tetap dalam keluarga warna hangat yang sama. */
+    --muted: #776F5E;
+    --muted-rgb: 119, 111, 94;
+
+    /* accent: terakota bakar melambangkan karbon teroksidasi dalam tanah,
+       dipilih agar bukan pasangan hijau-gelap dengan lime yang klise —
+       satu ajakan bertindak jadi benar-benar menonjol. */
+    --accent: #C1571D;
+    --accent-rgb: 193, 87, 29;
+
+    /* tangga tipe — rasio 1,15, basis 13 */
+    --fs-10: 10px;
+    --fs-11: 11px;
+    --fs-13: 13px;
+    --fs-17: 17px;
+    --fs-26: 26px;
+    --fs-52: 52px;
+
+    --tr-10: 0.14em;
+    --tr-11: 0.12em;
+    --tr-13: 0.08em;
+    --tr-17: 0em;
+    --tr-26: -0.015em;
+    --tr-52: -0.035em;
+
+    /* tangga spasi — kelipatan 6 */
+    --sp-1: 6px;
+    --sp-2: 12px;
+    --sp-3: 18px;
+    --sp-4: 24px;
+    --sp-5: 30px;
+    --sp-6: 42px;
+    --sp-7: 54px;
+    --sp-8: 78px;
+
+    --radius-sm: 5px;
+    --radius-pill: 999px;
+  }
+
+  body {
+    background: var(--ground);
+    font-family: 'Adwaita Sans', sans-serif;
+  }
+
+  section[data-el="section"] {
+    width: 100%;
+    min-height: 100vh;
+    background: var(--ground);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  /* M1: pemusatan dihitung lewat flex pada section, tidak ada
+     margin-top / padding-top pada rantai section→container. */
+
+  div[data-el="container"] {
+    width: 100%;
+    max-width: 1332px;
+    margin: 0 auto;
+    height: 828px;
+    display: grid;
+    grid-template-columns: 720px 1fr;
+    gap: var(--sp-7);
+    align-items: stretch;
+  }
+
+  .content-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+  }
+
+  p[data-el="eyebrow"] {
+    margin: 0 0 var(--sp-3) 0;
+    font-size: var(--fs-13);
+    letter-spacing: var(--tr-13);
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  h1[data-el="heading"] {
+    margin: 0 0 var(--sp-4) 0;
+    font-family: 'C059', serif;
+    font-size: var(--fs-52);
+    letter-spacing: var(--tr-52);
+    line-height: 1.08;
+    color: var(--ink);
+    max-width: 700px;
+  }
+
+  p[data-el="description"] {
+    margin: 0 0 var(--sp-5) 0;
+    font-size: var(--fs-17);
+    letter-spacing: var(--tr-17);
+    line-height: 1.55;
+    color: var(--muted);
+    max-width: 420px;
+    font-weight: 400;
+  }
+
+  div[data-el="button-group"] {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-3);
+    margin: 0 0 var(--sp-6) 0;
+  }
+
+  a[data-el="primary-cta"] {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: var(--fs-17);
+    letter-spacing: var(--tr-17);
+    font-weight: 600;
+    color: var(--ground);
+    background: var(--accent);
+    text-decoration: none;
+    padding: var(--sp-3) var(--sp-5);
+    border-radius: var(--radius-pill);
+    display: inline-block;
+    border: 1px solid var(--accent);
+    transition: opacity 0.15s ease;
+  }
+  a[data-el="primary-cta"]:hover { opacity: 0.88; }
+
+  a[data-el="secondary-cta"] {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: var(--fs-17);
+    letter-spacing: var(--tr-17);
+    font-weight: 600;
+    color: var(--ink);
+    background: transparent;
+    text-decoration: none;
+    padding: var(--sp-3) var(--sp-5);
+    border-radius: var(--radius-pill);
+    display: inline-block;
+    border: 1px solid rgba(var(--ink-rgb), 0.28);
+    transition: border-color 0.15s ease;
+  }
+  a[data-el="secondary-cta"]:hover { border-color: rgba(var(--ink-rgb), 0.55); }
+
+  div[data-el="metadata"] {
+    display: flex;
+    align-items: stretch;
+  }
+
+  div[data-el="metadata"] .stat {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-1);
+    padding: 0 var(--sp-5);
+  }
+  div[data-el="metadata"] .stat:first-child { padding-left: 0; }
+  div[data-el="metadata"] .stat:not(:first-child) {
+    border-left: 1px solid rgba(var(--ink-rgb), 0.16);
+  }
+
+  .stat-value {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: var(--fs-26);
+    letter-spacing: var(--tr-26);
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.1;
+  }
+  .stat-value.is-accent { color: var(--accent); }
+
+  .stat-label {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: var(--fs-11);
+    letter-spacing: var(--tr-11);
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 500;
+  }
+
+  /* ---- panel ilustrasi / backdrop kanan ---- */
+
+  .visual-col {
+    position: relative;
+    height: 100%;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    background: var(--ink);
+  }
+
+  .visual-col svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .visual-col text.depth-tick {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: var(--fs-10);
+    letter-spacing: var(--tr-10);
+    fill: rgba(var(--ground-rgb), 0.72);
+  }
+
+  /* M3: posisi absolut di panel ini murni dekoratif — anotasi data yang
+     ditumpuk di atas ilustrasi, bukan penempatan isi utama (heading,
+     deskripsi, tombol, metadata tetap dalam alur flex/grid). */
+  .chip {
+    position: absolute;
+    background: var(--ground);
+    border-radius: var(--radius-sm);
+    padding: var(--sp-2) var(--sp-3);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .chip-a { top: var(--sp-5); right: var(--sp-5); }
+  .chip-b { bottom: var(--sp-5); left: 54px; }
+
+  .chip-label {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: var(--fs-11);
+    letter-spacing: var(--tr-11);
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 500;
+    white-space: normal;
+  }
+  .chip-value {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: var(--fs-13);
+    letter-spacing: var(--tr-13);
+    color: var(--ink);
+    font-weight: 700;
+  }
+</style>
+</head>
+<body>
+
+<section data-el="section">
+  <div data-el="container">
+
+    <div class="content-col">
+      <p data-el="eyebrow">Rimbun · Pemantauan Karbon Tanah</p>
+
+      <h1 data-el="heading">Karbon tanah kebun rakyat, sekarang punya angka yang bisa dipercaya.</h1>
+
+      <p data-el="description">Rimbun memantau karbon tanah kebun rakyat lewat sensor dan sampling lapangan, lalu memverifikasi setiap ton sebelum masuk pasar karbon.</p>
+
+      <div data-el="button-group">
+        <a data-el="primary-cta" href="#demo">Jadwalkan demo lapangan</a>
+        <a data-el="secondary-cta" href="#metodologi">Baca metodologi verifikasi</a>
+      </div>
+
+      <div data-el="metadata">
+        <div class="stat">
+          <span class="stat-value">18.400 ha</span>
+          <span class="stat-label">kebun rakyat terpantau</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">2.300</span>
+          <span class="stat-label">petani mitra terdaftar</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value is-accent">±3%</span>
+          <span class="stat-label">presisi vs uji lab tanah</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="visual-col">
+      <svg viewBox="0 0 558 828" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- dasar gelap -->
+        <rect x="0" y="0" width="558" height="828" fill="#201C14"/>
+
+        <!-- lapisan horizon tanah, warna berselang agar batas terlihat jelas -->
+        <rect x="0" y="0"   width="558" height="140" fill="rgba(242,238,226,0.16)"/>
+        <rect x="0" y="140" width="558" height="150" fill="rgba(119,111,94,0.24)"/>
+        <rect x="0" y="290" width="558" height="170" fill="rgba(242,238,226,0.10)"/>
+        <rect x="0" y="460" width="558" height="180" fill="rgba(119,111,94,0.30)"/>
+        <rect x="0" y="640" width="558" height="188" fill="rgba(242,238,226,0.20)"/>
+
+        <!-- garis batas horizon, sedikit bergelombang -->
+        <path d="M0,140 C90,132 160,148 260,140 C360,132 470,148 558,140" stroke="rgba(242,238,226,0.5)" stroke-width="1.5" fill="none"/>
+        <path d="M0,290 C100,280 180,300 280,290 C380,280 480,300 558,290" stroke="rgba(242,238,226,0.5)" stroke-width="1.5" fill="none"/>
+        <path d="M0,460 C90,450 200,470 300,460 C400,450 500,470 558,460" stroke="rgba(242,238,226,0.5)" stroke-width="1.5" fill="none"/>
+        <path d="M0,640 C110,630 220,650 320,640 C420,630 500,650 558,640" stroke="rgba(242,238,226,0.5)" stroke-width="1.5" fill="none"/>
+
+        <!-- probe vertikal berulang, tiap probe berkepala lingkaran -->
+        <g stroke="rgba(242,238,226,0.55)" stroke-width="1.5">
+          <line x1="50"  y1="0" x2="50"  y2="170"/>
+          <line x1="150" y1="0" x2="150" y2="170"/>
+          <line x1="250" y1="0" x2="250" y2="170"/>
+          <line x1="350" y1="0" x2="350" y2="170"/>
+          <line x1="450" y1="0" x2="450" y2="170"/>
+          <line x1="530" y1="0" x2="530" y2="170"/>
+        </g>
+        <g fill="rgba(242,238,226,0.75)">
+          <circle cx="50"  cy="8" r="4"/>
+          <circle cx="150" cy="8" r="4"/>
+          <circle cx="250" cy="8" r="4"/>
+          <circle cx="350" cy="8" r="4"/>
+          <circle cx="450" cy="8" r="4"/>
+          <circle cx="530" cy="8" r="4"/>
+        </g>
+
+        <!-- sebaran titik sampel -->
+        <g fill="rgba(242,238,226,0.5)">
+          <circle cx="90"  cy="330" r="3"/>
+          <circle cx="150" cy="360" r="3"/>
+          <circle cx="210" cy="320" r="3"/>
+          <circle cx="290" cy="350" r="3"/>
+          <circle cx="340" cy="310" r="3"/>
+          <circle cx="410" cy="345" r="3"/>
+          <circle cx="480" cy="325" r="3"/>
+          <circle cx="120" cy="500" r="3"/>
+          <circle cx="200" cy="520" r="3"/>
+          <circle cx="270" cy="490" r="3"/>
+          <circle cx="360" cy="515" r="3"/>
+          <circle cx="430" cy="495" r="3"/>
+          <circle cx="500" cy="525" r="3"/>
+          <circle cx="100" cy="690" r="3"/>
+          <circle cx="180" cy="720" r="3"/>
+          <circle cx="260" cy="700" r="3"/>
+          <circle cx="350" cy="730" r="3"/>
+          <circle cx="420" cy="705" r="3"/>
+          <circle cx="490" cy="735" r="3"/>
+          <circle cx="150" cy="770" r="3"/>
+        </g>
+        <g fill="#C1571D">
+          <circle cx="230" cy="345" r="5.5"/>
+          <circle cx="400" cy="505" r="5.5"/>
+          <circle cx="180" cy="695" r="5.5"/>
+          <circle cx="460" cy="750" r="5.5"/>
+        </g>
+
+        <!-- gutter kedalaman, bidang rata di atas segalanya -->
+        <rect x="0" y="0" width="24" height="828" fill="#201C14"/>
+        <text class="depth-tick" x="12" y="20"  text-anchor="middle">CM</text>
+        <text class="depth-tick" x="12" y="150" text-anchor="middle">0</text>
+        <text class="depth-tick" x="12" y="300" text-anchor="middle">30</text>
+        <text class="depth-tick" x="12" y="470" text-anchor="middle">60</text>
+        <text class="depth-tick" x="12" y="650" text-anchor="middle">90</text>
+      </svg>
+
+      <div class="chip chip-a">
+        <span class="chip-label">Lapisan 0–30 cm</span>
+        <span class="chip-value">+2,4 tC/ha</span>
+      </div>
+      <div class="chip chip-b">
+        <span class="chip-label">Verifikasi lapangan</span>
+        <span class="chip-value">94% presisi</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

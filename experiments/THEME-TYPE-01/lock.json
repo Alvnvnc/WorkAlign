@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "phase": "phase-a-locked-before-first-capture",
+  "locked_at": "2026-08-11T15:43:56.086Z",
+  "command": "node experiments/THEME-TYPE-01/freeze.js",
+  "freezer_sha256": "38784d72a7d8e7483d601a1759fca6e99f736cf85c9109ec8ccbe488c8d5f69f",
+  "frozen_files_sha256": {
+    "experiments/THEME-TYPE-01/protocol.md": "3e12385428c140023937b4d2b10d433ee935f5ed8a281c2109a300564b4446b0",
+    "experiments/THEME-TYPE-01/build-themes.py": "372b9267a8bbad84b29f88fca2ce65c48f0c042228fbf108b4da522530af9a1d",
+    "experiments/THEME-TYPE-01/themes.json": "abb668c0a166ff8ba452064df246a448652a57a07660b219fd20b03c8047e778",
+    "experiments/THEME-TYPE-01/themes.css": "3a0c21a5be9991e18c7076fd8046b5769ff4cf2b00170870e42d18b097cdda9e",
+    "experiments/THEME-TYPE-01/specimen.html": "2d4f90ddcba97ad50a8a1c9e691fbea629ce5cbc49d7b093ba8a04d7aa617878",
+    "experiments/THEME-TYPE-01/capture.js": "871afe9dc4eda0ed1e8223c7acc847aedb2712b0e88f747cdd0f755c31dd625f",
+    "experiments/THEME-TYPE-01/vet/vet-verdict.json": "15dd4b01078724472214e96eb09c069e1d252f0a90ce52090b104c6265761f3a",
+    "experiments/COLOR-01/themes.json": "b17ce88016a10a23631e56475b7c3e8fc8bc14d289951b8863e609d31fa5f206",
+    "experiments/COLOR-01/search-palette.py": "a68bccf6f62c407a119074952bfc7f8976dff61d2d07558f8b2b346d75bcd8ed",
+    "experiments/COLOR-05/page-b.html": "0a280b8c692519eb59de919a9618245ebae38a8b5d7d60a3d62e3cd1c0c48845",
+    "experiments/TYPE-COLOR-01/treatments.json": "1d170c69a0791bb665d7f360deffe3d6e468dd825414e6f1c304b096a748fb19",
+    "experiments/TYPE-COLOR-02/glyph-receipt.json": "8f96570120a965dd1ba6ee0699844df45f6df4256381a42418d6a93ad7185094",
+    "/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf": "8381c33b9a44f066f2b99dba3d416a2342891e28c956a35dfd8d16ee2987e6d4",
+    "/usr/share/fonts/TTF/JetBrainsMono-Regular.ttf": "a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f"
+  },
+  "outputs_absent": true
+}

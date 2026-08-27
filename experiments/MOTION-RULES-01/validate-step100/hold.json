@@ -1,0 +1,14 @@
+{
+  "target": "SCROLL-EYES-01/scroll-eyes-testbed.html",
+  "step": 100,
+  "settleMs": 400,
+  "maxScroll": 3100,
+  "holdFloor": {
+    "dyPx": 0,
+    "dxPx": 0,
+    "dOpacity": 0,
+    "dScale": 0
+  },
+  "timeDriven": [],
+  "hysteresis": []
+}

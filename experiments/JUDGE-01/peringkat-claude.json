@@ -1,0 +1,22 @@
+{
+  "_note": "Peringkat MATA CLAUDE atas tujuh artefak yang sama, ditulis SEBELUM urutan Alvn diterima. Kalau ditulis sesudah, ia bukan ramalan melainkan penyesuaian.",
+  "penilai": "claude-opus-5",
+  "urutanButa": ["F", "B", "A", "G", "D", "C", "E"],
+  "urutanTerbuka": ["BR5", "CC2", "BT3", "FR1", "HN4", "CW2", "FT5"],
+  "dasarPenilaian": "Apakah grafiknya MENGANDUNG pengetahuan domain, atau cuma tekstur yang berlagak data. Bukan kerapian, bukan kepadatan.",
+  "alasanRingkas": {
+    "BR5": "Satu-satunya yang grafiknya benar-benar tahu sesuatu: horizon tanah pada kedalaman nyata, %C organik menurun 4,8 -> 1,1 -> 0,3 sesuai perilaku SOC, sumbu kedalaman berlabel, akar ditelusuri. Diagram, bukan tekstur.",
+    "CC2": "Gagasan sama, satu takik lebih sedikit informasi (tanpa sumbu kedalaman), tapi eksekusi paling bersih dan tipografi terbaik dari ketujuhnya.",
+    "BT3": "Poligon petak berbatas titik + bidik silang terbaca sebagai peta verifikasi sungguhan. Cacatnya: dua pertiga panel gelap kosong dan garis kontur di belakangnya hiasan.",
+    "FR1": "Kutipan angkanya paling spesifik (-2,4 tCO2e/ha, Petak 04, +18%/2 th), tapi bidang gelapnya sebagian besar kosong dan wilayah berbintik di bawah tanpa legenda.",
+    "HN4": "Papan catur kelabu-sage terbaca sebagai raster parsel, tapi tak ada legenda: terang lawan gelap tak berarti apa-apa. Hiasan berpakaian data. Kotak berbingkai di blok statistik terlalu berat.",
+    "CW2": "Paling harfiah menunjukkan data — dua belas petak dengan angka masing-masing. Tapi latar bergelombangnya melawan teks, dan tiga tingkat pembuka (logo, pil, judul) itu kekusutan. Kepadatan tertinggi, dan kepadatannya wallpaper.",
+    "FT5": "Paling sedikit isinya: dua puluh ubin nyaris serupa, dua titik jingga, satu label. Plus tabrakan teks di baris statistik ('HA TANAH DIPANTAU' menabrak pemisah)."
+  },
+  "kontaminasi": {
+    "diakui": true,
+    "apa": "Saya sudah melihat tabel density ketujuhnya sebelum memberi peringkat ini. Peringkat ini TIDAK independen dari density.",
+    "arahBiasnya": "Kontaminasi hanya bisa mendorong ke arah SEPAKAT dengan density.",
+    "akibatnya": "Maka: kalau peringkat saya ternyata sejalan dengan density, itu TIDAK bisa ditafsirkan. Kalau ia berlawanan, itu tetap sahih — biasnya melawan hasil itu. Kebetulan hasilnya berlawanan: CW2 (density tertinggi) saya taruh ke-6, CC2 (terendah) ke-2."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "locked_on": "2026-08-10",
+  "inherit": "role-spec-v1.json",
+  "note": "LENGAN C. Sama persis dengan v1 kecuali DUA entri peran dan satu blok pemecah gabungan yang dituntut oleh entri pertama. Tidak ada keluarga baru, langkah baru, ambang baru, atau peran baru. Kedua perubahan MEMPERSEMPIT ruang solusi.",
+
+  "roles_replaced": [
+    {
+      "role": "text-on-action",
+      "family": "neutral",
+      "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": {
+        "kind": "contrast_against_all",
+        "against_all": ["action-rest", "action-hover", "action-pressed"],
+        "threshold_key": "wcag.text_normal_minimum"
+      },
+      "changed_from_v1": "target contrast terhadap action-rest saja",
+      "why": "COLOR-02 mengukur label tombol jatuh 4,7652 -> 3,5838 -> 2,7178 sepanjang tangga state karena hanya rest yang disasar. Kalau sebuah peran dipakai di atas tiga bidang, ketiganya adalah tetangganya."
+    },
+    {
+      "role": "focus",
+      "family": "counterpoint",
+      "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": {
+        "kind": "contrast_against_all",
+        "against_all": ["surface", "action-rest"],
+        "threshold_key": "wcag.non_text_minimum"
+      },
+      "changed_from_v1": "target contrast terhadap surface saja",
+      "why": "WCAG 1.4.11 menuntut indikator fokus kontras terhadap warna BERDAMPINGAN — jamak. COLOR-02 mengukur 1,0134:1 terhadap tombol yang dilingkarinya: memilih keluarga hue lain menghasilkan hue berbeda dengan luminans nyaris sama, dan rumus kontras hanya melihat luminans. Keluarga hue berbeda bukan pengganti target kontras."
+    }
+  ],
+
+  "joint_solves": [
+    {
+      "id": "action_ladder_and_label",
+      "roles": ["action-rest", "action-hover", "action-pressed", "text-on-action"],
+      "odometer_order": ["action-rest", "text-on-action"],
+      "why_joint": "Sasaran baru text-on-action tidak bisa dipenuhi dengan memilih warna teks saja. action-hover dan action-pressed adalah offset dari action-rest, jadi menuntut 4,5:1 terhadap ketiganya ikut mengikat POSISI action-rest sendiri. Memecahkan keduanya terpisah akan melaporkan 'tidak ada solusi' padahal solusinya ada satu langkah di sebelahnya.",
+      "order": "odometer dalam urutan odometer_order; anggota pertama berpindah paling lambat, sehingga solusi yang dipilih adalah yang paling awal secara leksikografis dalam arti light_to_dark — aturan pemilihan yang sama dengan pemecah seri COLOR-02",
+      "candidates_per_member": "seluruh langkah yang memenuhi sasaran anggota itu sendiri; kombinasi yang membuat offset jatuh di luar ramp dibuang",
+      "precedent": "experiments/COLOR-02/role-spec.json -> series_separation.solver.joint_lexicographic"
+    }
+  ],
+
+  "diff_summary": {
+    "roles_changed": 2,
+    "roles_added": 0,
+    "families_added": 0,
+    "steps_added": 0,
+    "thresholds_added": 0,
+    "note": "Kalau angka mana pun di atas selain roles_changed bukan nol, protokol COLOR-03 dilanggar dan hasilnya tidak sah."
+  }
+}

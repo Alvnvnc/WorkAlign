@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keropak — studio konservasi naskah lontar</title>
+<!--
+  IDIOM 2 — KEROPAK.
+  Geometri materi yang melahirkannya: sebelum dibaca, lontar adalah BLOK — 40
+  bilah bertumpuk rapat di dalam peti, dan yang pertama terlihat adalah sisi
+  tebalnya, bukan permukaannya. Maka halaman ini menatap tumpukan dari sisi itu:
+  satu bidang gelap dominan berskala besar menembus tepi kanan, teks jadi
+  marginalia kecil di kiri, asimetri berat 1:2. Skala tumpukan nyata — 40 garis
+  untuk 40 lembar.
+  Tanpa kartu, tanpa sudut membulat, tanpa tiga kolom, tanpa Georgia+system-ui.
+-->
+<style>
+  :root{
+    --gelap:#0F110E; --kayu:#1C1E18; --tepi:#8E8B6A; --tepi-2:#6F6D50;
+    --rusak:#B4794A; --teks:#D8D6C6; --redup:#7E7C6C;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--gelap);color:var(--teks);
+       font:15px/1.7 "Adwaita Sans","DejaVu Sans",sans-serif;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  .mono{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace}
+
+  .panggung{display:grid;grid-template-columns:minmax(300px,1fr) 2.1fr;
+            min-height:100vh;align-items:center;gap:0}
+
+  /* --- marginalia kiri --- */
+  .tepi-kiri{padding:56px 40px 56px clamp(24px,6vw,110px)}
+  .nama{font-size:12.5px;letter-spacing:.36em;color:var(--redup);
+        margin-bottom:52px}
+  h1{font-weight:400;font-size:clamp(24px,2.5vw,34px);line-height:1.24;
+     letter-spacing:-.01em;max-width:18ch}
+  h1 span{color:var(--rusak)}
+  .lede{margin-top:22px;font-size:14.5px;line-height:1.72;color:var(--redup);
+        max-width:36ch}
+  .angka{margin-top:44px;display:flex;flex-direction:column;gap:20px}
+  .angka div{font-size:12.5px;color:var(--redup);line-height:1.5}
+  .angka b{display:block;font-weight:400;font-size:23px;color:var(--teks);
+           letter-spacing:.01em;margin-bottom:3px}
+  .ajak{display:inline-block;margin-top:46px;font-size:13px;letter-spacing:.14em;
+        border-bottom:1px solid var(--tepi-2);padding-bottom:6px}
+
+  /* --- blok tumpukan, menembus tepi kanan --- */
+  .blok{position:relative;height:78vh;min-height:520px;background:var(--kayu);
+        margin-right:calc(50% - 50vw);overflow:hidden;
+        display:flex;align-items:center}
+  .tumpuk{display:block;width:100%;height:100%}
+  .sebut{position:absolute;left:clamp(20px,3vw,46px);bottom:26px;
+         font-size:11.5px;letter-spacing:.1em;color:var(--redup)}
+
+  /* --- pita bawah --- */
+  .bawah{padding:0 clamp(24px,6vw,110px) 84px;
+         display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(30px,6vw,110px);
+         align-items:start;padding-top:70px}
+  .bawah p{color:var(--redup);font-size:14.5px;line-height:1.78;max-width:58ch}
+  .bawah p strong{color:var(--teks);font-weight:400}
+  .kaki{font-size:11.5px;line-height:1.8;color:#5E5C50}
+</style>
+</head>
+<body>
+
+<div class="panggung">
+  <div class="tepi-kiri">
+    <div class="nama mono">KEROPAK</div>
+    <h1>Empat puluh lembar, dan <span>satu</span> di antaranya sudah tidak ada sejak awal.</h1>
+    <p class="lede">Naskah datang sebagai blok, bukan sebagai halaman. Yang
+    pertama kami catat adalah apa yang terlihat dari sisi tebalnya.</p>
+
+    <div class="angka">
+      <div><b>20–24 °C</b>suhu simpan yang dianjurkan literatur, bukan standar nasional</div>
+      <div><b>40–50 %</b>kelembapan relatif, dicatat pagi dan sore</div>
+      <div><b>keropak</b>wadahnya; plastik tidak pernah dipakai</div>
+    </div>
+
+    <a href="#" class="ajak mono">TITIPKAN NASKAH</a>
+  </div>
+
+  <div class="blok">
+    <svg class="tumpuk" viewBox="0 0 900 620" preserveAspectRatio="xMinYMid slice"
+         role="img" aria-label="Tumpukan empat puluh lembar lontar dilihat dari sisi tebalnya, satu garis untuk satu lembar, empat di antaranya bertanda kerusakan dan satu celah menandai lembar yang hilang">
+      <g stroke-linecap="butt">
+        <rect x="0" y="46"  width="900" height="7" fill="#8E8B6A"/>
+        <rect x="0" y="60"  width="900" height="7" fill="#858263"/>
+        <rect x="0" y="74"  width="900" height="7" fill="#8E8B6A"/>
+        <rect x="0" y="88"  width="900" height="7" fill="#7C7A5C"/>
+        <rect x="0" y="102" width="900" height="7" fill="#8E8B6A"/>
+        <rect x="0" y="116" width="900" height="7" fill="#888565"/>
+        <rect x="0" y="130" width="900" height="7" fill="#8E8B6A"/>
+        <rect x="0" y="144" width="900" height="7" fill="#7C7A5C"/>
+        <rect x="0" y="158" width="900" height="7" fill="#8E8B6A"/>
+        <rect x="0" y="172" width="900" height="7" fill="#858263"/>
+        <rect x="0" y="186" width="900" height="7" fill="#8E8B6A"/>
+        <rect x="0" y="200" width="900" height="7" fill="#7C7A5C"/>
+        <rect x="0" y="214" width="900" height="7" fill="#8E8B6A"/>
+        <rect x="0" y="228" width="900" height="7" fill="#888565"/>
+        <rect x="0" y="242" width="900" height="7" fill="#8E8B6A"/>
+        <rect x="0" y="256" width="900" height="7" fill="#B4794A"/>
+        <rect x="0" y="270" width="900" height="7" fill="#8E8B6A"/>
+        <rect x="0" y="284" width="900" height="7" fill="#7C7A5C"/>
+        <rect x="0" y="298" width="900" height="7" fill="#8E8B6A"/>
+        <rect x="0" y="312" width="900" height="7" fill="#858263"/>
+        <rect x="0" y="326" width="900" height="7" fill="#8E8B6A"/>
+        <rect x="0" y="340" width="900" height="7" fill="#7C7A5C"/>
+        <rect x="0" y="354" width="900" height="7" fill="#8E8B6A"/>
+        <rect x="0" y="368" width="900" height="7" fill="#888565"/>
+        <rect x="0" y="382" width="900" height="7" fill="#B4794A"/>
+        <rect x="0" y="396" width="900" height="7" fill="#B4794A"/>
+        <rect x="0" y="410" width="900" height="7" fill="#8E8B6A"/>
+        <rect x="0" y="424" width="900" height="7" fill="#7C7A5C"/>
+        <rect x="0" y="438" width="900" height="7" fill="#8E8B6A"/>
+        <rect x="0" y="452" width="900" height="7" fill="#858263"/>
+        <rect x="0" y="466" width="900" height="7" fill="#8E8B6A"/>
+        <rect x="0" y="480" width="900" height="7" fill="#7C7A5C"/>
+        <rect x="0" y="494" width="900" height="7" fill="#8E8B6A"/>
+        <rect x="0" y="508" width="900" height="7" fill="#B4794A"/>
+        <rect x="0" y="522" width="900" height="7" fill="#8E8B6A"/>
+        <rect x="0" y="536" width="900" height="7" fill="#888565"/>
+        <rect x="0" y="564" width="900" height="7" fill="#8E8B6A"/>
+        <rect x="0" y="578" width="900" height="7" fill="#7C7A5C"/>
+        <rect x="0" y="592" width="900" height="7" fill="#8E8B6A"/>
+      </g>
+      <line x1="0" y1="553.5" x2="900" y2="553.5" stroke="#3A3A2E" stroke-width="3" stroke-dasharray="9 7"/>
+      <text x="26" y="549" font-family="JetBrains Mono, monospace" font-size="12" fill="#6F6D50">lembar 37 — tidak ada</text>
+      <circle cx="150" cy="331" r="5.5" fill="none" stroke="#2B2D24" stroke-width="2"/>
+      <circle cx="750" cy="331" r="5.5" fill="none" stroke="#2B2D24" stroke-width="2"/>
+    </svg>
+    <div class="sebut mono">TUMPUKAN DILIHAT DARI SISI TEBAL · SATU GARIS SATU LEMBAR · DATA DEMONSTRASI</div>
+  </div>
+</div>
+
+<div class="bawah">
+  <p><strong>Sebagian kerusakan tidak bisa dikembalikan, dan penjilidan ulang
+  yang keliru menambahnya.</strong> Pusat Preservasi Perpustakaan Nasional
+  mencatat kesalahan teknik konservasi dan penjilidan ulang di daerah karena
+  tenaga terlatih sangat sedikit. Kami termasuk yang tidak punya keahlian
+  melepas lembar menempel tanpa risiko sobek, jadi kami tidak melakukannya —
+  naskah pulang dengan dua lembar itu utuh-tapi-lengket dan satu catatan tentang
+  siapa yang mungkin bisa mengerjakannya.</p>
+  <div class="kaki mono">Keropak adalah entitas fiktif yang dibuat untuk
+  percobaan desain; jumlah lembar dan sebaran kondisi adalah data demonstrasi.
+  Rentang 20–24 °C, kelembapan 40–50 %, larangan plastik, dan penyimpanan dalam
+  keropak berasal dari literatur preservasi lontar, bukan standar nasional;
+  catatan kesalahan teknik di daerah dari Pusat Preservasi Perpustakaan Nasional RI.</div>
+</div>
+
+</body>
+</html>

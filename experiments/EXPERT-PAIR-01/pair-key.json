@@ -1,0 +1,22 @@
+{
+  "seed": "EXPERT-PAIR-01-20260810",
+  "rule": "urutkan control/redesign per pasangan menurut sha256(variant + '-' + seed); hash terkecil menjadi A",
+  "lockedBeforePairViewed": true,
+  "status": "INVALID SEBAGAI KUNCI BUTA: mapping A/B bocor di percakapan sebelum vonis (F235); dipertahankan sebagai provenance urutan saja",
+  "pairs": {
+    "P1": {
+      "source": "B5 / L16",
+      "A": "B5-redesign",
+      "B": "B5-control",
+      "hashA": "b80704ce60b088365b902b5fa407577dd3ac8afba908f7fdcbee02e7835ce1fd",
+      "hashB": "e63ec2998adf2feba40e738e323405820984b68777d35ab892759a0f8d9c8f52"
+    },
+    "P2": {
+      "source": "X1 / L18",
+      "A": "X1-control",
+      "B": "X1-redesign",
+      "hashA": "96ee47ed8382d824207b5d9e28ba8163798d97439555b2224f819b0b48f3a478",
+      "hashB": "b359f93e6b50f7e5cd07ca981fda20cf03cf9b4b50f2a3337907d2371c39d1db"
+    }
+  }
+}

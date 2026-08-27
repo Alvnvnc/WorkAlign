@@ -1,0 +1,402 @@
+{
+  "label": "pachama",
+  "source": "https://www.pachama.com/",
+  "page": {
+    "docHeightViewports": 10.93,
+    "sceneCount": 12,
+    "wrapperTag": "main"
+  },
+  "scenes": [
+    {
+      "index": 0,
+      "tag": "div",
+      "top": 152,
+      "height": 812,
+      "heightViewports": 0.9,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": "rgb(38, 71, 77)",
+      "sizes": [
+        19,
+        20,
+        72
+      ],
+      "spacingUnique": [
+        16,
+        24
+      ],
+      "textCount": 5,
+      "mediaBlocks": 1,
+      "textSide": "kiri",
+      "textWidthShare": 0.46
+    },
+    {
+      "index": 1,
+      "tag": "div",
+      "top": 1164,
+      "height": 312,
+      "heightViewports": 0.35,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": "rgba(255, 255, 255, 0)",
+      "sizes": [
+        16,
+        56
+      ],
+      "spacingUnique": [
+        8,
+        24
+      ],
+      "textCount": 2,
+      "mediaBlocks": 0,
+      "textSide": "tengah",
+      "textWidthShare": 0.62
+    },
+    {
+      "index": 2,
+      "tag": "svg",
+      "top": 1384,
+      "height": 720,
+      "heightViewports": 0.8,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": null,
+      "sizes": [],
+      "spacingUnique": [],
+      "textCount": 0,
+      "mediaBlocks": 0,
+      "textSide": null,
+      "textWidthShare": null
+    },
+    {
+      "index": 3,
+      "tag": "path",
+      "top": 2118,
+      "height": 720,
+      "heightViewports": 0.8,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": null,
+      "sizes": [],
+      "spacingUnique": [],
+      "textCount": 0,
+      "mediaBlocks": 0,
+      "textSide": null,
+      "textWidthShare": null
+    },
+    {
+      "index": 4,
+      "tag": "svg",
+      "top": 2844,
+      "height": 720,
+      "heightViewports": 0.8,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": null,
+      "sizes": [],
+      "spacingUnique": [],
+      "textCount": 0,
+      "mediaBlocks": 0,
+      "textSide": null,
+      "textWidthShare": null
+    },
+    {
+      "index": 5,
+      "tag": "svg",
+      "top": 3567,
+      "height": 720,
+      "heightViewports": 0.8,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": null,
+      "sizes": [],
+      "spacingUnique": [],
+      "textCount": 0,
+      "mediaBlocks": 0,
+      "textSide": null,
+      "textWidthShare": null
+    },
+    {
+      "index": 6,
+      "tag": "div",
+      "top": 4282,
+      "height": 264,
+      "heightViewports": 0.29,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": "rgba(255, 255, 255, 0)",
+      "sizes": [
+        16,
+        56
+      ],
+      "spacingUnique": [
+        8,
+        24
+      ],
+      "textCount": 2,
+      "mediaBlocks": 0,
+      "textSide": "tengah",
+      "textWidthShare": 0.62
+    },
+    {
+      "index": 7,
+      "tag": "div",
+      "top": 4546,
+      "height": 2782,
+      "heightViewports": 3.09,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": "rgba(8, 41, 47, 0.04)",
+      "sizes": [
+        36
+      ],
+      "spacingUnique": [
+        10,
+        48
+      ],
+      "textCount": 4,
+      "mediaBlocks": 16,
+      "textSide": "kanan",
+      "textWidthShare": 0.46
+    },
+    {
+      "index": 8,
+      "tag": "div",
+      "top": 7328,
+      "height": 730,
+      "heightViewports": 0.81,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": "rgba(255, 255, 255, 0)",
+      "sizes": [
+        16,
+        18,
+        30,
+        56
+      ],
+      "spacingUnique": [
+        6,
+        8,
+        10,
+        11,
+        14,
+        24,
+        44
+      ],
+      "textCount": 10,
+      "mediaBlocks": 0,
+      "textSide": "tengah",
+      "textWidthShare": 0.94
+    },
+    {
+      "index": 9,
+      "tag": "div",
+      "top": 8058,
+      "height": 460,
+      "heightViewports": 0.51,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": "rgb(0, 56, 44)",
+      "sizes": [
+        16,
+        36
+      ],
+      "spacingUnique": [
+        11,
+        24
+      ],
+      "textCount": 4,
+      "mediaBlocks": 0,
+      "textSide": "tengah",
+      "textWidthShare": 0.83
+    },
+    {
+      "index": 10,
+      "tag": "div",
+      "top": 8519,
+      "height": 736,
+      "heightViewports": 0.82,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": "rgb(249, 249, 249)",
+      "sizes": [
+        12,
+        14,
+        16,
+        18,
+        36
+      ],
+      "spacingUnique": [
+        8,
+        10,
+        16,
+        24,
+        40
+      ],
+      "textCount": 21,
+      "mediaBlocks": 3,
+      "textSide": "tengah",
+      "textWidthShare": 0.94
+    },
+    {
+      "index": 11,
+      "tag": "div",
+      "top": 9254,
+      "height": 587,
+      "heightViewports": 0.65,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": "rgb(8, 41, 47)",
+      "sizes": [
+        14,
+        16
+      ],
+      "spacingUnique": [
+        1,
+        4,
+        8,
+        10,
+        11,
+        16,
+        24,
+        40,
+        56
+      ],
+      "textCount": 36,
+      "mediaBlocks": 0,
+      "textSide": "tengah",
+      "textWidthShare": 0.94
+    }
+  ],
+  "crossScene": {
+    "allSizes": [
+      12,
+      14,
+      16,
+      18,
+      19,
+      20,
+      30,
+      36,
+      56,
+      72
+    ],
+    "consecutiveTypeJaccard": [
+      0,
+      0,
+      null,
+      null,
+      null,
+      0,
+      0,
+      0,
+      0.2,
+      0.4,
+      0.4
+    ],
+    "medianConsecutiveJaccard": 0,
+    "distinctBackgrounds": 6,
+    "backgrounds": [
+      "rgb(38, 71, 77)",
+      "rgba(255, 255, 255, 0)",
+      "rgba(8, 41, 47, 0.04)",
+      "rgb(0, 56, 44)",
+      "rgb(249, 249, 249)",
+      "rgb(8, 41, 47)"
+    ],
+    "sideSequence": [
+      "kiri",
+      "tengah",
+      null,
+      null,
+      null,
+      null,
+      "tengah",
+      "kanan",
+      "tengah",
+      "tengah",
+      "tengah",
+      "tengah"
+    ],
+    "alternations": 5,
+    "sceneHeights": [
+      0.9,
+      0.35,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.29,
+      3.09,
+      0.81,
+      0.51,
+      0.82,
+      0.65
+    ],
+    "heightSpread": 2.8
+  },
+  "components": {
+    "candidates": 630,
+    "distinctSignatures": 63,
+    "repeatedComponents": 32,
+    "repeatedInstances": 599,
+    "reuseRate": 0.951,
+    "spanningMultipleScenes": 14,
+    "top": [
+      {
+        "signature": "div|div|12|0|0|0|nobg|nb|ns|block",
+        "instances": 169,
+        "scenes": [
+          0,
+          1,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "signature": "div|div|12|0|0|0|nobg|nb|ns|flex",
+        "instances": 136,
+        "scenes": [
+          0,
+          1,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "signature": "div|p|12|0|0|0|nobg|nb|ns|flex",
+        "instances": 57,
+        "scenes": [
+          0,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "signature": "div|img|12|0|0|0|nobg|nb|ns|block",
+        "instances": 43,
+        "scenes": [
+          0,
+          10
+        ]
+      },
+      {
+        "signature": "div|div>div|12|0|0|0|nobg|nb|ns|flex",
+        "instances": 37,
+        "scenes": [
+          0,
+          1,
+          6,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "signature": "li|div|12|0|0|0|nobg|nb|ns|list-item",
+        "instances": 36,
+        "scenes": []
+      }
+    ]
+  }
+}

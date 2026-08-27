@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgb(243, 240, 233)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN — PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, sekarang punya angka yang bisa dipercaya. Rimbun mengukur ka"
+  },
+  "container": {
+    "box": {
+      "x": 78,
+      "y": 158,
+      "width": 1284,
+      "height": 446
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN — PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, sekarang punya angka yang bisa dipercaya. Rimbun mengukur ka"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 108,
+      "y": 160,
+      "width": 306,
+      "height": 15
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(176, 74, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(176, 74, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN — PEMANTAUAN KARBON TANAH"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 200,
+      "width": 570,
+      "height": 175
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "400",
+      "lineHeight": "58.24px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah kebun rakyat, sekarang punya angka yang bisa dipercaya."
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 399,
+      "width": 420,
+      "height": 105
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun mengukur karbon organik tanah lewat sampel inti berkala dan pembacaan petak yang terverifikasi laboratorium — dat"
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 547,
+      "width": 550,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Mulai pemantauan kebun Lihat metodologi pengukuran"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 548,
+      "width": 251,
+      "height": 56
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(176, 74, 30)",
+      "borderRadius": "5px",
+      "border": "0px none rgb(243, 240, 233)",
+      "textAlign": "center"
+    },
+    "text": "Mulai pemantauan kebun"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 347,
+      "y": 547,
+      "width": 281,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "5px",
+      "border": "1px solid rgba(28, 35, 30, 0.18)",
+      "textAlign": "center"
+    },
+    "text": "Lihat metodologi pengukuran"
+  },
+  "metadata": {
+    "box": {
+      "x": 78,
+      "y": 659,
+      "width": 1284,
+      "height": 83
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "12.400 ha KEBUN RAKYAT DIPANTAU 386 TITIK SAMPEL INTI AKTIF ±0,3% C-org PRESISI LABORATORIUM 2021 BEROPERASI SEJAK"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

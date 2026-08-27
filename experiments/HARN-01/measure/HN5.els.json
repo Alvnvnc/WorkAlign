@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgb(243, 240, 233)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun PEMANTAUAN KARBON TANAH · KEBUN RAKYAT Karbon tanah kebun rakyat, kini terukur dan tepercaya. Rimbun memadukan se"
+  },
+  "container": {
+    "box": {
+      "x": 0,
+      "y": 36,
+      "width": 1440,
+      "height": 828
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun PEMANTAUAN KARBON TANAH · KEBUN RAKYAT Karbon tanah kebun rakyat, kini terukur dan tepercaya. Rimbun memadukan se"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 78,
+      "y": 201,
+      "width": 460,
+      "height": 16
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(176, 74, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(176, 74, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · KEBUN RAKYAT"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 235,
+      "width": 680,
+      "height": 112
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "400",
+      "lineHeight": "56.16px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah kebun rakyat, kini terukur dan tepercaya."
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 371,
+      "width": 420,
+      "height": 105
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun memadukan sensor tanah, citra satelit, dan verifikasi lapangan untuk mengukur karbon organik kebun rakyat — akura"
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 519,
+      "width": 680,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan Demo Lihat Metodologi"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 519,
+      "width": 213,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "17px",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(176, 74, 30)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(176, 74, 30)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan Demo"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 309,
+      "y": 519,
+      "width": 208,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "17px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(28, 35, 30, 0.32)",
+      "textAlign": "start"
+    },
+    "text": "Lihat Metodologi"
+  },
+  "metadata": {
+    "box": {
+      "x": 78,
+      "y": 628,
+      "width": 680,
+      "height": 116
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "12.400HA KEBUN TERPANTAU DI 6 PROVINSI 1.860 PETANI TERVERIFIKASI SEJAK 2023 98% AKURASI LAPANGAN VS SAMPEL TANAH LANGSU"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

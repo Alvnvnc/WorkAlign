@@ -1,0 +1,64 @@
+{
+  "perElement": {
+    "eyebrow": {
+      "deviations": [
+        "fontWeight",
+        "color",
+        "backgroundColor"
+      ],
+      "pixelsDifferentInElementRegion": 254.446,
+      "verdict": "visible"
+    },
+    "heading": {
+      "deviations": [
+        "y+9px",
+        "width+7px",
+        "height+68px"
+      ],
+      "pixelsDifferentInElementRegion": 33445.9,
+      "verdict": "visible"
+    },
+    "description": {
+      "deviations": [
+        "x-10px",
+        "y+73px",
+        "width+20px"
+      ],
+      "pixelsDifferentInElementRegion": 13269.4,
+      "verdict": "visible"
+    },
+    "button-group": {
+      "deviations": [
+        "y+73px",
+        "lineHeight"
+      ],
+      "pixelsDifferentInElementRegion": 10643.9,
+      "verdict": "visible"
+    },
+    "primary-cta": {
+      "deviations": [
+        "y+73px",
+        "borderRadius"
+      ],
+      "pixelsDifferentInElementRegion": 9373.16,
+      "verdict": "visible"
+    },
+    "secondary-cta": {
+      "deviations": [
+        "y+73px",
+        "borderRadius"
+      ],
+      "pixelsDifferentInElementRegion": 1275.49,
+      "verdict": "visible"
+    },
+    "metadata": {
+      "deviations": [
+        "y+73px"
+      ],
+      "pixelsDifferentInElementRegion": 5382.99,
+      "verdict": "visible"
+    }
+  },
+  "invisibleDeviationElements": [],
+  "note": "INVISIBLE = the element region is pixel-identical despite a measured deviation. Such deviations cannot be found by any render-based critique, and are latent seeds of regime-flip failures (F8)."
+}

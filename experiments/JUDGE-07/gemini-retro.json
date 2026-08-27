@@ -1,0 +1,393 @@
+{
+ "_apa": "vonis mentah hakim Gemini JUDGE-07 (retro)",
+ "_PERINGATAN": "BUKAN vonis manusia. TIDAK PERNAH menimpa verdict Alvn.",
+ "model": "google/gemini-3.1-pro-preview",
+ "invokasi": 4,
+ "pertanyaan": "mana yang lebih authored / lebih sedikit terasa generic AI?",
+ "_manifes_sha256": "a94b5392c975f4d9c337381adf369457177c0f2d16718f8a98e6c5d01bc70261",
+ "hasil": {
+  "L1-01": [
+   {
+    "pilih": "A",
+    "p_A": 0.9
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.85
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.9
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.95
+   }
+  ],
+  "L1-02": [
+   {
+    "pilih": "A",
+    "p_A": 0.95
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.15
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.05
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.99
+   }
+  ],
+  "L1-03": [
+   {
+    "pilih": "A",
+    "p_A": 0.95
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.15
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.15
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.15
+   }
+  ],
+  "L1-04": [
+   {
+    "pilih": "B",
+    "p_A": 0.2
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.95
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.01
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.65
+   }
+  ],
+  "L1-05": [
+   {
+    "pilih": "B",
+    "p_A": 0.1
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.01
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.05
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.05
+   }
+  ],
+  "L1-06": [
+   {
+    "pilih": "B",
+    "p_A": 0.1
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.1
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.85
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.01
+   }
+  ],
+  "L1-07": [
+   {
+    "pilih": "B",
+    "p_A": 0.15
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.05
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.1
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.15
+   }
+  ],
+  "L1-08": [
+   {
+    "pilih": "A",
+    "p_A": 0.65
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.85
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.85
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.05
+   }
+  ],
+  "L1-09": [
+   {
+    "pilih": "A",
+    "p_A": 0.99
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.95
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.05
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.01
+   }
+  ],
+  "L1-10": [
+   {
+    "pilih": "B",
+    "p_A": 0.01
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.01
+   },
+   {
+    "pilih": "B",
+    "p_A": 0.15
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.65
+   }
+  ],
+  "L2-01": [
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   }
+  ],
+  "L2-02": [
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.55
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.65
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   }
+  ],
+  "L2-03": [
+   {
+    "pilih": "A",
+    "p_A": 0.55
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.6
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   }
+  ],
+  "L2-04": [
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   }
+  ],
+  "L2-05": [
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   }
+  ],
+  "L2-06": [
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   }
+  ],
+  "L2-07": [
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.65
+   }
+  ],
+  "L2-08": [
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.6
+   }
+  ],
+  "L2-09": [
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   }
+  ],
+  "L2-10": [
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.51
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   },
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   }
+  ],
+  "L3-01": [
+   {
+    "pilih": "A",
+    "p_A": 0.5
+   }
+  ]
+ },
+ "gagal": [
+  {
+   "id": "L2-04",
+   "ke": 3,
+   "sebab": "Gagal menganalisis gambar karena kendala akses berkas (alat `vision_analyze` mengembalikan galat `sandbox returned non-image data`). Saya tidak dapat melihat gambar dan tidak akan membuat tebakan acak yang tidak berdasar.\n\n\nsession_id: 20260827_155804_426901"
+  },
+  {
+   "id": "L2-05",
+   "ke": 2,
+   "sebab": "I reached the maximum iterations (1) but couldn't summarize. Error: Error code: 499 - [{'error': {'code': 499, 'message': 'The operation was cancelled.', 'status': 'CANCELLED'}}]\n\n\nsession_id: 20260827_155956_953c99"
+  },
+  {
+   "id": "L2-06",
+   "ke": 1,
+   "sebab": "HTTP 499: [{\n  \"error\": {\n    \"code\": 499,\n    \"message\": \"The operation was cancelled.\",\n    \"status\": \"CANCELLED\"\n  }\n}\n]\n\n\nsession_id: 20260827_160219_5fe16e"
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+  "tool": "visual-distance.js",
+  "model": "Xenova/dinov2-small",
+  "grid": "12x8",
+  "viewport": "1440x900",
+  "manifest": "jarak-lengan.json",
+  "capturedAt": "2026-08-20T17:44:47.438Z",
+  "note": "Tanpa skor gabungan (F43). floor = ekstraksi ganda berkas yang sama, BUKAN tangkapan ulang.",
+  "channels": [
+    {
+      "key": "neural",
+      "label": "rupa global (DINOv2)",
+      "governed": null
+    },
+    {
+      "key": "ink",
+      "label": "sebaran terang spasial",
+      "governed": null
+    },
+    {
+      "key": "tone",
+      "label": "distribusi terang global",
+      "governed": null
+    },
+    {
+      "key": "chroma",
+      "label": "palet terlihat (luas)",
+      "governed": null
+    },
+    {
+      "key": "edge",
+      "label": "kepadatan detail (linear)",
+      "governed": null
+    },
+    {
+      "key": "edgeVis",
+      "label": "kepadatan detail TERLIHAT",
+      "governed": null
+    }
+  ],
+  "floor": {
+    "neural": 0,
+    "ink": 0,
+    "tone": 0,
+    "chroma": 0,
+    "edge": 0,
+    "edgeVis": 0
+  },
+  "within": {
+    "K": {
+      "n": 1,
+      "pairs": 0
+    },
+    "P": {
+      "n": 1,
+      "pairs": 0
+    },
+    "E": {
+      "n": 1,
+      "pairs": 0
+    },
+    "rep-K": {
+      "n": 1,
+      "pairs": 0
+    },
+    "rep-P": {
+      "n": 1,
+      "pairs": 0
+    },
+    "rep-E": {
+      "n": 1,
+      "pairs": 0
+    }
+  },
+  "between": {
+    "K × E": {
+      "pairs": 1,
+      "channels": {
+        "neural": {
+          "median": 0.15911,
+          "min": 0.15911,
+          "max": 0.15911,
+          "n": 1
+        },
+        "ink": {
+          "median": 0.36656,
+          "min": 0.36656,
+          "max": 0.36656,
+          "n": 1
+        },
+        "tone": {
+          "median": 0.9406,
+          "min": 0.9406,
+          "max": 0.9406,
+          "n": 1
+        },
+        "chroma": {
+          "median": 0.90327,
+          "min": 0.90327,
+          "max": 0.90327,
+          "n": 1
+        },
+        "edge": {
+          "median": 0.20478,
+          "min": 0.20478,
+          "max": 0.20478,
+          "n": 1
+        },
+        "edgeVis": {
+          "median": 0.10301,
+          "min": 0.10301,
+          "max": 0.10301,
+          "n": 1
+        }
+      }
+    },
+    "K × P": {
+      "pairs": 1,
+      "channels": {
+        "neural": {
+          "median": 0.30327,
+          "min": 0.30327,
+          "max": 0.30327,
+          "n": 1
+        },
+        "ink": {
+          "median": 0.78954,
+          "min": 0.78954,
+          "max": 0.78954,
+          "n": 1
+        },
+        "tone": {
+          "median": 0.91978,
+          "min": 0.91978,
+          "max": 0.91978,
+          "n": 1
+        },
+        "chroma": {
+          "median": 0.60421,
+          "min": 0.60421,
+          "max": 0.60421,
+          "n": 1
+        },
+        "edge": {
+          "median": 0.23163,
+          "min": 0.23163,
+          "max": 0.23163,
+          "n": 1
+        },
+        "edgeVis": {
+          "median": 0.15833,
+          "min": 0.15833,
+          "max": 0.15833,
+          "n": 1
+        }
+      }
+    },
+    "P × E": {
+      "pairs": 1,
+      "channels": {
+        "neural": {
+          "median": 0.34853,
+          "min": 0.34853,
+          "max": 0.34853,
+          "n": 1
+        },
+        "ink": {
+          "median": 0.42439,
+          "min": 0.42439,
+          "max": 0.42439,
+          "n": 1
+        },
+        "tone": {
+          "median": 0.95295,
+          "min": 0.95295,
+          "max": 0.95295,
+          "n": 1
+        },
+        "chroma": {
+          "median": 0.96727,
+          "min": 0.96727,
+          "max": 0.96727,
+          "n": 1
+        },
+        "edge": {
+          "median": 0.17036,
+          "min": 0.17036,
+          "max": 0.17036,
+          "n": 1
+        },
+        "edgeVis": {
+          "median": 0.15501,
+          "min": 0.15501,
+          "max": 0.15501,
+          "n": 1
+        }
+      }
+    }
+  },
+  "perPair": {},
+  "control": [
+    {
+      "pair": "K×K#2",
+      "neural": 0,
+      "ink": 0,
+      "tone": 0,
+      "chroma": 0,
+      "edge": 0,
+      "edgeVis": 0
+    },
+    {
+      "pair": "P×P#2",
+      "neural": 0,
+      "ink": 0,
+      "tone": 0,
+      "chroma": 0,
+      "edge": 0,
+      "edgeVis": 0
+    },
+    {
+      "pair": "E×E#2",
+      "neural": 0,
+      "ink": 0,
+      "tone": 0,
+      "chroma": 0,
+      "edge": 0,
+      "edgeVis": 0
+    }
+  ],
+  "captureFloor": {
+    "neural": 0,
+    "ink": 0,
+    "tone": 0,
+    "chroma": 0,
+    "edge": 0,
+    "edgeVis": 0
+  }
+}

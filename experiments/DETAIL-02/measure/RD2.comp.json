@@ -1,0 +1,110 @@
+{
+  "label": "RD2",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/DETAIL-02/runs/RD2/index.html",
+  "boxes": {
+    "total": 68,
+    "text": 14,
+    "visual": 54
+  },
+  "frame": {
+    "left": 72,
+    "right": 1367,
+    "top": 55,
+    "bottom": 845,
+    "widthShare": 0.8993,
+    "heightShare": 0.8778,
+    "marginLeft": 72,
+    "marginRight": 73,
+    "gapAbove": 55,
+    "gapBelow": 55,
+    "verticalBias": 0,
+    "sidedness": 0.0007
+  },
+  "frameCore": {
+    "left": 304,
+    "right": 1343,
+    "top": 89,
+    "bottom": 782,
+    "widthShare": 0.7215,
+    "marginLeft": 304,
+    "marginRight": 97
+  },
+  "halves": {
+    "rightAreaShare": 0.6073,
+    "rightBoxShare": 0.8382,
+    "rightAreaShareVisual": 0.7847
+  },
+  "frameInk": {
+    "left": 220,
+    "right": 1340,
+    "widthShare": 0.7778,
+    "heightShare": 0.8,
+    "marginLeft": 220,
+    "marginRight": 100
+  },
+  "frameVisual": {
+    "left": 304,
+    "right": 1343,
+    "widthShare": 0.7215,
+    "heightShare": 0.9333,
+    "marginLeft": 304,
+    "marginRight": 97
+  },
+  "rows": {
+    "count": 3,
+    "gaps": [
+      16,
+      16
+    ]
+  },
+  "columns": {
+    "count": 2,
+    "gutters": [
+      {
+        "x": 864,
+        "width": 48
+      }
+    ],
+    "list": [
+      {
+        "xStart": 72,
+        "xEnd": 864,
+        "widthShare": 0.55,
+        "boxes": 11,
+        "textBoxes": 11,
+        "areaShare": 0.3927
+      },
+      {
+        "xStart": 912,
+        "xEnd": 1367,
+        "widthShare": 0.316,
+        "boxes": 57,
+        "textBoxes": 3,
+        "areaShare": 0.6073
+      }
+    ]
+  },
+  "alignment": {
+    "dominantLeft": 913,
+    "sharedLeftEdge": 0.1618
+  },
+  "textBand": {
+    "widestTextBox": 792,
+    "bodyMaxWidth": 420,
+    "headingMaxWidth": 760
+  },
+  "visualMass": {
+    "areaShare": 0.5271,
+    "largest": 0.0037
+  },
+  "excluded": {
+    "backdropBoxes": 1,
+    "fullWidthBands": 0,
+    "contentAtoms": 68
+  },
+  "backdrop": {
+    "count": 1,
+    "largestViewportShare": 0.3111,
+    "fullBleed": false
+  }
+}

@@ -1,0 +1,63 @@
+{
+ "_apa": "Decode dan keputusan BAHASA-01, ditulis setelah verdict.json tersimpan.",
+ "_verdict_sha256": "565b8bc7fd40e7e33f6c67c99e76a529fcb2431ff859a2c2c7232310bdbd36fb",
+ "_protocol_sha256": "86fda9f763fe710cf2d75953f8a9af79ac7cc2185d44ef0f92dd62658d536a13",
+ "_briefs_sha256": "1115b29a6492bc0a7701e3890e05f5dd535f12c96eab2a5c46327fb50dacdfbf",
+
+ "lantai": {
+  "brief_diulang": "B",
+  "perbandingan": [1, 4],
+  "sisi_penyajian_1": {"A": "K", "B": "S"},
+  "sisi_penyajian_2": {"A": "S", "B": "K"},
+  "sisi_benar_tertukar": true,
+  "pilihan_penyajian_1": "1A = K",
+  "pilihan_penyajian_2": "4B = K",
+  "berbalik": false,
+  "lantai_lulus": true,
+  "catatan": "Penilai memilih lengan yang sama pada kedua penyajian meski sisinya tertukar. Ini kali PERTAMA uji lantai lulus di proyek ini; F254 pada tugas peringkat gagal dengan lantai maksimum."
+ },
+
+ "decode": [
+  {"perbandingan": 1, "brief": "B", "domain": "sertifikasi benih padi", "penyajian": 1, "authored": "K", "kirim": "K"},
+  {"perbandingan": 2, "brief": "M", "domain": "mutu madu", "penyajian": 1, "authored": "S", "kirim": "S"},
+  {"perbandingan": 3, "brief": "W", "domain": "pengawetan bambu", "penyajian": 1, "authored": "K", "kirim": "K"},
+  {"perbandingan": 4, "brief": "B", "domain": "sertifikasi benih padi", "penyajian": 2, "authored": "K", "kirim": "K"}
+ ],
+
+ "primer_per_brief": {"B": "K", "M": "S", "W": "K"},
+ "skor_primer": {"S": 1, "K": 2},
+ "sekunder_sama_dengan_primer": true,
+
+ "sel_tafsir_terpicu": {
+  "sel": "K menang 3/3 atau 2/3",
+  "tafsir": "BAHASA DESAIN DITOLAK",
+  "kekuatan": "kuat — protocol.md §7 menyatakan di muka bahwa keempat bias (pengarang tahu hipotesis, lengan baru mendapat usaha lebih, bahasanya disusun dari preferensi penilainya sendiri, dan kebaruan) seluruhnya menguntungkan S, sehingga kemenangan K melawan arah bias"
+ },
+ "sel_tafsir_tidak_terpicu": [
+  "ulangan berbalik",
+  "S menang 3/3",
+  "S menang 2/3",
+  "S menang 1/3 sebagai satu-satunya pola",
+  "primer dan sekunder berlawanan"
+ ],
+
+ "keputusan": {
+  "bahasa_desain": "tidak dipromosikan",
+  "cek_bahasa_js": "tetap dipakai sebagai pemeriksa deskriptif, TIDAK sebagai syarat mutu",
+  "amandemen_A5": "boleh dijalankan sekarang karena run ini selesai; lihat BENTUK-01/amandemen-tertunda.md"
+ },
+
+ "langkah_inferensi_yang_terbukti_salah": {
+  "apa": "BENTUK-01 memeringkat lima IDIOM satu sama lain; house UI lama TIDAK ikut dalam perbandingan itu. Dari urutan itu saya menyimpulkan bahasa yang dibangun dari idiom teratas akan mengalahkan house UI — dan langkah itu tidak pernah diuji sampai sekarang.",
+  "hasil": "Diuji buta pada materi baru dengan copy ditahan identik, house UI menang 2 dari 3.",
+  "konsekuensi": "Bukan urutan Alvn yang salah, melainkan ekstrapolasi saya dari urutan itu. Preferensi antar-idiom baru tidak memberi tahu apa pun tentang idiom baru lawan idiom lama."
+ },
+
+ "batas": [
+  "satu penilai; tiga brief; studi kasus, bukan uji statistik",
+  "pengarang keenam halaman sama dengan pengukur dan penyusun bahasanya",
+  "brief W sumbernya paling lemah dan bukan standar; W jatuh ke K, jadi kekuatan sumber tetap tersangka untuk brief itu",
+  "kemenangan tunggal S ada pada brief M, satu-satunya yang materinya berupa bidang berulang (sarang); belum diuji apakah itu sebab atau kebetulan",
+  "lantai diukur dari SATU pasangan ulangan, jadi 'tidak berbalik' bukan jaminan keandalan menyeluruh — ia satu pemeriksaan yang lulus, bukan taksiran presisi"
+ ]
+}

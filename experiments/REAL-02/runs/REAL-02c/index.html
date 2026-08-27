@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Where Ecosystem Science and Enterprise Strategy Meet</title>
+<meta name="viewport" content="width=1440">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&family=Fragment+Mono&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+/* =================================================================
+   REAL-02c — three pinned full-viewport scenes, 1440x900 reference.
+
+   ARCHITECTURE
+   ------------
+   .stage  : position:fixed, 1440 wide, holds HERO / VISION / STEPS
+             (+ two transition plates). Nothing inside it ever scrolls;
+             every scene state is a pure function of raw window.scrollY.
+   .flow   : normal document flow on top (z-index 2). A 2880px spacer
+             then the white OUR SOLUTIONS outro, so the outro's document
+             top is exactly 2880 — it slides over the pinned stage at 1:1
+             (viewport top = 780 @2100, 480 @2400, 180 @2700).
+
+   SCROLL CONTRACT
+   ---------------
+   document.scrollHeight - 900 = 3310  (>= 2700, so 0..2700 reachable)
+   No normalisation / no virtual timeline: every keyframe below is
+   written directly in reference scrollY units.
+   ================================================================= */
+:root{
+  --ink:#101e10;        /* deep forest base sampled from the frames */
+  --lime:#c6f19d;       /* HUD chip / accent                        */
+  --sans:'Geist','Geist Fallback',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;
+  --mono:'Geist Mono','Fragment Mono',ui-monospace,'SFMono-Regular',Menlo,monospace;
+}
+*{box-sizing:border-box}
+html{overflow-x:hidden;background:#101e10}
+body{margin:0;width:1440px;overflow-x:hidden;background:#101e10;color:#fff;
+  font-family:var(--sans);-webkit-font-smoothing:antialiased}
+/* keep <sub> from inflating line boxes (mono HUD labels are 1px-critical) */
+sub{font-size:.72em;line-height:0;vertical-align:baseline;position:relative;top:.2em}
+
+/* ---------------- stage / scene shells ---------------- */
+.stage{position:fixed;top:0;left:50%;margin-left:-720px;width:1440px;height:100vh;min-height:900px;
+  overflow:hidden;z-index:0;background:var(--ink)}
+.scene{position:absolute;inset:0;will-change:opacity,transform}
+.box{position:absolute;left:0;top:50%;margin-top:-450px;width:1440px;height:900px}
+.bg{position:absolute;inset:0;overflow:hidden;will-change:transform}
+.fx{will-change:opacity,transform}
+
+/* ---------------- typography contract ----------------
+   sizes committed from cap-height measurements on the frames:
+   hero H1 cap 51px -> 71px/68  |  vision body line pitch 42 -> 40px/42
+   steps heading pitch 30.5 -> 30px  |  mono list cap 13 -> 16px/17
+   ------------------------------------------------------ */
+.t-hero  {font-size:71px;line-height:68px;font-weight:500;letter-spacing:-.025em}
+.t-intro {font-size:62px;line-height:61px;font-weight:500;letter-spacing:-.022em}
+.t-vision{font-size:40px;line-height:42px;font-weight:400;letter-spacing:-.006em}
+.t-steps {font-size:30px;line-height:30.5px;font-weight:400;letter-spacing:-.012em}
+.t-outro {font-size:56px;line-height:53px;font-weight:500;letter-spacing:-.028em}
+.t-body  {font-size:19px;line-height:24px;font-weight:400;letter-spacing:-.004em}
+.m-nav   {font-family:var(--mono);font-size:12px;line-height:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
+.m-label {font-family:var(--mono);font-size:12px;line-height:13px;font-weight:400;letter-spacing:.085em;text-transform:uppercase}
+.m-list  {font-family:var(--mono);font-size:16px;line-height:17px;font-weight:400;letter-spacing:.06em;text-transform:uppercase}
+.m-chip  {font-family:var(--mono);font-size:10px;line-height:12.3px;font-weight:400;letter-spacing:.035em;text-transform:uppercase}
+.m-hud   {font-family:var(--mono);font-size:11px;line-height:12px;font-weight:400;letter-spacing:.02em}
+.m-micro {font-family:var(--mono);font-size:9px;line-height:11px;font-weight:400;letter-spacing:.06em;text-transform:uppercase}
+
+/* ---------------- NAV ---------------- */
+#nav{position:absolute;left:0;top:50%;margin-top:-450px;width:1440px;height:70px;z-index:60}
+#nav .logo{position:absolute;left:34px;top:19px;display:flex;align-items:center;gap:9px}
+#nav .logo b{font-size:24px;font-weight:600;letter-spacing:-.035em;line-height:26px}
+#nav .mid{position:absolute;left:520px;top:29px;display:flex;align-items:center}
+#nav .mid a{color:#fff;text-decoration:none;display:flex;align-items:center;gap:9px;margin-right:22px}
+#nav .mid a:last-child{margin-right:0}
+#nav .right{position:absolute;left:1286px;top:23px;display:flex;align-items:center;gap:18px}
+.sq{width:24px;height:24px;border-radius:4px;background:var(--lime);color:#132a10;
+  display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.chev{width:9px;height:6px;opacity:.85;flex:0 0 auto}
+
+/* ---------------- HERO ---------------- */
+#hero-title{position:absolute;left:30px;top:139px;margin:0;width:840px}
+#hero-cta{position:absolute;left:29px;top:390px;width:156px;height:50px;border:1px solid rgba(255,255,255,.34);
+  border-radius:6px;display:flex;align-items:center;justify-content:space-between;padding:0 12px 0 16px;
+  background:rgba(255,255,255,.03);text-decoration:none;color:#fff;backdrop-filter:blur(2px)}
+#hero-counter{position:absolute;left:488px;top:352px;width:680px;height:300px}
+.pill{position:absolute;background:#f5f4f2;color:#12200f;border-radius:2px;padding:3px 7px;
+  font-family:var(--mono);font-size:10px;line-height:12px;letter-spacing:.02em;font-weight:500;white-space:nowrap}
+.retic{position:absolute;border:1px solid rgba(255,255,255,.42)}
+#hero-sub{position:absolute;left:30px;top:785px;margin:0;color:rgba(255,255,255,.95)}
+#hero-cue{position:absolute;left:1288px;top:842px;display:flex;align-items:center;gap:8px;
+  font-size:14px;letter-spacing:-.01em;color:rgba(255,255,255,.92)}
+
+/* ---------------- INTRO plate ("OUR VISION") ---------------- */
+.chip-lime{display:inline-block;background:var(--lime);color:#12200f;border-radius:2px;padding:5px 9px 4px;
+  font-family:var(--mono);font-size:12px;line-height:13px;letter-spacing:.09em;font-weight:500;
+  text-transform:uppercase;vertical-align:top}
+#intro-chip{position:absolute;left:0;top:292px;width:1440px;text-align:center;line-height:0}
+#intro-title{position:absolute;left:0;top:343px;width:1440px;margin:0;text-align:center}
+#intro-sub{position:absolute;left:0;top:556px;width:1440px;margin:0;text-align:center;
+  font-size:21px;line-height:28px;font-weight:400;letter-spacing:-.008em;color:rgba(255,255,255,.96)}
+
+/* ---------------- VISION ---------------- */
+#vision-label{position:absolute;left:29px;top:120px;color:rgba(255,255,255,.96);text-shadow:0 1px 7px rgba(0,0,0,.4)}
+#vision-title{position:absolute;left:503px;top:120px;margin:0;width:760px;color:#fff;text-shadow:0 2px 20px rgba(0,0,0,.3)}
+.vline{display:block;white-space:nowrap}
+.vw{opacity:.3}
+.vchip{position:absolute;display:flex;align-items:flex-start;gap:7px;filter:drop-shadow(0 2px 9px rgba(0,0,0,.5))}
+.vdot{flex:0 0 auto;border-radius:50%;background:var(--lime);
+  box-shadow:0 0 0 1px rgba(255,255,255,.35),0 0 18px rgba(198,241,157,.45)}
+.vchip .m-chip{color:#fff;white-space:nowrap;position:relative}
+.vchip .m-chip::after{content:"";position:absolute;left:0;bottom:-3px;width:114px;height:1px;background:rgba(255,255,255,.4)}
+
+/* ---------------- STEPS ---------------- */
+#steps-heading{position:absolute;left:305px;top:164px;display:flex;gap:17px;color:#fff;text-shadow:0 2px 16px rgba(0,0,0,.4)}
+#carbon-card{position:absolute;left:294px;top:418px;width:310px;height:309px;border-radius:16px;overflow:hidden;
+  background:rgba(26,30,24,.40);border:1px solid rgba(255,255,255,.11);
+  backdrop-filter:blur(18px) saturate(1.15);box-shadow:0 24px 60px rgba(0,0,0,.28)}
+#steps-list{position:absolute;left:765px;top:310px;width:419px;border-radius:3px;overflow:hidden;
+  background:linear-gradient(90deg,rgba(255,255,255,.12),rgba(198,241,157,.07) 42%,rgba(255,255,255,.05));
+  backdrop-filter:blur(2px) saturate(1.1);box-shadow:0 20px 50px rgba(0,0,0,.18)}
+.srow{position:relative;height:58px;padding:12px 12px 0 40px;border-bottom:1px solid rgba(255,255,255,.26);color:#fff}
+.srow:last-child{height:46px;padding-top:14px}
+.snum{position:absolute;left:13px;top:14px;font-family:var(--mono);font-size:13px;line-height:15px;
+  letter-spacing:.03em;color:rgba(255,255,255,.55)}
+.splus{position:absolute;right:12px;top:13px;font-family:var(--mono);font-size:17px;line-height:17px;color:rgba(255,255,255,.85)}
+.srow:last-child .snum{top:16px}
+.srow:last-child .splus{top:15px}
+
+/* ---------------- flow layer: white outro rides over the stage ---------------- */
+.flow{position:relative;z-index:2;width:1440px}
+.flow .spacer{height:2880px;pointer-events:none}
+.outro{background:#fff;color:var(--ink);min-height:1330px;padding:65px 29px 90px}
+.outro .chip-lime{display:block;width:max-content}
+.outro h2{margin:44px 0 0}
+.ogrid{display:flex;gap:21px;margin-top:128px}
+.ocard{position:relative;width:680px;height:500px;border-radius:12px;overflow:hidden;flex:0 0 auto}
+.ocard .lab{position:absolute;left:28px;top:49px;font-family:var(--mono);font-size:12px;line-height:14px;
+  letter-spacing:.06em;color:#fff;text-transform:uppercase;z-index:2}
+.ocard .arw{position:absolute;right:27px;top:37px;width:38px;height:38px;border-radius:50%;background:var(--lime);
+  display:flex;align-items:center;justify-content:center;color:#12200f;z-index:2}
+
+/* =================================================================
+   MEDIA PLACEHOLDERS — ambient CSS/JS scenes standing in for the 3D
+   media. Pixel likeness is explicitly not the goal; composition,
+   tone and slow float are.
+   ================================================================= */
+.rock{position:absolute;filter:saturate(1.06) contrast(1.02);
+  background:
+    radial-gradient(52% 40% at 34% 22%, rgba(212,207,160,.95), rgba(0,0,0,0) 68%),
+    radial-gradient(48% 38% at 72% 62%, rgba(126,140,54,.88), rgba(0,0,0,0) 72%),
+    radial-gradient(34% 28% at 58% 30%, rgba(178,214,63,.5), rgba(0,0,0,0) 70%),
+    radial-gradient(30% 26% at 20% 72%, rgba(90,104,42,.7), rgba(0,0,0,0) 72%),
+    linear-gradient(158deg,#96906a 0%,#6d6a48 38%,#3f4029 70%,#252b1a 100%);
+  box-shadow:inset -34px -46px 70px rgba(0,0,0,.6),inset 22px 18px 44px rgba(255,255,255,.07),0 40px 90px rgba(0,0,0,.45)}
+.rock::after{content:"";position:absolute;inset:0;border-radius:inherit;opacity:.55;
+  background:
+    radial-gradient(7px 4px at 24% 34%, rgba(180,220,70,.9), rgba(0,0,0,0) 70%),
+    radial-gradient(10px 5px at 62% 26%, rgba(150,196,60,.75), rgba(0,0,0,0) 70%),
+    radial-gradient(8px 4px at 44% 62%, rgba(196,232,90,.6), rgba(0,0,0,0) 70%),
+    radial-gradient(12px 6px at 78% 48%, rgba(120,168,48,.6), rgba(0,0,0,0) 70%),
+    radial-gradient(9px 5px at 34% 18%, rgba(168,206,64,.55), rgba(0,0,0,0) 70%)}
+@keyframes drift1{0%,100%{transform:translate3d(0,0,0) rotate(0)}50%{transform:translate3d(10px,-22px,0) rotate(1.6deg)}}
+@keyframes drift2{0%,100%{transform:translate3d(0,0,0) rotate(0)}50%{transform:translate3d(-16px,18px,0) rotate(-2.2deg)}}
+@keyframes drift3{0%,100%{transform:translate3d(0,0,0) rotate(0)}50%{transform:translate3d(14px,16px,0) rotate(2.6deg)}}
+.d1{animation:drift1 19s ease-in-out infinite}
+.d2{animation:drift2 24s ease-in-out infinite}
+.d3{animation:drift3 16s ease-in-out infinite}
+.blob{position:absolute;border-radius:50%}
+.moss{position:absolute;border-radius:44% 56% 52% 48%/48% 44% 56% 52%;filter:blur(6px)}
+.leafblur{position:absolute;border-radius:60% 40% 55% 45%/50% 60% 40% 50%;filter:blur(7px)}
+.fogwisp{position:absolute;border-radius:50%;filter:blur(46px)}
+.sky-vision{position:absolute;inset:0;background:
+   radial-gradient(120% 80% at 88% 4%, #d6d7d4 0%, rgba(0,0,0,0) 55%),
+   linear-gradient(180deg,#c3c5c1 0%,#b6b8b3 34%,#a8aba4 58%,#9aa094 76%,#8d9488 100%)}
+.sky-steps{position:absolute;inset:0;background:
+   radial-gradient(110% 70% at 92% 2%, #dedede 0%, rgba(0,0,0,0) 52%),
+   linear-gradient(180deg,#d0d0d2 0%,#c0c0c2 38%,#b4b5b4 62%,#a7a9a4 84%,#9aa093 100%)}
+</style>
+</head>
+<body>
+
+<!-- =========================  PINNED STAGE  ========================= -->
+<div class="stage" id="stage">
+
+  <!-- ---------- SCENE 1 · HERO (reference anchor y = 0) ---------- -->
+  <section class="scene" id="sc-hero">
+    <div class="bg" id="hero-bg">
+      <div class="rock d1" style="left:350px;top:165px;width:680px;height:552px;border-radius:47% 53% 39% 61%/54% 41% 59% 46%"></div>
+      <div class="rock d2" style="left:78px;top:505px;width:212px;height:196px;border-radius:52% 48% 61% 39%/44% 58% 42% 56%"></div>
+      <div class="rock d3" style="left:1110px;top:540px;width:315px;height:186px;border-radius:43% 57% 46% 54%/58% 43% 57% 42%"></div>
+      <div class="rock d2" style="left:1108px;top:145px;width:74px;height:92px;border-radius:56% 44% 48% 52%/46% 57% 43% 54%"></div>
+      <div class="blob" style="left:120px;top:110px;width:1200px;height:700px;background:radial-gradient(50% 50% at 50% 50%,rgba(150,190,60,.10),rgba(0,0,0,0) 70%)"></div>
+    </div>
+
+    <div class="box fx" id="hero-hud">
+      <div class="retic" style="left:540px;top:415px;width:106px;height:106px"></div>
+      <div class="retic" style="left:490px;top:528px;width:76px;height:76px"></div>
+      <div class="retic" style="left:866px;top:358px;width:34px;height:34px"></div>
+    </div>
+
+    <div class="box">
+      <h1 class="t-hero fx" id="hero-title" data-el="hero-title">Where Ecosystem<br>Science and Enterprise<br>Strategy Meet</h1>
+
+      <a class="fx" id="hero-cta" data-el="hero-cta" href="#">
+        <span class="m-nav">Let's talk</span>
+        <span class="sq"><svg width="9" height="9" viewBox="0 0 10 10" fill="none"><path d="M2 1.5 6 5 2 8.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+
+      <!-- tCO2e read-out: total + verified removal / emission breakdown -->
+      <div class="fx" id="hero-counter" data-el="hero-counter">
+        <div class="pill" style="left:433px;top:1px">&minus;8.3 tCO<sub>2</sub>E</div>
+        <div class="m-hud" style="position:absolute;left:433px;top:36px;white-space:nowrap;text-shadow:0 0 10px rgba(180,220,120,.55)">VERIFIED REMOVAL &nbsp;&minus;1.2&nbsp; tCO<sub>2</sub>,</div>
+        <div class="m-hud" style="position:absolute;left:433px;top:48px;white-space:nowrap;text-shadow:0 0 10px rgba(180,220,120,.55)">&minus;2.01 tCO<sub>2</sub>, &minus;0.57 tCO<sub>2</sub>,</div>
+        <div class="pill" style="left:4px;top:270px">&minus;4.3 tCO<sub>2</sub>E</div>
+      </div>
+
+      <p class="t-body fx" id="hero-sub">Know your impact—precisely.<br>End-to-end environmental intelligence powered by<br>science, blockchain, and transparent data you can trust.</p>
+
+      <div class="fx" id="hero-cue">
+        <svg width="13" height="15" viewBox="0 0 13 15" fill="none"><rect x=".7" y=".7" width="11.6" height="13.6" rx="5.8" stroke="currentColor" stroke-opacity=".8"/><circle cx="6.5" cy="4.6" r="1.3" fill="currentColor"/></svg>
+        <span>Scroll to discover</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- SCENE 1b · hero out-plate (reference anchor y = 300) ---------- -->
+  <section class="scene" id="sc-intro" style="opacity:0;visibility:hidden">
+    <div class="bg" id="intro-bg">
+      <div class="rock d1" style="left:335px;top:78px;width:715px;height:762px;border-radius:44% 56% 47% 53%/38% 46% 54% 62%"></div>
+      <div class="rock d3" style="left:-70px;top:520px;width:275px;height:400px;border-radius:56% 44% 40% 60%/50% 52% 48% 50%"></div>
+      <div class="rock d2" style="left:1245px;top:610px;width:280px;height:330px;border-radius:48% 52% 58% 42%/56% 44% 56% 44%"></div>
+      <div class="rock d1" style="left:1338px;top:38px;width:128px;height:158px;border-radius:52% 48% 44% 56%/46% 58% 42% 54%"></div>
+    </div>
+    <div class="box">
+      <div class="fx" id="intro-chip"><span class="chip-lime">Our vision</span></div>
+      <h2 class="t-intro fx" id="intro-title">From Data Chaos to<br>Science-Backed,<br>Actionable Insights</h2>
+      <p class="fx" id="intro-sub">A Breakthrough In Environmental Measurement,<br>Built for Commercial Use.</p>
+    </div>
+  </section>
+
+  <!-- ---------- TRANSITION · portal zoom-through (reference anchor y = 600) ---------- -->
+  <section class="scene" id="sc-portal" style="opacity:0;visibility:hidden">
+    <div class="bg" id="portal-bg" style="background:#16240f">
+      <div style="position:absolute;inset:0;background:radial-gradient(ellipse 42% 56% at 50% 45%, #bcbfc0 0%, #a5a8a9 52%, rgba(0,0,0,0) 74%)"></div>
+      <div class="leafblur" style="left:355px;top:262px;width:262px;height:120px;background:linear-gradient(120deg,#63ad46,#2f7a2c);transform:rotate(-24deg)"></div>
+      <div class="leafblur" style="left:520px;top:392px;width:190px;height:82px;background:linear-gradient(120deg,#4f9c3a,#276f27);transform:rotate(16deg)"></div>
+      <div class="leafblur" style="left:790px;top:540px;width:200px;height:76px;background:linear-gradient(120deg,#5aa53e,#2b7429);transform:rotate(-9deg)"></div>
+      <div class="leafblur" style="left:470px;top:672px;width:250px;height:80px;background:linear-gradient(120deg,#3f9633,#1f6321);transform:rotate(11deg)"></div>
+      <div class="blob" style="left:420px;top:600px;width:560px;height:240px;filter:blur(22px);background:radial-gradient(50% 50% at 50% 50%,#a98376,rgba(0,0,0,0) 72%)"></div>
+      <div class="moss" style="left:-140px;top:-160px;width:640px;height:700px;background:radial-gradient(50% 50% at 60% 55%,#2f3b12,#131d09 78%)"></div>
+      <div class="moss" style="left:1010px;top:-190px;width:600px;height:640px;background:radial-gradient(50% 50% at 40% 60%,#39400f,#141c08 78%)"></div>
+      <div class="moss" style="left:-160px;top:520px;width:660px;height:560px;background:radial-gradient(50% 50% at 62% 40%,#2a3a10,#101a07 78%)"></div>
+      <div class="moss" style="left:920px;top:470px;width:700px;height:600px;background:radial-gradient(50% 50% at 38% 42%,#36420f,#121b07 78%)"></div>
+      <div class="moss" style="left:300px;top:-230px;width:820px;height:390px;background:radial-gradient(50% 50% at 50% 66%,#28350f,#101907 80%)"></div>
+      <div class="moss" style="left:280px;top:740px;width:860px;height:340px;background:radial-gradient(50% 50% at 50% 34%,#2b3a10,#0f1806 80%)"></div>
+      <div class="moss" style="left:1080px;top:330px;width:330px;height:470px;opacity:.92;background:radial-gradient(50% 50% at 45% 50%,#b6d61c,rgba(60,80,10,0) 72%)"></div>
+      <div class="moss" style="left:120px;top:250px;width:250px;height:640px;opacity:.8;background:radial-gradient(50% 50% at 55% 50%,#8fb414,rgba(50,70,10,0) 74%)"></div>
+      <div class="moss" style="left:430px;top:790px;width:520px;height:190px;opacity:.75;background:radial-gradient(50% 50% at 50% 40%,#9cc318,rgba(50,70,10,0) 72%)"></div>
+    </div>
+  </section>
+
+  <!-- ---------- SCENE 2 · VISION (reference anchors y = 900 / 1200) ---------- -->
+  <section class="scene" id="sc-vision" style="opacity:0;visibility:hidden">
+    <div class="bg" id="vision-bg">
+      <div class="sky-vision"></div>
+      <div class="blob" style="left:-260px;top:430px;width:1180px;height:760px;border-radius:46% 54% 40% 60%/38% 44% 56% 62%;background:linear-gradient(165deg,#3d4f28 0%,#2b3a1c 46%,#1a2412 100%)"></div>
+      <div class="blob" style="left:640px;top:432px;width:1060px;height:520px;border-radius:52% 48% 44% 56%/44% 36% 64% 56%;background:linear-gradient(170deg,#a98a78 0%,#8c6f5b 48%,#6d5544 100%)"></div>
+      <div class="blob" style="left:700px;top:418px;width:820px;height:150px;filter:blur(1px);background:linear-gradient(180deg,#7f9a58,#48632f)"></div>
+      <div class="blob" style="left:520px;top:600px;width:1120px;height:470px;border-radius:44% 56% 30% 70%/40% 42% 58% 60%;background:linear-gradient(170deg,#a6c184 0%,#7ea158 42%,#4d6b34 100%)"></div>
+      <div class="blob" style="left:-180px;top:600px;width:820px;height:430px;border-radius:50% 50% 34% 66%/44% 40% 60% 56%;background:linear-gradient(170deg,#5d7c3c 0%,#3a5124 55%,#22311a 100%)"></div>
+      <div class="leafblur" style="left:150px;top:236px;width:230px;height:96px;filter:blur(2px);background:linear-gradient(110deg,#79b34e,#33702c);transform:rotate(-28deg)"></div>
+      <div class="leafblur" style="left:300px;top:250px;width:220px;height:90px;filter:blur(2px);background:linear-gradient(70deg,#8cc257,#3a7a2f);transform:rotate(18deg)"></div>
+      <div class="leafblur" style="left:415px;top:352px;width:270px;height:100px;filter:blur(2px);background:linear-gradient(96deg,#6fb246,#2c6b26);transform:rotate(7deg)"></div>
+      <div class="leafblur" style="left:214px;top:400px;width:200px;height:200px;filter:blur(3px);background:radial-gradient(50% 50% at 50% 50%,#4e8f36,#20501f)"></div>
+      <div class="leafblur" style="left:470px;top:560px;width:230px;height:86px;filter:blur(2px);background:linear-gradient(96deg,#3f8a30,#1e5620);transform:rotate(-6deg)"></div>
+      <div class="fogwisp" style="left:-140px;top:520px;width:760px;height:460px;background:rgba(205,208,204,.55)"></div>
+      <div class="fogwisp" style="left:420px;top:120px;width:900px;height:420px;background:rgba(198,201,197,.5)"></div>
+      <div class="fogwisp" style="left:900px;top:600px;width:700px;height:380px;background:rgba(190,194,188,.32)"></div>
+    </div>
+    <!-- exit wash: reference frame at y=1200 is measurably darker than at y=900 -->
+    <div class="bg" id="vision-wash" style="opacity:0;background:linear-gradient(180deg,rgba(16,30,16,.12) 0%,rgba(16,30,16,.28) 50%,rgba(16,30,16,.46) 100%)"></div>
+
+    <div class="box">
+      <div class="m-label fx" id="vision-label">Real-time,<br>Blockchain-backed<br>Carbon intelligence</div>
+      <p class="t-vision fx" id="vision-title" data-el="vision-title"></p>
+
+      <div class="vchip fx" id="vision-chip-1" data-el="vision-chip-1" style="left:408px;top:527px">
+        <span class="vdot" style="width:40px;height:40px"></span>
+        <span class="m-chip">CO<sub>2</sub> emissions<br>reach record high<br>in 2024</span>
+      </div>
+      <div class="vchip fx" id="vision-chip-2" data-el="vision-chip-2" style="left:1049px;top:527px">
+        <span class="vdot" style="width:40px;height:40px"></span>
+        <span class="m-chip">CO<sub>2</sub> emissions<br>reach record high<br>in 2024</span>
+      </div>
+      <div class="vchip fx" id="vision-chip-3" data-el="vision-chip-3" style="left:46px;top:698px">
+        <span class="vdot" style="width:40px;height:40px"></span>
+        <span class="m-chip">CO<sub>2</sub> emissions<br>reach record high<br>in 2024</span>
+      </div>
+      <div class="vchip fx" id="vision-chip-4" data-el="vision-chip-4" style="left:841px;top:750px">
+        <span class="vdot" style="width:38px;height:38px"></span>
+        <span class="m-chip">CO<sub>2</sub> emissions<br>reach record high<br>in 2024</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- SCENE 3 · STEPS (reference anchor y = 1500, pinned to 2700) ---------- -->
+  <section class="scene" id="sc-steps" style="opacity:0;visibility:hidden">
+    <div class="bg" id="steps-bg">
+      <div class="sky-steps"></div>
+      <div class="blob" style="left:250px;top:236px;width:600px;height:430px;border-radius:48% 52% 40% 60%/42% 46% 54% 58%;background:radial-gradient(46% 44% at 42% 34%,#6a8a2c,rgba(0,0,0,0) 72%),linear-gradient(165deg,#4a5c1c 0%,#343917 52%,#1e2410 100%)"></div>
+      <div class="blob" style="left:250px;top:236px;width:600px;height:430px;border-radius:48% 52% 40% 60%/42% 46% 54% 58%;opacity:.55;background:radial-gradient(9px 6px at 22% 30%,#8fb43a,rgba(0,0,0,0) 70%),radial-gradient(11px 7px at 58% 18%,#a3c748,rgba(0,0,0,0) 70%),radial-gradient(8px 5px at 74% 46%,#79a02f,rgba(0,0,0,0) 70%),radial-gradient(12px 8px at 38% 62%,#8ab637,rgba(0,0,0,0) 70%),radial-gradient(10px 6px at 66% 74%,#6e9629,rgba(0,0,0,0) 70%)"></div>
+      <div class="blob" style="left:0;top:300px;width:420px;height:470px;border-radius:52% 48% 44% 56%/48% 42% 58% 52%;background:linear-gradient(160deg,#5c7328 0%,#3a4a1a 60%,#212a10 100%)"></div>
+      <div class="blob" style="left:1040px;top:400px;width:470px;height:390px;border-radius:44% 56% 52% 48%/50% 44% 56% 50%;background:linear-gradient(160deg,#a5a486 0%,#7d7d61 46%,#4b4d38 100%)"></div>
+      <div class="blob" style="left:1180px;top:280px;width:340px;height:320px;border-radius:52% 48% 40% 60%/44% 54% 46% 56%;background:linear-gradient(160deg,#8e9077 0%,#63664c 55%,#3a3d2b 100%)"></div>
+      <div class="blob" style="left:880px;top:590px;width:620px;height:400px;border-radius:46% 54% 34% 66%/40% 44% 56% 60%;background:linear-gradient(165deg,#5f7238 0%,#3c4a22 55%,#232c14 100%)"></div>
+      <div class="blob" style="left:-160px;top:620px;width:1200px;height:480px;border-radius:40% 60% 26% 74%/36% 40% 60% 64%;background:linear-gradient(170deg,#4e6528 0%,#2f3d1a 52%,#1a220f 100%)"></div>
+      <!-- sensor tower -->
+      <div style="position:absolute;left:715px;top:148px;width:15px;height:752px;background:linear-gradient(90deg,#8f9496,#e3e6e7 32%,#c2c6c7 62%,#7e8385)"></div>
+      <div style="position:absolute;left:600px;top:500px;width:190px;height:16px;border-radius:3px;background:linear-gradient(180deg,#e6e9ea,#a9aeaf)"></div>
+      <div style="position:absolute;left:690px;top:392px;width:44px;height:32px;border-radius:5px;background:linear-gradient(180deg,#dfe3e4,#9ea3a4)"></div>
+      <div style="position:absolute;left:688px;top:520px;width:48px;height:36px;border-radius:5px;background:linear-gradient(180deg,#dfe3e4,#9ea3a4)"></div>
+      <div style="position:absolute;left:418px;top:304px;width:66px;height:96px;border-radius:8px;box-shadow:0 8px 22px rgba(0,0,0,.3);background:repeating-linear-gradient(180deg,#f3f5f5 0 6px,#b9bec0 6px 11px)"></div>
+      <div style="position:absolute;left:418px;top:396px;width:66px;height:16px;border-radius:0 0 4px 4px;background:linear-gradient(90deg,#9aa0a1,#dfe2e3)"></div>
+      <div style="position:absolute;left:503px;top:349px;width:64px;height:78px;border-radius:8px;box-shadow:0 8px 22px rgba(0,0,0,.3);background:repeating-linear-gradient(180deg,#f1f3f3 0 6px,#b6bbbd 6px 11px)"></div>
+      <div style="position:absolute;left:462px;top:372px;width:60px;height:9px;background:linear-gradient(180deg,#e9ecec,#a4a9aa)"></div>
+      <div style="position:absolute;left:706px;top:760px;width:33px;height:22px;border-radius:3px;background:linear-gradient(180deg,#e2e5e6,#9ba0a1)"></div>
+      <div style="position:absolute;left:660px;top:778px;width:2px;height:122px;background:rgba(226,229,230,.75);transform:rotate(11deg);transform-origin:top center"></div>
+      <div style="position:absolute;left:786px;top:778px;width:2px;height:122px;background:rgba(226,229,230,.75);transform:rotate(-11deg);transform-origin:top center"></div>
+      <div style="position:absolute;left:1020px;top:576px;width:96px;height:34px;border-radius:50%;opacity:.9;background:linear-gradient(180deg,#eef1f1,#a8adae)"></div>
+      <div class="fogwisp" style="left:-200px;top:660px;width:900px;height:420px;background:rgba(196,199,196,.42)"></div>
+      <div class="fogwisp" style="left:760px;top:120px;width:820px;height:400px;background:rgba(206,209,207,.4)"></div>
+    </div>
+
+    <div class="box">
+      <div class="fx" id="steps-heading" data-el="steps-heading">
+        <svg style="margin-top:6px;flex:0 0 auto" width="15" height="15" viewBox="0 0 14 14" fill="none"><path d="M2.6 11.4 11.4 2.6M4.4 2.6h7v7" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="t-steps">Scientific Credibility<br>to Corporate Climate<br>Action</span>
+      </div>
+
+      <div class="fx" id="carbon-card" data-el="carbon-card">
+        <div style="position:absolute;left:21px;top:16px;font-size:13px;line-height:14.5px;font-weight:600;letter-spacing:-.005em">Accumulated carbon<br>balance</div>
+        <div class="m-micro" style="position:absolute;left:21px;top:51px;color:rgba(255,255,255,.62)">Yearly</div>
+        <div style="position:absolute;left:21px;top:80px;display:flex;align-items:baseline;gap:6px">
+          <span style="font-size:34px;line-height:36px;font-weight:600;letter-spacing:-.03em">24</span>
+          <span class="m-hud" style="color:rgba(255,255,255,.9)">tCO<sub>2</sub>e</span>
+        </div>
+        <svg style="position:absolute;left:0;top:0" width="310" height="309" viewBox="0 0 310 309" fill="none">
+          <path d="M26 220 L70 219" stroke="#fff" stroke-width="1.6"/>
+          <path d="M70 219 L116 190 L168 191 L219 170 L284 155" stroke="rgba(255,255,255,.72)" stroke-width="1.4" stroke-dasharray="3 3"/>
+          <circle cx="26" cy="220" r="3.4" fill="#fff"/><circle cx="70" cy="219" r="3.4" fill="#fff"/>
+          <circle cx="116" cy="190" r="3.4" fill="#fff"/><circle cx="168" cy="191" r="3.4" fill="#fff"/>
+          <circle cx="219" cy="170" r="4.8" fill="#c6f19d"/><circle cx="284" cy="155" r="3.4" fill="#fff"/>
+          <g fill="rgba(255,255,255,.72)" font-family="Geist Mono, monospace" font-size="7.5">
+            <text x="20" y="240">JAN</text><text x="64" y="237">FEB</text><text x="110" y="210">MAR</text>
+            <text x="162" y="210">APR</text><text x="213" y="190">MAY</text><text x="278" y="175">JUN</text>
+          </g>
+          <rect x="196" y="137" width="49" height="16" rx="2.5" fill="#c6f19d"/>
+          <text x="200" y="148.5" fill="#12200f" font-family="Geist Mono, monospace" font-size="8.5">2.2 tCO₂e</text>
+        </svg>
+        <div class="m-micro" style="position:absolute;left:21px;top:269px;color:rgba(255,255,255,.5)">Average</div>
+        <div class="m-hud" style="position:absolute;left:21px;top:281px;color:rgba(255,255,255,.95)">1.9 tCO<sub>2</sub>e</div>
+      </div>
+
+      <div id="steps-list">
+        <div class="srow fx" id="step-01" data-el="step-01"><span class="snum">01.</span><span class="m-list">Gold-standard observation<br>systems</span><span class="splus">+</span></div>
+        <div class="srow fx" id="step-02" data-el="step-02"><span class="snum">02.</span><span class="m-list">World-class atmospheric<br>monitoring (AMRV)</span><span class="splus">+</span></div>
+        <div class="srow fx" id="step-03" data-el="step-03"><span class="snum">03.</span><span class="m-list">Integrated algorithmic<br>processing</span><span class="splus">+</span></div>
+        <div class="srow fx" id="step-04" data-el="step-04"><span class="snum">04.</span><span class="m-list">Blockchain-secured<br>traceability</span><span class="splus">+</span></div>
+        <div class="srow fx" id="step-05" data-el="step-05"><span class="snum">05.</span><span class="m-list">Built for scale and complexity</span><span class="splus">+</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- micro nav ---------- -->
+  <nav id="nav" class="fx" data-el="nav">
+    <div class="logo">
+      <svg width="27" height="27" viewBox="0 0 28 28" fill="none">
+        <path d="M14 2.2 24.4 8.1v11.8L14 25.8 3.6 19.9V8.1L14 2.2Z" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M14 8.4 19.4 11.5v6.2L14 20.8 8.6 17.7v-6.2L14 8.4Z" fill="#fff" fill-opacity=".9"/>
+      </svg>
+      <b>alethia</b>
+    </div>
+    <div class="mid m-nav">
+      <a href="#">Solutions <svg class="chev" viewBox="0 0 10 6" fill="none"><path d="m1 1 4 4 4-4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="#">Our tech <svg class="chev" viewBox="0 0 10 6" fill="none"><path d="m1 1 4 4 4-4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="#">Company</a>
+      <a href="#">Resources <svg class="chev" viewBox="0 0 10 6" fill="none"><path d="m1 1 4 4 4-4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div class="right">
+      <span class="m-nav">Let's talk</span>
+      <span class="sq"><svg width="9" height="9" viewBox="0 0 10 10" fill="none"><path d="M2 1.5 6 5 2 8.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </div>
+  </nav>
+</div>
+
+<!-- =========================  FLOW LAYER  ========================= -->
+<div class="flow">
+  <div class="spacer"></div>
+  <section class="outro">
+    <span class="chip-lime">Our solutions</span>
+    <h2 class="t-outro">Validating What the<br>Ecosystem Does Naturally</h2>
+    <div class="ogrid">
+      <div class="ocard" style="background:radial-gradient(70% 60% at 30% 30%,#2f4a20,rgba(0,0,0,0) 70%),linear-gradient(150deg,#1d3313 0%,#0d1a08 55%,#050a03 100%)">
+        <div style="position:absolute;inset:0;opacity:.55;background:radial-gradient(4px 4px at 22% 68%,rgba(255,255,255,.55),rgba(0,0,0,0) 70%),radial-gradient(6px 6px at 46% 80%,rgba(255,255,255,.45),rgba(0,0,0,0) 70%),radial-gradient(3px 3px at 63% 62%,rgba(255,255,255,.5),rgba(0,0,0,0) 70%),radial-gradient(5px 5px at 78% 84%,rgba(255,255,255,.4),rgba(0,0,0,0) 70%),linear-gradient(72deg,rgba(90,150,60,.25) 0 6px,rgba(0,0,0,0) 6px 34px)"></div>
+        <span class="lab">[Nature-based solutions]</span>
+        <span class="arw"><svg width="15" height="15" viewBox="0 0 14 14" fill="none"><path d="M1.6 7h10M7.6 2.6 12 7l-4.4 4.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </div>
+      <div class="ocard" style="background:repeating-linear-gradient(28deg,#6f9a3e 0 26px,#84ad4c 26px 46px,#5d8834 46px 72px)">
+        <div style="position:absolute;inset:0;opacity:.85;background:radial-gradient(28% 26% at 62% 52%,#2c5a1f,rgba(0,0,0,0) 72%),radial-gradient(16% 18% at 42% 74%,#2f5f21,rgba(0,0,0,0) 74%)"></div>
+        <span class="lab">[Supply chain solutions]</span>
+        <span class="arw"><svg width="15" height="15" viewBox="0 0 14 14" fill="none"><path d="M1.6 7h10M7.6 2.6 12 7l-4.4 4.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+/* =================================================================
+   SCROLL DRIVER
+   Every keyframe below is written in RAW reference scrollY units, so
+   the visual state at scrollY = y reproduces the reference frame at y.
+   Anchors verified against: 0 / 300 / 600 / 900 / 1200 / 1500 / 1800
+   / 2100 / 2400 / 2700.
+   ================================================================= */
+const $ = id => document.getElementById(id);
+const clamp01 = v => v < 0 ? 0 : v > 1 ? 1 : v;
+const tr  = (y,a,b) => clamp01((y - a) / (b - a));
+const eOut = t => 1 - Math.pow(1 - t, 3);
+const eIO  = t => t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3) / 2;
+const mix = (a,b,t) => a + (b - a) * t;
+
+/* ---- VISION paragraph: explicit line breaks + per-word spans so the
+        scroll-linked highlight can run word by word ---- */
+const VISION_LINES = [
+  "Our Ecosystem-Level Accounting",
+  "Solutions translate complex scientific",
+  "data into verifiable, compliance-ready",
+  "metrics—so you can drive measurable",
+  "results, not just reports."
+];
+const vt = $('vision-title');
+const vWords = [];
+VISION_LINES.forEach(line => {
+  const ln = document.createElement('span');
+  ln.className = 'vline';
+  line.split(' ').forEach((w, i, arr) => {
+    const s = document.createElement('span');
+    s.className = 'vw';
+    s.textContent = w + (i < arr.length - 1 ? ' ' : '');
+    ln.appendChild(s);
+    vWords.push(s);
+  });
+  vt.appendChild(ln);
+});
+
+const steps = ['step-01','step-02','step-03','step-04','step-05'].map($);
+const chips = ['vision-chip-1','vision-chip-2','vision-chip-3','vision-chip-4'].map($);
+
+function render(y){
+  /* ---------- NAV : present at y=0, gone well before y=300 ---------- */
+  const navOut = eIO(tr(y, 50, 210));
+  $('nav').style.opacity = (1 - navOut).toFixed(4);
+  $('nav').style.transform = 'translate3d(0,' + (-26 * navOut).toFixed(2) + 'px,0)';
+
+  /* ---------- SCENE 1 · HERO (anchor y=0) ---------- */
+  const hPush = tr(y, 0, 285);
+  const hero  = $('sc-hero');
+  hero.style.opacity = (1 - eIO(tr(y, 95, 285))).toFixed(4);
+  hero.style.visibility = y > 320 ? 'hidden' : 'visible';
+  const heroScale = 'scale(' + (1 + .30 * hPush).toFixed(4) + ')';
+  $('hero-bg').style.transform = heroScale;
+  $('hero-hud').style.transform = heroScale;
+  $('hero-hud').style.opacity = (1 - eIO(tr(y, 0, 190))).toFixed(4);
+
+  const lift = (el, a, b, dy) => {
+    const t = eIO(tr(y, a, b));
+    el.style.opacity = (1 - t).toFixed(4);
+    el.style.transform = 'translate3d(0,' + (-dy * t).toFixed(2) + 'px,0)';
+  };
+  lift($('hero-title'),   40, 215, 74);
+  lift($('hero-cta'),     58, 230, 62);
+  lift($('hero-counter'), 24, 180, 44);
+  lift($('hero-sub'),     14, 165, 40);
+  lift($('hero-cue'),     10, 150, 30);
+
+  /* ---------- SCENE 1b · "OUR VISION" plate (anchor y=300) ---------- */
+  const iIn = eIO(tr(y, 168, 288)), iOut = eIO(tr(y, 418, 545));
+  const intro = $('sc-intro');
+  intro.style.opacity = (iIn * (1 - iOut)).toFixed(4);
+  intro.style.visibility = (y > 120 && y < 605) ? 'visible' : 'hidden';
+  $('intro-bg').style.transform = 'scale(' + (mix(.90, 1, iIn) * mix(1, 1.72, iOut)).toFixed(4) + ')';
+  const iScale = mix(1, 1.14, iOut);
+  [['intro-chip',0], ['intro-title',10], ['intro-sub',22]].forEach(([id, off]) => {
+    const t = eIO(tr(y, 168 + off, 288 + off));
+    $(id).style.opacity = (t * (1 - iOut)).toFixed(4);
+    $(id).style.transform = 'translate3d(0,' + (mix(46, 0, t) + mix(0, -70, iOut)).toFixed(2) +
+                            'px,0) scale(' + iScale.toFixed(4) + ')';
+  });
+
+  /* ---------- TRANSITION · portal zoom-through (anchor y=600) ---------- */
+  const pIn = eIO(tr(y, 462, 600)), pOut = eIO(tr(y, 640, 800));
+  const portal = $('sc-portal');
+  portal.style.opacity = (pIn * (1 - pOut)).toFixed(4);
+  portal.style.visibility = (y > 420 && y < 830) ? 'visible' : 'hidden';
+  $('portal-bg').style.transform = 'scale(' + (mix(.52, 1, pIn) * mix(1, 2.75, pOut)).toFixed(4) + ')';
+
+  /* ---------- SCENE 2 · VISION (anchors y=900 and y=1200) ---------- */
+  const vIn = eOut(tr(y, 700, 880)), vOut = eIO(tr(y, 1288, 1425));
+  const vis = $('sc-vision');
+  vis.style.opacity = (vIn * (1 - vOut)).toFixed(4);
+  vis.style.visibility = (y > 640 && y < 1465) ? 'visible' : 'hidden';
+  $('vision-bg').style.transform = 'scale(' + (mix(1.09, 1, vIn) + .07 * tr(y, 900, 1300)).toFixed(4) + ')';
+  /* wash tuned so sampled sky/dirt luminance at y=1200 matches the frame */
+  $('vision-wash').style.opacity = (tr(y, 900, 1250) * .95).toFixed(4);
+
+  /* text layer parallaxes -53px between y=900 and y=1200 (measured) */
+  const vPar = -53 * tr(y, 900, 1200);
+  const vLab = eOut(tr(y, 745, 870));
+  $('vision-label').style.opacity = (vLab * mix(1, .42, tr(y, 950, 1200))).toFixed(4);
+  $('vision-label').style.transform = 'translate3d(0,' + (mix(34, 0, vLab) + vPar).toFixed(2) + 'px,0)';
+
+  vt.style.opacity = mix(1, .52, tr(y, 950, 1200)).toFixed(4);
+  vt.style.transform = 'translate3d(0,' + vPar.toFixed(2) + 'px,0)';
+  const n = vWords.length;
+  for (let i = 0; i < n; i++){                       /* word-by-word reveal, */
+    const a = 742 + (i / n) * 116;                   /* complete by y=900     */
+    vWords[i].style.opacity = mix(.28, 1, eOut(tr(y, a, a + 44))).toFixed(3);
+  }
+
+  /* chips: staggered pop-in; positions identical at 900 and 1200 (no parallax) */
+  chips.forEach((c, i) => {
+    const a = 768 + i * 22;
+    const t = eOut(tr(y, a, a + 62));
+    c.style.opacity = t.toFixed(4);
+    c.style.transform = 'translate3d(0,' + mix(20, 0, t).toFixed(2) + 'px,0) scale(' + mix(.82, 1, t).toFixed(4) + ')';
+  });
+
+  /* ---------- SCENE 3 · STEPS (anchor y=1500, then pinned to 2700) ---------- */
+  const sIn = eOut(tr(y, 1280, 1460));
+  const st = $('sc-steps');
+  st.style.opacity = sIn.toFixed(4);
+  st.style.visibility = y > 1225 ? 'visible' : 'hidden';
+  $('steps-bg').style.transform = 'scale(' + mix(1.09, 1, sIn).toFixed(4) + ')';
+
+  const th = eOut(tr(y, 1322, 1432));
+  $('steps-heading').style.opacity = th.toFixed(4);
+  $('steps-heading').style.transform = 'translate3d(0,' + mix(40, 0, th).toFixed(2) + 'px,0)';
+
+  const tc = eOut(tr(y, 1348, 1470));
+  $('carbon-card').style.opacity = tc.toFixed(4);
+  $('carbon-card').style.transform = 'translate3d(0,' + mix(46, 0, tc).toFixed(2) + 'px,0) scale(' + mix(.965, 1, tc).toFixed(4) + ')';
+
+  steps.forEach((s, i) => {                          /* 01..05 settle by y=1500 */
+    const a = 1370 + i * 18;
+    const t = eOut(tr(y, a, a + 56));
+    s.style.opacity = t.toFixed(4);
+    s.style.transform = 'translate3d(' + mix(26, 0, t).toFixed(2) + 'px,0,0)';
+  });
+}
+
+/* continuous ticker: state is correct after user scroll AND after a
+   programmatic window.scrollTo() in a headless capture pass */
+let last = -1;
+(function tick(){
+  const y = window.scrollY || window.pageYOffset || 0;
+  if (y !== last){ last = y; render(y); }
+  requestAnimationFrame(tick);
+})();
+render(window.scrollY || 0);
+window.addEventListener('scroll', () => render(window.scrollY || 0), {passive:true});
+window.addEventListener('resize', () => render(window.scrollY || 0));
+window.addEventListener('load',  () => {
+  render(window.scrollY || 0);
+  const range = document.documentElement.scrollHeight - 900;
+  if (range < 2700) console.warn('[REAL-02c] scroll range too short:', range);
+});
+</script>
+</body>
+</html>

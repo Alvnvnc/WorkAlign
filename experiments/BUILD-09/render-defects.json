@@ -1,0 +1,51 @@
+{
+  "Q1": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [
+      {
+        "tag": "text",
+        "text": "3,8%",
+        "byTag": "svg",
+        "overflowPx": 50
+      },
+      {
+        "tag": "text",
+        "text": "37 default nasional",
+        "byTag": "svg",
+        "overflowPx": 108
+      }
+    ],
+    "belowFoldScope": "hero",
+    "total": 2
+  },
+  "Q2": {
+    "belowFold": [],
+    "occluded": [
+      {
+        "tag": "text",
+        "dataEl": null,
+        "text": "% karbon organik",
+        "coveredShare": 0.556,
+        "blockers": [
+          "div.hero-chip",
+          "span.metric-value"
+        ]
+      },
+      {
+        "tag": "p",
+        "dataEl": null,
+        "text": "Sampel komposit, 3 ulangan per titik, 0–",
+        "coveredShare": 0.222,
+        "blockers": [
+          "div.hero-chip",
+          "span.metric-value",
+          "span.label-13"
+        ]
+      }
+    ],
+    "clipped": [],
+    "belowFoldScope": "hero",
+    "total": 2
+  }
+}

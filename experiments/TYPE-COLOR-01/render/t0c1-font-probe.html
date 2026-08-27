@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atlas Lapangan — brief bukti pesisir</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      min-width: 320px;
+      background: var(--color-canvas);
+      color: var(--color-text-primary);
+      font-family: var(--font-body);
+      font-size: 17px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    button, input { font: inherit; }
+    .page { min-height: 100vh; }
+    .topbar {
+      height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 0 4.5vw;
+      background: var(--color-surface-high);
+      border-bottom: 1px solid var(--color-border-strong);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      background: var(--color-action-rest);
+      color: var(--color-text-on-action);
+      font: 650 12px/1 var(--font-mono);
+    }
+    .brand-copy { min-width: 0; }
+    .brand-copy strong { display: block; font-size: 13px; letter-spacing: .08em; }
+    .brand-copy span { display: block; color: var(--color-text-secondary); font-size: 11px; }
+    .top-meta { color: var(--color-text-secondary); font: 11px/1 var(--font-mono); white-space: nowrap; }
+
+    main { width: min(1320px, 91vw); margin: 0 auto; padding: 44px 0 38px; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(380px, .92fr); gap: 52px; align-items: center; }
+    .eyebrow {
+      margin: 0 0 18px;
+      color: var(--color-link);
+      font-size: 13px;
+      font-weight: 650;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 760px;
+      margin: 0 0 22px;
+      font-family: var(--font-display);
+      font-size: clamp(46px, 4.2vw, 68px);
+      font-weight: 500;
+      line-height: .98;
+      letter-spacing: -.035em;
+    }
+    .intro {
+      max-width: 620px;
+      margin: 0 0 28px;
+      color: var(--color-text-secondary);
+      font-size: 17px;
+      line-height: 1.58;
+    }
+    .intro a { color: var(--color-link); text-underline-offset: 3px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .button {
+      min-height: 46px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 20px;
+      border: 1px solid var(--color-border-strong);
+      font-size: 14px;
+      font-weight: 650;
+      text-decoration: none;
+    }
+    .button.primary { background: var(--color-action-rest); color: var(--color-text-on-action); border-color: var(--color-action-rest); }
+    .button.secondary { background: var(--color-surface-high); color: var(--color-text-primary); }
+    .button.focused { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+
+    .evidence {
+      min-width: 0;
+      background: var(--color-surface);
+      border: 1px solid var(--color-border-subtle);
+      padding: 18px;
+    }
+    .evidence-head { display: flex; justify-content: space-between; gap: 18px; align-items: start; margin-bottom: 14px; }
+    .evidence-head h2 { margin: 0; font-size: 14px; letter-spacing: .02em; }
+    .evidence-head span { color: var(--color-text-secondary); font: 10px/1.3 var(--font-mono); text-align: right; }
+    .plot { background: var(--color-plot-bg); border: 1px solid var(--color-border-subtle); padding: 10px; }
+    .plot svg { display: block; width: 100%; height: 226px; }
+    .gridline { stroke: var(--color-border-subtle); stroke-width: 1; }
+    .series { fill: none; stroke-width: 3; }
+    .series-1 { stroke: var(--color-series-1); }
+    .series-2 { stroke: var(--color-series-2); stroke-dasharray: 9 6; }
+    .series-3 { stroke: var(--color-series-3); stroke-dasharray: 2 6; stroke-linecap: round; }
+    .label-1 { fill: var(--color-series-1); }
+    .label-2 { fill: var(--color-series-2); }
+    .label-3 { fill: var(--color-series-3); }
+    .chart-label { font: 600 10px var(--font-mono); }
+
+    .metric-row { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--color-border-subtle); margin-top: 14px; }
+    .metric { min-width: 0; padding: 14px 10px 0; border-right: 1px solid var(--color-border-subtle); }
+    .metric:first-child { padding-left: 0; }
+    .metric:last-child { border-right: 0; }
+    .metric strong { display: block; font: 600 24px/1 var(--font-mono); }
+    .metric span { display: block; margin-top: 6px; color: var(--color-text-secondary); font-size: 10px; }
+
+    .status-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 34px 0 18px; }
+    .status { position: relative; min-height: 70px; padding: 14px 14px 14px 22px; border: 1px solid var(--color-border-subtle); }
+    .status::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px; }
+    .status strong { display: block; margin-bottom: 4px; font-size: 12px; }
+    .status span { display: block; font-size: 10px; opacity: .84; }
+    .status.success { background: var(--color-success-surface); color: var(--color-success-text); }
+    .status.success::before { background: var(--color-success-solid); }
+    .status.warning { background: var(--color-warning-surface); color: var(--color-warning-text); }
+    .status.warning::before { background: var(--color-warning-solid); }
+    .status.danger { background: var(--color-danger-surface); color: var(--color-danger-text); }
+    .status.danger::before { background: var(--color-danger-solid); }
+
+    .lower { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(330px, .75fr); gap: 18px; }
+    .panel { min-width: 0; background: var(--color-surface); border: 1px solid var(--color-border-subtle); }
+    .panel-title { display: flex; justify-content: space-between; gap: 16px; padding: 12px 14px; border-bottom: 1px solid var(--color-border-subtle); }
+    .panel-title h2 { margin: 0; font-size: 13px; }
+    .panel-title span { color: var(--color-text-secondary); font: 10px/1 var(--font-mono); }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 11px; }
+    th, td { padding: 9px 12px; text-align: left; border-bottom: 1px solid var(--color-border-subtle); }
+    th { background: var(--color-table-header); font: 650 10px var(--font-mono); letter-spacing: .04em; }
+    td { color: var(--color-text-secondary); }
+    td strong { color: var(--color-text-primary); }
+    tr:nth-child(even) { background: var(--color-row-zebra); }
+    tr.selected { background: var(--color-row-selected); }
+    .protocol { padding: 14px; }
+    .avatar-line { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .avatar { display: grid; place-items: center; width: 36px; height: 36px; background: var(--color-avatar-chip); color: var(--color-text-on-action); font: 650 11px var(--font-mono); }
+    .avatar-line strong { display: block; font-size: 12px; }
+    .avatar-line span { display: block; color: var(--color-text-secondary); font-size: 10px; }
+    pre { margin: 0; padding: 12px; overflow-x: auto; background: var(--color-code-surface); color: var(--color-text-primary); font: 11px/1.55 var(--font-mono); }
+    .progress { margin-top: 12px; height: 9px; background: var(--color-control-track); border: 1px solid var(--color-border-strong); }
+    .progress > span { display: block; width: 68%; height: 100%; background: var(--color-tab-active-indicator); }
+    .scrim-key { display: inline-block; margin-top: 12px; padding: 5px 8px; background: var(--color-scrim); color: var(--color-text-on-action); font: 10px var(--font-mono); }
+
+    @media (max-width: 900px) {
+      .hero, .lower { grid-template-columns: 1fr; }
+      .hero { gap: 30px; }
+      main { padding-top: 30px; }
+    }
+    @media (max-width: 560px) {
+      .topbar { height: auto; min-height: 62px; padding: 10px 14px; }
+      .brand-copy span, .top-meta { display: none; }
+      main { width: auto; margin: 0; padding: 26px 14px 30px; }
+      h1 { font-size: 44px; }
+      .metric-row, .status-grid { grid-template-columns: 1fr; }
+      .metric { padding: 12px 0; border-right: 0; border-bottom: 1px solid var(--color-border-subtle); }
+      .metric:last-child { border-bottom: 0; }
+    }
+  </style>
+<style>/* COLOR-03 arm b — generated by python3 experiments/COLOR-03/build-system.py. Do not edit by hand. */
+:root {
+  --color-canvas: #fbf1dc;
+  --color-surface: #ece4d1;
+  --color-surface-low: #ded7c6;
+  --color-surface-high: #fffaee;
+  --rgb-surface-high: 255, 250, 238;
+  --color-plot-bg: #fffaee;
+  --color-text-primary: #2c343c;
+  --rgb-text-primary: 44, 52, 60;
+  --color-text-secondary: #5a5e61;
+  --color-border-subtle: #c7c1b4;
+  --color-border-strong: #6e7171;
+  --color-action-rest: #dc4e2a;
+  --color-action-hover: #c73202;
+  --color-action-pressed: #a72800;
+  --color-text-on-action: #050e1a;
+  --color-action-disabled: #c7c1b4;
+  --color-text-disabled: #838481;
+  --color-focus: #856ae9;
+  --color-success-surface: #e0fae2;
+  --color-success-text: #00712a;
+  --color-warning-surface: #fff0d6;
+  --color-warning-text: #795700;
+  --color-danger-surface: #ffedee;
+  --color-danger-text: #c62952;
+  --color-series-1: #dc4e2a;
+  --color-series-2: #856ae9;
+  --color-series-3: #003f14;
+  --color-scrim: rgba(5, 14, 26, 0.55);
+  --color-success-solid: #009f3f;
+  --color-warning-solid: #a97b00;
+  --color-danger-solid: #db4666;
+  --color-table-header: #c7c1b4;
+  --color-row-zebra: #ded7c6;
+  --color-row-selected: #fff8f7;
+  --color-tab-active-indicator: #dc4e2a;
+  --color-link: #a72800;
+  --color-control-track: #b0ada3;
+  --color-code-surface: #c7c1b4;
+  --color-avatar-chip: #856ae9;
+  --glass-alpha: 0.72;
+}
+
+:root { --font-display: "Adwaita Sans", sans-serif; --font-body: "Adwaita Sans", sans-serif; --font-mono: "JetBrains Mono", monospace; }</style></head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" data-measure="brand-mark" data-font-role="mono">AL</div>
+        <div class="brand-copy"><strong>ATLAS LAPANGAN</strong><span>Pesisir utara · siklus 08/26</span></div>
+      </div>
+      <div class="top-meta" data-measure="top-meta" data-font-role="mono">TRANSEK 04 · 6°51′S · 109°08′E</div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow" data-measure="eyebrow" data-font-role="body">Brief bukti · pemulihan pesisir</p>
+          <h1 data-measure="headline" data-font-role="display">Garis air surut. Akar bakau mulai memegang tanah.</h1>
+          <p class="intro" data-measure="intro" data-font-role="body">Enam bulan setelah penanaman ulang, transek timur mencatat sedimen yang lebih stabil dan salinitas yang turun. Baca <a href="#ledger">ledger sampel lapangan</a> sebelum menetapkan perluasan zona.</p>
+          <div class="actions">
+            <a class="button primary" href="#ledger" data-measure="primary-action" data-font-role="body">Buka ledger sampel</a>
+            <a class="button secondary focused" href="#protocol" data-measure="secondary-action" data-font-role="body">Periksa protokol</a>
+          </div>
+        </div>
+
+        <article class="evidence">
+          <div class="evidence-head"><h2>Retensi sedimen per transek</h2><span data-measure="chart-meta" data-font-role="mono">MM / 30 HARI<br>MEDIAN 5 TITIK</span></div>
+          <div class="plot">
+            <svg viewBox="0 0 560 226" role="img" aria-labelledby="chart-title chart-desc">
+              <title id="chart-title">Retensi sedimen tiga transek</title>
+              <desc id="chart-desc">Tiga seri diberi label langsung dan pola solid, dashed, serta dotted.</desc>
+              <g aria-hidden="true">
+                <line class="gridline" x1="34" y1="36" x2="530" y2="36"/>
+                <line class="gridline" x1="34" y1="94" x2="530" y2="94"/>
+                <line class="gridline" x1="34" y1="152" x2="530" y2="152"/>
+              </g>
+              <polyline class="series series-1" points="34,164 116,149 198,128 280,103 362,82 444,64 530,53"/>
+              <polyline class="series series-2" points="34,177 116,169 198,153 280,141 362,121 444,113 530,101"/>
+              <polyline class="series series-3" points="34,184 116,181 198,175 280,168 362,157 444,151 530,145"/>
+              <text class="chart-label label-1" x="394" y="53">TIMUR — SOLID</text>
+              <text class="chart-label label-2" x="382" y="100">TENGAH -- DASHED</text>
+              <text class="chart-label label-3" x="372" y="143">BARAT · DOTTED</text>
+            </svg>
+          </div>
+          <div class="metric-row">
+            <div class="metric"><strong data-measure="metric-1" data-font-role="mono">+18.4</strong><span>mm sedimen tertahan</span></div>
+            <div class="metric"><strong data-measure="metric-2" data-font-role="mono">−2.1</strong><span>ppt salinitas median</span></div>
+            <div class="metric"><strong data-measure="metric-3" data-font-role="mono">87%</strong><span>bibit bertahan hidup</span></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="status-grid" aria-label="Status lapangan">
+        <article class="status success"><strong>Transek timur stabil</strong><span>Akar jangkar terlihat pada 14 dari 16 titik.</span></article>
+        <article class="status warning"><strong>Saluran tengah diawasi</strong><span>Arus puncak masih melewati batas plot.</span></article>
+        <article class="status danger"><strong>Patok barat bergeser</strong><span>Dua patok perlu dipasang ulang sebelum pasang.</span></article>
+      </section>
+
+      <section class="lower">
+        <article class="panel" id="ledger">
+          <div class="panel-title"><h2>Ledger sampel lapangan</h2><span>DIKUNCI · 11 AGT 2026</span></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Titik</th><th>Substrat</th><th>Salinitas</th><th>Retensi</th><th>Vonis</th></tr></thead>
+              <tbody>
+                <tr><td><strong>T-04A</strong></td><td>Lumpur halus</td><td>18.2 ppt</td><td>+21.0 mm</td><td>Stabil</td></tr>
+                <tr class="selected"><td><strong>T-04B</strong></td><td>Pasir berlumpur</td><td>19.1 ppt</td><td>+18.4 mm</td><td>Periksa akar</td></tr>
+                <tr><td><strong>T-04C</strong></td><td>Lumpur organik</td><td>17.8 ppt</td><td>+20.2 mm</td><td>Stabil</td></tr>
+                <tr><td><strong>T-04D</strong></td><td>Pasir halus</td><td>21.4 ppt</td><td>+9.6 mm</td><td>Diawasi</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <aside class="panel" id="protocol">
+          <div class="panel-title"><h2>Jejak protokol</h2><span>QA / FIELD-2</span></div>
+          <div class="protocol">
+            <div class="avatar-line"><div class="avatar" data-measure="avatar" data-font-role="mono">NA</div><div><strong>Nadia Arum</strong><span>Koordinator pengukuran pesisir</span></div></div>
+            <pre data-measure="code" data-font-role="mono"><code>$ atlas sample verify T-04B
+depth=30cm  quorum=5/5
+status=FIELD_REVIEW</code></pre>
+            <div class="progress" aria-label="Kelengkapan verifikasi 68 persen"><span></span></div>
+            <span class="scrim-key">CHAIN OF CUSTODY · VERIFIED</span>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

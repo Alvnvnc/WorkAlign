@@ -1,0 +1,185 @@
+{
+ "_apa": "kuitansi build lengan PADAT-01",
+ "_sumber": "runs/K/index.html",
+ "_sumber_sha256": "73e25712e7f2a712a3533a0e8cef3288c9cac0ef3f87712ec138c17f5a1048c4",
+ "_protocol_sha256": "0b4ba1d96ae10b19c4b3231d6cc77b81d023a81454fb9b39225a660c9410440d",
+ "lengan": {
+  "A2": {
+   "dimensi": "ukuran metadata dan anotasi",
+   "jumlah_substitusi": 12,
+   "substitusi": [
+    {
+     "catatan": "sesuai §2",
+     "kemunculan": 1,
+     "dari": ".sheet-sub{font-size:12.5px",
+     "ke": ".sheet-sub{font-size:14px"
+    },
+    {
+     "catatan": "sesuai §2",
+     "kemunculan": 1,
+     "dari": ".prov{font-size:11.5px",
+     "ke": ".prov{font-size:13px"
+    },
+    {
+     "catatan": "sesuai §2",
+     "kemunculan": 1,
+     "dari": ".read{font-size:12.5px",
+     "ke": ".read{font-size:14.5px"
+    },
+    {
+     "catatan": "K-khusus, delta kelas read",
+     "kemunculan": 1,
+     "dari": ".read .unit{font-size:12px",
+     "ke": ".read .unit{font-size:14px"
+    },
+    {
+     "catatan": "sesuai §2",
+     "kemunculan": 1,
+     "dari": "footer{border-top:1px solid var(--line);padding:22px 0 40px;",
+     "ke": "footer{border-top:1px solid var(--line);padding:22px 0 40px;"
+    },
+    {
+     "catatan": "K-khusus, delta kelas prov",
+     "kemunculan": 1,
+     "dari": "thead th{font-size:11.5px",
+     "ke": "thead th{font-size:13px"
+    },
+    {
+     "catatan": "K-khusus, badge",
+     "kemunculan": 1,
+     "dari": ".spec{margin-left:auto;font:600 10.5px/1 system-ui",
+     "ke": ".spec{margin-left:auto;font:600 11.5px/1 system-ui"
+    },
+    {
+     "catatan": "label pita mutu",
+     "kemunculan": 5,
+     "dari": "y=\"66\" font-size=\"12\"",
+     "ke": "y=\"66\" font-size=\"14\""
+    },
+    {
+     "catatan": "label sumbu",
+     "kemunculan": 6,
+     "dari": "y=\"98\" font-size=\"11\"",
+     "ke": "y=\"98\" font-size=\"13\""
+    },
+    {
+     "catatan": "label penanda lot",
+     "kemunculan": 1,
+     "dari": "y=\"24\" font-size=\"12.5\"",
+     "ke": "y=\"24\" font-size=\"13.5\""
+    },
+    {
+     "catatan": "label penanda proyeksi",
+     "kemunculan": 1,
+     "dari": "y=\"118\" font-size=\"12\"",
+     "ke": "y=\"118\" font-size=\"14\""
+    },
+    {
+     "catatan": "catatan di luar bagan",
+     "kemunculan": 1,
+     "dari": "y=\"142\" font-size=\"11\"",
+     "ke": "y=\"142\" font-size=\"13\""
+    }
+   ],
+   "sha256": "2bb15f4d6340faf7e80b4ee0a4d80aed4188563e5a9551b8091222724eb77dff"
+  },
+  "A3": {
+   "dimensi": "jarak antar-bagian dan pemisahan blok pendukung",
+   "jumlah_substitusi": 8,
+   "substitusi": [
+    {
+     "catatan": "sesuai §2",
+     "kemunculan": 1,
+     "dari": ".sheet{margin-top:34px",
+     "ke": ".sheet{margin-top:52px"
+    },
+    {
+     "catatan": "sesuai §2",
+     "kemunculan": 1,
+     "dari": ".friction{margin-top:44px",
+     "ke": ".friction{margin-top:72px"
+    },
+    {
+     "catatan": "sesuai §2",
+     "kemunculan": 1,
+     "dari": ".act{display:flex;align-items:center;gap:18px;margin:34px 0 ",
+     "ke": ".act{display:flex;align-items:center;gap:18px;margin:48px 0 "
+    },
+    {
+     "catatan": "sesuai §2",
+     "kemunculan": 1,
+     "dari": ".sheet-head{display:flex;align-items:baseline;gap:14px;paddi",
+     "ke": ".sheet-head{display:flex;align-items:baseline;gap:14px;paddi"
+    },
+    {
+     "catatan": "sesuai §2",
+     "kemunculan": 1,
+     "dari": ".sheet-foot{display:flex;gap:34px;padding:15px 22px;",
+     "ke": ".sheet-foot{display:flex;gap:34px;padding:22px 26px;"
+    },
+    {
+     "catatan": "eks-A1, lihat AMANDEMEN 1",
+     "kemunculan": 1,
+     "dari": ".band{display:flex;margin-top:34px;border-top:1px solid var(",
+     "ke": ".scene{margin-top:96px;padding-top:40px;border-top:1px solid"
+    },
+    {
+     "catatan": "pembungkus scene",
+     "kemunculan": 1,
+     "dari": "  <div class=\"band\">",
+     "ke": "  <div class=\"scene\"><div class=\"band\">"
+    },
+    {
+     "catatan": "penutup scene",
+     "kemunculan": 1,
+     "dari": "  </div>\n\n  <div class=\"friction\">",
+     "ke": "  </div></div>\n\n  <div class=\"friction\">"
+    }
+   ],
+   "sha256": "3643394b5881f05edcd60f0ad0276fae09bf238a5797471769e3cc7847f6dadf"
+  },
+  "A4": {
+   "dimensi": "ukuran tipe dasar dan lebar measure",
+   "jumlah_substitusi": 6,
+   "substitusi": [
+    {
+     "catatan": "sesuai §2",
+     "kemunculan": 1,
+     "dari": "font:15px/1.55 system-ui",
+     "ke": "font:16px/1.55 system-ui"
+    },
+    {
+     "catatan": "sesuai §2",
+     "kemunculan": 1,
+     "dari": "h1{font:600 40px/1.16 Georgia",
+     "ke": "h1{font:600 46px/1.16 Georgia"
+    },
+    {
+     "catatan": "sesuai §2",
+     "kemunculan": 1,
+     "dari": ".lede{margin-top:16px;font-size:17px",
+     "ke": ".lede{margin-top:16px;font-size:19px"
+    },
+    {
+     "catatan": "sesuai §2",
+     "kemunculan": 1,
+     "dari": ".nav-links{display:flex;gap:26px;font-size:13.5px",
+     "ke": ".nav-links{display:flex;gap:26px;font-size:14px"
+    },
+    {
+     "catatan": "sesuai §2",
+     "kemunculan": 1,
+     "dari": ".nav-cta{margin-left:auto;font-size:13.5px",
+     "ke": ".nav-cta{margin-left:auto;font-size:14px"
+    },
+    {
+     "catatan": "sesuai §2",
+     "kemunculan": 1,
+     "dari": ".wrap{max-width:1280px",
+     "ke": ".wrap{max-width:1180px"
+    }
+   ],
+   "sha256": "a72b5502f2f33503b6ca2cdc7f8bd15f5cb918a2370ae463eac19493e8e5a636"
+  }
+ }
+}

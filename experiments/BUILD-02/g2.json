@@ -1,0 +1,346 @@
+{
+  "REFERENSI (kontrol)": [
+    [
+      "R1",
+      "OK",
+      "section",
+      "pemusatan vertikal DIHITUNG oleh <section>",
+      ""
+    ]
+  ],
+  "HERO-01/D0": [
+    [
+      "R2",
+      "TINGGI",
+      "heading",
+      "<br> paksa TANPA max-width cadangan",
+      "jumlah baris bergantung penuh pada teks saat ini"
+    ],
+    [
+      "R4",
+      "SEDANG",
+      "heading",
+      "tanpa max-width",
+      "lebar mengikuti container, bukan aturan desain"
+    ],
+    [
+      "R1",
+      "OK",
+      "container",
+      "pemusatan vertikal DIHITUNG oleh <container>",
+      ""
+    ]
+  ],
+  "HERO-01/D1": [
+    [
+      "R1",
+      "TINGGI",
+      "container",
+      "offset vertikal DIPAKU (163px), tak ada pemusatan di rantai",
+      "angka itu persis offset pemusatan vertikal = (720 − 394) / 2; hanya benar pada satu tinggi konten"
+    ],
+    [
+      "R2",
+      "TINGGI",
+      "heading",
+      "<br> paksa TANPA max-width cadangan",
+      "jumlah baris bergantung penuh pada teks saat ini"
+    ],
+    [
+      "R4",
+      "SEDANG",
+      "heading",
+      "tanpa max-width",
+      "lebar mengikuti container, bukan aturan desain"
+    ]
+  ],
+  "HERO-01/D2": [
+    [
+      "R1",
+      "OK",
+      "section",
+      "pemusatan vertikal DIHITUNG oleh <section>",
+      ""
+    ]
+  ],
+  "HERO-01b/D0b": [
+    [
+      "R2",
+      "TINGGI",
+      "heading",
+      "<br> paksa TANPA max-width cadangan",
+      "jumlah baris bergantung penuh pada teks saat ini"
+    ],
+    [
+      "R4",
+      "SEDANG",
+      "heading",
+      "tanpa max-width",
+      "lebar mengikuti container, bukan aturan desain"
+    ],
+    [
+      "R1",
+      "OK",
+      "section",
+      "pemusatan vertikal DIHITUNG oleh <section>",
+      ""
+    ]
+  ],
+  "HERO-01b/D1b": [
+    [
+      "R1",
+      "TINGGI",
+      "eyebrow (anak pertama)",
+      "offset vertikal DIPAKU (164px), tak ada pemusatan di rantai",
+      "hanya benar pada satu tinggi konten"
+    ],
+    [
+      "R2",
+      "TINGGI",
+      "heading",
+      "<br> paksa TANPA max-width cadangan",
+      "jumlah baris bergantung penuh pada teks saat ini"
+    ],
+    [
+      "R4",
+      "SEDANG",
+      "heading",
+      "tanpa max-width",
+      "lebar mengikuti container, bukan aturan desain"
+    ]
+  ],
+  "HERO-01L/A0": [
+    [
+      "R2",
+      "TINGGI",
+      "heading",
+      "<br> paksa TANPA max-width cadangan",
+      "jumlah baris bergantung penuh pada teks saat ini"
+    ],
+    [
+      "R4",
+      "SEDANG",
+      "heading",
+      "tanpa max-width",
+      "lebar mengikuti container, bukan aturan desain"
+    ],
+    [
+      "R1",
+      "OK",
+      "section",
+      "pemusatan vertikal DIHITUNG oleh <section>",
+      ""
+    ]
+  ],
+  "HERO-01L/A1": [
+    [
+      "R2",
+      "TINGGI",
+      "heading",
+      "<br> paksa TANPA max-width cadangan",
+      "jumlah baris bergantung penuh pada teks saat ini"
+    ],
+    [
+      "R4",
+      "SEDANG",
+      "heading",
+      "tanpa max-width",
+      "lebar mengikuti container, bukan aturan desain"
+    ],
+    [
+      "R1",
+      "OK",
+      "section",
+      "pemusatan vertikal DIHITUNG oleh <section>",
+      ""
+    ]
+  ],
+  "HERO-01L/A2": [
+    [
+      "R2",
+      "TINGGI",
+      "heading",
+      "<br> paksa TANPA max-width cadangan",
+      "jumlah baris bergantung penuh pada teks saat ini"
+    ],
+    [
+      "R4",
+      "SEDANG",
+      "heading",
+      "tanpa max-width",
+      "lebar mengikuti container, bukan aturan desain"
+    ],
+    [
+      "R1",
+      "OK",
+      "section",
+      "pemusatan vertikal DIHITUNG oleh <section>",
+      ""
+    ]
+  ],
+  "HERO-01L/B0": [
+    [
+      "R1",
+      "TINGGI",
+      "eyebrow (anak pertama)",
+      "offset vertikal DIPAKU (164px), tak ada pemusatan di rantai",
+      "hanya benar pada satu tinggi konten"
+    ],
+    [
+      "R2",
+      "TINGGI",
+      "heading",
+      "<br> paksa TANPA max-width cadangan",
+      "jumlah baris bergantung penuh pada teks saat ini"
+    ],
+    [
+      "R4",
+      "SEDANG",
+      "heading",
+      "tanpa max-width",
+      "lebar mengikuti container, bukan aturan desain"
+    ]
+  ],
+  "HERO-01L/B1": [
+    [
+      "R1",
+      "TINGGI",
+      "eyebrow (anak pertama)",
+      "offset vertikal DIPAKU (163px), tak ada pemusatan di rantai",
+      "angka itu persis offset pemusatan vertikal = (720 − 394) / 2; hanya benar pada satu tinggi konten"
+    ],
+    [
+      "R2",
+      "TINGGI",
+      "heading",
+      "<br> paksa TANPA max-width cadangan",
+      "jumlah baris bergantung penuh pada teks saat ini"
+    ],
+    [
+      "R3",
+      "TINGGI",
+      "heading",
+      "whitespace-nowrap",
+      "blok teks tidak akan pernah membungkus"
+    ],
+    [
+      "R4",
+      "SEDANG",
+      "heading",
+      "tanpa max-width",
+      "lebar mengikuti container, bukan aturan desain"
+    ]
+  ],
+  "HERO-01L/B2": [
+    [
+      "R1",
+      "TINGGI",
+      "eyebrow (anak pertama)",
+      "offset vertikal DIPAKU (163px), tak ada pemusatan di rantai",
+      "angka itu persis offset pemusatan vertikal = (720 − 394) / 2; hanya benar pada satu tinggi konten"
+    ],
+    [
+      "R2",
+      "TINGGI",
+      "heading",
+      "<br> paksa TANPA max-width cadangan",
+      "jumlah baris bergantung penuh pada teks saat ini"
+    ],
+    [
+      "R3",
+      "TINGGI",
+      "heading",
+      "whitespace-nowrap",
+      "blok teks tidak akan pernah membungkus"
+    ],
+    [
+      "R4",
+      "SEDANG",
+      "heading",
+      "tanpa max-width",
+      "lebar mengikuti container, bukan aturan desain"
+    ]
+  ],
+  "BUILD-02/N1": [
+    [
+      "R1",
+      "SEDANG",
+      "container",
+      "pemusatan vertikal DIHITUNG oleh <container> (+offset 190px pada container, saling melengkapi)",
+      "campuran pemusatan dan offset paku: periksa mana yang menentukan"
+    ]
+  ],
+  "BUILD-02/N2": [
+    [
+      "R1",
+      "SEDANG",
+      "container",
+      "pemusatan vertikal DIHITUNG oleh <container> (+offset 128px pada container, saling melengkapi)",
+      "campuran pemusatan dan offset paku: periksa mana yang menentukan"
+    ]
+  ],
+  "BUILD-02/N3": [
+    [
+      "R1",
+      "SEDANG",
+      "container",
+      "pemusatan vertikal DIHITUNG oleh <container> (+offset 104px pada container, saling melengkapi)",
+      "campuran pemusatan dan offset paku: periksa mana yang menentukan"
+    ],
+    [
+      "R4",
+      "SEDANG",
+      "heading",
+      "tanpa max-width",
+      "lebar mengikuti container, bukan aturan desain"
+    ]
+  ],
+  "BUILD-02/R1": [
+    [
+      "R1",
+      "SEDANG",
+      "section",
+      "pemusatan vertikal DIHITUNG oleh <section> (+offset 78px pada section, saling melengkapi)",
+      "campuran pemusatan dan offset paku: periksa mana yang menentukan"
+    ],
+    [
+      "R4",
+      "SEDANG",
+      "heading",
+      "tanpa max-width",
+      "lebar mengikuti container, bukan aturan desain"
+    ]
+  ],
+  "BUILD-02/R2": [
+    [
+      "R1",
+      "SEDANG",
+      "section",
+      "pemusatan vertikal DIHITUNG oleh <section> (+offset 78px pada section, saling melengkapi)",
+      "campuran pemusatan dan offset paku: periksa mana yang menentukan"
+    ],
+    [
+      "R4",
+      "SEDANG",
+      "heading",
+      "tanpa max-width",
+      "lebar mengikuti container, bukan aturan desain"
+    ]
+  ],
+  "BUILD-02/R3": [
+    [
+      "R4",
+      "SEDANG",
+      "heading",
+      "tanpa max-width",
+      "lebar mengikuti container, bukan aturan desain"
+    ],
+    [
+      "R1",
+      "OK",
+      "section",
+      "pemusatan vertikal DIHITUNG oleh <section>",
+      ""
+    ]
+  ]
+}

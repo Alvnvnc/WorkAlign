@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rimbun — pemantauan karbon tanah</title>
+<style>
+/* v2 — identik dengan v1 pada SETIAP nilai sistem desain (ukuran, tracking,
+   tangga spasi 6, radius, warna, measure). Yang berubah hanya KOMPOSISI:
+   separuh kanan v1 kosong. Kalau G4 tetap 4/4-4/4 tanpa bergerak sedikit pun,
+   itu bukan pujian untuk halaman ini — itu bukti gerbangnya buta terhadap
+   komposisi. Lihat BUILD-01/results.md. */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --ground: rgb(243, 240, 233);
+  --ink:    rgb(28, 35, 30);
+  --muted:  rgb(106, 112, 102);
+  --accent: rgb(176, 74, 30);
+  --hair:   rgba(28, 35, 30, 0.14);
+}
+
+html, body { background: var(--ground); }
+
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+[data-el="section"] {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 78px;
+  padding-bottom: 78px;
+}
+
+[data-el="container"] {
+  width: 100%;
+  max-width: 1128px;
+  margin: 0 auto;
+  padding-left: 78px;
+  padding-right: 78px;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 348px;
+  gap: 54px;
+  align-items: center;
+  margin-bottom: 78px;
+}
+
+[data-el="eyebrow"] {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 24px;
+}
+.dot { width: 6px; height: 6px; border-radius: 999px; background: var(--accent); }
+
+[data-el="heading"] {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 52px;
+  line-height: 58px;
+  letter-spacing: -0.035em;
+  font-weight: 400;
+  color: var(--ink);
+  max-width: 570px;   /* batas milik heading sendiri, bukan warisan kolom grid (F41) */
+  margin-bottom: 30px;
+}
+
+[data-el="description"] {
+  font-size: 17px;
+  line-height: 28px;
+  letter-spacing: 0;
+  color: var(--muted);
+  max-width: 420px;   /* measure.descriptionMaxWidth (F13) */
+  margin-bottom: 42px;
+}
+
+[data-el="button-group"] {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+[data-el="primary-cta"] {
+  font-size: 17px; line-height: 24px; letter-spacing: 0;
+  color: var(--ground); background: var(--accent);
+  padding: 12px 30px; border-radius: 5px;
+  text-decoration: none; display: inline-block;
+}
+
+[data-el="secondary-cta"] {
+  font-size: 17px; line-height: 24px; letter-spacing: 0;
+  color: var(--ink);
+  padding-top: 12px; padding-bottom: 12px;
+  border-bottom: 1px solid var(--ink);
+  text-decoration: none; display: inline-block;
+}
+
+/* ---- panel inti tanah: mengisi separuh kanan dengan isi produk, bukan hiasan ---- */
+.core {
+  background: rgba(28, 35, 30, 0.04);
+  border-radius: 5px;
+  padding: 30px;
+}
+.core-title {
+  font-size: 13px; line-height: 18px; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--muted);
+  margin-bottom: 24px;
+}
+.stratum { margin-bottom: 18px; }
+.stratum:last-child { margin-bottom: 0; }
+.stratum-head {
+  display: flex; justify-content: space-between; align-items: baseline;
+  margin-bottom: 6px;
+}
+.stratum-depth {
+  font-size: 13px; line-height: 18px; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--muted);
+}
+.stratum-value {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px; line-height: 24px; letter-spacing: 0;
+  color: var(--ink);
+}
+.bar { height: 6px; background: rgba(28, 35, 30, 0.10); }
+.bar span { display: block; height: 6px; background: rgba(28, 35, 30, 0.42); }
+.bar.is-measured span { background: var(--accent); }
+.core-note {
+  font-size: 13px; line-height: 18px; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--muted);
+  border-top: 1px solid var(--hair);
+  padding-top: 18px;
+  margin-top: 24px;
+}
+
+[data-el="metadata"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 78px;
+  border-top: 1px solid var(--hair);
+  padding-top: 30px;
+}
+.metric-value {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 26px; line-height: 30px; letter-spacing: -0.015em;
+  color: var(--ink); margin-bottom: 6px;
+}
+.metric-label {
+  font-size: 13px; line-height: 18px; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--muted);
+}
+</style>
+</head>
+<body>
+<section data-el="section">
+  <div data-el="container">
+
+    <div class="top">
+      <div>
+        <p data-el="eyebrow"><span class="dot"></span>Pengukuran lapangan</p>
+
+        <h1 data-el="heading">Karbon tanah yang diukur, bukan diperkirakan.</h1>
+
+        <p data-el="description">Kami mengukur karbon tanah di lahan rakyat lewat sampel inti dan uji laboratorium, bukan estimasi model. Tiap petak membawa jejak ukur yang bisa ditelusuri sebelum satu kredit pun terbit.</p>
+
+        <div data-el="button-group">
+          <a data-el="primary-cta" href="#">Ajukan lahan</a>
+          <a data-el="secondary-cta" href="#">Baca metodologinya</a>
+        </div>
+      </div>
+
+      <div class="core">
+        <div class="core-title">Profil inti &middot; petak B&#8209;114</div>
+
+        <div class="stratum">
+          <div class="stratum-head">
+            <span class="stratum-depth">0&ndash;30 cm</span>
+            <span class="stratum-value">34,2 t/ha</span>
+          </div>
+          <div class="bar is-measured"><span style="width: 78%"></span></div>
+        </div>
+
+        <div class="stratum">
+          <div class="stratum-head">
+            <span class="stratum-depth">30&ndash;60 cm</span>
+            <span class="stratum-value">19,6 t/ha</span>
+          </div>
+          <div class="bar"><span style="width: 45%"></span></div>
+        </div>
+
+        <div class="stratum">
+          <div class="stratum-head">
+            <span class="stratum-depth">60&ndash;100 cm</span>
+            <span class="stratum-value">11,3 t/ha</span>
+          </div>
+          <div class="bar"><span style="width: 26%"></span></div>
+        </div>
+
+        <div class="core-note">12 Mei &middot; lab Bogor &middot; n=3</div>
+      </div>
+    </div>
+
+    <div data-el="metadata">
+      <div>
+        <div class="metric-value">12.480</div>
+        <div class="metric-label">Petak terverifikasi</div>
+      </div>
+      <div>
+        <div class="metric-value">&plusmn;4,1%</div>
+        <div class="metric-label">Selang keyakinan lapangan</div>
+      </div>
+      <div>
+        <div class="metric-value">9</div>
+        <div class="metric-label">Kabupaten</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+</body>
+</html>

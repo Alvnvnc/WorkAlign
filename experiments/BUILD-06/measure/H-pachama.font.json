@@ -1,0 +1,31 @@
+{
+  "display": {
+    "family": "Telegraf Bold",
+    "stack": "\"Telegraf Bold\", \"Telegraf Bold Placeholder\", sans-serif",
+    "generic": "sans-serif",
+    "size": 72,
+    "widthDeclared": 1337.41,
+    "widthGeneric": 1196.42,
+    "deltaPx": 140.98,
+    "distinct": true,
+    "sample": "Go from climate goal to climate action."
+  },
+  "body": {
+    "family": "Inter",
+    "stack": "Inter, sans-serif",
+    "generic": "sans-serif",
+    "size": 18,
+    "widthDeclared": 522.83,
+    "widthGeneric": 489.77,
+    "deltaPx": 33.06,
+    "distinct": true,
+    "sample": "Our team of 70+ scientists can advise yo"
+  },
+  "displayNamed": true,
+  "displayChosen": true,
+  "bodyNamed": true,
+  "bodyChosen": true,
+  "distinctAreaShare": 0.9959,
+  "textElements": 109,
+  "label": "H-pachama"
+}

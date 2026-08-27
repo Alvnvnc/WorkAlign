@@ -1,0 +1,77 @@
+{
+ "_apa": "Audit proporsi pasca-data LANTAI-03 — DESKRIPTIF, tidak mengubah vonis §4",
+ "_sumber": "decision.json (dibuat analyze-lantai3.py, di-hash sebelum vonis)",
+ "_null": "lemparan koin adil (0,5) — null yang paling murah hati kepada alat ini",
+ "proporsi": {
+  "J_gabungan_3_sesi": {
+   "nama": "jauh",
+   "modus": "EXPERT-PAIR-02/runs/B2-K/index.html",
+   "k": 7,
+   "n": 9,
+   "proporsi": 0.7778,
+   "CI95_wilson": [
+    0.4526,
+    0.9368
+   ],
+   "p_dua_sisi_koin": 0.179688,
+   "per_sesi": {
+    "hari1": "4/6",
+    "LANTAI-03": "3/3"
+   },
+   "modus_cocok_dengan_hari1": true
+  },
+  "D_gabungan_3_sesi": {
+   "nama": "dekat",
+   "modus": "EXPERT-PAIR-03/runs/G-K/index.html",
+   "k": 6,
+   "n": 9,
+   "proporsi": 0.6667,
+   "CI95_wilson": [
+    0.3542,
+    0.8794
+   ],
+   "p_dua_sisi_koin": 0.507812,
+   "per_sesi": {
+    "hari1": "5/6",
+    "LANTAI-03": "2/3"
+   },
+   "modus_cocok_dengan_hari1": false
+  },
+  "I_sisi_gabungan": {
+   "nama": "identik (bias posisi)",
+   "k": 6,
+   "n": 12,
+   "proporsi": 0.5,
+   "CI95_wilson": [
+    0.2538,
+    0.7462
+   ],
+   "p_dua_sisi_koin": 1.0,
+   "sisi": {
+    "A": 6,
+    "B": 6
+   }
+  },
+  "laju_kecocokan_penyajian": {
+   "nama": "penyajian yang menunjuk modus gabungan pasangannya",
+   "k": 13,
+   "n": 18,
+   "proporsi": 0.7222,
+   "CI95_wilson": [
+    0.4913,
+    0.875
+   ],
+   "_catatan": "BUKAN sampel bebas: penyajian dalam satu sesi berbagi kesempatan, urutan, dan kelelahan; modus pembandingnya diturunkan dari data yang sama. CI ini optimistis menurut konstruksi."
+  }
+ },
+ "_peluang_kesepakatan_modus_kebetulan": {
+  "dua_sesi": 0.5,
+  "tiga_sesi": 0.25,
+  "_arti": "Kesepakatan modus antar-sesi punya lantai kebetulan yang tinggi; ia bendera, bukan bukti."
+ },
+ "_kesimpulan_yang_boleh": [
+  "Setiap CI 95% di berkas ini memuat 0,5. Tidak satu pun proporsi di sini memisahkan diri dari lemparan koin pada n yang ada.",
+  "Yang memisahkan J dari D BUKAN angka-angka ini melainkan sel §4 yang dikunci sebelum data: modus J bertahan antar-hari, modus D berbalik.",
+  "Arah kontaminasi §5 tetap berlaku: stabil = bukti LEMAH (ingatan membantu), tidak stabil = bukti KUAT (ia melawan ingatan)."
+ ]
+}

@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgb(243, 240, 233)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH Karbon di bawah tanah kebun rakyat, kini terukur. Rimbun memasang sensor dan mengambil sampel ta"
+  },
+  "container": {
+    "box": {
+      "x": 340,
+      "y": 195,
+      "width": 760,
+      "height": 510
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH Karbon di bawah tanah kebun rakyat, kini terukur. Rimbun memasang sensor dan mengambil sampel ta"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 340,
+      "y": 195,
+      "width": 256,
+      "height": 32
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "lineHeight": "18.2px",
+      "color": "rgb(176, 74, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(176, 74, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH"
+  },
+  "heading": {
+    "box": {
+      "x": 340,
+      "y": 251,
+      "width": 760,
+      "height": 112
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "700",
+      "lineHeight": "56.16px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Karbon di bawah tanah kebun rakyat, kini terukur."
+  },
+  "description": {
+    "box": {
+      "x": 340,
+      "y": 388,
+      "width": 420,
+      "height": 79
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun memasang sensor dan mengambil sampel tanah kebun rakyat, lalu memverifikasi datanya secara independen untuk pasar"
+  },
+  "button-group": {
+    "box": {
+      "x": 340,
+      "y": 509,
+      "width": 469,
+      "height": 62
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan Survei Tanah Lihat Cara Kerja"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 340,
+      "y": 509,
+      "width": 258,
+      "height": 62
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "23.8px",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(176, 74, 30)",
+      "borderRadius": "5px",
+      "border": "1px solid rgb(176, 74, 30)",
+      "textAlign": "center"
+    },
+    "text": "Jadwalkan Survei Tanah"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 616,
+      "y": 509,
+      "width": 192,
+      "height": 62
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "23.8px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "5px",
+      "border": "1px solid rgb(28, 35, 30)",
+      "textAlign": "center"
+    },
+    "text": "Lihat Cara Kerja"
+  },
+  "metadata": {
+    "box": {
+      "x": 340,
+      "y": 624,
+      "width": 760,
+      "height": 80
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "12.400 ha KEBUN TERPANTAU 1.850 PETANI MITRA ±0,3 tC/ha PRESISI PENGUKURAN"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

@@ -1,0 +1,55 @@
+{
+ "_apa": "kuitansi board LANTAI-03 — sengaja TANPA pemetaan kode ke pasangan",
+ "_benih_rumus": "sha256(\"LANTAI-03|\" + sha256(protocol.md))",
+ "_benih": "2fc153cfb757b847cfe70f847b873755a52e478804abc33011dec3d221918208",
+ "jumlah_perbandingan": 10,
+ "kode": [
+  [
+   "1A",
+   "1B"
+  ],
+  [
+   "2A",
+   "2B"
+  ],
+  [
+   "3A",
+   "3B"
+  ],
+  [
+   "4A",
+   "4B"
+  ],
+  [
+   "5A",
+   "5B"
+  ],
+  [
+   "6A",
+   "6B"
+  ],
+  [
+   "7A",
+   "7B"
+  ],
+  [
+   "8A",
+   "8B"
+  ],
+  [
+   "9A",
+   "9B"
+  ],
+  [
+   "10A",
+   "10B"
+  ]
+ ],
+ "ukuran_kartu_seragam_bita": 16000,
+ "protocol_sha256": "8416bfb4e785af2a6c1f293cf2b24504458139cb3421945d81c40af40458e37d",
+ "generator_sha256": "86d2a109f457e082bfca68532d6b032dbac6075f7abb49da203c9892a44c938e",
+ "analyzer_sha256_sebelum_vonis": "f3d31fb02b1c012317836e0f680e745e95166c637b862125e6c839840cc2f9a8",
+ "jurnal_sha256": "a31e7b8dc0fb849a7ad373bd3131f38a38fd0b3b17909ac9b326e7b436147050",
+ "board_sha256": "9ba31148b30cd1e5d0b38a5808b52e6d90e0acbed3dd8efde3c4add1c51dea25",
+ "_catatan": "Pasangan mana yang identik, jauh, atau dekat DISENGAJA tidak ada di berkas ini. analyzer_sha256_sebelum_vonis membuktikan skrip analisis sudah ada sebelum satu jawaban masuk."
+}

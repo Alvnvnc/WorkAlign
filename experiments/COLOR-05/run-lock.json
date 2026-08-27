@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "phase": "run-locked-before-graph-a",
+  "locked_at": "2026-08-10T15:28:53.345Z",
+  "command": "node experiments/COLOR-05/freeze-run.js",
+  "freezer_sha256": "4639d546e27b2fe57e14ef53e1ee5437ab4a50e1644efbaf99bdbc76f059acac",
+  "frozen_files_sha256": {
+    "experiments/COLOR-05/pre-run-lock.json": "43f9dab7ba3defc076807979ed7c9116891be66d9062389af8a02ef711790d49",
+    "experiments/COLOR-05/protocol.md": "9515721f2b6cc5900427cb4ff311baa9a659b904ab522f0385b4fd3a9ceaf6fd",
+    "experiments/COLOR-05/solver-spec.json": "d2269d70938dd2e81333d43f6f1148a97750575e2aa739b22df9318078105df9",
+    "experiments/COLOR-05/freeze-inputs.js": "adaa05730392e3346f2285d4b83f3365e2baeda27d627a2b41ba1ea3c56e03ec"
+  },
+  "pre_run_lock_sha256": "43f9dab7ba3defc076807979ed7c9116891be66d9062389af8a02ef711790d49",
+  "outputs_absent_at_lock": {
+    "graph_a": true,
+    "graph_b": true,
+    "arm_g": true,
+    "train_receipt": true,
+    "eval_receipt": true
+  },
+  "predictions": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5"
+  ],
+  "post_lock_rule": "Any bug or frozen-file drift aborts COLOR-05; no in-run repair."
+}

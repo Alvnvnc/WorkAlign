@@ -1,0 +1,132 @@
+{
+  "_note": "UNPIN-01 — G6. Pita referensi H 0,1191–0,2452; ambang G6 0,1191. RF (median 0,0833) disertakan sebagai kontrol yang sudah terukur.",
+  "samples": [
+    {
+      "label": "H-alethia",
+      "png": "../VIS-01/capture/hero/H-alethia.png"
+    },
+    {
+      "label": "H-pachama",
+      "png": "../VIS-01/capture/hero/H-pachama.png"
+    },
+    {
+      "label": "H-watershed",
+      "png": "../VIS-01/capture/hero/H-watershed.png"
+    },
+    {
+      "label": "N1",
+      "png": "../BUILD-03/measure/N1.png"
+    },
+    {
+      "label": "N2",
+      "png": "../BUILD-03/measure/N2.png"
+    },
+    {
+      "label": "N3",
+      "png": "../BUILD-03/measure/N3.png"
+    },
+    {
+      "label": "N4",
+      "png": "../BUILD-03/runs/N4/render.png"
+    },
+    {
+      "label": "N5",
+      "png": "../BUILD-03/runs/N5/render.png"
+    },
+    {
+      "label": "RF1",
+      "png": "../DETAIL-04/runs/RF1/render.png"
+    },
+    {
+      "label": "RF2",
+      "png": "../DETAIL-04/runs/RF2/render.png"
+    },
+    {
+      "label": "RF3",
+      "png": "../DETAIL-04/runs/RF3/render.png"
+    },
+    {
+      "label": "RF4",
+      "png": "../DETAIL-04/runs/RF4/render.png"
+    },
+    {
+      "label": "RF5",
+      "png": "../DETAIL-04/runs/RF5/render.png"
+    },
+    {
+      "label": "A1",
+      "png": "runs/A1/render.png"
+    },
+    {
+      "label": "A2",
+      "png": "runs/A2/render.png"
+    },
+    {
+      "label": "A3",
+      "png": "runs/A3/render.png"
+    },
+    {
+      "label": "A4",
+      "png": "runs/A4/render.png"
+    },
+    {
+      "label": "A5",
+      "png": "runs/A5/render.png"
+    },
+    {
+      "label": "B1",
+      "png": "runs/B1/render.png"
+    },
+    {
+      "label": "B2",
+      "png": "runs/B2/render.png"
+    },
+    {
+      "label": "B3",
+      "png": "runs/B3/render.png"
+    },
+    {
+      "label": "B4",
+      "png": "runs/B4/render.png"
+    },
+    {
+      "label": "B5",
+      "png": "runs/B5/render.png"
+    }
+  ],
+  "groups": {
+    "H": [
+      "H-alethia",
+      "H-pachama",
+      "H-watershed"
+    ],
+    "N": [
+      "N1",
+      "N2",
+      "N3",
+      "N4",
+      "N5"
+    ],
+    "RF": [
+      "RF1",
+      "RF2",
+      "RF3",
+      "RF4",
+      "RF5"
+    ],
+    "A": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5"
+    ],
+    "B": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+    ]
+  }
+}

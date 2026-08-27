@@ -1,0 +1,76 @@
+{
+  "label": "watershed",
+  "source": "https://watershed.com/",
+  "structure": {
+    "containerDisplay": "block",
+    "gridTemplateColumns": null,
+    "topLevelBlocks": 6,
+    "sideBySidePairs": 0,
+    "columnSplit": false,
+    "textBBox": {
+      "l": 41,
+      "r": 1296,
+      "widthShare": 0.8715
+    },
+    "textSide": "tengah",
+    "visualBlocks": 5,
+    "visualBBox": {
+      "l": 0,
+      "r": 1440,
+      "areaShare": 2.653
+    },
+    "visualSide": "tengah",
+    "docHeightViewports": 9.97
+  },
+  "depth": {
+    "partialOverlapPairs": 118,
+    "maxOverlapFraction": 0.966,
+    "explicitZLevels": [
+      -1,
+      0,
+      1,
+      2,
+      99,
+      100,
+      102,
+      103,
+      9999
+    ],
+    "absolutePositioned": 14,
+    "transformed": 8,
+    "is3D": 0,
+    "maxNesting": 11
+  },
+  "decoration": {
+    "gradients": {
+      "count": 1,
+      "types": [
+        "linear-gradient"
+      ],
+      "areaShare": 1.5593
+    },
+    "textures": {
+      "count": 3
+    },
+    "shadows": {
+      "count": 2,
+      "medianBlurPx": 2
+    },
+    "textShadows": 0,
+    "filters": 6,
+    "backdropFilters": 0,
+    "mixBlend": 0,
+    "svg": {
+      "count": 4,
+      "areaShare": 0.0037
+    },
+    "translucent": 0,
+    "radiusVariety": 3,
+    "radii": [
+      2,
+      4,
+      6
+    ],
+    "borders": 9
+  }
+}

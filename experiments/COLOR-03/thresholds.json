@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "locked_on": "2026-08-10",
+  "note": "Sumber tunggal ambang COLOR-03. Generator dan auditor WAJIB membaca nilai dari sini lewat kunci bertitik; menyalin angkanya ke skrip, halaman, atau prosa laporan sebagai konstanta dilarang (F169).",
+
+  "inherits": {
+    "file": "experiments/COLOR-02/thresholds.json",
+    "keys": [
+      "wcag.text_normal_minimum",
+      "wcag.text_large_minimum",
+      "wcag.non_text_minimum",
+      "project.text_primary_target",
+      "engineering.depth_separation_minimum_L",
+      "engineering.border_subtle_separation_minimum_L",
+      "engineering.series_pairwise_oklab_normal_minimum",
+      "engineering.series_pairwise_oklab_cvd_minimum",
+      "engineering.state_ladder_evenness_maximum_ratio",
+      "engineering.neutral_chroma_maximum_for_area_share",
+      "instrument.probe_window_px",
+      "instrument.text_probe_minimum_pixel_support",
+      "instrument.capture_replicates",
+      "instrument.quantization_step_per_channel"
+    ],
+    "enforcement": "build-system.py MEMBACA berkas COLOR-02 saat dijalankan dan gagal keras bila salah satu kunci di atas berbeda nilainya. Angka di bawah karena itu cermin yang diverifikasi, bukan salinan yang bisa menyimpang diam-diam.",
+    "reason": "kedua eksperimen harus sebanding; ambang yang menyimpang akan membuat selisih antar eksperimen lahir dari ambang, bukan dari rancangan"
+  },
+
+  "wcag": {
+    "text_normal_minimum": 4.5,
+    "text_large_minimum": 3.0,
+    "non_text_minimum": 3.0,
+    "colour_only_distinction_minimum": 3.0,
+    "provenance": "standar",
+    "source": [
+      "https://www.w3.org/TR/WCAG22/#contrast-minimum",
+      "https://www.w3.org/TR/WCAG22/#non-text-contrast",
+      "https://www.w3.org/TR/WCAG22/#focus-appearance",
+      "https://www.w3.org/WAI/WCAG22/Techniques/general/G183"
+    ],
+    "colour_only_distinction_note": "Kunci BARU di COLOR-03, bukan warisan COLOR-02. Dasarnya teknik G183: bila tautan di dalam blok teks dibedakan dari teks di sekitarnya HANYA lewat warna, warna itu wajib mencapai 3:1 terhadap teks di sekitarnya (di samping tetap memenuhi kontras terhadap latar). Nilainya sama dengan non_text_minimum tetapi maknanya berbeda, jadi ia diberi kunci sendiri agar laporan tidak mencampur dua tuntutan."
+  },
+
+  "project": {
+    "text_primary_target": 7.0,
+    "provenance": "turunan COLOR-01",
+    "source": "experiments/COLOR-01/protocol.md — target ink 7:1; dipertahankan agar tiga eksperimen sebanding"
+  },
+
+  "engineering": {
+    "depth_separation_minimum_L": 0.02,
+    "border_subtle_separation_minimum_L": 0.06,
+    "series_pairwise_oklab_normal_minimum": 0.15,
+    "series_pairwise_oklab_cvd_minimum": 0.1,
+    "state_ladder_evenness_maximum_ratio": 1.5,
+    "neutral_chroma_maximum_for_area_share": 0.04,
+    "provenance": "keputusan engineering COLOR-02, diwarisi utuh",
+    "note": "TIDAK ADA nilai engineering yang berubah di COLOR-03. Yang berubah hanya PENEMPATAN sebagian pemeriksaan (lihat retired_checks di protocol.md): dua ambang yang terbukti tidak membedakan apa pun dipindahkan dari mengikat ke diagnostic, dan tuntutannya digantikan penanda non-teks sungguhan yang jumlahnya lebih banyak. Tidak satu angka pun dilonggarkan."
+  },
+
+  "instrument": {
+    "probe_window_px": 24,
+    "text_probe_minimum_pixel_support": 24,
+    "capture_replicates": 2,
+    "quantization_step_per_channel": 0.00392156862745098,
+    "provenance": "pilihan, diwarisi COLOR-02",
+    "note": "quantization_step = 1/255. Lantai kuantisasi dilaporkan sebagai |delta ukuran| terburuk akibat perturbasi +/-1 byte pada KEDUA warna probe (27x27 kombinasi)."
+  }
+}

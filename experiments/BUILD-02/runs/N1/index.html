@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rimbun — Pemantauan Karbon Tanah untuk Perkebunan Rakyat</title>
+<style>
+  :root {
+    --soil-950: #14150f;
+    --soil-900: #1b1d14;
+    --soil-800: #262a1c;
+    --soil-700: #333824;
+    --soil-600: #454c30;
+    --moss-500: #7c8f4a;
+    --moss-400: #9cb166;
+    --leaf-300: #c7d99a;
+    --sand-100: #f3efe1;
+    --sand-050: #faf8f0;
+    --amber-500: #d98b3c;
+    --amber-400: #e8a35c;
+    --amber-600: #b8712a;
+    --ink-muted: rgba(243, 239, 225, 0.68);
+    --ink-faint: rgba(243, 239, 225, 0.44);
+    --hairline: rgba(243, 239, 225, 0.14);
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  body {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+    background: var(--soil-950);
+    color: var(--sand-100);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  section[data-el="section"] {
+    position: relative;
+    min-height: 900px;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: stretch;
+    background:
+      radial-gradient(ellipse 900px 620px at 82% 18%, rgba(124, 143, 74, 0.22), transparent 60%),
+      radial-gradient(ellipse 700px 500px at 8% 95%, rgba(217, 139, 60, 0.10), transparent 55%),
+      linear-gradient(165deg, var(--soil-900) 0%, var(--soil-950) 55%, #101208 100%);
+  }
+
+  /* decorative contour lines, pure CSS, no external assets */
+  section[data-el="section"]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      repeating-linear-gradient(
+        transparent 0px,
+        transparent 87px,
+        rgba(243, 239, 225, 0.035) 88px,
+        transparent 89px
+      );
+    mask-image: radial-gradient(ellipse 900px 700px at 78% 30%, black, transparent 72%);
+    -webkit-mask-image: radial-gradient(ellipse 900px 700px at 78% 30%, black, transparent 72%);
+  }
+
+  .top-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 92px;
+    display: flex;
+    align-items: center;
+    padding: 0 64px;
+    z-index: 3;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 700;
+    font-size: 19px;
+    letter-spacing: 0.01em;
+    color: var(--sand-050);
+  }
+
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: linear-gradient(140deg, var(--moss-400), var(--moss-500) 55%, #5c6b34);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 14px rgba(124, 143, 74, 0.35);
+    flex-shrink: 0;
+  }
+
+  .brand-mark svg { width: 19px; height: 19px; }
+
+  div[data-el="container"] {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 190px 64px 72px;
+    display: grid;
+    grid-template-columns: minmax(0, 618px) minmax(0, 1fr);
+    column-gap: 56px;
+    align-items: center;
+  }
+
+  .copy-col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  p[data-el="eyebrow"] {
+    margin: 0 0 22px;
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 7px 14px 7px 10px;
+    border-radius: 999px;
+    background: rgba(124, 143, 74, 0.14);
+    border: 1px solid rgba(156, 177, 102, 0.35);
+    color: var(--leaf-300);
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+  }
+
+  p[data-el="eyebrow"]::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--moss-400);
+    box-shadow: 0 0 0 3px rgba(156, 177, 102, 0.22);
+    flex-shrink: 0;
+  }
+
+  h1[data-el="heading"] {
+    margin: 0 0 24px;
+    font-size: 54px;
+    line-height: 1.09;
+    letter-spacing: -0.022em;
+    font-weight: 700;
+    color: var(--sand-050);
+    max-width: 12.6em;
+  }
+
+  h1[data-el="heading"] em {
+    font-style: normal;
+    color: var(--moss-400);
+    background: linear-gradient(180deg, transparent 62%, rgba(124, 143, 74, 0.28) 62%);
+    padding: 0 2px;
+  }
+
+  p[data-el="description"] {
+    margin: 0 0 38px;
+    font-size: 18px;
+    line-height: 1.65;
+    color: var(--ink-muted);
+    max-width: 34em;
+    font-weight: 400;
+  }
+
+  div[data-el="button-group"] {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 46px;
+  }
+
+  a[data-el="primary-cta"] {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 26px;
+    background: linear-gradient(155deg, var(--amber-400), var(--amber-600));
+    color: #201304;
+    font-weight: 700;
+    font-size: 15.5px;
+    text-decoration: none;
+    border-radius: 10px;
+    box-shadow: 0 10px 26px rgba(217, 139, 60, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  a[data-el="primary-cta"]:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 30px rgba(217, 139, 60, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  }
+
+  a[data-el="primary-cta"] svg { width: 17px; height: 17px; flex-shrink: 0; }
+
+  a[data-el="secondary-cta"] {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 15px 22px;
+    color: var(--sand-100);
+    font-weight: 600;
+    font-size: 15.5px;
+    text-decoration: none;
+    border-radius: 10px;
+    border: 1px solid var(--hairline);
+    background: rgba(243, 239, 225, 0.03);
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+
+  a[data-el="secondary-cta"]:hover {
+    background: rgba(243, 239, 225, 0.07);
+    border-color: rgba(243, 239, 225, 0.28);
+  }
+
+  a[data-el="secondary-cta"] svg { width: 15px; height: 15px; flex-shrink: 0; opacity: 0.85; }
+
+  dl[data-el="metadata"] {
+    margin: 0;
+    padding-top: 30px;
+    border-top: 1px solid var(--hairline);
+    width: 100%;
+    max-width: 560px;
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    column-gap: 34px;
+  }
+
+  dl[data-el="metadata"] .stat {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  dl[data-el="metadata"] dt {
+    order: 1;
+    margin: 0;
+    font-size: 12.5px;
+    color: var(--ink-faint);
+    line-height: 1.4;
+    font-weight: 500;
+  }
+
+  dl[data-el="metadata"] dd {
+    order: 0;
+    margin: 0;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--sand-050);
+    letter-spacing: -0.01em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  dl[data-el="metadata"] dd span {
+    color: var(--moss-400);
+    font-size: 16px;
+    font-weight: 700;
+    margin-left: 1px;
+  }
+
+  /* ---- visual column ---- */
+  .visual-col {
+    position: relative;
+    height: 560px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .plot-card {
+    position: relative;
+    width: 420px;
+    background: linear-gradient(175deg, rgba(38, 42, 28, 0.92), rgba(27, 29, 20, 0.96));
+    border: 1px solid rgba(243, 239, 225, 0.10);
+    border-radius: 20px;
+    padding: 26px 26px 22px;
+    box-shadow: 0 40px 80px -20px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(0,0,0,0.2);
+  }
+
+  .plot-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+  }
+
+  .plot-card-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--sand-100);
+    letter-spacing: 0.01em;
+  }
+
+  .plot-card-title span {
+    display: block;
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--ink-faint);
+    margin-top: 2px;
+  }
+
+  .live-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--leaf-300);
+    background: rgba(124, 143, 74, 0.16);
+    border: 1px solid rgba(156, 177, 102, 0.3);
+    padding: 4px 9px 4px 7px;
+    border-radius: 999px;
+  }
+
+  .live-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--moss-400);
+  }
+
+  .soc-figure {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 4px;
+  }
+
+  .soc-value {
+    font-size: 44px;
+    font-weight: 700;
+    color: var(--sand-050);
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+
+  .soc-unit {
+    font-size: 14px;
+    color: var(--ink-faint);
+    font-weight: 600;
+  }
+
+  .soc-delta {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--moss-400);
+    margin-bottom: 20px;
+  }
+
+  .chart-area { margin: 6px 0 18px; }
+
+  .layer-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 9px 0;
+    border-top: 1px solid rgba(243, 239, 225, 0.07);
+  }
+
+  .layer-row:first-child { border-top: none; }
+
+  .layer-swatch {
+    width: 9px;
+    height: 9px;
+    border-radius: 3px;
+    flex-shrink: 0;
+  }
+
+  .layer-label {
+    font-size: 12.5px;
+    color: var(--ink-muted);
+    flex: 1;
+  }
+
+  .layer-value {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--sand-100);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .floating-chip {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 15px;
+    background: rgba(38, 42, 28, 0.95);
+    border: 1px solid rgba(243, 239, 225, 0.12);
+    border-radius: 13px;
+    box-shadow: 0 20px 45px -12px rgba(0, 0, 0, 0.55);
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--sand-100);
+  }
+
+  .floating-chip.chip-verified {
+    top: 6px;
+    left: -34px;
+  }
+
+  .floating-chip.chip-sensor {
+    bottom: 18px;
+    right: -38px;
+  }
+
+  .chip-icon {
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .chip-icon.amber { background: rgba(217, 139, 60, 0.18); color: var(--amber-400); }
+  .chip-icon.moss { background: rgba(124, 143, 74, 0.2); color: var(--moss-400); }
+  .chip-icon svg { width: 14px; height: 14px; }
+
+  .chip-text span {
+    display: block;
+    font-size: 10.5px;
+    font-weight: 500;
+    color: var(--ink-faint);
+    margin-top: 1px;
+  }
+
+  @media (max-width: 1180px) {
+    div[data-el="container"] { grid-template-columns: 1fr; }
+    .visual-col { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<section data-el="section">
+  <div class="top-bar">
+    <div class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2C12 2 6 6.5 6 12.5C6 16.09 8.69 19 12 19C15.31 19 18 16.09 18 12.5C18 6.5 12 2 12 2Z" fill="#14150f"/>
+          <path d="M12 19V22" stroke="#14150f" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </span>
+      Rimbun
+    </div>
+  </div>
+
+  <div data-el="container">
+    <div class="copy-col">
+      <p data-el="eyebrow">Pemantauan Karbon Tanah &middot; Perkebunan Rakyat</p>
+
+      <h1 data-el="heading">Buktikan karbon di tanah kebun Anda, <em>bukan sekadar janji</em></h1>
+
+      <p data-el="description">
+        Rimbun memadukan sensor tanah, citra satelit, dan verifikasi lapangan agar petani dan koperasi
+        perkebunan rakyat punya data karbon tanah yang bisa diaudit &mdash; syarat utama untuk mengakses
+        pasar kredit karbon dan insentif keberlanjutan.
+      </p>
+
+      <div data-el="button-group">
+        <a href="#mulai" data-el="primary-cta">
+          Mulai Pemantauan Kebun
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a href="#cara-kerja" data-el="secondary-cta">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M10 8.5L15.5 12L10 15.5V8.5Z" fill="currentColor"/>
+          </svg>
+          Lihat Cara Kerja
+        </a>
+      </div>
+
+      <dl data-el="metadata">
+        <div class="stat">
+          <dt>Hektar kebun terpantau</dt>
+          <dd>45.200<span>ha</span></dd>
+        </div>
+        <div class="stat">
+          <dt>Petani &amp; koperasi mitra</dt>
+          <dd>3.140</dd>
+        </div>
+        <div class="stat">
+          <dt>Akurasi tervalidasi lab</dt>
+          <dd>&plusmn;4,2<span>%</span></dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="visual-col">
+      <div class="plot-card">
+        <div class="floating-chip chip-verified">
+          <span class="chip-icon amber">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 12L11 14L15.5 9" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/>
+            </svg>
+          </span>
+          <span class="chip-text">Terverifikasi lapangan<span>18 Jul 2026</span></span>
+        </div>
+
+        <div class="plot-card-head">
+          <div class="plot-card-title">
+            Kebun Sawit Mandiri &mdash; Blok C4
+            <span>Kec. Air Molek, Riau</span>
+          </div>
+          <span class="live-badge"><span class="live-dot"></span>SENSOR AKTIF</span>
+        </div>
+
+        <div class="soc-figure">
+          <span class="soc-value">3,82</span>
+          <span class="soc-unit">% SOC &middot; 0&ndash;30cm</span>
+        </div>
+        <div class="soc-delta">
+          <svg viewBox="0 0 24 24" width="12" height="12" fill="none"><path d="M12 19V5M12 5L6 11M12 5L18 11" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          +0,34 poin sejak baseline 2024
+        </div>
+
+        <svg class="chart-area" width="100%" height="86" viewBox="0 0 368 86" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polyline points="0,70 40,64 80,66 120,52 160,55 200,40 240,44 280,28 320,30 368,16"
+            fill="none" stroke="#9cb166" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="0,70 40,64 80,66 120,52 160,55 200,40 240,44 280,28 320,30 368,16 368,86 0,86"
+            fill="url(#g1)" opacity="0.5"/>
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="0" y2="86" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#7c8f4a" stop-opacity="0.45"/>
+              <stop offset="1" stop-color="#7c8f4a" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+        </svg>
+
+        <div class="layer-row">
+          <span class="layer-swatch" style="background:#e8a35c;"></span>
+          <span class="layer-label">Bahan organik tanah</span>
+          <span class="layer-value">6,1 ton/ha</span>
+        </div>
+        <div class="layer-row">
+          <span class="layer-swatch" style="background:#9cb166;"></span>
+          <span class="layer-label">Cadangan karbon aktif</span>
+          <span class="layer-value">18,7 tCO&#8322;e/ha</span>
+        </div>
+        <div class="layer-row">
+          <span class="layer-swatch" style="background:#454c30;"></span>
+          <span class="layer-label">Kelembapan tanah rata-rata</span>
+          <span class="layer-value">31%</span>
+        </div>
+
+        <div class="floating-chip chip-sensor">
+          <span class="chip-icon moss">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 3V8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M4.5 19.5C4.5 17 7.8 15 12 15C16.2 15 19.5 17 19.5 19.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="chip-text">1.860 titik sensor<span>diperbarui tiap 6 jam</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

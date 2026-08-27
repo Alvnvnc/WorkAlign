@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah Perkebunan Rakyat</title>
+<style>
+  :root{
+    --fs-13: 13px;
+    --fs-17: 17px;
+    --fs-26: 26px;
+    --fs-52: 52px;
+
+    --track-13: 0.08em;
+    --track-17: 0em;
+    --track-26: -0.015em;
+    --track-52: -0.035em;
+
+    --sp-6: 6px;
+    --sp-12: 12px;
+    --sp-18: 18px;
+    --sp-24: 24px;
+    --sp-30: 30px;
+    --sp-42: 42px;
+    --sp-54: 54px;
+    --sp-78: 78px;
+
+    --ground: rgb(243, 240, 233);
+    --ink:    rgb(28, 35, 30);
+    --muted:  rgb(106, 112, 102);
+    --accent: rgb(176, 74, 30);
+
+    --radius-sm: 5px;
+    --radius-pill: 999px;
+  }
+
+  *{ box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body{
+    height: 100%;
+    background: var(--ground);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+  }
+
+  section[data-el="section"]{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    width: 100%;
+    background: var(--ground);
+    padding: var(--sp-78) var(--sp-78);
+  }
+
+  div[data-el="container"]{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 720px;
+    width: 100%;
+  }
+
+  p[data-el="eyebrow"]{
+    display: inline-block;
+    font-size: var(--fs-13);
+    letter-spacing: var(--track-13);
+    line-height: 1.4;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: var(--radius-sm);
+    padding: var(--sp-6) var(--sp-12);
+    margin-bottom: var(--sp-18);
+  }
+
+  h1[data-el="heading"]{
+    font-size: var(--fs-52);
+    letter-spacing: var(--track-52);
+    line-height: 1.08;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: var(--sp-24);
+  }
+
+  p[data-el="description"]{
+    font-size: var(--fs-17);
+    letter-spacing: var(--track-17);
+    line-height: 1.55;
+    font-weight: 400;
+    color: var(--muted);
+    max-width: 420px;
+    margin-bottom: var(--sp-42);
+  }
+
+  div[data-el="button-group"]{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--sp-18);
+    margin-bottom: var(--sp-54);
+  }
+
+  a[data-el="primary-cta"],
+  a[data-el="secondary-cta"]{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--fs-17);
+    letter-spacing: var(--track-17);
+    line-height: 1;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: var(--radius-pill);
+    padding: var(--sp-18) var(--sp-30);
+  }
+
+  a[data-el="primary-cta"]{
+    background: var(--accent);
+    color: var(--ground);
+    border: 1px solid var(--accent);
+  }
+
+  a[data-el="secondary-cta"]{
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid var(--ink);
+  }
+
+  div[data-el="metadata"]{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: var(--sp-42);
+  }
+
+  div[data-el="metadata"] .stat{
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-6);
+  }
+
+  div[data-el="metadata"] .stat-value{
+    font-size: var(--fs-26);
+    letter-spacing: var(--track-26);
+    line-height: 1.15;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  div[data-el="metadata"] .stat-label{
+    font-size: var(--fs-13);
+    letter-spacing: var(--track-13);
+    line-height: 1.4;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+  <section data-el="section">
+    <div data-el="container">
+      <p data-el="eyebrow">Rimbun — karbon tanah perkebunan rakyat</p>
+      <h1 data-el="heading">Karbon tanah kebun rakyat, terukur dan terbukti.</h1>
+      <p data-el="description">Rimbun memantau cadangan karbon tanah di kebun rakyat secara berkala, lalu menyusun laporan siap pakai untuk kepatuhan dan pasar karbon.</p>
+      <div data-el="button-group">
+        <a data-el="primary-cta" href="#demo">Minta demo</a>
+        <a data-el="secondary-cta" href="#metodologi">Lihat metodologi</a>
+      </div>
+      <div data-el="metadata">
+        <div class="stat">
+          <span class="stat-value">12.400 ha</span>
+          <span class="stat-label">lahan terpantau</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">2.870</span>
+          <span class="stat-label">petani mitra</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">±2,1 t</span>
+          <span class="stat-label">presisi per hektar</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

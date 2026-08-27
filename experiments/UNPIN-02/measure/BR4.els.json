@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(30, 36, 26)",
+      "backgroundColor": "rgb(238, 232, 219)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(30, 36, 26)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH — RIMBUN Karbon tanah yang terukur, dari kebun rakyat ke pasar dunia. Rimbun memantau kadar karb"
+  },
+  "container": {
+    "box": {
+      "x": 78,
+      "y": 36,
+      "width": 1284,
+      "height": 828
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(30, 36, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(30, 36, 26)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH — RIMBUN Karbon tanah yang terukur, dari kebun rakyat ke pasar dunia. Rimbun memantau kadar karb"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 78,
+      "y": 200,
+      "width": 480,
+      "height": 16
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(90, 89, 76)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(90, 89, 76)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH — RIMBUN"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 234,
+      "width": 720,
+      "height": 168
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "400",
+      "lineHeight": "56.16px",
+      "color": "rgb(30, 36, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(30, 36, 26)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah yang terukur, dari kebun rakyat ke pasar dunia."
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 426,
+      "width": 420,
+      "height": 105
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(90, 89, 76)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(90, 89, 76)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun memantau kadar karbon tanah di perkebunan rakyat secara berkala, menghasilkan data yang bisa diverifikasi untuk p"
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 561,
+      "width": 720,
+      "height": 46
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(30, 36, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(30, 36, 26)",
+      "textAlign": "start"
+    },
+    "text": "Mulai pemantauan Lihat metodologi"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 562,
+      "width": 212,
+      "height": 44
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(238, 232, 219)",
+      "backgroundColor": "rgb(180, 108, 42)",
+      "borderRadius": "999px",
+      "border": "0px none rgb(238, 232, 219)",
+      "textAlign": "start"
+    },
+    "text": "Mulai pemantauan"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 308,
+      "y": 561,
+      "width": 199,
+      "height": 46
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(30, 36, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "5px",
+      "border": "1px solid rgb(90, 89, 76)",
+      "textAlign": "start"
+    },
+    "text": "Lihat metodologi"
+  },
+  "metadata": {
+    "box": {
+      "x": 78,
+      "y": 649,
+      "width": 720,
+      "height": 51
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(30, 36, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(30, 36, 26)",
+      "textAlign": "start"
+    },
+    "text": "12.400 HEKTAR TERPANTAU 3.200 PETAK KEBUN RAKYAT ±0,3% AKURASI PENGUKURAN"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

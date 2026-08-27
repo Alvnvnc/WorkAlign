@@ -1,0 +1,32 @@
+{
+  "_note": "Bukti provenans MENTAH. Alat ini tidak memvonis; aturan pelabelan dipraregistrasi terpisah.",
+  "nama": "agreena",
+  "url": "https://agreena.com/",
+  "finalUrl": "https://agreena.com/",
+  "galat": null,
+  "ringkasBukti": "KERANGKA-SAJA",
+  "bukti": [
+    {
+      "kelas": "kerangka",
+      "builder": "next",
+      "nilai": "next"
+    }
+  ],
+  "meta": {
+    "generator": null,
+    "title": "Agreena - growing a sustainable future through healthy soil",
+    "htmlAttrs": [
+      "lang",
+      "class"
+    ],
+    "bodyClass": "root"
+  },
+  "respHeaders": {
+    "server": null,
+    "x-powered-by": "Next.js",
+    "status": "200"
+  },
+  "htmlBytes": 1093268,
+  "htmlPath": "agreena.html",
+  "dilabeliUlang": true
+}

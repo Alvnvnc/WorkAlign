@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(32, 28, 24)",
+      "backgroundColor": "rgb(233, 227, 215)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(32, 28, 24)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · SULAWESI SELATAN & LAMPUNG Karbon tanah kebun rakyat, terukur petak demi petak. Rimbun mengamb"
+  },
+  "container": {
+    "box": {
+      "x": 0,
+      "y": 17,
+      "width": 1440,
+      "height": 866
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(32, 28, 24)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(32, 28, 24)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · SULAWESI SELATAN & LAMPUNG Karbon tanah kebun rakyat, terukur petak demi petak. Rimbun mengamb"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 54,
+      "y": 17,
+      "width": 540,
+      "height": 17
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "lineHeight": "16.9px",
+      "color": "rgb(107, 98, 85)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(107, 98, 85)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · SULAWESI SELATAN & LAMPUNG"
+  },
+  "heading": {
+    "box": {
+      "x": 54,
+      "y": 218,
+      "width": 760,
+      "height": 109
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "400",
+      "lineHeight": "54.6px",
+      "color": "rgb(32, 28, 24)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(32, 28, 24)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah kebun rakyat, terukur petak demi petak."
+  },
+  "description": {
+    "box": {
+      "x": 54,
+      "y": 357,
+      "width": 420,
+      "height": 105
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(107, 98, 85)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(107, 98, 85)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun mengambil inti tanah sampai 30 sentimeter, mengujinya di laboratorium terakreditasi, lalu mengembalikan angkanya "
+  },
+  "button-group": {
+    "box": {
+      "x": 54,
+      "y": 492,
+      "width": 540,
+      "height": 122
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(32, 28, 24)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(32, 28, 24)",
+      "textAlign": "start"
+    },
+    "text": "Daftarkan kebun Anda Baca metodologi lapangan"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 54,
+      "y": 492,
+      "width": 271,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "17px",
+      "color": "rgb(233, 227, 215)",
+      "backgroundColor": "rgb(180, 82, 42)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(180, 82, 42)",
+      "textAlign": "start"
+    },
+    "text": "Daftarkan kebun Anda"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 54,
+      "y": 559,
+      "width": 276,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "17px",
+      "color": "rgb(32, 28, 24)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid color(srgb 0.12549 0.109804 0.0941176 / 0.24)",
+      "textAlign": "start"
+    },
+    "text": "Baca metodologi lapangan"
+  },
+  "metadata": {
+    "box": {
+      "x": 54,
+      "y": 798,
+      "width": 780,
+      "height": 85
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(32, 28, 24)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(32, 28, 24)",
+      "textAlign": "start"
+    },
+    "text": "12.480 HA KEBUN RAKYAT TERPETAKAN SEJAK 2021 ±0,18 TCO₂E/HA GALAT BAKU DARI 2.140 INTI TANAH 94,2 % KECOCOKAN SILANG DEN"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

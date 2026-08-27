@@ -1,0 +1,31 @@
+{
+  "display": {
+    "family": "C059",
+    "stack": "C059, serif",
+    "generic": "serif",
+    "size": 52,
+    "widthDeclared": 1616.95,
+    "widthGeneric": 1315.83,
+    "deltaPx": 301.13,
+    "distinct": true,
+    "sample": "Karbon di tanah perkebunan rakyat, sekar"
+  },
+  "body": {
+    "family": "Adwaita Sans",
+    "stack": "\"Adwaita Sans\", sans-serif",
+    "generic": "sans-serif",
+    "size": 17,
+    "widthDeclared": 508.39,
+    "widthGeneric": 480.97,
+    "deltaPx": 27.42,
+    "distinct": true,
+    "sample": "Rimbun memadukan sensor tanah, citra sat"
+  },
+  "displayNamed": true,
+  "displayChosen": true,
+  "bodyNamed": true,
+  "bodyChosen": true,
+  "distinctAreaShare": 0.9771,
+  "textElements": 19,
+  "label": "RD1"
+}

@@ -1,0 +1,168 @@
+{
+ "_apa": "Kunci LANTAI-03. JANGAN DIBUKA sebelum verdict.json tersimpan.",
+ "_benih": "2fc153cfb757b847cfe70f847b873755a52e478804abc33011dec3d221918208",
+ "_susunan": [
+  [
+   "J",
+   2
+  ],
+  [
+   "I",
+   0
+  ],
+  [
+   "D",
+   2
+  ],
+  [
+   "I",
+   1
+  ],
+  [
+   "D",
+   0
+  ],
+  [
+   "I",
+   2
+  ],
+  [
+   "D",
+   1
+  ],
+  [
+   "J",
+   1
+  ],
+  [
+   "I",
+   3
+  ],
+  [
+   "J",
+   0
+  ]
+ ],
+ "kunci": {
+  "1A": {
+   "pasangan": "J",
+   "penyajian": 3,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/EXPERT-PAIR-02/runs/B2-K/index.html",
+   "sha256_sumber": "85af19e2012d45ab4f68d994d9ac42bc5f7aa3b0b9d22b3a905a5c143a597465"
+  },
+  "1B": {
+   "pasangan": "J",
+   "penyajian": 3,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/EXPERT-PAIR-02/runs/B2-H/index.html",
+   "sha256_sumber": "dd91ee2cc169a73179f05eee69170a484c7fe6d34847461a7da3c37de51b1e77"
+  },
+  "2A": {
+   "pasangan": "I",
+   "penyajian": 1,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/BAHASA-01/runs/W-K/index.html",
+   "sha256_sumber": "00bc8bc25a84c673688effdb92a2c0f7a5fa889aa88ab9b8e8ac4b1458972cd7"
+  },
+  "2B": {
+   "pasangan": "I",
+   "penyajian": 1,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/BAHASA-01/runs/W-K/index.html",
+   "sha256_sumber": "00bc8bc25a84c673688effdb92a2c0f7a5fa889aa88ab9b8e8ac4b1458972cd7"
+  },
+  "3A": {
+   "pasangan": "D",
+   "penyajian": 3,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/EXPERT-PAIR-03/runs/G-K/index.html",
+   "sha256_sumber": "4760d8bcd18d058196c44d4b23c5042c2ac8f91f9a6c4b616903346f2b8248cd"
+  },
+  "3B": {
+   "pasangan": "D",
+   "penyajian": 3,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/EXPERT-PAIR-03/runs/G-E/index.html",
+   "sha256_sumber": "f6f1e2c3d5fdb589c7cb0fd57325ef888a587b86566cc8b4f5a8e6b7e0a10c62"
+  },
+  "4A": {
+   "pasangan": "I",
+   "penyajian": 2,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/BAHASA-01/runs/W-K/index.html",
+   "sha256_sumber": "00bc8bc25a84c673688effdb92a2c0f7a5fa889aa88ab9b8e8ac4b1458972cd7"
+  },
+  "4B": {
+   "pasangan": "I",
+   "penyajian": 2,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/BAHASA-01/runs/W-K/index.html",
+   "sha256_sumber": "00bc8bc25a84c673688effdb92a2c0f7a5fa889aa88ab9b8e8ac4b1458972cd7"
+  },
+  "5A": {
+   "pasangan": "D",
+   "penyajian": 1,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/EXPERT-PAIR-03/runs/G-K/index.html",
+   "sha256_sumber": "4760d8bcd18d058196c44d4b23c5042c2ac8f91f9a6c4b616903346f2b8248cd"
+  },
+  "5B": {
+   "pasangan": "D",
+   "penyajian": 1,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/EXPERT-PAIR-03/runs/G-E/index.html",
+   "sha256_sumber": "f6f1e2c3d5fdb589c7cb0fd57325ef888a587b86566cc8b4f5a8e6b7e0a10c62"
+  },
+  "6A": {
+   "pasangan": "I",
+   "penyajian": 3,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/BAHASA-01/runs/W-K/index.html",
+   "sha256_sumber": "00bc8bc25a84c673688effdb92a2c0f7a5fa889aa88ab9b8e8ac4b1458972cd7"
+  },
+  "6B": {
+   "pasangan": "I",
+   "penyajian": 3,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/BAHASA-01/runs/W-K/index.html",
+   "sha256_sumber": "00bc8bc25a84c673688effdb92a2c0f7a5fa889aa88ab9b8e8ac4b1458972cd7"
+  },
+  "7A": {
+   "pasangan": "D",
+   "penyajian": 2,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/EXPERT-PAIR-03/runs/G-E/index.html",
+   "sha256_sumber": "f6f1e2c3d5fdb589c7cb0fd57325ef888a587b86566cc8b4f5a8e6b7e0a10c62"
+  },
+  "7B": {
+   "pasangan": "D",
+   "penyajian": 2,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/EXPERT-PAIR-03/runs/G-K/index.html",
+   "sha256_sumber": "4760d8bcd18d058196c44d4b23c5042c2ac8f91f9a6c4b616903346f2b8248cd"
+  },
+  "8A": {
+   "pasangan": "J",
+   "penyajian": 2,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/EXPERT-PAIR-02/runs/B2-H/index.html",
+   "sha256_sumber": "dd91ee2cc169a73179f05eee69170a484c7fe6d34847461a7da3c37de51b1e77"
+  },
+  "8B": {
+   "pasangan": "J",
+   "penyajian": 2,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/EXPERT-PAIR-02/runs/B2-K/index.html",
+   "sha256_sumber": "85af19e2012d45ab4f68d994d9ac42bc5f7aa3b0b9d22b3a905a5c143a597465"
+  },
+  "9A": {
+   "pasangan": "I",
+   "penyajian": 4,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/BAHASA-01/runs/W-K/index.html",
+   "sha256_sumber": "00bc8bc25a84c673688effdb92a2c0f7a5fa889aa88ab9b8e8ac4b1458972cd7"
+  },
+  "9B": {
+   "pasangan": "I",
+   "penyajian": 4,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/BAHASA-01/runs/W-K/index.html",
+   "sha256_sumber": "00bc8bc25a84c673688effdb92a2c0f7a5fa889aa88ab9b8e8ac4b1458972cd7"
+  },
+  "10A": {
+   "pasangan": "J",
+   "penyajian": 1,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/EXPERT-PAIR-02/runs/B2-K/index.html",
+   "sha256_sumber": "85af19e2012d45ab4f68d994d9ac42bc5f7aa3b0b9d22b3a905a5c143a597465"
+  },
+  "10B": {
+   "pasangan": "J",
+   "penyajian": 1,
+   "sumber": "/home/alvn/Documents/Riset/Workalign/experiments/EXPERT-PAIR-02/runs/B2-H/index.html",
+   "sha256_sumber": "dd91ee2cc169a73179f05eee69170a484c7fe6d34847461a7da3c37de51b1e77"
+  }
+ }
+}

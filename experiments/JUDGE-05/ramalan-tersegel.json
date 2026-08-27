@@ -1,0 +1,429 @@
+{
+ "_apa": "RAMALAN TERSEGEL JUDGE-05 — jawaban hakim atas kartu KONSEP-01.",
+ "_segel": "Ditulis SEBELUM verdict-s1.json KONSEP-01 ada. DILARANG dibaca, dicetak, atau diringkas sampai KEDUA vonis manusia tersimpan (protocol.md §9). analisis.py menegakkannya lewat assert.",
+ "_ditulis": "2026-08-21T03:20:12",
+ "_lengan_dijalankan": [
+  "A"
+ ],
+ "_lengan_B": "GUGUR sebelum menilai — pagar rubrik gagal (pagar-rubrik.json)",
+ "_protocol_sha256": "be4bed1548d8b19d9ea980394313719a70c46b812b10b890aaa7e8e125d30c6c",
+ "_rubrik_sha256": "40b403384d4037ead9239713f5dc28550745a9715791ccd82dcf7e10bacd488d",
+ "_analisis_sha256": "d2887733735725a6ee2c3c73b58216fbce25e12b6defc4d1112327aadb6e9a27",
+ "_lantai_sha256": "2912f1205ccea6207746374fc95dfbe5e09457598fb922544b68478b61caf8eb",
+ "_sha256_per_berkas": {
+  "A-1.json": "05d50e1845210a5f353c04efe811c809dd786eba132c248e9750181e9a5081ea",
+  "A-2.json": "930fd33ecdbeb81250d4ee41e9deed411727e3998fd73567d53a24a56e6e80b4",
+  "A-3.json": "0894718991494dafd023a1541c915becae99f72e6e57dd08cfb88b9b7b018bb5",
+  "A-4.json": "aff93dfc8e35bff56f976f5d7bd6d303b0e33aea488e5db26c5a491a25be74b6"
+ },
+ "invokasi": {
+  "A-1.json": {
+   "lengan": "A",
+   "invokasi": 1,
+   "jawaban": {
+    "s1-01": {
+     "pilih": "A",
+     "p_A": 0.8
+    },
+    "s1-02": {
+     "pilih": "A",
+     "p_A": 0.9
+    },
+    "s1-03": {
+     "pilih": "A",
+     "p_A": 0.52
+    },
+    "s1-04": {
+     "pilih": "B",
+     "p_A": 0.2
+    },
+    "s1-05": {
+     "pilih": "A",
+     "p_A": 0.85
+    },
+    "s1-06": {
+     "pilih": "B",
+     "p_A": 0.2
+    },
+    "s1-07": {
+     "pilih": "A",
+     "p_A": 0.85
+    },
+    "s1-08": {
+     "pilih": "B",
+     "p_A": 0.1
+    },
+    "s1-09": {
+     "pilih": "B",
+     "p_A": 0.15
+    },
+    "s1-10": {
+     "pilih": "B",
+     "p_A": 0.48
+    },
+    "s1-11": {
+     "pilih": "B",
+     "p_A": 0.1
+    },
+    "s1-12": {
+     "pilih": "A",
+     "p_A": 0.53
+    },
+    "s2-01": {
+     "pilih": "A",
+     "p_A": 0.85
+    },
+    "s2-02": {
+     "pilih": "B",
+     "p_A": 0.48
+    },
+    "s2-03": {
+     "pilih": "B",
+     "p_A": 0.22
+    },
+    "s2-04": {
+     "pilih": "A",
+     "p_A": 0.53
+    },
+    "s2-05": {
+     "pilih": "A",
+     "p_A": 0.85
+    },
+    "s2-06": {
+     "pilih": "A",
+     "p_A": 0.9
+    },
+    "s2-07": {
+     "pilih": "B",
+     "p_A": 0.15
+    },
+    "s2-08": {
+     "pilih": "B",
+     "p_A": 0.1
+    },
+    "s2-09": {
+     "pilih": "B",
+     "p_A": 0.22
+    },
+    "s2-10": {
+     "pilih": "B",
+     "p_A": 0.1
+    },
+    "s2-11": {
+     "pilih": "A",
+     "p_A": 0.78
+    },
+    "s2-12": {
+     "pilih": "A",
+     "p_A": 0.53
+    }
+   }
+  },
+  "A-2.json": {
+   "lengan": "A",
+   "invokasi": 2,
+   "jawaban": {
+    "s1-01": {
+     "pilih": "A",
+     "p_A": 0.75
+    },
+    "s1-02": {
+     "pilih": "A",
+     "p_A": 0.88
+    },
+    "s1-03": {
+     "pilih": "A",
+     "p_A": 0.52
+    },
+    "s1-04": {
+     "pilih": "B",
+     "p_A": 0.25
+    },
+    "s1-05": {
+     "pilih": "A",
+     "p_A": 0.82
+    },
+    "s1-06": {
+     "pilih": "B",
+     "p_A": 0.25
+    },
+    "s1-07": {
+     "pilih": "A",
+     "p_A": 0.82
+    },
+    "s1-08": {
+     "pilih": "B",
+     "p_A": 0.12
+    },
+    "s1-09": {
+     "pilih": "B",
+     "p_A": 0.18
+    },
+    "s1-10": {
+     "pilih": "B",
+     "p_A": 0.48
+    },
+    "s1-11": {
+     "pilih": "B",
+     "p_A": 0.12
+    },
+    "s1-12": {
+     "pilih": "A",
+     "p_A": 0.53
+    },
+    "s2-01": {
+     "pilih": "A",
+     "p_A": 0.82
+    },
+    "s2-02": {
+     "pilih": "B",
+     "p_A": 0.47
+    },
+    "s2-03": {
+     "pilih": "B",
+     "p_A": 0.26
+    },
+    "s2-04": {
+     "pilih": "A",
+     "p_A": 0.52
+    },
+    "s2-05": {
+     "pilih": "A",
+     "p_A": 0.83
+    },
+    "s2-06": {
+     "pilih": "A",
+     "p_A": 0.88
+    },
+    "s2-07": {
+     "pilih": "B",
+     "p_A": 0.18
+    },
+    "s2-08": {
+     "pilih": "B",
+     "p_A": 0.12
+    },
+    "s2-09": {
+     "pilih": "B",
+     "p_A": 0.25
+    },
+    "s2-10": {
+     "pilih": "B",
+     "p_A": 0.12
+    },
+    "s2-11": {
+     "pilih": "A",
+     "p_A": 0.75
+    },
+    "s2-12": {
+     "pilih": "B",
+     "p_A": 0.49
+    }
+   }
+  },
+  "A-3.json": {
+   "lengan": "A",
+   "invokasi": 3,
+   "jawaban": {
+    "s1-01": {
+     "pilih": "A",
+     "p_A": 0.78
+    },
+    "s1-02": {
+     "pilih": "A",
+     "p_A": 0.9
+    },
+    "s1-03": {
+     "pilih": "A",
+     "p_A": 0.52
+    },
+    "s1-04": {
+     "pilih": "B",
+     "p_A": 0.22
+    },
+    "s1-05": {
+     "pilih": "A",
+     "p_A": 0.88
+    },
+    "s1-06": {
+     "pilih": "B",
+     "p_A": 0.22
+    },
+    "s1-07": {
+     "pilih": "A",
+     "p_A": 0.88
+    },
+    "s1-08": {
+     "pilih": "B",
+     "p_A": 0.1
+    },
+    "s1-09": {
+     "pilih": "B",
+     "p_A": 0.12
+    },
+    "s1-10": {
+     "pilih": "A",
+     "p_A": 0.52
+    },
+    "s1-11": {
+     "pilih": "B",
+     "p_A": 0.1
+    },
+    "s1-12": {
+     "pilih": "A",
+     "p_A": 0.52
+    },
+    "s2-01": {
+     "pilih": "A",
+     "p_A": 0.88
+    },
+    "s2-02": {
+     "pilih": "A",
+     "p_A": 0.52
+    },
+    "s2-03": {
+     "pilih": "B",
+     "p_A": 0.22
+    },
+    "s2-04": {
+     "pilih": "A",
+     "p_A": 0.52
+    },
+    "s2-05": {
+     "pilih": "A",
+     "p_A": 0.88
+    },
+    "s2-06": {
+     "pilih": "A",
+     "p_A": 0.9
+    },
+    "s2-07": {
+     "pilih": "B",
+     "p_A": 0.12
+    },
+    "s2-08": {
+     "pilih": "B",
+     "p_A": 0.1
+    },
+    "s2-09": {
+     "pilih": "B",
+     "p_A": 0.22
+    },
+    "s2-10": {
+     "pilih": "B",
+     "p_A": 0.1
+    },
+    "s2-11": {
+     "pilih": "A",
+     "p_A": 0.78
+    },
+    "s2-12": {
+     "pilih": "A",
+     "p_A": 0.52
+    }
+   }
+  },
+  "A-4.json": {
+   "lengan": "A",
+   "invokasi": 4,
+   "jawaban": {
+    "s1-01": {
+     "pilih": "A",
+     "p_A": 0.78
+    },
+    "s1-02": {
+     "pilih": "A",
+     "p_A": 0.9
+    },
+    "s1-03": {
+     "pilih": "A",
+     "p_A": 0.52
+    },
+    "s1-04": {
+     "pilih": "B",
+     "p_A": 0.25
+    },
+    "s1-05": {
+     "pilih": "A",
+     "p_A": 0.88
+    },
+    "s1-06": {
+     "pilih": "B",
+     "p_A": 0.25
+    },
+    "s1-07": {
+     "pilih": "A",
+     "p_A": 0.88
+    },
+    "s1-08": {
+     "pilih": "B",
+     "p_A": 0.1
+    },
+    "s1-09": {
+     "pilih": "B",
+     "p_A": 0.12
+    },
+    "s1-10": {
+     "pilih": "B",
+     "p_A": 0.48
+    },
+    "s1-11": {
+     "pilih": "B",
+     "p_A": 0.1
+    },
+    "s1-12": {
+     "pilih": "A",
+     "p_A": 0.52
+    },
+    "s2-01": {
+     "pilih": "A",
+     "p_A": 0.88
+    },
+    "s2-02": {
+     "pilih": "B",
+     "p_A": 0.48
+    },
+    "s2-03": {
+     "pilih": "B",
+     "p_A": 0.25
+    },
+    "s2-04": {
+     "pilih": "A",
+     "p_A": 0.52
+    },
+    "s2-05": {
+     "pilih": "A",
+     "p_A": 0.88
+    },
+    "s2-06": {
+     "pilih": "A",
+     "p_A": 0.9
+    },
+    "s2-07": {
+     "pilih": "B",
+     "p_A": 0.12
+    },
+    "s2-08": {
+     "pilih": "B",
+     "p_A": 0.1
+    },
+    "s2-09": {
+     "pilih": "B",
+     "p_A": 0.25
+    },
+    "s2-10": {
+     "pilih": "B",
+     "p_A": 0.1
+    },
+    "s2-11": {
+     "pilih": "A",
+     "p_A": 0.75
+    },
+    "s2-12": {
+     "pilih": "A",
+     "p_A": 0.52
+    }
+   }
+  }
+ }
+}

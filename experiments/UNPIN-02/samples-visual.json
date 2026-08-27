@@ -1,0 +1,209 @@
+{
+  "_note": "UNPIN-02 — replikasi berpasangan. FR dan BR baru; sisanya dipakai ulang sebagai kontrol manifest (dalam-H 0,9711 chroma, dalam-N 0,8858, dalam-RF 0,2911, dalam-B 0,5131 WAJIB mereproduksi terbitan).",
+  "groups": {
+    "H": [
+      {
+        "label": "H-alethia",
+        "png": "../VIS-01/capture/hero/H-alethia.png"
+      },
+      {
+        "label": "H-pachama",
+        "png": "../VIS-01/capture/hero/H-pachama.png"
+      },
+      {
+        "label": "H-watershed",
+        "png": "../VIS-01/capture/hero/H-watershed.png"
+      }
+    ],
+    "Hx2": [
+      {
+        "label": "H-alethia#2",
+        "png": "../VIS-01/capture/hero/H-alethia-rep2.png"
+      },
+      {
+        "label": "H-pachama#2",
+        "png": "../VIS-01/capture/hero/H-pachama-rep2.png"
+      },
+      {
+        "label": "H-watershed#2",
+        "png": "../VIS-01/capture/hero/H-watershed-rep2.png"
+      }
+    ],
+    "N": [
+      {
+        "label": "N1",
+        "png": "../BUILD-03/measure/N1.png"
+      },
+      {
+        "label": "N2",
+        "png": "../BUILD-03/measure/N2.png"
+      },
+      {
+        "label": "N3",
+        "png": "../BUILD-03/measure/N3.png"
+      },
+      {
+        "label": "N4",
+        "png": "../BUILD-03/runs/N4/render.png"
+      },
+      {
+        "label": "N5",
+        "png": "../BUILD-03/runs/N5/render.png"
+      }
+    ],
+    "RF": [
+      {
+        "label": "RF1",
+        "png": "../DETAIL-04/runs/RF1/render.png"
+      },
+      {
+        "label": "RF2",
+        "png": "../DETAIL-04/runs/RF2/render.png"
+      },
+      {
+        "label": "RF3",
+        "png": "../DETAIL-04/runs/RF3/render.png"
+      },
+      {
+        "label": "RF4",
+        "png": "../DETAIL-04/runs/RF4/render.png"
+      },
+      {
+        "label": "RF5",
+        "png": "../DETAIL-04/runs/RF5/render.png"
+      }
+    ],
+    "A": [
+      {
+        "label": "A1",
+        "png": "../UNPIN-01/runs/A1/render.png"
+      },
+      {
+        "label": "A2",
+        "png": "../UNPIN-01/runs/A2/render.png"
+      },
+      {
+        "label": "A3",
+        "png": "../UNPIN-01/runs/A3/render.png"
+      },
+      {
+        "label": "A4",
+        "png": "../UNPIN-01/runs/A4/render.png"
+      },
+      {
+        "label": "A5",
+        "png": "../UNPIN-01/runs/A5/render.png"
+      }
+    ],
+    "B": [
+      {
+        "label": "B1",
+        "png": "../UNPIN-01/runs/B1/render.png"
+      },
+      {
+        "label": "B2",
+        "png": "../UNPIN-01/runs/B2/render.png"
+      },
+      {
+        "label": "B3",
+        "png": "../UNPIN-01/runs/B3/render.png"
+      },
+      {
+        "label": "B4",
+        "png": "../UNPIN-01/runs/B4/render.png"
+      },
+      {
+        "label": "B5",
+        "png": "../UNPIN-01/runs/B5/render.png"
+      }
+    ],
+    "FR": [
+      {
+        "label": "FR1",
+        "png": "runs/FR1/render.png"
+      },
+      {
+        "label": "FR2",
+        "png": "runs/FR2/render.png"
+      },
+      {
+        "label": "FR3",
+        "png": "runs/FR3/render.png"
+      },
+      {
+        "label": "FR4",
+        "png": "runs/FR4/render.png"
+      },
+      {
+        "label": "FR5",
+        "png": "runs/FR5/render.png"
+      }
+    ],
+    "BR": [
+      {
+        "label": "BR1",
+        "png": "runs/BR1/render.png"
+      },
+      {
+        "label": "BR2",
+        "png": "runs/BR2/render.png"
+      },
+      {
+        "label": "BR3",
+        "png": "runs/BR3/render.png"
+      },
+      {
+        "label": "BR4",
+        "png": "runs/BR4/render.png"
+      },
+      {
+        "label": "BR5",
+        "png": "runs/BR5/render.png"
+      }
+    ]
+  },
+  "compare": [
+    [
+      "BR",
+      "FR"
+    ],
+    [
+      "FR",
+      "RF"
+    ],
+    [
+      "BR",
+      "B"
+    ],
+    [
+      "BR",
+      "H"
+    ],
+    [
+      "FR",
+      "H"
+    ],
+    [
+      "BR",
+      "N"
+    ],
+    [
+      "FR",
+      "N"
+    ]
+  ],
+  "controlPairs": [
+    [
+      "H-alethia",
+      "H-alethia#2"
+    ],
+    [
+      "H-pachama",
+      "H-pachama#2"
+    ],
+    [
+      "H-watershed",
+      "H-watershed#2"
+    ]
+  ]
+}

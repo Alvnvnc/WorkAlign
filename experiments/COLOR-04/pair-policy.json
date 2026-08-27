@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "locked_on": "2026-08-10",
+  "note": "Kebijakan yang memetakan JENIS pasangan turunan ke ukuran dan ambang. Dikunci sebelum deriver ditulis. Ditulis per jenis — TIDAK per peran dan TIDAK per elemen — supaya ia tidak bisa disetel ke arah lengan mana pun. Pagar utama protokol ini: hanya pasangan yang punya dasar standar yang mengikat; menuntut kontras dari setiap bidang yang bersentuhan akan melahirkan ratusan kegagalan palsu, karena dua bidang dekoratif yang bersentuhan tidak punya tuntutan normatif apa pun.",
+
+  "large_text_rule": {
+    "note": "WCAG 1.4.3 mendefinisikan teks besar; ukuran dan bobot dibaca dari DOM, jadi penetapannya dihitung, bukan dilabeli tangan",
+    "minimum_px": 24.0,
+    "bold_minimum_px": 18.6667,
+    "bold_minimum_weight": 700,
+    "provenance": "standar",
+    "source": "https://www.w3.org/TR/WCAG22/#dfn-large-scale"
+  },
+
+  "control_rule": {
+    "note": "sebuah elemen dihitung kontrol bila tag atau perannya menjadikannya kontrol; dibaca dari DOM",
+    "tags": ["button", "input", "select", "textarea", "a", "summary"],
+    "any_role_attribute": true,
+    "focus_outline_counts_as_control": true,
+    "provenance": "penetapan lingkup WCAG 1.4.11 ke DOM; pilihan pemetaan, bukan standar itu sendiri"
+  },
+
+  "kinds": {
+    "text": {
+      "binding": true,
+      "measure": "contrast",
+      "threshold_key": "wcag.text_normal_minimum",
+      "large_threshold_key": "wcag.text_large_minimum",
+      "basis": "WCAG 1.4.3 — berlaku tanpa syarat pada setiap teks di atas latarnya"
+    },
+    "border": {
+      "binding": "only_on_control",
+      "measure": "contrast",
+      "threshold_key": "wcag.non_text_minimum",
+      "basis": "WCAG 1.4.11 — batas kontrol adalah penanda komponen; garis pada elemen bukan-kontrol adalah dekorasi dan TIDAK dituntut"
+    },
+    "outline": {
+      "binding": "only_on_control",
+      "measure": "contrast",
+      "threshold_key": "wcag.non_text_minimum",
+      "basis": "WCAG 1.4.11 / 2.4.13 — indikator fokus wajib kontras terhadap warna BERDAMPINGAN, jamak: sisi luar dan sisi dalam dihitung sebagai dua pasangan terpisah"
+    },
+    "graphic": {
+      "binding": true,
+      "measure": "contrast",
+      "threshold_key": "wcag.non_text_minimum",
+      "basis": "WCAG 1.4.11 objek grafis — garis data yang tidak terbedakan dari latar plot tidak bisa dibaca"
+    },
+    "containment": {
+      "binding": false,
+      "measure": "lightness_separation",
+      "reference_threshold_key": "engineering.depth_separation_minimum_L",
+      "basis": "tidak ada tuntutan normatif untuk dua bidang bersarang; dilaporkan sebagai diagnostic dengan rujukan pembaca"
+    },
+    "sibling": {
+      "binding": false,
+      "measure": "lightness_separation",
+      "reference_threshold_key": "engineering.depth_separation_minimum_L",
+      "basis": "sama seperti containment"
+    }
+  },
+
+  "deduplication": {
+    "unit": "pasangan LABEL, bukan pasangan elemen",
+    "note": "Satu pasangan label yang muncul di 40 elemen dihitung SEKALI sebagai pasangan, dan jumlah kemunculannya dicatat terpisah sebagai `sites`. Menghitung per elemen akan membuat komponen yang kebetulan diulang banyak mendominasi angka, dan itu ukuran tata letak, bukan ukuran sistem warna.",
+    "tie_break": "bila satu pasangan label muncul dengan jenis berbeda di situs berbeda, tiap (label-pair, jenis) dihitung sebagai pasangan tersendiri"
+  },
+
+  "excluded_by_construction": [
+    "Pasangan yang salah satu sisinya tidak bisa diselesaikan pada render identitas dilaporkan di `unresolved` dan TIDAK dihitung di angka mana pun.",
+    "Elemen dengan luas nol, tersembunyi, atau di luar dokumen tidak menghasilkan pasangan.",
+    "Teks yang warnanya sama persis dengan latarnya (mis. penanda dekoratif yang sengaja disamarkan) tetap dihitung; menyembunyikannya akan menjadi pengecualian per-elemen yang protokol larang."
+  ]
+}

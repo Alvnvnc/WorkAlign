@@ -1,0 +1,87 @@
+{
+ "_apa": "REF-01 gerak — menjalankan pipeline MOTION-RULES-01 yang sudah ada (`tools/scroll-eyes-hero.js`) pada situs referensi Alvn. Tidak ada alat baru dibuat; tidak satu berkas alat pun disunting.",
+ "_tanggal": "9 Agustus 2026",
+ "_pertanyaanYangDijawab": "Animasi/motion yang bercampur — bagaimana dipisahkan, dan bagaimana ia jadi gaya yang konkret alih-alih prompt.",
+
+ "pemisahnya": {
+  "alat": "probe tahan-diam (`hold.json`), ditulis SETIAP kali `scroll-eyes-hero.js` jalan, bukan sekali",
+  "prinsip": "F137 — tidak semua yang bergerak digerakkan scroll. Probe mengambil sampel di scrollY=0 tanpa menggulir; apa pun yang berubah di situ digerakkan WAKTU, bukan scroll.",
+  "kenapaIniMemecahkanMasalahnya": "Gerak terkendali-scroll adalah FUNGSI dari scrollY — variabel bebas yang kita kendalikan — jadi ia terulang persis. Gerak terkendali-waktu tidak punya nilai tertentu pada satu momen. Campurannya tidak diurai dengan menalar; probe memisahkannya secara mekanis DAN MENYEBUT NAMA ELEMENNYA."
+ },
+
+ "tigaKelas": {
+  "wembi": {"maxScroll": 2000, "holdDyPx": 0.0, "digerakkanWaktu": 0, "histeresis": 0,
+            "elemenSpec": 18, "kelas": "MURNI TERKENDALI-SCROLL — terukur penuh, state(scrollY) berlaku"},
+  "2xa": {"maxScroll": 2000, "holdDyPx": 192.0, "holdDxPx": 128.0, "digerakkanWaktu": 1, "histeresis": 1,
+          "elemenSpec": 20, "kelas": "CAMPUR — dan pemisahnya satu nama",
+          "pelakuTunggal": {"id": "m-bg-noise-b0hwbevg-png", "peran": "media",
+                            "dy": 192, "dx": 128, "histeresisDy": 80,
+                            "artinya": "Satu citra derau latar melayang 192px tegak dan 128px mendatar SAAT HALAMAN DIAM. Keluarkan dia, sisa 19 elemen terkendali-scroll dan terukur. Ini pengulangan persis pola F137 (ornamen alethia melayang 86,41px)."}},
+  "21hrs": {"maxScroll": 4, "holdDyPx": 0.0, "digerakkanWaktu": 0, "histeresis": 29,
+            "elemenSpec": 0,
+            "kelas": "BUKAN HALAMAN GULIR — halaman hanya bergulir 4px. Aparatus scroll kita diam, dan diamnya benar."}
+ },
+
+ "lantaiReplikat": {
+  "wembi": {"spec_v5_byteIdentik": true, "cocok": "18/18", "kelasPersis": "18/18", "selisihMaks": 0.0,
+            "artinya": "Sama seperti pachama dan watershed di F140. Pernyataan yang benar bukan 'lantainya nol' melainkan 'di bawah resolusi pelaporan SPEC-v5'."},
+  "catatan": "Bandingkan dengan lantai TANGKAPAN SATU BINGKAI pada situs yang sama kelasnya: 2xa density rep1 0,2947 lawan rep2 0,0437, rasio 6,74x (F219). Objek ukurnya yang salah, bukan alatnya — satu bingkai adalah sampel dari sebuah lini masa; sebuah fungsi terhadap scrollY bukan."
+ },
+
+ "kosakataGerak": {
+  "_kenapaIniJawabanUntuk_bukanPrompt": "Isinya angka dan nama kelas, bukan kata sifat. Bisa disunting tangan, bisa dibaca mesin, bisa diperiksa kepatuhannya.",
+  "wembi": {
+   "kelas": {"static-in-scene": 10, "flow + parallax": 5, "flow": 2, "pinned": 1},
+   "rasioParallaxDipakai": [0, 0.32],
+   "bentukSegmen": "tahan(0) -> gerak(0,32) -> tahan(0) — tiga segmen, IDENTIK pada kelima elemen teks",
+   "rotasi": "0 dari 18",
+   "scale": "0 dari 18",
+   "opacityTerkendaliScroll": "0 dari 18",
+   "digerakkanWaktu": "0 dari 18",
+   "ringkas": "Seluruh kosakata gerak scroll wembi adalah SATU angka (0,32) pada lima elemen teks, plus dua media pada rasio 0. Tiga dari lima kanal tidak dipakai sama sekali, dan 10 dari 18 elemen tidak bergerak mandiri."},
+  "2xa": {
+   "kelas": {"parallax + flow": 8, "static-in-scene": 7, "static-in-scene + parallax + flow": 4, "pinned + rotate": 1},
+   "rasioParallaxDipakai": [-2.64, -0.52, 0, 0.2, 0.88, 1.01],
+   "rotasi": "1 dari 20",
+   "scale": "0 dari 20",
+   "opacityTerkendaliScroll": "0 dari 20",
+   "digerakkanWaktu": "1 dari 20",
+   "ringkas": "Enam rasio berbeda termasuk NEGATIF (bergerak melawan arah scroll), plus satu rotasi. Rotasi itu penting: F148 menemukan 0 dari 46 di seluruh korpus referensi lama."}
+ },
+
+ "temuanF136DiujiDiSitusBaru": {
+  "klaim": "Citarasa gerak yang terukur adalah gerak yang TIDAK dipakai.",
+  "buktiBaru": "wembi: rotasi 0, scale 0, opacity-terkendali-scroll 0 — tiga dari lima kanal kosong, dan 10 dari 18 elemen static-in-scene. Khususnya NOL pudar-saat-gulir, padahal itu gerak yang paling sering muncul di halaman bangkitan.",
+  "status": "searah F136 (yang sebagian dicabut F148 untuk klaim parallax/scale, bukan untuk klaim rotasi)"
+ },
+
+ "jurangKorpus": {
+  "korpusGerakSekarang": {"pachama": "0 pada kelima kanal (10 elemen)",
+                          "watershed": "0 pada kelima kanal (23 elemen)",
+                          "alethia": "5 rasio antara, 5 elemen tumbuh — penyimpang tunggal (F148)"},
+  "referensiAlvn": {"wembi": "satu kanal, satu nilai (0,32)", "2xa": "enam rasio + rotasi"},
+  "kesimpulan": "Kosakata gerak di korpus referensi kita SEKARANG praktis kosong. Kalau arah gaya yang dimaksud adalah wembi/2xa, korpus gerak acuannya harus diganti — dan itu KEPUTUSAN, bukan pengukuran. Ongkosnya rendah: wembi dan 2xa sudah terukur di berkas ini."
+ },
+
+ "peringatanPolaLima": {
+  "pola": "Gerbang yang dipraregistrasi lalu diuji pada data REFERENSI gagal pada referensinya sendiri.",
+  "kejadian": ["F108 komposisi (ketiga)", "F141 gerak (keempat)", "F220 density/wembi (kelima)"],
+  "konsekuensiUntukAturanGerak": "Aturan gerak apa pun WAJIB diuji terhadap wembi dan 2xa SEBELUM ditulis, bukan sesudah. Resepnya F149: bangun kontrol positif dan negatif yang disengaja, dan biarkan KONTROL yang memaksa keputusan pemeriksa — bukan selera. F149 juga mencatat bahwa ambang yang tidak dibutuhkan kontrol mana pun hanya menyembunyikan pelanggaran."
+ },
+
+ "arsitekturYangSudahAda": {
+  "ukur": "tools/scroll-eyes-hero.js -> spec-v5.json + hold.json + series.json",
+  "jadikanTitikKendali": "tools/motion-pivots.py extract — mengubah lintasan rapat jadi titik kendali yang BISA DISETEL TANGAN; menilai dengan dua jenis galat terpisah (VALUE: pada posisi scroll referensi, nilainya benar? TIMING: pada scroll berapa kandidat mencapai nilai referensi?)",
+  "simpanAturan": "MOTION-RULES-01/design-rules-motion.json (M1-M5)",
+  "putuskan": "tools/motion-compliance.js — SENGAJA terpisah dari pengekstrak, supaya ambang tidak diam-diam mengubah apa yang diukur",
+  "lantaiDerau": "tools/trajectory-noise-floor.js + scroll-eyes-diff.js",
+  "catatan": "Tidak ada yang perlu dibangun dari nol. Yang belum ada: berkas gaya gerak yang diturunkan dari referensi ALVN, dan kontrol positif/negatif untuk memaksa ambangnya."
+ },
+
+ "batasKejujuran": [
+  "n=3 situs bergerak (wembi, 2xa, 21hrs), satu run per situs kecuali wembi (dua).",
+  "2xa dan 21hrs belum punya replikat kedua, jadi lantai replikatnya belum terukur untuk keduanya.",
+  "M5 tidak bisa diperiksa dari render sama sekali (mekanisme, bukan tampilan) — tercatat di motion-compliance.js dan LOOP-PROTOCOL 3.",
+  "21hrs maxScroll 4 berarti aparatus ini tidak punya apa-apa untuk dikatakan tentangnya; histeresis 29 di sana kemungkinan artefak dari halaman yang tidak bergulir, bukan sifat situsnya."
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "url": "https://www.sweep.net/",
+ "overlay": [
+  {
+   "tag": "button",
+   "id": "axeptio_main_button",
+   "cls": "sc-jHVedQ",
+   "w": 87,
+   "h": 42,
+   "x": 18,
+   "y": 849,
+   "href": "",
+   "teks": "Cookies?"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "_apa": "Dekode vonis buta EXPERT-PAIR-03 + sel tafsir §6",
+ "_verdict_sha256": "7885423bca692e136bb51899b2902135ec9767769eaaa94d5a837d61662079ee",
+ "_protocol_sha256": "8a7049d9849c19f4072b62f7dfc09c517270a323e430e37b6c695f5f4622c4a5",
+ "per_perbandingan": [
+  {
+   "perbandingan": 1,
+   "brief": "G",
+   "penyajian": 1,
+   "sisi": {
+    "A": "E",
+    "B": "K"
+   },
+   "authored": "K",
+   "kirim": "sama"
+  },
+  {
+   "perbandingan": 2,
+   "brief": "K",
+   "penyajian": 1,
+   "sisi": {
+    "A": "K",
+    "B": "E"
+   },
+   "authored": "K",
+   "kirim": "K"
+  },
+  {
+   "perbandingan": 3,
+   "brief": "G",
+   "penyajian": 2,
+   "sisi": {
+    "A": "K",
+    "B": "E"
+   },
+   "authored": "E",
+   "kirim": "sama"
+  },
+  {
+   "perbandingan": 4,
+   "brief": "T",
+   "penyajian": 1,
+   "sisi": {
+    "A": "E",
+    "B": "K"
+   },
+   "authored": "E",
+   "kirim": "sama"
+  }
+ ],
+ "lantai": {
+  "brief_diulang": "G",
+  "sisi_benar_benar_tertukar": true,
+  "pilihan_penyajian_1": "K",
+  "pilihan_penyajian_2": "E",
+  "lulus": false
+ },
+ "primer_authored": {
+  "E": 1,
+  "K": 2
+ },
+ "sekunder_kirim": {
+  "E": 0,
+  "K": 1,
+  "sama": 2
+ },
+ "sel_tafsir": "ulangan berbalik -> run TIDAK BERDAYA; tidak ada klaim"
+}

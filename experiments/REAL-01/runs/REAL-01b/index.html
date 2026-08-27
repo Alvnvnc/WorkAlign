@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GN.D — Creative Space</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  html, body { margin: 0; padding: 0; background: #ffffff; overflow: hidden; }
+
+  /* ---- micro-typography system ----
+     system stack only; scale/weight/case/tracking are the graded properties */
+  .ui {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+                 "Helvetica Neue", Arial, sans-serif;
+    color: #000000;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* wordmark: 14px / 700 -> cap band y=24..33 (10px), matching the reference.
+     Reference stems integrate to ~1.6px of ink vs ~1.9px here; 600 resolves to the
+     same face as 700 in a system stack, so the weight cannot be split any finer. */
+  .logo {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0;
+    line-height: 27px;
+    white-space: nowrap;
+  }
+  /* reference sets the period 3px off the "N" but keeps the "D" at x=635;
+     pad left / pull right so only the period moves */
+  .logo-dot { padding-left: 1px; margin-right: -1px; }
+
+  /* nav pills: 27px tall, 4px radius, #f6f6f6 field, no border.
+     Verified pixel-identical to the reference, including the corner antialiasing. */
+  .pill {
+    position: absolute;
+    top: 16px;
+    height: 27px;
+    line-height: 27px;
+    background: #f6f6f6;
+    border-radius: 4px;
+    font-size: 13px;          /* also sets the strut so the index sits identically in every pill */
+    white-space: nowrap;
+  }
+  .pill-label {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0;
+  }
+  /* index numerals: 11px, raised 4px off the label baseline */
+  .pill-idx {
+    font-size: 11px;
+    font-weight: 400;
+    position: relative;
+    top: -4px;
+  }
+  /* reference gap label->index is 6px, not the 2px a bare glyph advance gives */
+  .pill-idx-gap { margin-left: 4px; }
+
+  /* collage placeholders: flat fill, stacked strictly by source z-order */
+  .tile { position: absolute; }
+</style>
+</head>
+<body>
+<div class="relative w-[1440px] h-[900px] bg-white overflow-hidden ui">
+
+  <!-- ================= nav ================= -->
+  <header data-el="nav" class="absolute left-0 top-0 w-[1440px] h-[58px]">
+
+    <div data-el="logo"
+         class="logo absolute left-[608px] top-[15px] h-[27px]">GN<span class="logo-dot">.</span>D</div>
+
+    <div data-el="nav-pill" class="pill left-[658px] w-[125px] pl-[13px]"><span class="pill-label">Creative Space</span><span class="pill-idx pill-idx-gap">1</span></div>
+    <div data-el="nav-pill" class="pill left-[787px] w-[20px] text-center"><span class="pill-idx">2</span></div>
+    <div data-el="nav-pill" class="pill left-[811px] w-[21px] text-center"><span class="pill-idx">3</span></div>
+
+    <div data-el="nav-dot"
+         class="absolute left-[1417px] top-[28px] w-[4px] h-[4px] rounded-full bg-black"></div>
+  </header>
+
+  <!-- ================= collage =================
+       18 placeholders, data-el numbered top-to-bottom by y (spec).
+
+       GEOMETRY. Every tile edge in the source lies on a QUARTER-pixel boundary, recovered
+       from the partial coverage of each border pixel (alpha = (255-L_edge)/(255-L_inside),
+       sampled only on scanlines where the interior is locally flat). All 62 directly
+       measurable edges landed on a multiple of 0.25px with unanimous scanline agreement,
+       and the resulting rects have aspect ratios clustered at 0.747-0.754 (~3:4) where the
+       integer-snapped rects scattered 0.738-0.768. Integer rects reproduce the same
+       connected-component bboxes, which is why this is invisible to a bbox check.
+       Inferred rather than measured: item-12 right, item-18 top/left (photo background is
+       L~254 there, under one level of contrast against the page).
+
+       The fractional values are kept even though Chrome PIXEL-SNAPS these boxes rather than
+       antialiasing them, because rounding each edge to the nearest whole pixel is exactly
+       the error-minimising choice: a border pixel with coverage a costs (1-a) if included
+       and a if dropped, so "include iff a > 0.5" = round. Writing the true edges and letting
+       the rasteriser round therefore lands the optimal integer rect, and keeps the measured
+       source geometry legible instead of baking in a lossy rounding.
+
+       TONE. Fill = the OCCLUSION-AWARE mean luminance of the reference over the pixels this
+       tile actually paints, as a neutral gray. Occlusion-aware: the mean skips pixels
+       covered by a higher tile, so an item lying under another is not averaged with whatever
+       sits on top of it. Sampled over the post-snap footprint, so the dark tiles are not
+       lightened by border pixels they no longer cover. All 18 match the reference exactly
+       (delta = 0 L on every tile).
+
+       Z-ORDER. Carried by z-index, not DOM order, so data-el numbering stays y-sorted:
+       item-03 over item-01, item-06 over item-08, item-12 over item-11. -->
+
+  <div data-el="item-01" class="tile left-[629px]      top-[226.25px] w-[49.75px] h-[66.25px] bg-[#e4e4e4] z-[1]"></div>
+  <div data-el="item-02" class="tile left-[788.5px]    top-[231.75px] w-[54.25px] h-[72.25px] bg-[#f1f1f1] z-[2]"></div>
+  <div data-el="item-03" class="tile left-[585.75px]   top-[265px]    w-[59.5px]  h-[79.25px] bg-[#0a0a0a] z-[3]"></div>
+  <div data-el="item-04" class="tile left-[679.75px]   top-[297px]    w-[42px]    h-[56px]    bg-[#0b0b0b] z-[4]"></div>
+  <div data-el="item-05" class="tile left-[856px]      top-[323.5px]  w-[46.5px]  h-[62.25px] bg-[#535353] z-[5]"></div>
+  <div data-el="item-06" class="tile left-[771.25px]   top-[338.25px] w-[64.25px] h-[85.75px] bg-[#f4f4f4] z-[7]"></div>
+  <div data-el="item-07" class="tile left-[551.25px]   top-[349.25px] w-[44.5px]  h-[59px]    bg-[#e1e1e1] z-[8]"></div>
+  <div data-el="item-08" class="tile left-[762.75px]   top-[394.25px] w-[40px]    h-[53.25px] bg-[#0e0e0e] z-[6]"></div>
+  <div data-el="item-09" class="tile left-[489px]      top-[402.25px] w-[55px]    h-[73.25px] bg-[#c6c6c6] z-[9]"></div>
+  <div data-el="item-10" class="tile left-[899.5px]    top-[427.5px]  w-[53.25px] h-[71.25px] bg-[#c5c5c5] z-[10]"></div>
+  <div data-el="item-11" class="tile left-[620.5px]    top-[448.25px] w-[40.25px] h-[53.75px] bg-[#e4e4e4] z-[11]"></div>
+  <div data-el="item-12" class="tile left-[630.75px]   top-[483.5px]  w-[64.5px]  h-[86.25px] bg-[#d7d7d7] z-[12]"></div>
+  <div data-el="item-13" class="tile left-[832px]      top-[488.25px] w-[43.5px]  h-[57.75px] bg-[#adadad] z-[13]"></div>
+  <div data-el="item-14" class="tile left-[530px]      top-[514.75px] w-[47.75px] h-[63.5px]  bg-[#bababa] z-[14]"></div>
+  <div data-el="item-15" class="tile left-[705.25px]   top-[543px]    w-[41.75px] h-[55.5px]  bg-[#e5e5e5] z-[15]"></div>
+  <div data-el="item-16" class="tile left-[810px]      top-[558px]    w-[58px]    h-[77.5px]  bg-[#d0d0d0] z-[16]"></div>
+  <div data-el="item-17" class="tile left-[605.5px]    top-[599.5px]  w-[54.5px]  h-[72.5px]  bg-[#c1c1c1] z-[17]"></div>
+  <div data-el="item-18" class="tile left-[760.75px]   top-[608px]    w-[49px]    h-[62.25px] bg-[#f8f8f8] z-[18]"></div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,2485 @@
+{
+  "schema_version": 1,
+  "phase": "B",
+  "command": "node experiments/THEME-TYPE-02/capture.js",
+  "status": "pass",
+  "selector_open": true,
+  "aggregate_score": null,
+  "runtime": {
+    "chrome_version": "149.0.7827.102",
+    "chrome_executable_path": "/usr/bin/google-chrome-stable",
+    "chrome_executable_sha256": "04e973a4c359a87ef63871ec8726e08fabe9919c60f972d5ca6f56f80a2939ed"
+  },
+  "inputs_sha256": {
+    "lock": "26100633fdf32fc910fad235f9266f8c1281d48521283ad002c161dc057f5f3f",
+    "treatments": "9b919143153e7938dcf64f89b58286d7a002425a9f264be7350841dac464063b",
+    "capture": "35135e05e6824c38369942f0702c6c331031b940d3ce6859986aef1e6d481680",
+    "phase_a_specimen": "2d4f90ddcba97ad50a8a1c9e691fbea629ce5cbc49d7b093ba8a04d7aa617878",
+    "phase_a_themes": "abb668c0a166ff8ba452064df246a448652a57a07660b219fd20b03c8047e778",
+    "phase_a_decision": "2d0504b2712fcc91fcc85af284b880b24683bbeb92ffe18dd1ff9d08ac4d389a"
+  },
+  "capture_floor": {
+    "t0g": {
+      "replicate_count": 2,
+      "screenshots_byte_identical": true,
+      "screenshot_sha256": "ecdd823cfcf649ad5afa6abecb85306e03ed88318f9e6a12b137103ddf403f4e"
+    },
+    "t1g": {
+      "replicate_count": 2,
+      "screenshots_byte_identical": true,
+      "screenshot_sha256": "3492157914697ccc4c0fd55b59828ab2c4f4dc2986591c9d3d7008a2d3898bea"
+    },
+    "t0n": {
+      "replicate_count": 2,
+      "screenshots_byte_identical": true,
+      "screenshot_sha256": "1097ce4d44d8fe15a115f5fce15237333ecaf029244c597c2cf1ac66ad1f26ef"
+    },
+    "t1n": {
+      "replicate_count": 2,
+      "screenshots_byte_identical": true,
+      "screenshot_sha256": "72a45edb681836cdd1be2e6752aabe291defc2f1b9c08cbbed9759840d5db868"
+    }
+  },
+  "geometry_invariance_by_type": {
+    "t0": true,
+    "t1": true
+  },
+  "display_consequences": {
+    "g": {
+      "control": {
+        "font_family": "\"Adwaita Sans\", sans-serif",
+        "width": 668.719,
+        "height": 157.125,
+        "line_count": 2
+      },
+      "treatment": {
+        "font_family": "C059, serif",
+        "width": 668.719,
+        "height": 157.125,
+        "line_count": 2
+      },
+      "family_changed": true,
+      "geometry_changed": false
+    },
+    "n": {
+      "control": {
+        "font_family": "\"Adwaita Sans\", sans-serif",
+        "width": 668.719,
+        "height": 157.125,
+        "line_count": 2
+      },
+      "treatment": {
+        "font_family": "C059, serif",
+        "width": 668.719,
+        "height": 157.125,
+        "line_count": 2
+      },
+      "family_changed": true,
+      "geometry_changed": false
+    }
+  },
+  "font_binary_checks": {
+    "C059": {
+      "family": "C059",
+      "expected_path": "/usr/share/fonts/gsfonts/C059-Roman.otf",
+      "actual_path": "/usr/share/fonts/gsfonts/C059-Roman.otf",
+      "path_matched": true,
+      "expected_sha256": "e00cc7b88f0cf25ae43f0e48de39d0043fe042b55719a3ac32669ab3369542ec",
+      "actual_sha256": "e00cc7b88f0cf25ae43f0e48de39d0043fe042b55719a3ac32669ab3369542ec",
+      "binary_matched": true
+    },
+    "Adwaita Sans": {
+      "family": "Adwaita Sans",
+      "expected_path": "/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf",
+      "actual_path": "/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf",
+      "path_matched": true,
+      "expected_sha256": "8381c33b9a44f066f2b99dba3d416a2342891e28c956a35dfd8d16ee2987e6d4",
+      "actual_sha256": "8381c33b9a44f066f2b99dba3d416a2342891e28c956a35dfd8d16ee2987e6d4",
+      "binary_matched": true
+    },
+    "JetBrains Mono": {
+      "family": "JetBrains Mono",
+      "expected_path": "/usr/share/fonts/TTF/JetBrainsMono-Regular.ttf",
+      "actual_path": "/usr/share/fonts/TTF/JetBrainsMono-Regular.ttf",
+      "path_matched": true,
+      "expected_sha256": "a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f",
+      "actual_sha256": "a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f",
+      "binary_matched": true
+    }
+  },
+  "imported_glyph_proof": {
+    "source": "experiments/TYPE-COLOR-02/glyph-receipt.json",
+    "source_sha256": "8f96570120a965dd1ba6ee0699844df45f6df4256381a42418d6a93ad7185094",
+    "capture_floor": "two independent PNG captures per declared and generic stack must be byte-identical",
+    "cases": {
+      "C059": {
+        "different_pixels": 19703,
+        "expectation_passed": true
+      },
+      "Adwaita Sans": {
+        "different_pixels": 17626,
+        "expectation_passed": true
+      },
+      "JetBrains Mono": {
+        "different_pixels": 10235,
+        "expectation_passed": true
+      }
+    }
+  },
+  "validity": {
+    "phase_a_selection_matches": true,
+    "theme_guards_passed": true,
+    "capture_stable": true,
+    "color_geometry_invariant": true,
+    "display_treatment_rendered": true,
+    "no_render_errors": true,
+    "no_horizontal_overflow": true,
+    "all_color_roles_match_registry": true,
+    "computed_fonts_match_treatment": true,
+    "font_binaries_match": true,
+    "imported_glyph_proof_passed": true,
+    "fresh_phase_a_vet_passed": true
+  },
+  "captures": [
+    {
+      "arm": "t0g",
+      "type": "t0",
+      "theme": "grove",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "replicate": 1,
+      "screenshot": "experiments/THEME-TYPE-02/render/t0g-desktop-replicate-1.png",
+      "screenshot_sha256": "ecdd823cfcf649ad5afa6abecb85306e03ed88318f9e6a12b137103ddf403f4e",
+      "colors_match_registry": true,
+      "fonts_match_treatment": true,
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "active_theme": "grove",
+      "colors": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#298c01",
+        "support": "#c265b0"
+      },
+      "metrics": {
+        "issue": {
+          "x": 1216.797,
+          "y": 21.75,
+          "width": 158.406,
+          "height": 27.5,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "11px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "kicker": {
+          "x": 64.797,
+          "y": 135.281,
+          "width": 668.719,
+          "height": 19.5,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "13px",
+          "font_weight": "700",
+          "letter_spacing": "1.56px"
+        },
+        "headline": {
+          "x": 64.797,
+          "y": 171.781,
+          "width": 668.719,
+          "height": 157.125,
+          "line_count": 2,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "89.28px",
+          "font_weight": "600",
+          "letter_spacing": "-4.9104px"
+        },
+        "dek": {
+          "x": 64.797,
+          "y": 351.906,
+          "width": 650,
+          "height": 85.313,
+          "line_count": 3,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "18px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "primary-action": {
+          "x": 64.797,
+          "y": 465.219,
+          "width": 177.688,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "secondary-action": {
+          "x": 254.484,
+          "y": 465.219,
+          "width": 178.922,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "chart-meta": {
+          "x": 1236.188,
+          "y": 145,
+          "width": 120,
+          "height": 27,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "metric-1": {
+          "x": 64.797,
+          "y": 597.5,
+          "width": 308.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-2": {
+          "x": 410.391,
+          "y": 597.5,
+          "width": 290.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-3": {
+          "x": 737.984,
+          "y": 597.5,
+          "width": 290.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-4": {
+          "x": 1065.578,
+          "y": 597.5,
+          "width": 291.609,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-number": {
+          "x": 911.781,
+          "y": 762,
+          "width": 444.406,
+          "height": 20.797,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "13px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-title": {
+          "x": 911.781,
+          "y": 782.797,
+          "width": 444.406,
+          "height": 44,
+          "line_count": 2,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "20px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "code": {
+          "x": 911.781,
+          "y": 918.188,
+          "width": 444.406,
+          "height": 45,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        }
+      },
+      "fonts": {
+        "display": "\"Adwaita Sans\", sans-serif",
+        "body": "\"Adwaita Sans\", sans-serif",
+        "mono": "\"JetBrains Mono\", monospace",
+        "display_document_fonts_check": true,
+        "body_document_fonts_check": true,
+        "mono_document_fonts_check": true
+      },
+      "client_width": 1440,
+      "scroll_width": 1440,
+      "body_scroll_width": 1440,
+      "document_height": 1026
+    },
+    {
+      "arm": "t0g",
+      "type": "t0",
+      "theme": "grove",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "replicate": 2,
+      "screenshot": "experiments/THEME-TYPE-02/render/t0g-desktop-replicate-2.png",
+      "screenshot_sha256": "ecdd823cfcf649ad5afa6abecb85306e03ed88318f9e6a12b137103ddf403f4e",
+      "colors_match_registry": true,
+      "fonts_match_treatment": true,
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "active_theme": "grove",
+      "colors": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#298c01",
+        "support": "#c265b0"
+      },
+      "metrics": {
+        "issue": {
+          "x": 1216.797,
+          "y": 21.75,
+          "width": 158.406,
+          "height": 27.5,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "11px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "kicker": {
+          "x": 64.797,
+          "y": 135.281,
+          "width": 668.719,
+          "height": 19.5,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "13px",
+          "font_weight": "700",
+          "letter_spacing": "1.56px"
+        },
+        "headline": {
+          "x": 64.797,
+          "y": 171.781,
+          "width": 668.719,
+          "height": 157.125,
+          "line_count": 2,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "89.28px",
+          "font_weight": "600",
+          "letter_spacing": "-4.9104px"
+        },
+        "dek": {
+          "x": 64.797,
+          "y": 351.906,
+          "width": 650,
+          "height": 85.313,
+          "line_count": 3,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "18px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "primary-action": {
+          "x": 64.797,
+          "y": 465.219,
+          "width": 177.688,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "secondary-action": {
+          "x": 254.484,
+          "y": 465.219,
+          "width": 178.922,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "chart-meta": {
+          "x": 1236.188,
+          "y": 145,
+          "width": 120,
+          "height": 27,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "metric-1": {
+          "x": 64.797,
+          "y": 597.5,
+          "width": 308.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-2": {
+          "x": 410.391,
+          "y": 597.5,
+          "width": 290.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-3": {
+          "x": 737.984,
+          "y": 597.5,
+          "width": 290.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-4": {
+          "x": 1065.578,
+          "y": 597.5,
+          "width": 291.609,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-number": {
+          "x": 911.781,
+          "y": 762,
+          "width": 444.406,
+          "height": 20.797,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "13px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-title": {
+          "x": 911.781,
+          "y": 782.797,
+          "width": 444.406,
+          "height": 44,
+          "line_count": 2,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "20px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "code": {
+          "x": 911.781,
+          "y": 918.188,
+          "width": 444.406,
+          "height": 45,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        }
+      },
+      "fonts": {
+        "display": "\"Adwaita Sans\", sans-serif",
+        "body": "\"Adwaita Sans\", sans-serif",
+        "mono": "\"JetBrains Mono\", monospace",
+        "display_document_fonts_check": true,
+        "body_document_fonts_check": true,
+        "mono_document_fonts_check": true
+      },
+      "client_width": 1440,
+      "scroll_width": 1440,
+      "body_scroll_width": 1440,
+      "document_height": 1026
+    },
+    {
+      "arm": "t0g",
+      "type": "t0",
+      "theme": "grove",
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "replicate": 1,
+      "screenshot": "experiments/THEME-TYPE-02/render/t0g-mobile-replicate-1.png",
+      "screenshot_sha256": "b4d06cb358385d49be3c8bf096a31f72204c6e8c3e4aab4aa0171ec8ac2d30cc",
+      "colors_match_registry": true,
+      "fonts_match_treatment": true,
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "active_theme": "grove",
+      "colors": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#298c01",
+        "support": "#c265b0"
+      },
+      "metrics": {
+        "issue": {
+          "x": 303.391,
+          "y": 24.625,
+          "width": 72.609,
+          "height": 13.75,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "11px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "kicker": {
+          "x": 14,
+          "y": 98,
+          "width": 362,
+          "height": 19.5,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "13px",
+          "font_weight": "700",
+          "letter_spacing": "1.56px"
+        },
+        "headline": {
+          "x": 14,
+          "y": 134.5,
+          "width": 362,
+          "height": 102.938,
+          "line_count": 2,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "58.5px",
+          "font_weight": "600",
+          "letter_spacing": "-3.2175px"
+        },
+        "dek": {
+          "x": 14,
+          "y": 260.438,
+          "width": 362,
+          "height": 101.063,
+          "line_count": 4,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "16px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "primary-action": {
+          "x": 14,
+          "y": 389.5,
+          "width": 177.688,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "secondary-action": {
+          "x": 14,
+          "y": 449.5,
+          "width": 178.922,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "chart-meta": {
+          "x": 242,
+          "y": 551.5,
+          "width": 120,
+          "height": 27,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "metric-1": {
+          "x": 14,
+          "y": 937,
+          "width": 168,
+          "height": 24,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "24px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-2": {
+          "x": 207,
+          "y": 937,
+          "width": 157,
+          "height": 24,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "24px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-3": {
+          "x": 14,
+          "y": 1016.5,
+          "width": 168,
+          "height": 24,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "24px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-4": {
+          "x": 207,
+          "y": 1016.5,
+          "width": 157,
+          "height": 24,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "24px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-number": {
+          "x": 33,
+          "y": 1467,
+          "width": 614,
+          "height": 20.797,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "13px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-title": {
+          "x": 33,
+          "y": 1487.797,
+          "width": 614,
+          "height": 22,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "20px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "code": {
+          "x": 33,
+          "y": 1580.391,
+          "width": 614,
+          "height": 45,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        }
+      },
+      "fonts": {
+        "display": "\"Adwaita Sans\", sans-serif",
+        "body": "\"Adwaita Sans\", sans-serif",
+        "mono": "\"JetBrains Mono\", monospace",
+        "display_document_fonts_check": true,
+        "body_document_fonts_check": true,
+        "mono_document_fonts_check": true
+      },
+      "client_width": 390,
+      "scroll_width": 390,
+      "body_scroll_width": 390,
+      "document_height": 1674
+    },
+    {
+      "arm": "t1g",
+      "type": "t1",
+      "theme": "grove",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "replicate": 1,
+      "screenshot": "experiments/THEME-TYPE-02/render/t1g-desktop-replicate-1.png",
+      "screenshot_sha256": "3492157914697ccc4c0fd55b59828ab2c4f4dc2986591c9d3d7008a2d3898bea",
+      "colors_match_registry": true,
+      "fonts_match_treatment": true,
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "active_theme": "grove",
+      "colors": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#298c01",
+        "support": "#c265b0"
+      },
+      "metrics": {
+        "issue": {
+          "x": 1216.797,
+          "y": 21.75,
+          "width": 158.406,
+          "height": 27.5,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "11px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "kicker": {
+          "x": 64.797,
+          "y": 135.281,
+          "width": 668.719,
+          "height": 19.5,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "13px",
+          "font_weight": "700",
+          "letter_spacing": "1.56px"
+        },
+        "headline": {
+          "x": 64.797,
+          "y": 171.781,
+          "width": 668.719,
+          "height": 157.125,
+          "line_count": 2,
+          "font_family": "C059, serif",
+          "font_size": "89.28px",
+          "font_weight": "600",
+          "letter_spacing": "-4.9104px"
+        },
+        "dek": {
+          "x": 64.797,
+          "y": 351.906,
+          "width": 650,
+          "height": 85.313,
+          "line_count": 3,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "18px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "primary-action": {
+          "x": 64.797,
+          "y": 465.219,
+          "width": 177.688,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "secondary-action": {
+          "x": 254.484,
+          "y": 465.219,
+          "width": 178.922,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "chart-meta": {
+          "x": 1236.188,
+          "y": 145,
+          "width": 120,
+          "height": 27,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "metric-1": {
+          "x": 64.797,
+          "y": 597.5,
+          "width": 308.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-2": {
+          "x": 410.391,
+          "y": 597.5,
+          "width": 290.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-3": {
+          "x": 737.984,
+          "y": 597.5,
+          "width": 290.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-4": {
+          "x": 1065.578,
+          "y": 597.5,
+          "width": 291.609,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-number": {
+          "x": 911.781,
+          "y": 762,
+          "width": 444.406,
+          "height": 20.797,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "13px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-title": {
+          "x": 911.781,
+          "y": 782.797,
+          "width": 444.406,
+          "height": 44,
+          "line_count": 2,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "20px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "code": {
+          "x": 911.781,
+          "y": 918.188,
+          "width": 444.406,
+          "height": 45,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        }
+      },
+      "fonts": {
+        "display": "C059, serif",
+        "body": "\"Adwaita Sans\", sans-serif",
+        "mono": "\"JetBrains Mono\", monospace",
+        "display_document_fonts_check": true,
+        "body_document_fonts_check": true,
+        "mono_document_fonts_check": true
+      },
+      "client_width": 1440,
+      "scroll_width": 1440,
+      "body_scroll_width": 1440,
+      "document_height": 1026
+    },
+    {
+      "arm": "t1g",
+      "type": "t1",
+      "theme": "grove",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "replicate": 2,
+      "screenshot": "experiments/THEME-TYPE-02/render/t1g-desktop-replicate-2.png",
+      "screenshot_sha256": "3492157914697ccc4c0fd55b59828ab2c4f4dc2986591c9d3d7008a2d3898bea",
+      "colors_match_registry": true,
+      "fonts_match_treatment": true,
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "active_theme": "grove",
+      "colors": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#298c01",
+        "support": "#c265b0"
+      },
+      "metrics": {
+        "issue": {
+          "x": 1216.797,
+          "y": 21.75,
+          "width": 158.406,
+          "height": 27.5,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "11px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "kicker": {
+          "x": 64.797,
+          "y": 135.281,
+          "width": 668.719,
+          "height": 19.5,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "13px",
+          "font_weight": "700",
+          "letter_spacing": "1.56px"
+        },
+        "headline": {
+          "x": 64.797,
+          "y": 171.781,
+          "width": 668.719,
+          "height": 157.125,
+          "line_count": 2,
+          "font_family": "C059, serif",
+          "font_size": "89.28px",
+          "font_weight": "600",
+          "letter_spacing": "-4.9104px"
+        },
+        "dek": {
+          "x": 64.797,
+          "y": 351.906,
+          "width": 650,
+          "height": 85.313,
+          "line_count": 3,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "18px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "primary-action": {
+          "x": 64.797,
+          "y": 465.219,
+          "width": 177.688,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "secondary-action": {
+          "x": 254.484,
+          "y": 465.219,
+          "width": 178.922,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "chart-meta": {
+          "x": 1236.188,
+          "y": 145,
+          "width": 120,
+          "height": 27,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "metric-1": {
+          "x": 64.797,
+          "y": 597.5,
+          "width": 308.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-2": {
+          "x": 410.391,
+          "y": 597.5,
+          "width": 290.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-3": {
+          "x": 737.984,
+          "y": 597.5,
+          "width": 290.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-4": {
+          "x": 1065.578,
+          "y": 597.5,
+          "width": 291.609,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-number": {
+          "x": 911.781,
+          "y": 762,
+          "width": 444.406,
+          "height": 20.797,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "13px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-title": {
+          "x": 911.781,
+          "y": 782.797,
+          "width": 444.406,
+          "height": 44,
+          "line_count": 2,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "20px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "code": {
+          "x": 911.781,
+          "y": 918.188,
+          "width": 444.406,
+          "height": 45,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        }
+      },
+      "fonts": {
+        "display": "C059, serif",
+        "body": "\"Adwaita Sans\", sans-serif",
+        "mono": "\"JetBrains Mono\", monospace",
+        "display_document_fonts_check": true,
+        "body_document_fonts_check": true,
+        "mono_document_fonts_check": true
+      },
+      "client_width": 1440,
+      "scroll_width": 1440,
+      "body_scroll_width": 1440,
+      "document_height": 1026
+    },
+    {
+      "arm": "t1g",
+      "type": "t1",
+      "theme": "grove",
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "replicate": 1,
+      "screenshot": "experiments/THEME-TYPE-02/render/t1g-mobile-replicate-1.png",
+      "screenshot_sha256": "a160d4a8bf1e5ae9e5c67ac0b94f218d594b188567c1e9de992189e91171b287",
+      "colors_match_registry": true,
+      "fonts_match_treatment": true,
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "active_theme": "grove",
+      "colors": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#298c01",
+        "support": "#c265b0"
+      },
+      "metrics": {
+        "issue": {
+          "x": 303.391,
+          "y": 24.625,
+          "width": 72.609,
+          "height": 13.75,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "11px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "kicker": {
+          "x": 14,
+          "y": 98,
+          "width": 362,
+          "height": 19.5,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "13px",
+          "font_weight": "700",
+          "letter_spacing": "1.56px"
+        },
+        "headline": {
+          "x": 14,
+          "y": 134.5,
+          "width": 362,
+          "height": 154.406,
+          "line_count": 3,
+          "font_family": "C059, serif",
+          "font_size": "58.5px",
+          "font_weight": "600",
+          "letter_spacing": "-3.2175px"
+        },
+        "dek": {
+          "x": 14,
+          "y": 311.906,
+          "width": 362,
+          "height": 101.063,
+          "line_count": 4,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "16px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "primary-action": {
+          "x": 14,
+          "y": 440.969,
+          "width": 177.688,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "secondary-action": {
+          "x": 14,
+          "y": 500.969,
+          "width": 178.922,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "chart-meta": {
+          "x": 242,
+          "y": 602.969,
+          "width": 120,
+          "height": 27,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "metric-1": {
+          "x": 14,
+          "y": 988.469,
+          "width": 168,
+          "height": 24,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "24px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-2": {
+          "x": 207,
+          "y": 988.469,
+          "width": 157,
+          "height": 24,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "24px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-3": {
+          "x": 14,
+          "y": 1067.969,
+          "width": 168,
+          "height": 24,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "24px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-4": {
+          "x": 207,
+          "y": 1067.969,
+          "width": 157,
+          "height": 24,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "24px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-number": {
+          "x": 33,
+          "y": 1518.469,
+          "width": 614,
+          "height": 20.797,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "13px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-title": {
+          "x": 33,
+          "y": 1539.266,
+          "width": 614,
+          "height": 22,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "20px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "code": {
+          "x": 33,
+          "y": 1631.859,
+          "width": 614,
+          "height": 45,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        }
+      },
+      "fonts": {
+        "display": "C059, serif",
+        "body": "\"Adwaita Sans\", sans-serif",
+        "mono": "\"JetBrains Mono\", monospace",
+        "display_document_fonts_check": true,
+        "body_document_fonts_check": true,
+        "mono_document_fonts_check": true
+      },
+      "client_width": 390,
+      "scroll_width": 390,
+      "body_scroll_width": 390,
+      "document_height": 1726
+    },
+    {
+      "arm": "t0n",
+      "type": "t0",
+      "theme": "nocturne",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "replicate": 1,
+      "screenshot": "experiments/THEME-TYPE-02/render/t0n-desktop-replicate-1.png",
+      "screenshot_sha256": "1097ce4d44d8fe15a115f5fce15237333ecaf029244c597c2cf1ac66ad1f26ef",
+      "colors_match_registry": true,
+      "fonts_match_treatment": true,
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "active_theme": "nocturne",
+      "colors": {
+        "ground": "#0b1118",
+        "surface": "#131c26",
+        "ink": "#edf4f7",
+        "muted": "#9fb0bd",
+        "accent": "#236c86",
+        "support": "#9a5800"
+      },
+      "metrics": {
+        "issue": {
+          "x": 1216.797,
+          "y": 21.75,
+          "width": 158.406,
+          "height": 27.5,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "11px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "kicker": {
+          "x": 64.797,
+          "y": 135.281,
+          "width": 668.719,
+          "height": 19.5,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "13px",
+          "font_weight": "700",
+          "letter_spacing": "1.56px"
+        },
+        "headline": {
+          "x": 64.797,
+          "y": 171.781,
+          "width": 668.719,
+          "height": 157.125,
+          "line_count": 2,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "89.28px",
+          "font_weight": "600",
+          "letter_spacing": "-4.9104px"
+        },
+        "dek": {
+          "x": 64.797,
+          "y": 351.906,
+          "width": 650,
+          "height": 85.313,
+          "line_count": 3,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "18px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "primary-action": {
+          "x": 64.797,
+          "y": 465.219,
+          "width": 177.688,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "secondary-action": {
+          "x": 254.484,
+          "y": 465.219,
+          "width": 178.922,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "chart-meta": {
+          "x": 1236.188,
+          "y": 145,
+          "width": 120,
+          "height": 27,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "metric-1": {
+          "x": 64.797,
+          "y": 597.5,
+          "width": 308.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-2": {
+          "x": 410.391,
+          "y": 597.5,
+          "width": 290.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-3": {
+          "x": 737.984,
+          "y": 597.5,
+          "width": 290.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-4": {
+          "x": 1065.578,
+          "y": 597.5,
+          "width": 291.609,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-number": {
+          "x": 911.781,
+          "y": 762,
+          "width": 444.406,
+          "height": 20.797,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "13px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-title": {
+          "x": 911.781,
+          "y": 782.797,
+          "width": 444.406,
+          "height": 44,
+          "line_count": 2,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "20px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "code": {
+          "x": 911.781,
+          "y": 918.188,
+          "width": 444.406,
+          "height": 45,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        }
+      },
+      "fonts": {
+        "display": "\"Adwaita Sans\", sans-serif",
+        "body": "\"Adwaita Sans\", sans-serif",
+        "mono": "\"JetBrains Mono\", monospace",
+        "display_document_fonts_check": true,
+        "body_document_fonts_check": true,
+        "mono_document_fonts_check": true
+      },
+      "client_width": 1440,
+      "scroll_width": 1440,
+      "body_scroll_width": 1440,
+      "document_height": 1026
+    },
+    {
+      "arm": "t0n",
+      "type": "t0",
+      "theme": "nocturne",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "replicate": 2,
+      "screenshot": "experiments/THEME-TYPE-02/render/t0n-desktop-replicate-2.png",
+      "screenshot_sha256": "1097ce4d44d8fe15a115f5fce15237333ecaf029244c597c2cf1ac66ad1f26ef",
+      "colors_match_registry": true,
+      "fonts_match_treatment": true,
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "active_theme": "nocturne",
+      "colors": {
+        "ground": "#0b1118",
+        "surface": "#131c26",
+        "ink": "#edf4f7",
+        "muted": "#9fb0bd",
+        "accent": "#236c86",
+        "support": "#9a5800"
+      },
+      "metrics": {
+        "issue": {
+          "x": 1216.797,
+          "y": 21.75,
+          "width": 158.406,
+          "height": 27.5,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "11px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "kicker": {
+          "x": 64.797,
+          "y": 135.281,
+          "width": 668.719,
+          "height": 19.5,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "13px",
+          "font_weight": "700",
+          "letter_spacing": "1.56px"
+        },
+        "headline": {
+          "x": 64.797,
+          "y": 171.781,
+          "width": 668.719,
+          "height": 157.125,
+          "line_count": 2,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "89.28px",
+          "font_weight": "600",
+          "letter_spacing": "-4.9104px"
+        },
+        "dek": {
+          "x": 64.797,
+          "y": 351.906,
+          "width": 650,
+          "height": 85.313,
+          "line_count": 3,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "18px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "primary-action": {
+          "x": 64.797,
+          "y": 465.219,
+          "width": 177.688,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "secondary-action": {
+          "x": 254.484,
+          "y": 465.219,
+          "width": 178.922,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "chart-meta": {
+          "x": 1236.188,
+          "y": 145,
+          "width": 120,
+          "height": 27,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "metric-1": {
+          "x": 64.797,
+          "y": 597.5,
+          "width": 308.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-2": {
+          "x": 410.391,
+          "y": 597.5,
+          "width": 290.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-3": {
+          "x": 737.984,
+          "y": 597.5,
+          "width": 290.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-4": {
+          "x": 1065.578,
+          "y": 597.5,
+          "width": 291.609,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-number": {
+          "x": 911.781,
+          "y": 762,
+          "width": 444.406,
+          "height": 20.797,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "13px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-title": {
+          "x": 911.781,
+          "y": 782.797,
+          "width": 444.406,
+          "height": 44,
+          "line_count": 2,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "20px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "code": {
+          "x": 911.781,
+          "y": 918.188,
+          "width": 444.406,
+          "height": 45,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        }
+      },
+      "fonts": {
+        "display": "\"Adwaita Sans\", sans-serif",
+        "body": "\"Adwaita Sans\", sans-serif",
+        "mono": "\"JetBrains Mono\", monospace",
+        "display_document_fonts_check": true,
+        "body_document_fonts_check": true,
+        "mono_document_fonts_check": true
+      },
+      "client_width": 1440,
+      "scroll_width": 1440,
+      "body_scroll_width": 1440,
+      "document_height": 1026
+    },
+    {
+      "arm": "t0n",
+      "type": "t0",
+      "theme": "nocturne",
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "replicate": 1,
+      "screenshot": "experiments/THEME-TYPE-02/render/t0n-mobile-replicate-1.png",
+      "screenshot_sha256": "3e6e48a0b8441310cd0b6dd9b6bf748f15a12adc5a60a7c0eeb1af4b305467a2",
+      "colors_match_registry": true,
+      "fonts_match_treatment": true,
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "active_theme": "nocturne",
+      "colors": {
+        "ground": "#0b1118",
+        "surface": "#131c26",
+        "ink": "#edf4f7",
+        "muted": "#9fb0bd",
+        "accent": "#236c86",
+        "support": "#9a5800"
+      },
+      "metrics": {
+        "issue": {
+          "x": 303.391,
+          "y": 24.625,
+          "width": 72.609,
+          "height": 13.75,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "11px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "kicker": {
+          "x": 14,
+          "y": 98,
+          "width": 362,
+          "height": 19.5,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "13px",
+          "font_weight": "700",
+          "letter_spacing": "1.56px"
+        },
+        "headline": {
+          "x": 14,
+          "y": 134.5,
+          "width": 362,
+          "height": 102.938,
+          "line_count": 2,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "58.5px",
+          "font_weight": "600",
+          "letter_spacing": "-3.2175px"
+        },
+        "dek": {
+          "x": 14,
+          "y": 260.438,
+          "width": 362,
+          "height": 101.063,
+          "line_count": 4,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "16px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "primary-action": {
+          "x": 14,
+          "y": 389.5,
+          "width": 177.688,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "secondary-action": {
+          "x": 14,
+          "y": 449.5,
+          "width": 178.922,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "chart-meta": {
+          "x": 242,
+          "y": 551.5,
+          "width": 120,
+          "height": 27,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "metric-1": {
+          "x": 14,
+          "y": 937,
+          "width": 168,
+          "height": 24,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "24px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-2": {
+          "x": 207,
+          "y": 937,
+          "width": 157,
+          "height": 24,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "24px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-3": {
+          "x": 14,
+          "y": 1016.5,
+          "width": 168,
+          "height": 24,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "24px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-4": {
+          "x": 207,
+          "y": 1016.5,
+          "width": 157,
+          "height": 24,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "24px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-number": {
+          "x": 33,
+          "y": 1467,
+          "width": 614,
+          "height": 20.797,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "13px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-title": {
+          "x": 33,
+          "y": 1487.797,
+          "width": 614,
+          "height": 22,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "20px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "code": {
+          "x": 33,
+          "y": 1580.391,
+          "width": 614,
+          "height": 45,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        }
+      },
+      "fonts": {
+        "display": "\"Adwaita Sans\", sans-serif",
+        "body": "\"Adwaita Sans\", sans-serif",
+        "mono": "\"JetBrains Mono\", monospace",
+        "display_document_fonts_check": true,
+        "body_document_fonts_check": true,
+        "mono_document_fonts_check": true
+      },
+      "client_width": 390,
+      "scroll_width": 390,
+      "body_scroll_width": 390,
+      "document_height": 1674
+    },
+    {
+      "arm": "t1n",
+      "type": "t1",
+      "theme": "nocturne",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "replicate": 1,
+      "screenshot": "experiments/THEME-TYPE-02/render/t1n-desktop-replicate-1.png",
+      "screenshot_sha256": "72a45edb681836cdd1be2e6752aabe291defc2f1b9c08cbbed9759840d5db868",
+      "colors_match_registry": true,
+      "fonts_match_treatment": true,
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "active_theme": "nocturne",
+      "colors": {
+        "ground": "#0b1118",
+        "surface": "#131c26",
+        "ink": "#edf4f7",
+        "muted": "#9fb0bd",
+        "accent": "#236c86",
+        "support": "#9a5800"
+      },
+      "metrics": {
+        "issue": {
+          "x": 1216.797,
+          "y": 21.75,
+          "width": 158.406,
+          "height": 27.5,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "11px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "kicker": {
+          "x": 64.797,
+          "y": 135.281,
+          "width": 668.719,
+          "height": 19.5,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "13px",
+          "font_weight": "700",
+          "letter_spacing": "1.56px"
+        },
+        "headline": {
+          "x": 64.797,
+          "y": 171.781,
+          "width": 668.719,
+          "height": 157.125,
+          "line_count": 2,
+          "font_family": "C059, serif",
+          "font_size": "89.28px",
+          "font_weight": "600",
+          "letter_spacing": "-4.9104px"
+        },
+        "dek": {
+          "x": 64.797,
+          "y": 351.906,
+          "width": 650,
+          "height": 85.313,
+          "line_count": 3,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "18px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "primary-action": {
+          "x": 64.797,
+          "y": 465.219,
+          "width": 177.688,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "secondary-action": {
+          "x": 254.484,
+          "y": 465.219,
+          "width": 178.922,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "chart-meta": {
+          "x": 1236.188,
+          "y": 145,
+          "width": 120,
+          "height": 27,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "metric-1": {
+          "x": 64.797,
+          "y": 597.5,
+          "width": 308.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-2": {
+          "x": 410.391,
+          "y": 597.5,
+          "width": 290.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-3": {
+          "x": 737.984,
+          "y": 597.5,
+          "width": 290.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-4": {
+          "x": 1065.578,
+          "y": 597.5,
+          "width": 291.609,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-number": {
+          "x": 911.781,
+          "y": 762,
+          "width": 444.406,
+          "height": 20.797,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "13px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-title": {
+          "x": 911.781,
+          "y": 782.797,
+          "width": 444.406,
+          "height": 44,
+          "line_count": 2,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "20px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "code": {
+          "x": 911.781,
+          "y": 918.188,
+          "width": 444.406,
+          "height": 45,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        }
+      },
+      "fonts": {
+        "display": "C059, serif",
+        "body": "\"Adwaita Sans\", sans-serif",
+        "mono": "\"JetBrains Mono\", monospace",
+        "display_document_fonts_check": true,
+        "body_document_fonts_check": true,
+        "mono_document_fonts_check": true
+      },
+      "client_width": 1440,
+      "scroll_width": 1440,
+      "body_scroll_width": 1440,
+      "document_height": 1026
+    },
+    {
+      "arm": "t1n",
+      "type": "t1",
+      "theme": "nocturne",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900
+      },
+      "replicate": 2,
+      "screenshot": "experiments/THEME-TYPE-02/render/t1n-desktop-replicate-2.png",
+      "screenshot_sha256": "72a45edb681836cdd1be2e6752aabe291defc2f1b9c08cbbed9759840d5db868",
+      "colors_match_registry": true,
+      "fonts_match_treatment": true,
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "active_theme": "nocturne",
+      "colors": {
+        "ground": "#0b1118",
+        "surface": "#131c26",
+        "ink": "#edf4f7",
+        "muted": "#9fb0bd",
+        "accent": "#236c86",
+        "support": "#9a5800"
+      },
+      "metrics": {
+        "issue": {
+          "x": 1216.797,
+          "y": 21.75,
+          "width": 158.406,
+          "height": 27.5,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "11px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "kicker": {
+          "x": 64.797,
+          "y": 135.281,
+          "width": 668.719,
+          "height": 19.5,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "13px",
+          "font_weight": "700",
+          "letter_spacing": "1.56px"
+        },
+        "headline": {
+          "x": 64.797,
+          "y": 171.781,
+          "width": 668.719,
+          "height": 157.125,
+          "line_count": 2,
+          "font_family": "C059, serif",
+          "font_size": "89.28px",
+          "font_weight": "600",
+          "letter_spacing": "-4.9104px"
+        },
+        "dek": {
+          "x": 64.797,
+          "y": 351.906,
+          "width": 650,
+          "height": 85.313,
+          "line_count": 3,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "18px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "primary-action": {
+          "x": 64.797,
+          "y": 465.219,
+          "width": 177.688,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "secondary-action": {
+          "x": 254.484,
+          "y": 465.219,
+          "width": 178.922,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "chart-meta": {
+          "x": 1236.188,
+          "y": 145,
+          "width": 120,
+          "height": 27,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "metric-1": {
+          "x": 64.797,
+          "y": 597.5,
+          "width": 308.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-2": {
+          "x": 410.391,
+          "y": 597.5,
+          "width": 290.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-3": {
+          "x": 737.984,
+          "y": 597.5,
+          "width": 290.594,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-4": {
+          "x": 1065.578,
+          "y": 597.5,
+          "width": 291.609,
+          "height": 28,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "28px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-number": {
+          "x": 911.781,
+          "y": 762,
+          "width": 444.406,
+          "height": 20.797,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "13px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-title": {
+          "x": 911.781,
+          "y": 782.797,
+          "width": 444.406,
+          "height": 44,
+          "line_count": 2,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "20px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "code": {
+          "x": 911.781,
+          "y": 918.188,
+          "width": 444.406,
+          "height": 45,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        }
+      },
+      "fonts": {
+        "display": "C059, serif",
+        "body": "\"Adwaita Sans\", sans-serif",
+        "mono": "\"JetBrains Mono\", monospace",
+        "display_document_fonts_check": true,
+        "body_document_fonts_check": true,
+        "mono_document_fonts_check": true
+      },
+      "client_width": 1440,
+      "scroll_width": 1440,
+      "body_scroll_width": 1440,
+      "document_height": 1026
+    },
+    {
+      "arm": "t1n",
+      "type": "t1",
+      "theme": "nocturne",
+      "viewport": {
+        "name": "mobile",
+        "width": 390,
+        "height": 844
+      },
+      "replicate": 1,
+      "screenshot": "experiments/THEME-TYPE-02/render/t1n-mobile-replicate-1.png",
+      "screenshot_sha256": "1ba4549bb0474338fe51167d74325d13c16d8a9afc0cfb2928334530d7566bf3",
+      "colors_match_registry": true,
+      "fonts_match_treatment": true,
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "active_theme": "nocturne",
+      "colors": {
+        "ground": "#0b1118",
+        "surface": "#131c26",
+        "ink": "#edf4f7",
+        "muted": "#9fb0bd",
+        "accent": "#236c86",
+        "support": "#9a5800"
+      },
+      "metrics": {
+        "issue": {
+          "x": 303.391,
+          "y": 24.625,
+          "width": 72.609,
+          "height": 13.75,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "11px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "kicker": {
+          "x": 14,
+          "y": 98,
+          "width": 362,
+          "height": 19.5,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "13px",
+          "font_weight": "700",
+          "letter_spacing": "1.56px"
+        },
+        "headline": {
+          "x": 14,
+          "y": 134.5,
+          "width": 362,
+          "height": 154.406,
+          "line_count": 3,
+          "font_family": "C059, serif",
+          "font_size": "58.5px",
+          "font_weight": "600",
+          "letter_spacing": "-3.2175px"
+        },
+        "dek": {
+          "x": 14,
+          "y": 311.906,
+          "width": 362,
+          "height": 101.063,
+          "line_count": 4,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "16px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "primary-action": {
+          "x": 14,
+          "y": 440.969,
+          "width": 177.688,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "secondary-action": {
+          "x": 14,
+          "y": 500.969,
+          "width": 178.922,
+          "height": 48,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "14px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "chart-meta": {
+          "x": 242,
+          "y": 602.969,
+          "width": 120,
+          "height": 27,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        },
+        "metric-1": {
+          "x": 14,
+          "y": 988.469,
+          "width": 168,
+          "height": 24,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "24px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-2": {
+          "x": 207,
+          "y": 988.469,
+          "width": 157,
+          "height": 24,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "24px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-3": {
+          "x": 14,
+          "y": 1067.969,
+          "width": 168,
+          "height": 24,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "24px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "metric-4": {
+          "x": 207,
+          "y": 1067.969,
+          "width": 157,
+          "height": 24,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "24px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-number": {
+          "x": 33,
+          "y": 1518.469,
+          "width": 614,
+          "height": 20.797,
+          "line_count": 1,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "13px",
+          "font_weight": "650",
+          "letter_spacing": "normal"
+        },
+        "finding-title": {
+          "x": 33,
+          "y": 1539.266,
+          "width": 614,
+          "height": 22,
+          "line_count": 1,
+          "font_family": "\"Adwaita Sans\", sans-serif",
+          "font_size": "20px",
+          "font_weight": "700",
+          "letter_spacing": "normal"
+        },
+        "code": {
+          "x": 33,
+          "y": 1631.859,
+          "width": 614,
+          "height": 45,
+          "line_count": 2,
+          "font_family": "\"JetBrains Mono\", monospace",
+          "font_size": "10px",
+          "font_weight": "400",
+          "letter_spacing": "normal"
+        }
+      },
+      "fonts": {
+        "display": "C059, serif",
+        "body": "\"Adwaita Sans\", sans-serif",
+        "mono": "\"JetBrains Mono\", monospace",
+        "display_document_fonts_check": true,
+        "body_document_fonts_check": true,
+        "mono_document_fonts_check": true
+      },
+      "client_width": 390,
+      "scroll_width": 390,
+      "body_scroll_width": 390,
+      "document_height": 1726
+    }
+  ]
+}

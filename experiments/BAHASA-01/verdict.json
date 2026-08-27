@@ -1,0 +1,16 @@
+{
+ "_apa": "Vonis buta Alvn, BAHASA-01. Ditulis SEBELUM blind-key.json dibaca.",
+ "_tanggal": "2026-08-13",
+ "_penilai": "Alvn (satu penilai)",
+ "_kutipan_mentah": "BAHASA-01 — 1: authored 1A, kirim 1A · 2: authored 2A, kirim 2A · 3: authored 3A, kirim 3A · 4: authored 4B, kirim 4B",
+
+ "perbandingan": {
+  "1": {"authored": "1A", "kirim": "1A"},
+  "2": {"authored": "2A", "kirim": "2A"},
+  "3": {"authored": "3A", "kirim": "3A"},
+  "4": {"authored": "4B", "kirim": "4B"}
+ },
+
+ "_catatan": "Primer dan sekunder identik pada keempat perbandingan.",
+ "_kunci_dibaca": false
+}

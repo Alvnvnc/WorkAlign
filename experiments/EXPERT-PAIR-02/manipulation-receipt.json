@@ -1,0 +1,45 @@
+{
+ "_apa": "kuitansi manipulasi EXPERT-PAIR-02",
+ "_protokol_sha256": "df318408458645008bd1c02e0e43524f6140ab6f51518e6c7d37d0f130021b54",
+ "_brief_sha256": "449732d850303f013ebfe361ea400168dbbe69b9376714b5eefa8eea7cca4418",
+ "per_brief": {
+  "B1": {
+   "H_teks_identik_dengan_K": true,
+   "H_bentuk_identik_dengan_K": true,
+   "M_teks_berbeda_dari_K": true,
+   "M_rangka_identik_dengan_K": true,
+   "sha256": {
+    "K": "8ec278ae384030ac0c7452065b943e4282cc39b97f6511a1febda51f029bae09",
+    "H": "3dd047bc3fcf3a4368165ec5faf4b6191a253a081cb0a940aec85d6e35934621",
+    "M": "c4b98571a02636b059095c9adc3b4b031c380c6049937e1b4b3651a45aca0371"
+   },
+   "lulus": true
+  },
+  "B2": {
+   "H_teks_identik_dengan_K": true,
+   "H_bentuk_identik_dengan_K": true,
+   "M_teks_berbeda_dari_K": true,
+   "M_rangka_identik_dengan_K": true,
+   "sha256": {
+    "K": "85af19e2012d45ab4f68d994d9ac42bc5f7aa3b0b9d22b3a905a5c143a597465",
+    "H": "dd91ee2cc169a73179f05eee69170a484c7fe6d34847461a7da3c37de51b1e77",
+    "M": "d2315cbcc030dee2ec9b275cc968bee559231835e8b101bcd63028dc919902c8"
+   },
+   "lulus": true
+  },
+  "B3": {
+   "H_teks_identik_dengan_K": true,
+   "H_bentuk_identik_dengan_K": true,
+   "M_teks_berbeda_dari_K": true,
+   "M_rangka_identik_dengan_K": true,
+   "sha256": {
+    "K": "d33e247d840106780dda5bfbcbc3d46f41586bf862d4bd4591adfb6db7fa9cf1",
+    "H": "b304a1e46fc26e1ad88ee27c0a6165691d33f5947d9454092262746457af5f7c",
+    "M": "900307569a65024261dcc1f637db81679499ac8776f759b40e10d59e44c05feb"
+   },
+   "lulus": true
+  }
+ },
+ "lulus_semua": true,
+ "_catatan": "Lulus di sini hanya berarti manipulasi mendarat sesuai praregistrasi. Ia tidak menyatakan apa pun tentang mutu; itu urusan vonis manusia."
+}

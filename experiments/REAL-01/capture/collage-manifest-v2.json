@@ -1,0 +1,23 @@
+{
+  "source": "viewport-1440x900.png (frozen 2026-08-06)",
+  "method": "manual split of v1 item-01 using 3x zoom visual + strict connected-components (no merge pad); white-box edges from zoom, dark-box edges from CC; v1 boxes kept where CC confirms them",
+  "itemCount": 15,
+  "zones": ["item-10 (faucet+red object overlap)", "item-14 (pink+cream overlap)"],
+  "items": [
+    { "id": "item-01", "x": 630, "y": 227, "width": 50, "height": 65, "aspect": 0.77, "note": "white thumb, gun object (split from v1 item-01)" },
+    { "id": "item-02", "x": 585, "y": 265, "width": 61, "height": 80, "aspect": 0.76, "note": "fern on black (split)" },
+    { "id": "item-03", "x": 679, "y": 297, "width": 43, "height": 56, "aspect": 0.77, "note": "black square w/ white glyph (split; MISSED by v1)" },
+    { "id": "item-04", "x": 551, "y": 349, "width": 45, "height": 60, "aspect": 0.75, "note": "beige crossed-text (split)" },
+    { "id": "item-05", "x": 789, "y": 231, "width": 54, "height": 73, "aspect": 0.74 },
+    { "id": "item-06", "x": 856, "y": 323, "width": 47, "height": 63, "aspect": 0.75 },
+    { "id": "item-07", "x": 762, "y": 339, "width": 73, "height": 109, "aspect": 0.67 },
+    { "id": "item-08", "x": 489, "y": 402, "width": 55, "height": 74, "aspect": 0.74 },
+    { "id": "item-09", "x": 899, "y": 427, "width": 54, "height": 72, "aspect": 0.75 },
+    { "id": "item-10", "x": 620, "y": 448, "width": 67, "height": 122, "aspect": 0.55, "note": "zone: faucet + red object overlap" },
+    { "id": "item-11", "x": 832, "y": 488, "width": 44, "height": 58, "aspect": 0.76 },
+    { "id": "item-12", "x": 530, "y": 514, "width": 48, "height": 65, "aspect": 0.74 },
+    { "id": "item-13", "x": 706, "y": 543, "width": 41, "height": 55, "aspect": 0.75 },
+    { "id": "item-14", "x": 761, "y": 558, "width": 107, "height": 112, "aspect": 0.96, "note": "zone: pink + cream overlap" },
+    { "id": "item-15", "x": 606, "y": 600, "width": 54, "height": 72, "aspect": 0.75 }
+  ]
+}

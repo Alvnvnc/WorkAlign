@@ -1,0 +1,1958 @@
+{
+  "target": "REAL-02/runs/REAL-02b/index.html",
+  "sweepY": [
+    0,
+    300,
+    600,
+    900,
+    1200,
+    1500,
+    1800,
+    2100,
+    2400,
+    2700
+  ],
+  "scale": 0.740741,
+  "frames": [
+    {
+      "y": 0,
+      "frame": "frames/y0000.png",
+      "scrollY": 0,
+      "docHeight": 2900,
+      "dataEl": {
+        "hero-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 138,
+          "x": 28
+        },
+        "hero-cta": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 386,
+          "x": 28
+        },
+        "hero-counter": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 353,
+          "x": 921
+        },
+        "vision-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 28)",
+          "vy": 146,
+          "x": 502
+        },
+        "vision-chip-1": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.86, 0, 0, 0.86, 0, 18)",
+          "vy": 549,
+          "x": 420
+        },
+        "vision-chip-2": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.86, 0, 0, 0.86, 0, 18)",
+          "vy": 549,
+          "x": 1061
+        },
+        "vision-chip-3": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.86, 0, 0, 0.86, 0, 18)",
+          "vy": 720,
+          "x": 58
+        },
+        "vision-chip-4": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.86, 0, 0, 0.86, 0, 18)",
+          "vy": 771,
+          "x": 852
+        },
+        "steps-heading": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 24)",
+          "vy": 184,
+          "x": 306
+        },
+        "carbon-card": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.97, 0, 0, 0.97, 0, 44)",
+          "vy": 467,
+          "x": 301
+        },
+        "step-01": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 312,
+          "x": 802
+        },
+        "step-02": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 370,
+          "x": 802
+        },
+        "step-03": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 429,
+          "x": 802
+        },
+        "step-04": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 488,
+          "x": 802
+        },
+        "step-05": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 547,
+          "x": 802
+        },
+        "nav": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 0,
+          "x": 0
+        }
+      },
+      "anchors": {
+        "vision-title": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 0,
+            "x": 0
+          }
+        ],
+        "steps-heading": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 184,
+            "x": 339
+          }
+        ],
+        "carbon-card": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 487,
+            "x": 321
+          }
+        ],
+        "step-01": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 324,
+            "x": 839
+          }
+        ],
+        "step-02": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 383,
+            "x": 839
+          }
+        ],
+        "step-03": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 442,
+            "x": 839
+          }
+        ],
+        "step-04": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 501,
+            "x": 839
+          }
+        ],
+        "step-05": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 560,
+            "x": 839
+          }
+        ]
+      }
+    },
+    {
+      "y": 300,
+      "frame": "frames/y0300.png",
+      "scrollY": 222,
+      "docHeight": 2900,
+      "dataEl": {
+        "hero-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 138,
+          "x": 28
+        },
+        "hero-cta": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 386,
+          "x": 28
+        },
+        "hero-counter": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 353,
+          "x": 921
+        },
+        "vision-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 28)",
+          "vy": 146,
+          "x": 502
+        },
+        "vision-chip-1": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.86, 0, 0, 0.86, 0, 18)",
+          "vy": 549,
+          "x": 420
+        },
+        "vision-chip-2": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.86, 0, 0, 0.86, 0, 18)",
+          "vy": 549,
+          "x": 1061
+        },
+        "vision-chip-3": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.86, 0, 0, 0.86, 0, 18)",
+          "vy": 720,
+          "x": 58
+        },
+        "vision-chip-4": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.86, 0, 0, 0.86, 0, 18)",
+          "vy": 771,
+          "x": 852
+        },
+        "steps-heading": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 24)",
+          "vy": 184,
+          "x": 306
+        },
+        "carbon-card": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.97, 0, 0, 0.97, 0, 44)",
+          "vy": 467,
+          "x": 301
+        },
+        "step-01": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 312,
+          "x": 802
+        },
+        "step-02": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 370,
+          "x": 802
+        },
+        "step-03": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 429,
+          "x": 802
+        },
+        "step-04": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 488,
+          "x": 802
+        },
+        "step-05": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 547,
+          "x": 802
+        },
+        "nav": {
+          "op": "0.102",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, -16.17)",
+          "vy": -16,
+          "x": 0
+        }
+      },
+      "anchors": {
+        "vision-title": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 0,
+            "x": 0
+          }
+        ],
+        "steps-heading": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 184,
+            "x": 339
+          }
+        ],
+        "carbon-card": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 487,
+            "x": 321
+          }
+        ],
+        "step-01": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 324,
+            "x": 839
+          }
+        ],
+        "step-02": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 383,
+            "x": 839
+          }
+        ],
+        "step-03": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 442,
+            "x": 839
+          }
+        ],
+        "step-04": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 501,
+            "x": 839
+          }
+        ],
+        "step-05": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 560,
+            "x": 839
+          }
+        ]
+      }
+    },
+    {
+      "y": 600,
+      "frame": "frames/y0600.png",
+      "scrollY": 444,
+      "docHeight": 2900,
+      "dataEl": {
+        "hero-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 80,
+          "x": 28
+        },
+        "hero-cta": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 328,
+          "x": 28
+        },
+        "hero-counter": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 295,
+          "x": 921
+        },
+        "vision-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 28)",
+          "vy": 146,
+          "x": 502
+        },
+        "vision-chip-1": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.86, 0, 0, 0.86, 0, 18)",
+          "vy": 549,
+          "x": 420
+        },
+        "vision-chip-2": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.86, 0, 0, 0.86, 0, 18)",
+          "vy": 549,
+          "x": 1061
+        },
+        "vision-chip-3": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.86, 0, 0, 0.86, 0, 18)",
+          "vy": 720,
+          "x": 58
+        },
+        "vision-chip-4": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.86, 0, 0, 0.86, 0, 18)",
+          "vy": 771,
+          "x": 852
+        },
+        "steps-heading": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 24)",
+          "vy": 184,
+          "x": 306
+        },
+        "carbon-card": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.97, 0, 0, 0.97, 0, 44)",
+          "vy": 467,
+          "x": 301
+        },
+        "step-01": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 312,
+          "x": 802
+        },
+        "step-02": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 370,
+          "x": 802
+        },
+        "step-03": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 429,
+          "x": 802
+        },
+        "step-04": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 488,
+          "x": 802
+        },
+        "step-05": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 547,
+          "x": 802
+        },
+        "nav": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, -18)",
+          "vy": -18,
+          "x": 0
+        }
+      },
+      "anchors": {
+        "vision-title": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 0,
+            "x": 0
+          }
+        ],
+        "steps-heading": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 184,
+            "x": 339
+          }
+        ],
+        "carbon-card": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 487,
+            "x": 321
+          }
+        ],
+        "step-01": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 324,
+            "x": 839
+          }
+        ],
+        "step-02": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 383,
+            "x": 839
+          }
+        ],
+        "step-03": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 442,
+            "x": 839
+          }
+        ],
+        "step-04": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 501,
+            "x": 839
+          }
+        ],
+        "step-05": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 560,
+            "x": 839
+          }
+        ]
+      }
+    },
+    {
+      "y": 900,
+      "frame": "frames/y0900.png",
+      "scrollY": 667,
+      "docHeight": 2900,
+      "dataEl": {
+        "hero-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 80,
+          "x": 28
+        },
+        "hero-cta": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 328,
+          "x": 28
+        },
+        "hero-counter": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 295,
+          "x": 921
+        },
+        "vision-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 2)",
+          "vy": 120,
+          "x": 502
+        },
+        "vision-chip-1": {
+          "op": "0.775",
+          "vis": "visible",
+          "tf": "matrix(0.968, 0, 0, 0.968, 0, 4.06)",
+          "vy": 533,
+          "x": 411
+        },
+        "vision-chip-2": {
+          "op": "0.355",
+          "vis": "visible",
+          "tf": "matrix(0.91, 0, 0, 0.91, 0, 11.62)",
+          "vy": 541,
+          "x": 1057
+        },
+        "vision-chip-3": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.86, 0, 0, 0.86, 0, 18)",
+          "vy": 720,
+          "x": 58
+        },
+        "vision-chip-4": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.86, 0, 0, 0.86, 0, 18)",
+          "vy": 771,
+          "x": 852
+        },
+        "steps-heading": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 24)",
+          "vy": 184,
+          "x": 306
+        },
+        "carbon-card": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.97, 0, 0, 0.97, 0, 44)",
+          "vy": 467,
+          "x": 301
+        },
+        "step-01": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 312,
+          "x": 802
+        },
+        "step-02": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 370,
+          "x": 802
+        },
+        "step-03": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 429,
+          "x": 802
+        },
+        "step-04": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 488,
+          "x": 802
+        },
+        "step-05": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 547,
+          "x": 802
+        },
+        "nav": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, -18)",
+          "vy": -18,
+          "x": 0
+        }
+      },
+      "anchors": {
+        "vision-title": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 0,
+            "x": 0
+          }
+        ],
+        "steps-heading": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 184,
+            "x": 339
+          }
+        ],
+        "carbon-card": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 487,
+            "x": 321
+          }
+        ],
+        "step-01": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 324,
+            "x": 839
+          }
+        ],
+        "step-02": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 383,
+            "x": 839
+          }
+        ],
+        "step-03": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 442,
+            "x": 839
+          }
+        ],
+        "step-04": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 501,
+            "x": 839
+          }
+        ],
+        "step-05": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 560,
+            "x": 839
+          }
+        ]
+      }
+    },
+    {
+      "y": 1200,
+      "frame": "frames/y1200.png",
+      "scrollY": 889,
+      "docHeight": 2900,
+      "dataEl": {
+        "hero-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 80,
+          "x": 28
+        },
+        "hero-cta": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 328,
+          "x": 28
+        },
+        "hero-counter": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 295,
+          "x": 921
+        },
+        "vision-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, -0.05)",
+          "vy": 118,
+          "x": 502
+        },
+        "vision-chip-1": {
+          "op": "0.999",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 528,
+          "x": 409
+        },
+        "vision-chip-2": {
+          "op": "0.999",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 528,
+          "x": 1050
+        },
+        "vision-chip-3": {
+          "op": "0.999",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 699,
+          "x": 47
+        },
+        "vision-chip-4": {
+          "op": "0.999",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 750,
+          "x": 841
+        },
+        "steps-heading": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 24)",
+          "vy": 184,
+          "x": 306
+        },
+        "carbon-card": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(0.97, 0, 0, 0.97, 0, 44)",
+          "vy": 467,
+          "x": 301
+        },
+        "step-01": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 312,
+          "x": 802
+        },
+        "step-02": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 370,
+          "x": 802
+        },
+        "step-03": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 429,
+          "x": 802
+        },
+        "step-04": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 488,
+          "x": 802
+        },
+        "step-05": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 547,
+          "x": 802
+        },
+        "nav": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, -18)",
+          "vy": -18,
+          "x": 0
+        }
+      },
+      "anchors": {
+        "vision-title": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 0,
+            "x": 0
+          }
+        ],
+        "steps-heading": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 184,
+            "x": 339
+          }
+        ],
+        "carbon-card": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 487,
+            "x": 321
+          }
+        ],
+        "step-01": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 324,
+            "x": 839
+          }
+        ],
+        "step-02": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 383,
+            "x": 839
+          }
+        ],
+        "step-03": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 442,
+            "x": 839
+          }
+        ],
+        "step-04": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 501,
+            "x": 839
+          }
+        ],
+        "step-05": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 560,
+            "x": 839
+          }
+        ]
+      }
+    },
+    {
+      "y": 1500,
+      "frame": "frames/y1500.png",
+      "scrollY": 1111,
+      "docHeight": 2900,
+      "dataEl": {
+        "hero-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 80,
+          "x": 28
+        },
+        "hero-cta": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 328,
+          "x": 28
+        },
+        "hero-counter": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 295,
+          "x": 921
+        },
+        "vision-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, -34)",
+          "vy": 84,
+          "x": 502
+        },
+        "vision-chip-1": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 528,
+          "x": 409
+        },
+        "vision-chip-2": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 528,
+          "x": 1050
+        },
+        "vision-chip-3": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 699,
+          "x": 47
+        },
+        "vision-chip-4": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 750,
+          "x": 841
+        },
+        "steps-heading": {
+          "op": "0.874",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 3.01)",
+          "vy": 163,
+          "x": 306
+        },
+        "carbon-card": {
+          "op": "0.544",
+          "vis": "visible",
+          "tf": "matrix(0.986, 0, 0, 0.986, 0, 20.07)",
+          "vy": 440,
+          "x": 298
+        },
+        "step-01": {
+          "op": "0.354",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 21.95, 0)",
+          "vy": 312,
+          "x": 790
+        },
+        "step-02": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 370,
+          "x": 802
+        },
+        "step-03": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 429,
+          "x": 802
+        },
+        "step-04": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 488,
+          "x": 802
+        },
+        "step-05": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 34, 0)",
+          "vy": 547,
+          "x": 802
+        },
+        "nav": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, -18)",
+          "vy": -18,
+          "x": 0
+        }
+      },
+      "anchors": {
+        "vision-title": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 0,
+            "x": 0
+          }
+        ],
+        "steps-heading": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 163,
+            "x": 339
+          }
+        ],
+        "carbon-card": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 461,
+            "x": 319
+          }
+        ],
+        "step-01": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 324,
+            "x": 827
+          }
+        ],
+        "step-02": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 383,
+            "x": 839
+          }
+        ],
+        "step-03": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 442,
+            "x": 839
+          }
+        ],
+        "step-04": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 501,
+            "x": 839
+          }
+        ],
+        "step-05": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 560,
+            "x": 839
+          }
+        ]
+      }
+    },
+    {
+      "y": 1800,
+      "frame": "frames/y1800.png",
+      "scrollY": 1333,
+      "docHeight": 2900,
+      "dataEl": {
+        "hero-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 80,
+          "x": 28
+        },
+        "hero-cta": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 328,
+          "x": 28
+        },
+        "hero-counter": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 295,
+          "x": 921
+        },
+        "vision-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, -34)",
+          "vy": 84,
+          "x": 502
+        },
+        "vision-chip-1": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 528,
+          "x": 409
+        },
+        "vision-chip-2": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 528,
+          "x": 1050
+        },
+        "vision-chip-3": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 699,
+          "x": 47
+        },
+        "vision-chip-4": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 750,
+          "x": 841
+        },
+        "steps-heading": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 160,
+          "x": 306
+        },
+        "carbon-card": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 418,
+          "x": 296
+        },
+        "step-01": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 312,
+          "x": 768
+        },
+        "step-02": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 370,
+          "x": 768
+        },
+        "step-03": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 429,
+          "x": 768
+        },
+        "step-04": {
+          "op": "0.991",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0.32, 0)",
+          "vy": 488,
+          "x": 768
+        },
+        "step-05": {
+          "op": "0.91",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 3.05, 0)",
+          "vy": 547,
+          "x": 771
+        },
+        "nav": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, -18)",
+          "vy": -18,
+          "x": 0
+        }
+      },
+      "anchors": {
+        "vision-title": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 0,
+            "x": 0
+          }
+        ],
+        "steps-heading": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 160,
+            "x": 339
+          }
+        ],
+        "carbon-card": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 439,
+            "x": 317
+          }
+        ],
+        "step-01": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 324,
+            "x": 805
+          }
+        ],
+        "step-02": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 383,
+            "x": 805
+          }
+        ],
+        "step-03": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 442,
+            "x": 805
+          }
+        ],
+        "step-04": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 501,
+            "x": 805
+          }
+        ],
+        "step-05": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 560,
+            "x": 808
+          }
+        ]
+      }
+    },
+    {
+      "y": 2100,
+      "frame": "frames/y2100.png",
+      "scrollY": 1556,
+      "docHeight": 2900,
+      "dataEl": {
+        "hero-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 80,
+          "x": 28
+        },
+        "hero-cta": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 328,
+          "x": 28
+        },
+        "hero-counter": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 295,
+          "x": 921
+        },
+        "vision-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, -34)",
+          "vy": 84,
+          "x": 502
+        },
+        "vision-chip-1": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 528,
+          "x": 409
+        },
+        "vision-chip-2": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 528,
+          "x": 1050
+        },
+        "vision-chip-3": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 699,
+          "x": 47
+        },
+        "vision-chip-4": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 750,
+          "x": 841
+        },
+        "steps-heading": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 160,
+          "x": 306
+        },
+        "carbon-card": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 418,
+          "x": 296
+        },
+        "step-01": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 312,
+          "x": 768
+        },
+        "step-02": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 370,
+          "x": 768
+        },
+        "step-03": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 429,
+          "x": 768
+        },
+        "step-04": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 488,
+          "x": 768
+        },
+        "step-05": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 547,
+          "x": 768
+        },
+        "nav": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, -18)",
+          "vy": -18,
+          "x": 0
+        }
+      },
+      "anchors": {
+        "vision-title": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 0,
+            "x": 0
+          }
+        ],
+        "steps-heading": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 160,
+            "x": 339
+          }
+        ],
+        "carbon-card": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 439,
+            "x": 317
+          }
+        ],
+        "step-01": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 324,
+            "x": 805
+          }
+        ],
+        "step-02": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 383,
+            "x": 805
+          }
+        ],
+        "step-03": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 442,
+            "x": 805
+          }
+        ],
+        "step-04": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 501,
+            "x": 805
+          }
+        ],
+        "step-05": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 560,
+            "x": 805
+          }
+        ]
+      }
+    },
+    {
+      "y": 2400,
+      "frame": "frames/y2400.png",
+      "scrollY": 1778,
+      "docHeight": 2900,
+      "dataEl": {
+        "hero-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 80,
+          "x": 28
+        },
+        "hero-cta": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 328,
+          "x": 28
+        },
+        "hero-counter": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 295,
+          "x": 921
+        },
+        "vision-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, -34)",
+          "vy": 84,
+          "x": 502
+        },
+        "vision-chip-1": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 528,
+          "x": 409
+        },
+        "vision-chip-2": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 528,
+          "x": 1050
+        },
+        "vision-chip-3": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 699,
+          "x": 47
+        },
+        "vision-chip-4": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 750,
+          "x": 841
+        },
+        "steps-heading": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 160,
+          "x": 306
+        },
+        "carbon-card": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 418,
+          "x": 296
+        },
+        "step-01": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 312,
+          "x": 768
+        },
+        "step-02": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 370,
+          "x": 768
+        },
+        "step-03": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 429,
+          "x": 768
+        },
+        "step-04": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 488,
+          "x": 768
+        },
+        "step-05": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 547,
+          "x": 768
+        },
+        "nav": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, -18)",
+          "vy": -18,
+          "x": 0
+        }
+      },
+      "anchors": {
+        "vision-title": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 0,
+            "x": 0
+          }
+        ],
+        "steps-heading": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 160,
+            "x": 339
+          }
+        ],
+        "carbon-card": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 439,
+            "x": 317
+          }
+        ],
+        "step-01": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 324,
+            "x": 805
+          }
+        ],
+        "step-02": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 383,
+            "x": 805
+          }
+        ],
+        "step-03": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 442,
+            "x": 805
+          }
+        ],
+        "step-04": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 501,
+            "x": 805
+          }
+        ],
+        "step-05": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 560,
+            "x": 805
+          }
+        ]
+      }
+    },
+    {
+      "y": 2700,
+      "frame": "frames/y2700.png",
+      "scrollY": 2000,
+      "docHeight": 2900,
+      "dataEl": {
+        "hero-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 80,
+          "x": 28
+        },
+        "hero-cta": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 328,
+          "x": 28
+        },
+        "hero-counter": {
+          "op": "1",
+          "vis": "visible",
+          "tf": null,
+          "vy": 295,
+          "x": 921
+        },
+        "vision-title": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, -34)",
+          "vy": 84,
+          "x": 502
+        },
+        "vision-chip-1": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 528,
+          "x": 409
+        },
+        "vision-chip-2": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 528,
+          "x": 1050
+        },
+        "vision-chip-3": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 699,
+          "x": 47
+        },
+        "vision-chip-4": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 750,
+          "x": 841
+        },
+        "steps-heading": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 160,
+          "x": 306
+        },
+        "carbon-card": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 418,
+          "x": 296
+        },
+        "step-01": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 312,
+          "x": 768
+        },
+        "step-02": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 370,
+          "x": 768
+        },
+        "step-03": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 429,
+          "x": 768
+        },
+        "step-04": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 488,
+          "x": 768
+        },
+        "step-05": {
+          "op": "1",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, 0)",
+          "vy": 547,
+          "x": 768
+        },
+        "nav": {
+          "op": "0",
+          "vis": "visible",
+          "tf": "matrix(1, 0, 0, 1, 0, -18)",
+          "vy": -18,
+          "x": 0
+        }
+      },
+      "anchors": {
+        "vision-title": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 0,
+            "x": 0
+          }
+        ],
+        "steps-heading": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 160,
+            "x": 339
+          }
+        ],
+        "carbon-card": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 439,
+            "x": 317
+          }
+        ],
+        "step-01": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 324,
+            "x": 805
+          }
+        ],
+        "step-02": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 383,
+            "x": 805
+          }
+        ],
+        "step-03": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 442,
+            "x": 805
+          }
+        ],
+        "step-04": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 501,
+            "x": 805
+          }
+        ],
+        "step-05": [
+          {
+            "op": "1",
+            "vis": "visible",
+            "tf": null,
+            "vy": 560,
+            "x": 805
+          }
+        ]
+      }
+    }
+  ]
+}

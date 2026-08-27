@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JUDGE-04 — Sortir Palet Buta</title>
+<style>
+  /* Chrome sengaja akromatik: tidak ada warna di sekitar kartu yang bisa
+     menodai penilaian warna di dalam kartu (praregistrasi §3). */
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background:#171717; color:#d6d6d6; font:15px/1.55 system-ui,sans-serif; padding:24px 24px 132px; }
+  header, .kartu, .pass2 { max-width:1000px; margin-left:auto; margin-right:auto; }
+  header { margin-bottom:26px; }
+  h1 { font-size:20px; margin-bottom:10px; color:#fff; }
+  header p { color:#9a9a9a; max-width:70ch; margin-bottom:8px; }
+  header b { color:#e6e6e6; }
+  .peringatan { color:#c9a86a; border-left:3px solid #6b5a34; padding-left:10px; margin-top:12px; }
+  .kartu { margin-bottom:34px; background:#202020; border:1px solid #2e2e2e; border-radius:8px; overflow:hidden; }
+  .kartu.terisi { border-color:#4a4a4a; }
+  .kartu.terkunci .laci { opacity:.55; cursor:not-allowed; }
+  .bar { display:flex; align-items:center; gap:14px; padding:10px 14px; border-bottom:1px solid #2a2a2a; }
+  .kode { font-weight:700; font-variant-numeric:tabular-nums; color:#fff; letter-spacing:.04em; }
+  .bar .tombol { margin-left:auto; display:flex; gap:8px; }
+  button { font:inherit; cursor:pointer; }
+  button.laci { background:#2b2b2b; color:#c4c4c4; border:1px solid #3a3a3a; border-radius:6px; padding:7px 15px; letter-spacing:.03em; }
+  button.laci:hover { border-color:#6a6a6a; }
+  button.laci.aktif { background:#e8e8e8; color:#141414; border-color:#fff; font-weight:700; }
+  .mat { padding:18px; background:#2a2a2a; display:flex; justify-content:center; }
+  .kartu img { display:block; width:100%; height:auto; background:#000; }
+  body[data-viewport="mobile"] .kartu img { width:390px; max-width:100%; }
+  footer { position:fixed; left:0; right:0; bottom:0; background:#1c1c1cf2; border-top:1px solid #303030; padding:12px 24px; display:flex; gap:14px; align-items:center; backdrop-filter:blur(4px); flex-wrap:wrap; }
+  #maju { color:#9a9a9a; font-variant-numeric:tabular-nums; min-width:74px; }
+  footer button { background:#2b2b2b; color:#ddd; border:1px solid #3d3d3d; border-radius:6px; padding:8px 14px; }
+  footer button:hover { border-color:#6a6a6a; }
+  footer button[disabled] { opacity:.4; cursor:not-allowed; }
+  #salin { background:#3a3a3a; color:#fff; }
+  #hasil { flex:1; min-width:260px; height:44px; background:#141414; color:#9a9a9a; border:1px solid #333; border-radius:6px; font:12px/1.35 monospace; padding:6px; }
+  .pass2 { margin-top:8px; padding:18px; background:#202020; border:1px solid #2e2e2e; border-radius:8px; }
+  .pass2[hidden] { display:none; }
+  .pass2 h2 { font-size:17px; color:#fff; margin-bottom:8px; }
+  .pass2 p { color:#9a9a9a; max-width:70ch; margin-bottom:14px; }
+  .banding { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; }
+  .banding figure { background:#2a2a2a; border:1px solid #3a3a3a; border-radius:6px; overflow:hidden; }
+  .banding img { display:block; width:100%; height:auto; }
+  .banding figcaption { display:flex; align-items:center; gap:8px; padding:8px 10px; }
+  .banding .kode { font-size:13px; }
+  .rank { margin-left:auto; display:flex; gap:6px; }
+  .rank button { background:#2b2b2b; color:#bbb; border:1px solid #3a3a3a; border-radius:5px; padding:4px 10px; font-size:13px; }
+  .rank button.aktif { background:#e8e8e8; color:#141414; border-color:#fff; font-weight:700; }
+  .kosong { color:#8a8a8a; font-style:italic; }
+</style>
+</head>
+<body data-viewport="desktop">
+<header>
+  <h1>Sortir palet buta — JUDGE-04</h1>
+  <p>Tiap kartu adalah spesimen yang <b>persis sama</b>; yang berbeda hanya enam warnanya.
+     Bayangkan palet itu dikirim ke Anda untuk dipakai sebuah produk sungguhan.
+     Vonis naluri, <b>20–40 detik per kartu</b>, satu duduk, jangan dibahas dulu dengan siapa pun.</p>
+  <p><b>KUAT</b> — boleh dipakai apa adanya ·
+     <b>LEMAH</b> — ada yang bisa diselamatkan, belum layak pakai ·
+     <b>BUANG</b> — keluarkan dari registry.
+     Laci boleh timpang; itu juga data. Klik gambar untuk ukuran penuh.</p>
+  <p class="peringatan">Jangan membuka <code>kunci-buta.json</code>, <code>themes.json</code>, atau angka
+     generator apa pun sebelum 16/16 selesai dan hasilnya tersalin. Urutan kartu tidak berarti apa-apa.</p>
+</header>
+
+<div id="isi"></div>
+
+<section class="pass2" id="pass2" hidden>
+  <h2>Pass 2 — peringkat tiga besar dari laci KUAT</h2>
+  <p>Pass 1 sudah terkunci. Dari kartu yang Anda taruh di KUAT, tandai peringkat 1, 2, dan 3.
+     Ini ukuran sekunder yang deskriptif — boleh dikosongkan bila tidak ada yang pantas.</p>
+  <div class="banding" id="banding"></div>
+</section>
+
+<footer>
+  <span id="maju">0/16</span>
+  <button id="sakelar" type="button">tampilan: desktop</button>
+  <button id="bukaPass2" type="button" disabled>buka pass 2</button>
+  <button id="ulang" type="button">reset</button>
+  <button id="salin" type="button">salin hasil</button>
+  <textarea id="hasil" readonly placeholder="hasil muncul di sini — kirimkan teks ini"></textarea>
+</footer>
+
+<script>
+const N = 16;
+const LACI = ['KUAT', 'LEMAH', 'BUANG'];
+const SIMPAN = 'judge04-sortir-v1';
+
+let state = { pilihan: {}, peringkat: {}, terkunci: false, viewport: 'desktop' };
+try {
+  const mentah = localStorage.getItem(SIMPAN);
+  if (mentah) state = Object.assign(state, JSON.parse(mentah));
+} catch (e) { /* mulai bersih bila storage rusak */ }
+
+const kode = (i) => 'P' + String(i).padStart(2, '0');
+const gambar = (k) => 'buta/' + k + '-' + state.viewport + '.png';
+
+const isi = document.getElementById('isi');
+for (let i = 1; i <= N; i++) {
+  const k = kode(i);
+  const div = document.createElement('div');
+  div.className = 'kartu';
+  div.id = 'k-' + k;
+  div.innerHTML =
+    '<div class="bar"><span class="kode">' + k + '</span><span class="tombol">' +
+    LACI.map((l) => '<button class="laci" type="button" data-k="' + k + '" data-l="' + l + '">' + l + '</button>').join('') +
+    '</span></div><div class="mat"><a href="' + gambar(k) + '" target="_blank" rel="noopener">' +
+    '<img src="' + gambar(k) + '" loading="lazy" alt="spesimen ' + k + '"></a></div>';
+  isi.appendChild(div);
+}
+
+isi.addEventListener('click', (e) => {
+  const b = e.target.closest('button.laci');
+  if (!b) return;
+  if (state.terkunci) return;
+  state.pilihan[b.dataset.k] = b.dataset.l;
+  segar();
+});
+
+document.getElementById('sakelar').onclick = () => {
+  state.viewport = state.viewport === 'desktop' ? 'mobile' : 'desktop';
+  document.querySelectorAll('.kartu').forEach((kartu) => {
+    const k = kartu.id.slice(2);
+    kartu.querySelector('img').src = gambar(k);
+    kartu.querySelector('a').href = gambar(k);
+  });
+  segar();
+};
+
+document.getElementById('bukaPass2').onclick = () => {
+  if (Object.keys(state.pilihan).length < N) return;
+  state.terkunci = true;
+  segar();
+  document.getElementById('pass2').scrollIntoView({ behavior: 'smooth' });
+};
+
+document.getElementById('ulang').onclick = () => {
+  if (!confirm('Hapus semua vonis dan mulai dari nol?')) return;
+  state = { pilihan: {}, peringkat: {}, terkunci: false, viewport: state.viewport };
+  segar();
+};
+
+document.getElementById('banding').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-rank]');
+  if (!b) return;
+  const r = b.dataset.rank, k = b.dataset.k;
+  if (state.peringkat[r] === k) delete state.peringkat[r];
+  else {
+    Object.keys(state.peringkat).forEach((x) => { if (state.peringkat[x] === k) delete state.peringkat[x]; });
+    state.peringkat[r] = k;
+  }
+  segar();
+});
+
+function gambarPass2() {
+  const wadah = document.getElementById('banding');
+  const kuat = Object.keys(state.pilihan).filter((k) => state.pilihan[k] === 'KUAT').sort();
+  if (!kuat.length) {
+    wadah.innerHTML = '<p class="kosong">Laci KUAT kosong — itu hasil yang sah; lewati pass 2.</p>';
+    return;
+  }
+  wadah.innerHTML = kuat.map((k) =>
+    '<figure><img src="' + gambar(k) + '" loading="lazy" alt="spesimen ' + k + '">' +
+    '<figcaption><span class="kode">' + k + '</span><span class="rank">' +
+    [1, 2, 3].map((r) => '<button type="button" data-k="' + k + '" data-rank="' + r +
+      '"' + (state.peringkat[r] === k ? ' class="aktif"' : '') + '>' + r + '</button>').join('') +
+    '</span></figcaption></figure>').join('');
+}
+
+function teksHasil() {
+  const baris = Object.keys(state.pilihan).sort().map((k) => k + '=' + state.pilihan[k]);
+  const urut = [1, 2, 3].map((r) => state.peringkat[r]).filter(Boolean);
+  if (urut.length) baris.push('PERINGKAT=' + urut.join('>'));
+  return baris.join('\n');
+}
+
+function segar() {
+  const n = Object.keys(state.pilihan).length;
+  document.getElementById('maju').textContent = n + '/' + N;
+  document.getElementById('sakelar').textContent = 'tampilan: ' + state.viewport;
+  document.getElementById('bukaPass2').disabled = n < N || state.terkunci;
+  document.getElementById('bukaPass2').textContent = state.terkunci ? 'pass 1 terkunci' : 'buka pass 2';
+  document.body.dataset.viewport = state.viewport;
+
+  document.querySelectorAll('.kartu').forEach((kartu) => {
+    const k = kartu.id.slice(2);
+    const dipilih = state.pilihan[k];
+    kartu.classList.toggle('terisi', Boolean(dipilih));
+    kartu.classList.toggle('terkunci', state.terkunci);
+    kartu.querySelectorAll('button.laci').forEach((b) => {
+      b.classList.toggle('aktif', b.dataset.l === dipilih);
+      b.disabled = state.terkunci;
+    });
+  });
+
+  document.getElementById('pass2').hidden = !state.terkunci;
+  if (state.terkunci) gambarPass2();
+  document.getElementById('hasil').value = teksHasil();
+  try { localStorage.setItem(SIMPAN, JSON.stringify(state)); } catch (e) { /* tanpa autosave */ }
+}
+
+document.getElementById('salin').onclick = async () => {
+  segar();
+  const t = document.getElementById('hasil');
+  t.select();
+  try { await navigator.clipboard.writeText(t.value); }
+  catch (e) { document.execCommand('copy'); }
+};
+
+segar();
+</script>
+</body>
+</html>

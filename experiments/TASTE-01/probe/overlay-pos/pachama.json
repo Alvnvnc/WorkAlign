@@ -1,0 +1,60 @@
+{
+ "url": "https://pachama.com",
+ "overlay": [
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "framer-1pq2tgu",
+   "w": 176,
+   "h": 51,
+   "x": 40,
+   "y": 624,
+   "href": "",
+   "teks": ""
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "framer-s992lj",
+   "w": 176,
+   "h": 51,
+   "x": 39,
+   "y": 624,
+   "href": "",
+   "teks": ""
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "framer-kdmyu1",
+   "w": 32,
+   "h": 32,
+   "x": 44,
+   "y": 727,
+   "href": "",
+   "teks": ""
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "framer-bo66x-container",
+   "w": 16,
+   "h": 16,
+   "x": 52,
+   "y": 735,
+   "href": "",
+   "teks": ""
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "framer-1vdbbs1-container",
+   "w": 16,
+   "h": 16,
+   "x": 52,
+   "y": 713,
+   "href": "",
+   "teks": ""
+  }
+ ]
+}

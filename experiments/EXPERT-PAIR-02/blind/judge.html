@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"><title>EXPERT-PAIR-02 — board buta</title>
+<style>
+ body{margin:0;background:#15181A;color:#E6EAEC;
+      font:15px/1.6 system-ui,-apple-system,sans-serif}
+ header{padding:22px 28px;border-bottom:1px solid #2C3134}
+ h1{font-size:19px;margin:0 0 8px}
+ header p{margin:0;color:#9AA4A9;max-width:92ch;font-size:14px}
+ header b{color:#E6EAEC}
+ .kel{padding:26px 28px;border-bottom:1px solid #2C3134}
+ h2{font-size:16px;margin:0 0 4px}
+ .tip{margin:0 0 14px;color:#9AA4A9;font-size:13.5px}
+ .tab{display:flex;gap:10px;margin-bottom:14px}
+ button{font:600 14px system-ui;color:#E6EAEC;background:#22282B;
+        border:1px solid #394044;padding:9px 20px;border-radius:3px;cursor:pointer}
+ button.on{background:#E6EAEC;color:#15181A;border-color:#E6EAEC}
+ iframe{width:1440px;height:900px;border:1px solid #394044;background:#fff;
+        display:block}
+ footer{padding:24px 28px;color:#9AA4A9;font-size:13.5px;max-width:92ch}
+</style></head>
+<body>
+<header>
+ <h1>EXPERT-PAIR-02 — board buta</h1>
+ <p>Tiga kelompok, tiga versi tiap kelompok. Kode dan urutan ditentukan sha256.
+ Beri <b>dua urutan terpisah</b> untuk tiap kelompok:
+ <b>(1) mana yang paling authored / paling sedikit terasa generic AI</b>, dan
+ <b>(2) mana yang paling layak dikirim</b>. Vonis disimpan sebelum kunci dibuka.
+ Lihat pada jendela selebar minimal 1440 px; render sengaja tidak diperkecil
+ karena keterbacaan termasuk yang sedang diuji.</p>
+</header>
+
+  <section class="kel" id="kel-A">
+    <h2>Kelompok A</h2>
+    <p class="tip">Tiga versi dari satu brief yang sama. Tekan kode untuk
+    menukar halaman. Ukuran render 1:1 — jangan menilai lewat jendela sempit.</p>
+    <div class="tab">
+      <button data-src="../runs/B2-H/index.html" data-kode="P07">P07</button>
+      <button data-src="../runs/B2-M/index.html" data-kode="P04">P04</button>
+      <button data-src="../runs/B2-K/index.html" data-kode="P06">P06</button>
+    </div>
+    <iframe title="Kelompok A"></iframe>
+  </section>
+
+  <section class="kel" id="kel-B">
+    <h2>Kelompok B</h2>
+    <p class="tip">Tiga versi dari satu brief yang sama. Tekan kode untuk
+    menukar halaman. Ukuran render 1:1 — jangan menilai lewat jendela sempit.</p>
+    <div class="tab">
+      <button data-src="../runs/B1-K/index.html" data-kode="P01">P01</button>
+      <button data-src="../runs/B1-M/index.html" data-kode="P03">P03</button>
+      <button data-src="../runs/B1-H/index.html" data-kode="P09">P09</button>
+    </div>
+    <iframe title="Kelompok B"></iframe>
+  </section>
+
+  <section class="kel" id="kel-C">
+    <h2>Kelompok C</h2>
+    <p class="tip">Tiga versi dari satu brief yang sama. Tekan kode untuk
+    menukar halaman. Ukuran render 1:1 — jangan menilai lewat jendela sempit.</p>
+    <div class="tab">
+      <button data-src="../runs/B3-M/index.html" data-kode="P02">P02</button>
+      <button data-src="../runs/B3-K/index.html" data-kode="P08">P08</button>
+      <button data-src="../runs/B3-H/index.html" data-kode="P05">P05</button>
+    </div>
+    <iframe title="Kelompok C"></iframe>
+  </section>
+<footer>Setelah selesai, sebutkan urutannya sebagai kode, contoh
+ &ldquo;Kelompok A authored: P04 &gt; P09 &gt; P02; layak kirim: P09 &gt; P04 &gt; P02&rdquo;.</footer>
+<script>
+ document.querySelectorAll('.kel').forEach(function (kel) {
+   var f = kel.querySelector('iframe');
+   var t = kel.querySelectorAll('button');
+   function pilih(b) {
+     t.forEach(function (x) { x.classList.remove('on'); });
+     b.classList.add('on');
+     f.src = b.dataset.src;
+   }
+   t.forEach(function (b) { b.onclick = function () { pilih(b); }; });
+   pilih(t[0]);
+ });
+</script>
+</body></html>

@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rimbun — pemantauan karbon tanah</title>
+<style>
+/* Dibangun terhadap BUILD-01/design-rules.json, bukan terhadap screenshot.
+   Setiap nilai di bawah ini punya baris yang bersesuaian di berkas aturan itu. */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --ground: rgb(243, 240, 233);
+  --ink:    rgb(28, 35, 30);
+  --muted:  rgb(106, 112, 102);
+  --accent: rgb(176, 74, 30);
+  --hair:   rgba(28, 35, 30, 0.14);
+}
+
+html, body { background: var(--ground); }
+
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---- pemusatan DIHITUNG, tidak pernah dipaku (mechanism.rules[0]) ---- */
+[data-el="section"] {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 78px;
+  padding-bottom: 78px;
+}
+
+[data-el="container"] {
+  width: 100%;
+  max-width: 1128px;
+  margin: 0 auto;
+  padding-left: 78px;
+  padding-right: 78px;
+}
+
+/* ---- 13px · tracking +0.08em ---- */
+[data-el="eyebrow"] {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 24px;
+}
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+/* ---- 52px · tracking −0.035em · serif display ---- */
+[data-el="heading"] {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 52px;
+  line-height: 58px;
+  letter-spacing: -0.035em;
+  font-weight: 400;
+  color: var(--ink);
+  max-width: 780px;     /* batas milik heading sendiri, bukan warisan container (F41) */
+  margin-bottom: 30px;
+}
+
+/* ---- 17px · measure 44–50 karakter/baris ---- */
+[data-el="description"] {
+  font-size: 17px;
+  line-height: 28px;
+  letter-spacing: 0;
+  color: var(--muted);
+  max-width: 420px;     /* measure.descriptionMaxWidth — wajib, bukan opsional (F13) */
+  margin-bottom: 42px;
+}
+
+[data-el="button-group"] {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-bottom: 78px;
+}
+
+[data-el="primary-cta"] {
+  font-size: 17px;
+  line-height: 24px;
+  letter-spacing: 0;
+  color: var(--ground);
+  background: var(--accent);
+  padding: 12px 30px;
+  border-radius: 5px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+[data-el="secondary-cta"] {
+  font-size: 17px;
+  line-height: 24px;
+  letter-spacing: 0;
+  color: var(--ink);
+  padding-top: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--ink);
+  text-decoration: none;
+  display: inline-block;
+}
+
+[data-el="metadata"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 78px;
+  border-top: 1px solid var(--hair);
+  padding-top: 30px;
+}
+.metric-value {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 26px;
+  line-height: 30px;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.metric-label {
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+</style>
+</head>
+<body>
+<section data-el="section">
+  <div data-el="container">
+
+    <p data-el="eyebrow"><span class="dot"></span>Pengukuran lapangan</p>
+
+    <h1 data-el="heading">Karbon tanah yang benar-benar diukur, petak demi petak.</h1>
+
+    <p data-el="description">Kami mengukur karbon tanah di lahan rakyat lewat sampel inti dan uji laboratorium, bukan estimasi model. Tiap petak membawa jejak ukur yang bisa ditelusuri sebelum satu kredit pun terbit.</p>
+
+    <div data-el="button-group">
+      <a data-el="primary-cta" href="#">Ajukan lahan</a>
+      <a data-el="secondary-cta" href="#">Baca metodologinya</a>
+    </div>
+
+    <div data-el="metadata">
+      <div>
+        <div class="metric-value">12.480</div>
+        <div class="metric-label">Petak terverifikasi</div>
+      </div>
+      <div>
+        <div class="metric-value">&plusmn;4,1%</div>
+        <div class="metric-label">Selang keyakinan lapangan</div>
+      </div>
+      <div>
+        <div class="metric-value">9</div>
+        <div class="metric-label">Kabupaten</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+</body>
+</html>

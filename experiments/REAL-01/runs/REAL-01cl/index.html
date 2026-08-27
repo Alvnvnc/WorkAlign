@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GN.D — Creative Space</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 1440px;
+    height: 900px;
+    overflow: hidden;
+    background: #FFFFFF;
+  }
+
+  /* system stack only (variable freezer) */
+  .sans {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  .serif {
+    font-family: Times, "Times New Roman", "Liberation Serif", serif;
+  }
+
+  /* nav ------------------------------------------------------------------
+     iter1 A2/A3: band anchored at page y0 so every child carries its own
+     page-absolute y. Previously the band sat at y16 and the dot added
+     another 28 -> rendered at y44 instead of y28.                        */
+  .nav-band {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1440px;
+    height: 43px;
+  }
+
+  /* cluster: ref pill row occupies y16..42 (h27), x608..831 (w224) */
+  .nav-cluster {
+    position: absolute;
+    left: 608px;
+    top: 16px;
+    height: 27px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;   /* iter1 A3: baseline align pushed pill-2/3 2px low */
+  }
+
+  .logo {
+    width: 38px;
+    height: 27px;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 27px;
+    letter-spacing: 0;
+    text-align: left;
+    color: #000000;
+    font-style: normal;
+    white-space: nowrap;
+    margin-right: 12px; /* logo -> pillGroup */
+    position: relative;
+    top: -1px;          /* iter2 A2: ref logo ink y24-33, flex-start put it at y25-34 */
+  }
+
+  .pill-group {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 4px; /* pill -> pill */
+  }
+
+  .pill {
+    background: #F6F6F6;
+    border-radius: 4px;
+    border: none;
+    height: 27px;
+    padding-top: 0;
+    padding-bottom: 0;
+    display: inline-flex;
+    align-items: center;
+    box-sizing: border-box;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 27px;
+    letter-spacing: 0;
+    color: #000000;
+    white-space: nowrap;
+  }
+
+  .pill-1 { width: 125px; padding-left: 12px; padding-right: 12px; }
+  .pill-2 { width: 20px; padding-left: 7px; padding-right: 7px; justify-content: center; }
+  .pill-3 { width: 21px; padding-left: 7px; padding-right: 7px; justify-content: center; }
+
+  .pill sup {
+    font-size: 0.8333em;   /* 12.5px at 15px */
+    line-height: 0;
+    vertical-align: super;
+    font-weight: 400;
+    letter-spacing: 0;
+    position: relative;
+    top: -4px;             /* iter2 A1: sup ink must land y22-29; flex-item promotion
+                              had already pushed it +10px, so iter1's +3px overshot
+                              to y29-36 (read as a subscript). Net correction -4px. */
+  }
+  .pill-1 sup { margin-left: 1px; } /* iter1 A6: was 4px; centres sup ink on ref x764.5 */
+
+  .nav-dot {
+    position: absolute;
+    left: 1417px;
+    top: 28px;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: #000000;
+  }
+
+  /* collage --------------------------------------------------------------
+     iter1 A1: explicit origin. The old 50%/translate(-50%,-50%) resolved to
+     (488,227); measured reference origin is (489,226).                    */
+  .stage {
+    position: absolute;
+    left: 489px;
+    top: 226px;
+    width: 464px;
+    height: 446px;
+  }
+
+  .tile {
+    position: absolute;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    opacity: 1;
+  }
+</style>
+</head>
+<body>
+
+  <!-- NAV ------------------------------------------------------------------
+       pill row x608..831 y16..42; dot 4x4 at x1417 y28                    -->
+  <div class="nav-band" data-el="nav">
+
+    <div class="nav-cluster">
+      <div class="logo sans" data-el="logo">GN.D</div>
+
+      <div class="pill-group">
+        <span class="pill pill-1 serif" data-el="nav-pill">Creative Space<sup>1</sup></span>
+        <span class="pill pill-2 serif" data-el="nav-pill"><sup>2</sup></span>
+        <span class="pill pill-3 serif" data-el="nav-pill"><sup>3</sup></span>
+      </div>
+    </div>
+
+    <div class="nav-dot" data-el="nav-dot"></div>
+  </div>
+
+  <!-- COLLAGE --------------------------------------------------------------
+       18 tiles, stage-local coords = page coords minus (489, 226).
+       iter1 A10: data-el numbered strictly TOP-TO-BOTTOM by page y.
+       Paint order is decoupled from DOM order via explicit z-index, so the
+       three verified overlaps stay correct:
+         T02 over T01, T07 over T08, T12 over T11.
+       iter2 A5: fill = 0.40*mean + 0.60*median of the source tile's luminance.
+       Pure median (iter1) was L1-optimal but left the collage 16% short on
+       total ink; pure mean (01c) read as uniform mid-grey. alpha=0.40 is the
+       regret-minimising blend across blur scales 0/4/8/16.                 -->
+  <div class="stage">
+
+    <!-- y226  page 629,226 50x67 -->
+    <div class="tile" data-el="item-01" style="z-index:1;  left:140px; top:0px;   width:50px; height:67px; background:rgb(228,228,228);"></div>
+
+    <!-- y231  page 788,231 55x73 -->
+    <div class="tile" data-el="item-02" style="z-index:2;  left:299px; top:5px;   width:55px; height:73px; background:rgb(245,245,245);"></div>
+
+    <!-- y265  page 585,265 61x80   (over item-01) -->
+    <div class="tile" data-el="item-03" style="z-index:3;  left:96px;  top:39px;  width:61px; height:80px; background:rgb(8,8,8);"></div>
+
+    <!-- y297  page 679,297 43x56 -->
+    <div class="tile" data-el="item-04" style="z-index:4;  left:190px; top:71px;  width:43px; height:56px; background:rgb(6,6,6);"></div>
+
+    <!-- y323  page 856,323 47x63 -->
+    <div class="tile" data-el="item-05" style="z-index:5;  left:367px; top:97px;  width:47px; height:63px; background:rgb(53,53,53);"></div>
+
+    <!-- y338  page 771,338 65x86   (over item-08) -->
+    <div class="tile" data-el="item-06" style="z-index:7;  left:282px; top:112px; width:65px; height:86px; background:rgb(245,245,245);"></div>
+
+    <!-- y349  page 551,349 45x60 -->
+    <div class="tile" data-el="item-07" style="z-index:8;  left:62px;  top:123px; width:45px; height:60px; background:rgb(228,228,228);"></div>
+
+    <!-- y394  page 762,394 41x54   (under item-06) -->
+    <div class="tile" data-el="item-08" style="z-index:6;  left:273px; top:168px; width:41px; height:54px; background:rgb(90,90,90);"></div>
+
+    <!-- y402  page 489,402 55x74 -->
+    <div class="tile" data-el="item-09" style="z-index:9;  left:0px;   top:176px; width:55px; height:74px; background:rgb(210,210,210);"></div>
+
+    <!-- y427  page 899,427 54x72 -->
+    <div class="tile" data-el="item-10" style="z-index:10; left:410px; top:201px; width:54px; height:72px; background:rgb(221,221,221);"></div>
+
+    <!-- y448  page 620,448 41x54   (under item-12) -->
+    <div class="tile" data-el="item-11" style="z-index:11; left:131px; top:222px; width:41px; height:54px; background:rgb(236,236,236);"></div>
+
+    <!-- y483  page 630,483 65x87   (over item-11) -->
+    <div class="tile" data-el="item-12" style="z-index:12; left:141px; top:257px; width:65px; height:87px; background:rgb(229,229,229);"></div>
+
+    <!-- y488  page 832,488 44x58 -->
+    <div class="tile" data-el="item-13" style="z-index:13; left:343px; top:262px; width:44px; height:58px; background:rgb(179,179,179);"></div>
+
+    <!-- y514  page 530,514 48x65 -->
+    <div class="tile" data-el="item-14" style="z-index:14; left:41px;  top:288px; width:48px; height:65px; background:rgb(205,205,205);"></div>
+
+    <!-- y543  page 705,543 42x56 -->
+    <div class="tile" data-el="item-15" style="z-index:15; left:216px; top:317px; width:42px; height:56px; background:rgb(239,239,239);"></div>
+
+    <!-- y558  page 810,558 58x78 -->
+    <div class="tile" data-el="item-16" style="z-index:16; left:321px; top:332px; width:58px; height:78px; background:rgb(227,227,227);"></div>
+
+    <!-- y599  page 605,599 55x73 -->
+    <div class="tile" data-el="item-17" style="z-index:17; left:116px; top:373px; width:55px; height:73px; background:rgb(222,222,222);"></div>
+
+    <!-- y608  page 760,608 50x63 -->
+    <div class="tile" data-el="item-18" style="z-index:18; left:271px; top:382px; width:50px; height:63px; background:rgb(248,248,248);"></div>
+
+  </div>
+
+</body>
+</html>

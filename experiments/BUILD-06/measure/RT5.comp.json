@@ -1,0 +1,112 @@
+{
+  "label": "RT5",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/BUILD-06/runs/RT5/index.html",
+  "boxes": {
+    "total": 11,
+    "text": 11,
+    "visual": 0
+  },
+  "frame": {
+    "left": 120,
+    "right": 1229,
+    "top": 244,
+    "bottom": 863,
+    "widthShare": 0.7703,
+    "heightShare": 0.6877,
+    "marginLeft": 120,
+    "marginRight": 211,
+    "gapAbove": 244,
+    "gapBelow": 37,
+    "verticalBias": 0.2301,
+    "sidedness": 0.063
+  },
+  "frameCore": {
+    "left": 120,
+    "right": 1229,
+    "top": 278,
+    "bottom": 863,
+    "widthShare": 0.7703,
+    "marginLeft": 120,
+    "marginRight": 211
+  },
+  "halves": {
+    "rightAreaShare": 0.0918,
+    "rightBoxShare": 0.5455,
+    "rightAreaShareVisual": 0.8203
+  },
+  "frameInk": {
+    "left": 260,
+    "right": 1290,
+    "widthShare": 0.7153,
+    "heightShare": 0.7556,
+    "marginLeft": 260,
+    "marginRight": 150
+  },
+  "frameVisual": {
+    "left": 120,
+    "right": 1320,
+    "widthShare": 0.8333,
+    "heightShare": 0.9122,
+    "marginLeft": 120,
+    "marginRight": 120
+  },
+  "rows": {
+    "count": 6,
+    "gaps": [
+      12,
+      20,
+      28,
+      144
+    ]
+  },
+  "columns": {
+    "count": 2,
+    "gutters": [
+      {
+        "x": 724,
+        "width": 72
+      }
+    ],
+    "list": [
+      {
+        "xStart": 120,
+        "xEnd": 724,
+        "widthShare": 0.4194,
+        "boxes": 5,
+        "textBoxes": 5,
+        "areaShare": 0.9082
+      },
+      {
+        "xStart": 796,
+        "xEnd": 1229,
+        "widthShare": 0.3009,
+        "boxes": 6,
+        "textBoxes": 6,
+        "areaShare": 0.0918
+      }
+    ]
+  },
+  "alignment": {
+    "dominantLeft": 120,
+    "sharedLeftEdge": 0.3636
+  },
+  "textBand": {
+    "widestTextBox": 600,
+    "bodyMaxWidth": 420,
+    "headingMaxWidth": 600
+  },
+  "visualMass": {
+    "areaShare": 0,
+    "largest": 0
+  },
+  "excluded": {
+    "backdropBoxes": 2,
+    "fullWidthBands": 0,
+    "contentAtoms": 11
+  },
+  "backdrop": {
+    "count": 2,
+    "largestViewportShare": 0.2972,
+    "fullBleed": false
+  }
+}

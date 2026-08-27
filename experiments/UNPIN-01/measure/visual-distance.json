@@ -1,0 +1,1098 @@
+{
+  "tool": "visual-distance.js",
+  "model": "Xenova/dinov2-small",
+  "grid": "12x8",
+  "viewport": "1440x900",
+  "manifest": "UNPIN-01/samples-visual.json",
+  "capturedAt": "2026-08-06T18:52:11.046Z",
+  "note": "Tanpa skor gabungan (F43). floor = ekstraksi ganda berkas yang sama, BUKAN tangkapan ulang.",
+  "channels": [
+    {
+      "key": "neural",
+      "label": "rupa global (DINOv2)",
+      "governed": null
+    },
+    {
+      "key": "ink",
+      "label": "sebaran terang spasial",
+      "governed": null
+    },
+    {
+      "key": "tone",
+      "label": "distribusi terang global",
+      "governed": null
+    },
+    {
+      "key": "chroma",
+      "label": "palet terlihat (luas)",
+      "governed": null
+    },
+    {
+      "key": "edge",
+      "label": "kepadatan detail (linear)",
+      "governed": null
+    },
+    {
+      "key": "edgeVis",
+      "label": "kepadatan detail TERLIHAT",
+      "governed": null
+    }
+  ],
+  "floor": {
+    "neural": 0,
+    "ink": 0,
+    "tone": 0,
+    "chroma": 0,
+    "edge": 0,
+    "edgeVis": 0
+  },
+  "within": {
+    "H": {
+      "n": 3,
+      "pairs": 3,
+      "channels": {
+        "neural": {
+          "median": 0.67475,
+          "min": 0.57332,
+          "max": 0.70337,
+          "n": 3
+        },
+        "ink": {
+          "median": 0.68068,
+          "min": 0.18255,
+          "max": 0.79144,
+          "n": 3
+        },
+        "tone": {
+          "median": 0.7814,
+          "min": 0.33656,
+          "max": 0.84541,
+          "n": 3
+        },
+        "chroma": {
+          "median": 0.97107,
+          "min": 0.29972,
+          "max": 0.9812,
+          "n": 3
+        },
+        "edge": {
+          "median": 0.17087,
+          "min": 0.16337,
+          "max": 0.17412,
+          "n": 3
+        },
+        "edgeVis": {
+          "median": 0.22521,
+          "min": 0.1337,
+          "max": 0.25167,
+          "n": 3
+        }
+      }
+    },
+    "Hx2": {
+      "n": 3,
+      "pairs": 3,
+      "channels": {
+        "neural": {
+          "median": 0.67747,
+          "min": 0.57332,
+          "max": 0.70668,
+          "n": 3
+        },
+        "ink": {
+          "median": 0.67852,
+          "min": 0.18255,
+          "max": 0.79052,
+          "n": 3
+        },
+        "tone": {
+          "median": 0.78092,
+          "min": 0.33656,
+          "max": 0.8453,
+          "n": 3
+        },
+        "chroma": {
+          "median": 0.97111,
+          "min": 0.29972,
+          "max": 0.98123,
+          "n": 3
+        },
+        "edge": {
+          "median": 0.16962,
+          "min": 0.16002,
+          "max": 0.17087,
+          "n": 3
+        },
+        "edgeVis": {
+          "median": 0.22421,
+          "min": 0.1337,
+          "max": 0.25082,
+          "n": 3
+        }
+      }
+    },
+    "N": {
+      "n": 5,
+      "pairs": 10,
+      "channels": {
+        "neural": {
+          "median": 0.17746,
+          "min": 0.12593,
+          "max": 0.2475,
+          "n": 10
+        },
+        "ink": {
+          "median": 0.02583,
+          "min": 0.02018,
+          "max": 0.03478,
+          "n": 10
+        },
+        "tone": {
+          "median": 0.08112,
+          "min": 0.03277,
+          "max": 0.10085,
+          "n": 10
+        },
+        "chroma": {
+          "median": 0.88581,
+          "min": 0.14684,
+          "max": 0.91429,
+          "n": 10
+        },
+        "edge": {
+          "median": 0.05888,
+          "min": 0.04072,
+          "max": 0.07567,
+          "n": 10
+        },
+        "edgeVis": {
+          "median": 0.05124,
+          "min": 0.0444,
+          "max": 0.05741,
+          "n": 10
+        }
+      }
+    },
+    "RF": {
+      "n": 5,
+      "pairs": 10,
+      "channels": {
+        "neural": {
+          "median": 0.19485,
+          "min": 0.08798,
+          "max": 0.30861,
+          "n": 10
+        },
+        "ink": {
+          "median": 0.0718,
+          "min": 0.05063,
+          "max": 0.1837,
+          "n": 10
+        },
+        "tone": {
+          "median": 0.21105,
+          "min": 0.047,
+          "max": 0.3993,
+          "n": 10
+        },
+        "chroma": {
+          "median": 0.29107,
+          "min": 0.11981,
+          "max": 0.33432,
+          "n": 10
+        },
+        "edge": {
+          "median": 0.0748,
+          "min": 0.05266,
+          "max": 0.12435,
+          "n": 10
+        },
+        "edgeVis": {
+          "median": 0.05952,
+          "min": 0.03202,
+          "max": 0.07444,
+          "n": 10
+        }
+      }
+    },
+    "A": {
+      "n": 5,
+      "pairs": 10,
+      "channels": {
+        "neural": {
+          "median": 0.10743,
+          "min": 0.0478,
+          "max": 0.17697,
+          "n": 10
+        },
+        "ink": {
+          "median": 0.21271,
+          "min": 0.05944,
+          "max": 0.53825,
+          "n": 10
+        },
+        "tone": {
+          "median": 0.26799,
+          "min": 0.07549,
+          "max": 0.70114,
+          "n": 10
+        },
+        "chroma": {
+          "median": 0.62536,
+          "min": 0.25312,
+          "max": 0.78779,
+          "n": 10
+        },
+        "edge": {
+          "median": 0.09812,
+          "min": 0.07957,
+          "max": 0.11846,
+          "n": 10
+        },
+        "edgeVis": {
+          "median": 0.09075,
+          "min": 0.06423,
+          "max": 0.13235,
+          "n": 10
+        }
+      }
+    },
+    "B": {
+      "n": 5,
+      "pairs": 10,
+      "channels": {
+        "neural": {
+          "median": 0.1277,
+          "min": 0.0842,
+          "max": 0.18757,
+          "n": 10
+        },
+        "ink": {
+          "median": 0.19041,
+          "min": 0.04702,
+          "max": 0.29243,
+          "n": 10
+        },
+        "tone": {
+          "median": 0.8646,
+          "min": 0.06081,
+          "max": 0.96122,
+          "n": 10
+        },
+        "chroma": {
+          "median": 0.51311,
+          "min": 0.12571,
+          "max": 0.63284,
+          "n": 10
+        },
+        "edge": {
+          "median": 0.11775,
+          "min": 0.06683,
+          "max": 0.15495,
+          "n": 10
+        },
+        "edgeVis": {
+          "median": 0.09506,
+          "min": 0.07502,
+          "max": 0.11806,
+          "n": 10
+        }
+      }
+    }
+  },
+  "between": {
+    "A × RF": {
+      "pairs": 25,
+      "channels": {
+        "neural": {
+          "median": 0.17592,
+          "min": 0.08554,
+          "max": 0.26748,
+          "n": 25
+        },
+        "ink": {
+          "median": 0.17713,
+          "min": 0.04274,
+          "max": 0.56548,
+          "n": 25
+        },
+        "tone": {
+          "median": 0.29675,
+          "min": 0.11151,
+          "max": 0.85974,
+          "n": 25
+        },
+        "chroma": {
+          "median": 0.81588,
+          "min": 0.29979,
+          "max": 0.97295,
+          "n": 25
+        },
+        "edge": {
+          "median": 0.09593,
+          "min": 0.06437,
+          "max": 0.1342,
+          "n": 25
+        },
+        "edgeVis": {
+          "median": 0.0897,
+          "min": 0.05479,
+          "max": 0.13479,
+          "n": 25
+        }
+      }
+    },
+    "B × RF": {
+      "pairs": 25,
+      "channels": {
+        "neural": {
+          "median": 0.15919,
+          "min": 0.07839,
+          "max": 0.28323,
+          "n": 25
+        },
+        "ink": {
+          "median": 0.16638,
+          "min": 0.05782,
+          "max": 0.33809,
+          "n": 25
+        },
+        "tone": {
+          "median": 0.82003,
+          "min": 0.53946,
+          "max": 0.97188,
+          "n": 25
+        },
+        "chroma": {
+          "median": 0.35066,
+          "min": 0.14615,
+          "max": 0.65097,
+          "n": 25
+        },
+        "edge": {
+          "median": 0.0963,
+          "min": 0.07072,
+          "max": 0.17571,
+          "n": 25
+        },
+        "edgeVis": {
+          "median": 0.11195,
+          "min": 0.05258,
+          "max": 0.15013,
+          "n": 25
+        }
+      }
+    },
+    "A × B": {
+      "pairs": 25,
+      "channels": {
+        "neural": {
+          "median": 0.11889,
+          "min": 0.06326,
+          "max": 0.26075,
+          "n": 25
+        },
+        "ink": {
+          "median": 0.17237,
+          "min": 0.06167,
+          "max": 0.64454,
+          "n": 25
+        },
+        "tone": {
+          "median": 0.72389,
+          "min": 0.48848,
+          "max": 0.95698,
+          "n": 25
+        },
+        "chroma": {
+          "median": 0.51133,
+          "min": 0.33739,
+          "max": 0.98663,
+          "n": 25
+        },
+        "edge": {
+          "median": 0.09982,
+          "min": 0.06829,
+          "max": 0.17546,
+          "n": 25
+        },
+        "edgeVis": {
+          "median": 0.0964,
+          "min": 0.06108,
+          "max": 0.14648,
+          "n": 25
+        }
+      }
+    },
+    "A × H": {
+      "pairs": 15,
+      "channels": {
+        "neural": {
+          "median": 0.65114,
+          "min": 0.20676,
+          "max": 0.7475,
+          "n": 15
+        },
+        "ink": {
+          "median": 0.40255,
+          "min": 0.05643,
+          "max": 0.8231,
+          "n": 15
+        },
+        "tone": {
+          "median": 0.82933,
+          "min": 0.13363,
+          "max": 0.89017,
+          "n": 15
+        },
+        "chroma": {
+          "median": 0.97467,
+          "min": 0.42021,
+          "max": 0.98824,
+          "n": 15
+        },
+        "edge": {
+          "median": 0.14407,
+          "min": 0.13027,
+          "max": 0.2016,
+          "n": 15
+        },
+        "edgeVis": {
+          "median": 0.15074,
+          "min": 0.11824,
+          "max": 0.241,
+          "n": 15
+        }
+      }
+    },
+    "B × H": {
+      "pairs": 15,
+      "channels": {
+        "neural": {
+          "median": 0.64826,
+          "min": 0.25625,
+          "max": 0.77315,
+          "n": 15
+        },
+        "ink": {
+          "median": 0.38352,
+          "min": 0.24942,
+          "max": 0.612,
+          "n": 15
+        },
+        "tone": {
+          "median": 0.84924,
+          "min": 0.50238,
+          "max": 0.92502,
+          "n": 15
+        },
+        "chroma": {
+          "median": 0.92719,
+          "min": 0.63348,
+          "max": 0.96506,
+          "n": 15
+        },
+        "edge": {
+          "median": 0.15318,
+          "min": 0.12277,
+          "max": 0.20395,
+          "n": 15
+        },
+        "edgeVis": {
+          "median": 0.16019,
+          "min": 0.10944,
+          "max": 0.26365,
+          "n": 15
+        }
+      }
+    },
+    "RF × H": {
+      "pairs": 15,
+      "channels": {
+        "neural": {
+          "median": 0.59945,
+          "min": 0.22269,
+          "max": 0.75072,
+          "n": 15
+        },
+        "ink": {
+          "median": 0.31975,
+          "min": 0.27031,
+          "max": 0.53447,
+          "n": 15
+        },
+        "tone": {
+          "median": 0.85681,
+          "min": 0.47214,
+          "max": 0.91417,
+          "n": 15
+        },
+        "chroma": {
+          "median": 0.91832,
+          "min": 0.77127,
+          "max": 0.98028,
+          "n": 15
+        },
+        "edge": {
+          "median": 0.16075,
+          "min": 0.12118,
+          "max": 0.18242,
+          "n": 15
+        },
+        "edgeVis": {
+          "median": 0.12925,
+          "min": 0.11535,
+          "max": 0.24944,
+          "n": 15
+        }
+      }
+    },
+    "A × N": {
+      "pairs": 25,
+      "channels": {
+        "neural": {
+          "median": 0.218,
+          "min": 0.1358,
+          "max": 0.32884,
+          "n": 25
+        },
+        "ink": {
+          "median": 0.41569,
+          "min": 0.0177,
+          "max": 0.54866,
+          "n": 25
+        },
+        "tone": {
+          "median": 0.61856,
+          "min": 0.09591,
+          "max": 0.80571,
+          "n": 25
+        },
+        "chroma": {
+          "median": 0.87143,
+          "min": 0.36387,
+          "max": 0.96074,
+          "n": 25
+        },
+        "edge": {
+          "median": 0.09976,
+          "min": 0.05867,
+          "max": 0.1468,
+          "n": 25
+        },
+        "edgeVis": {
+          "median": 0.10349,
+          "min": 0.08068,
+          "max": 0.16392,
+          "n": 25
+        }
+      }
+    },
+    "B × N": {
+      "pairs": 25,
+      "channels": {
+        "neural": {
+          "median": 0.27525,
+          "min": 0.1679,
+          "max": 0.43264,
+          "n": 25
+        },
+        "ink": {
+          "median": 0.44912,
+          "min": 0.3737,
+          "max": 0.65508,
+          "n": 25
+        },
+        "tone": {
+          "median": 0.67296,
+          "min": 0.53494,
+          "max": 0.95858,
+          "n": 25
+        },
+        "chroma": {
+          "median": 0.94035,
+          "min": 0.46973,
+          "max": 0.97602,
+          "n": 25
+        },
+        "edge": {
+          "median": 0.11,
+          "min": 0.07971,
+          "max": 0.2127,
+          "n": 25
+        },
+        "edgeVis": {
+          "median": 0.14337,
+          "min": 0.09471,
+          "max": 0.18711,
+          "n": 25
+        }
+      }
+    }
+  },
+  "perPair": {
+    "H": [
+      {
+        "pair": "H-alethia×H-pachama",
+        "neural": 0.67475,
+        "ink": 0.79144,
+        "tone": 0.84541,
+        "chroma": 0.97107,
+        "edge": 0.17412,
+        "edgeVis": 0.25167
+      },
+      {
+        "pair": "H-alethia×H-watershed",
+        "neural": 0.70337,
+        "ink": 0.68068,
+        "tone": 0.7814,
+        "chroma": 0.9812,
+        "edge": 0.16337,
+        "edgeVis": 0.22521
+      },
+      {
+        "pair": "H-pachama×H-watershed",
+        "neural": 0.57332,
+        "ink": 0.18255,
+        "tone": 0.33656,
+        "chroma": 0.29972,
+        "edge": 0.17087,
+        "edgeVis": 0.1337
+      }
+    ],
+    "Hx2": [
+      {
+        "pair": "H-alethia#2×H-pachama#2",
+        "neural": 0.67747,
+        "ink": 0.79052,
+        "tone": 0.8453,
+        "chroma": 0.97111,
+        "edge": 0.16962,
+        "edgeVis": 0.25082
+      },
+      {
+        "pair": "H-alethia#2×H-watershed#2",
+        "neural": 0.70668,
+        "ink": 0.67852,
+        "tone": 0.78092,
+        "chroma": 0.98123,
+        "edge": 0.16002,
+        "edgeVis": 0.22421
+      },
+      {
+        "pair": "H-pachama#2×H-watershed#2",
+        "neural": 0.57332,
+        "ink": 0.18255,
+        "tone": 0.33656,
+        "chroma": 0.29972,
+        "edge": 0.17087,
+        "edgeVis": 0.1337
+      }
+    ],
+    "N": [
+      {
+        "pair": "N1×N2",
+        "neural": 0.14551,
+        "ink": 0.02018,
+        "tone": 0.08708,
+        "chroma": 0.90606,
+        "edge": 0.05211,
+        "edgeVis": 0.04926
+      },
+      {
+        "pair": "N1×N3",
+        "neural": 0.15287,
+        "ink": 0.02733,
+        "tone": 0.07153,
+        "chroma": 0.89625,
+        "edge": 0.05498,
+        "edgeVis": 0.04634
+      },
+      {
+        "pair": "N1×N4",
+        "neural": 0.13567,
+        "ink": 0.02468,
+        "tone": 0.03957,
+        "chroma": 0.75959,
+        "edge": 0.07115,
+        "edgeVis": 0.05741
+      },
+      {
+        "pair": "N1×N5",
+        "neural": 0.12593,
+        "ink": 0.02583,
+        "tone": 0.03277,
+        "chroma": 0.8631,
+        "edge": 0.07567,
+        "edgeVis": 0.0553
+      },
+      {
+        "pair": "N2×N3",
+        "neural": 0.18935,
+        "ink": 0.02477,
+        "tone": 0.08708,
+        "chroma": 0.67839,
+        "edge": 0.04624,
+        "edgeVis": 0.0444
+      },
+      {
+        "pair": "N2×N4",
+        "neural": 0.24537,
+        "ink": 0.02582,
+        "tone": 0.10085,
+        "chroma": 0.89541,
+        "edge": 0.06398,
+        "edgeVis": 0.05002
+      },
+      {
+        "pair": "N2×N5",
+        "neural": 0.186,
+        "ink": 0.02706,
+        "tone": 0.09232,
+        "chroma": 0.91429,
+        "edge": 0.06294,
+        "edgeVis": 0.05502
+      },
+      {
+        "pair": "N3×N4",
+        "neural": 0.19866,
+        "ink": 0.03385,
+        "tone": 0.08507,
+        "chroma": 0.8762,
+        "edge": 0.06277,
+        "edgeVis": 0.05245
+      },
+      {
+        "pair": "N3×N5",
+        "neural": 0.2475,
+        "ink": 0.03478,
+        "tone": 0.07716,
+        "chroma": 0.90812,
+        "edge": 0.05466,
+        "edgeVis": 0.05419
+      },
+      {
+        "pair": "N4×N5",
+        "neural": 0.16891,
+        "ink": 0.02211,
+        "tone": 0.03638,
+        "chroma": 0.14684,
+        "edge": 0.04072,
+        "edgeVis": 0.04641
+      }
+    ],
+    "RF": [
+      {
+        "pair": "RF1×RF2",
+        "neural": 0.128,
+        "ink": 0.17456,
+        "tone": 0.24183,
+        "chroma": 0.33106,
+        "edge": 0.06324,
+        "edgeVis": 0.06198
+      },
+      {
+        "pair": "RF1×RF3",
+        "neural": 0.30861,
+        "ink": 0.13016,
+        "tone": 0.14582,
+        "chroma": 0.16818,
+        "edge": 0.06412,
+        "edgeVis": 0.06621
+      },
+      {
+        "pair": "RF1×RF4",
+        "neural": 0.20654,
+        "ink": 0.1837,
+        "tone": 0.3993,
+        "chroma": 0.24806,
+        "edge": 0.08548,
+        "edgeVis": 0.07444
+      },
+      {
+        "pair": "RF1×RF5",
+        "neural": 0.20995,
+        "ink": 0.16861,
+        "tone": 0.18909,
+        "chroma": 0.33432,
+        "edge": 0.12435,
+        "edgeVis": 0.06353
+      },
+      {
+        "pair": "RF2×RF3",
+        "neural": 0.20841,
+        "ink": 0.05665,
+        "tone": 0.12913,
+        "chroma": 0.31312,
+        "edge": 0.05584,
+        "edgeVis": 0.03202
+      },
+      {
+        "pair": "RF2×RF4",
+        "neural": 0.11487,
+        "ink": 0.06567,
+        "tone": 0.233,
+        "chroma": 0.27598,
+        "edge": 0.05266,
+        "edgeVis": 0.05705
+      },
+      {
+        "pair": "RF2×RF5",
+        "neural": 0.11542,
+        "ink": 0.05063,
+        "tone": 0.1088,
+        "chroma": 0.11981,
+        "edge": 0.10069,
+        "edgeVis": 0.04454
+      },
+      {
+        "pair": "RF3×RF4",
+        "neural": 0.2095,
+        "ink": 0.06757,
+        "tone": 0.28751,
+        "chroma": 0.15376,
+        "edge": 0.06026,
+        "edgeVis": 0.05595
+      },
+      {
+        "pair": "RF3×RF5",
+        "neural": 0.18316,
+        "ink": 0.05537,
+        "tone": 0.047,
+        "chroma": 0.30617,
+        "edge": 0.10532,
+        "edgeVis": 0.04836
+      },
+      {
+        "pair": "RF4×RF5",
+        "neural": 0.08798,
+        "ink": 0.07602,
+        "tone": 0.26718,
+        "chroma": 0.30905,
+        "edge": 0.11082,
+        "edgeVis": 0.06336
+      }
+    ],
+    "A": [
+      {
+        "pair": "A1×A2",
+        "neural": 0.12482,
+        "ink": 0.36631,
+        "tone": 0.48596,
+        "chroma": 0.59233,
+        "edge": 0.09385,
+        "edgeVis": 0.09103
+      },
+      {
+        "pair": "A1×A3",
+        "neural": 0.07327,
+        "ink": 0.19925,
+        "tone": 0.2446,
+        "chroma": 0.32271,
+        "edge": 0.11846,
+        "edgeVis": 0.07797
+      },
+      {
+        "pair": "A1×A4",
+        "neural": 0.09279,
+        "ink": 0.07889,
+        "tone": 0.18322,
+        "chroma": 0.67597,
+        "edge": 0.09819,
+        "edgeVis": 0.11064
+      },
+      {
+        "pair": "A1×A5",
+        "neural": 0.0478,
+        "ink": 0.05944,
+        "tone": 0.07549,
+        "chroma": 0.55281,
+        "edge": 0.10412,
+        "edgeVis": 0.07652
+      },
+      {
+        "pair": "A2×A3",
+        "neural": 0.17697,
+        "ink": 0.53825,
+        "tone": 0.70114,
+        "chroma": 0.78779,
+        "edge": 0.11073,
+        "edgeVis": 0.09522
+      },
+      {
+        "pair": "A2×A4",
+        "neural": 0.14227,
+        "ink": 0.41871,
+        "tone": 0.60088,
+        "chroma": 0.73112,
+        "edge": 0.09169,
+        "edgeVis": 0.13235
+      },
+      {
+        "pair": "A2×A5",
+        "neural": 0.12923,
+        "ink": 0.40746,
+        "tone": 0.55066,
+        "chroma": 0.56123,
+        "edge": 0.07957,
+        "edgeVis": 0.08959
+      },
+      {
+        "pair": "A3×A4",
+        "neural": 0.11169,
+        "ink": 0.22616,
+        "tone": 0.29138,
+        "chroma": 0.65839,
+        "edge": 0.09804,
+        "edgeVis": 0.09695
+      },
+      {
+        "pair": "A3×A5",
+        "neural": 0.05709,
+        "ink": 0.163,
+        "tone": 0.20412,
+        "chroma": 0.70767,
+        "edge": 0.11347,
+        "edgeVis": 0.06423
+      },
+      {
+        "pair": "A4×A5",
+        "neural": 0.10317,
+        "ink": 0.09288,
+        "tone": 0.16187,
+        "chroma": 0.25312,
+        "edge": 0.07969,
+        "edgeVis": 0.09047
+      }
+    ],
+    "B": [
+      {
+        "pair": "B1×B2",
+        "neural": 0.18757,
+        "ink": 0.29243,
+        "tone": 0.96122,
+        "chroma": 0.62585,
+        "edge": 0.15495,
+        "edgeVis": 0.08018
+      },
+      {
+        "pair": "B1×B3",
+        "neural": 0.12413,
+        "ink": 0.20907,
+        "tone": 0.94084,
+        "chroma": 0.33239,
+        "edge": 0.13551,
+        "edgeVis": 0.10437
+      },
+      {
+        "pair": "B1×B4",
+        "neural": 0.16121,
+        "ink": 0.23531,
+        "tone": 0.36036,
+        "chroma": 0.33291,
+        "edge": 0.13119,
+        "edgeVis": 0.10435
+      },
+      {
+        "pair": "B1×B5",
+        "neural": 0.11947,
+        "ink": 0.27174,
+        "tone": 0.95797,
+        "chroma": 0.53764,
+        "edge": 0.12658,
+        "edgeVis": 0.07618
+      },
+      {
+        "pair": "B2×B3",
+        "neural": 0.15419,
+        "ink": 0.17243,
+        "tone": 0.86994,
+        "chroma": 0.49484,
+        "edge": 0.08138,
+        "edgeVis": 0.07502
+      },
+      {
+        "pair": "B2×B4",
+        "neural": 0.0842,
+        "ink": 0.10101,
+        "tone": 0.62166,
+        "chroma": 0.63284,
+        "edge": 0.11872,
+        "edgeVis": 0.11806
+      },
+      {
+        "pair": "B2×B5",
+        "neural": 0.08535,
+        "ink": 0.04702,
+        "tone": 0.06081,
+        "chroma": 0.12571,
+        "edge": 0.092,
+        "edgeVis": 0.0887
+      },
+      {
+        "pair": "B3×B4",
+        "neural": 0.14374,
+        "ink": 0.1891,
+        "tone": 0.85925,
+        "chroma": 0.33908,
+        "edge": 0.11678,
+        "edgeVis": 0.09648
+      },
+      {
+        "pair": "B3×B5",
+        "neural": 0.13127,
+        "ink": 0.19171,
+        "tone": 0.87522,
+        "chroma": 0.53138,
+        "edge": 0.08587,
+        "edgeVis": 0.09364
+      },
+      {
+        "pair": "B4×B5",
+        "neural": 0.08886,
+        "ink": 0.06148,
+        "tone": 0.64397,
+        "chroma": 0.54378,
+        "edge": 0.06683,
+        "edgeVis": 0.09721
+      }
+    ]
+  },
+  "control": [
+    {
+      "pair": "H-alethia×H-alethia#2",
+      "neural": 0.02213,
+      "ink": 0.00267,
+      "tone": 0.00391,
+      "chroma": 0.00425,
+      "edge": 0.00806,
+      "edgeVis": 0.00494
+    },
+    {
+      "pair": "H-pachama×H-pachama#2",
+      "neural": 0,
+      "ink": 0,
+      "tone": 0,
+      "chroma": 0,
+      "edge": 0,
+      "edgeVis": 0
+    },
+    {
+      "pair": "H-watershed×H-watershed#2",
+      "neural": 0,
+      "ink": 0,
+      "tone": 0,
+      "chroma": 0,
+      "edge": 0,
+      "edgeVis": 0
+    }
+  ],
+  "captureFloor": {
+    "neural": 0,
+    "ink": 0,
+    "tone": 0,
+    "chroma": 0,
+    "edge": 0,
+    "edgeVis": 0
+  }
+}

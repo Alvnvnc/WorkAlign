@@ -1,0 +1,25 @@
+{
+  "_note": "Bukti provenans MENTAH. Alat ini tidak memvonis; aturan pelabelan dipraregistrasi terpisah.",
+  "nama": "varaha",
+  "url": "https://www.varaha.earth/",
+  "finalUrl": "https://www.varaha.earth/",
+  "galat": null,
+  "ringkasBukti": "TANPA-JEJAK",
+  "bukti": [],
+  "meta": {
+    "generator": null,
+    "title": "Varaha - Climate Tech for Smallholder Farmers",
+    "htmlAttrs": [
+      "lang"
+    ],
+    "bodyClass": ""
+  },
+  "respHeaders": {
+    "server": "AmazonS3",
+    "x-powered-by": null,
+    "status": "200"
+  },
+  "htmlBytes": 61737,
+  "htmlPath": "varaha.html",
+  "dilabeliUlang": true
+}

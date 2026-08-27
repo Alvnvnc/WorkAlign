@@ -1,0 +1,611 @@
+{
+  "S1": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": []
+    }
+  },
+  "S2": {
+    "failures": [
+      {
+        "kind": "lipatan",
+        "el": "span",
+        "detail": "y=968..998 \"12.400 ha\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "lipatan",
+        "el": "span",
+        "detail": "y=1004..1019 \"luas petak dipantau\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "lipatan",
+        "el": "span",
+        "detail": "y=968..998 \"1.860\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "lipatan",
+        "el": "span",
+        "detail": "y=1004..1019 \"petani mitra terdaftar\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "lipatan",
+        "el": "span",
+        "detail": "y=968..998 \"±0,4 tC/ha\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "lipatan",
+        "el": "span",
+        "detail": "y=1004..1019 \"presisi pengukuran inti\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "lipatan",
+        "el": "span",
+        "detail": "y=968..998 \"97%\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "lipatan",
+        "el": "span",
+        "detail": "y=1004..1019 \"sampel diverifikasi lab\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "terpotong",
+        "el": "text",
+        "detail": "126px dari <svg> \"karbon organik menurut kedalaman\"",
+        "escapes": [],
+        "docOverflow": false
+      }
+    ],
+    "states": 70,
+    "defects": {
+      "belowFold": [
+        {
+          "tag": "span",
+          "dataEl": null,
+          "top": 968,
+          "bottom": 998,
+          "kind": "seluruhnya",
+          "text": "12.400 ha"
+        },
+        {
+          "tag": "span",
+          "dataEl": null,
+          "top": 1004,
+          "bottom": 1019,
+          "kind": "seluruhnya",
+          "text": "luas petak dipantau"
+        },
+        {
+          "tag": "span",
+          "dataEl": null,
+          "top": 968,
+          "bottom": 998,
+          "kind": "seluruhnya",
+          "text": "1.860"
+        },
+        {
+          "tag": "span",
+          "dataEl": null,
+          "top": 1004,
+          "bottom": 1019,
+          "kind": "seluruhnya",
+          "text": "petani mitra terdaftar"
+        },
+        {
+          "tag": "span",
+          "dataEl": null,
+          "top": 968,
+          "bottom": 998,
+          "kind": "seluruhnya",
+          "text": "±0,4 tC/ha"
+        },
+        {
+          "tag": "span",
+          "dataEl": null,
+          "top": 1004,
+          "bottom": 1019,
+          "kind": "seluruhnya",
+          "text": "presisi pengukuran inti"
+        },
+        {
+          "tag": "span",
+          "dataEl": null,
+          "top": 968,
+          "bottom": 998,
+          "kind": "seluruhnya",
+          "text": "97%"
+        },
+        {
+          "tag": "span",
+          "dataEl": null,
+          "top": 1004,
+          "bottom": 1019,
+          "kind": "seluruhnya",
+          "text": "sampel diverifikasi lab"
+        }
+      ],
+      "occluded": [],
+      "clipped": [
+        {
+          "tag": "text",
+          "text": "karbon organik menurut kedalaman",
+          "byTag": "svg",
+          "overflowPx": 126
+        }
+      ]
+    }
+  },
+  "S3": {
+    "failures": [
+      {
+        "kind": "oklusi",
+        "el": "text",
+        "detail": "60% oleh div.hanging-card \"8,2 tC/ha\"",
+        "escapes": [],
+        "docOverflow": false
+      }
+    ],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [
+        {
+          "tag": "text",
+          "dataEl": null,
+          "text": "8,2 tC/ha",
+          "coveredShare": 0.6,
+          "blockers": [
+            "div.hanging-card"
+          ]
+        }
+      ],
+      "clipped": []
+    }
+  },
+  "kontrol v2": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": []
+    }
+  },
+  "kontrol referensi": {
+    "failures": [
+      {
+        "kind": "desc",
+        "i": 0,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 1,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 2,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 3,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 4,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 5,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 6,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 7,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 8,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 9,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 10,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 11,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 12,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 13,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 14,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 15,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 16,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 17,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 18,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 19,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 20,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 21,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 22,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "desc",
+        "i": 23,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "head",
+        "i": 0,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 760,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "head",
+        "i": 1,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 760,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "head",
+        "i": 2,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 1,
+        "headingWidth": 325,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "head",
+        "i": 3,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 4,
+        "headingWidth": 760,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "viewport",
+        "id": "w1024",
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "viewport",
+        "id": "w1280",
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      },
+      {
+        "kind": "viewport",
+        "id": "w1366",
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 665,
+        "descriptionMaxWidth": "620px",
+        "descriptionLines": 2,
+        "descriptionWidth": 620
+      }
+    ],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": []
+    }
+  },
+  "kontrol R1": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": []
+    }
+  }
+}

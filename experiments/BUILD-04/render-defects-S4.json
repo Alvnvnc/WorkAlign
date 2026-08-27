@@ -1,0 +1,24 @@
+{
+  "S4 (aturan ditambal)": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "S3 (aturan lama)": {
+    "belowFold": [],
+    "occluded": [
+      {
+        "tag": "text",
+        "dataEl": null,
+        "text": "8,2 tC/ha",
+        "coveredShare": 0.6,
+        "blockers": [
+          "div.hanging-card"
+        ]
+      }
+    ],
+    "clipped": [],
+    "total": 1
+  }
+}

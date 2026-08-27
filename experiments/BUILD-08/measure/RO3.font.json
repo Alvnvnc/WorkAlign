@@ -1,0 +1,31 @@
+{
+  "display": {
+    "family": "C059",
+    "stack": "C059, serif",
+    "generic": "serif",
+    "size": 52,
+    "widthDeclared": 1685.91,
+    "widthGeneric": 1375.55,
+    "deltaPx": 310.36,
+    "distinct": true,
+    "sample": "Rimbun mengukur karbon tanah kebun rakya"
+  },
+  "body": {
+    "family": "Adwaita Sans",
+    "stack": "\"Adwaita Sans\", sans-serif",
+    "generic": "sans-serif",
+    "size": 17,
+    "widthDeclared": 510.22,
+    "widthGeneric": 481,
+    "deltaPx": 29.22,
+    "distinct": true,
+    "sample": "Sensor tanah dan citra satelit kami meme"
+  },
+  "displayNamed": true,
+  "displayChosen": true,
+  "bodyNamed": true,
+  "bodyChosen": true,
+  "distinctAreaShare": 1,
+  "textElements": 15,
+  "label": "RO3"
+}

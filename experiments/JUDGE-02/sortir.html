@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>JUDGE-02 — Sortir Tiga Laci</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background:#111; color:#ddd; font:15px/1.5 system-ui,sans-serif; padding:24px 24px 120px; }
+  header { max-width:900px; margin:0 auto 28px; }
+  h1 { font-size:20px; margin-bottom:8px; }
+  header p { color:#999; max-width:64ch; }
+  .kartu { max-width:900px; margin:0 auto 36px; background:#1a1a1a; border:1px solid #2a2a2a; border-radius:8px; overflow:hidden; }
+  .kartu.terisi { border-color:#3a5a3a; }
+  .bar { display:flex; align-items:center; gap:14px; padding:10px 14px; }
+  .kode { font-weight:700; font-variant-numeric:tabular-nums; color:#fff; }
+  .bar .tombol { margin-left:auto; display:flex; gap:8px; }
+  button.laci { background:#242424; color:#ccc; border:1px solid #333; border-radius:6px; padding:7px 14px; cursor:pointer; font:inherit; }
+  button.laci:hover { border-color:#555; }
+  button.laci.aktif-KIRIM   { background:#1d3a1d; border-color:#3f7a3f; color:#c9f0c9; }
+  button.laci.aktif-PERBAIKI{ background:#3a331d; border-color:#7a6a3f; color:#f0e4c9; }
+  button.laci.aktif-BUANG   { background:#3a1d1d; border-color:#7a3f3f; color:#f0c9c9; }
+  .kartu img { display:block; width:100%; height:auto; background:#000; }
+  footer { position:fixed; left:0; right:0; bottom:0; background:#181818ee; border-top:1px solid #2a2a2a; padding:12px 24px; display:flex; gap:16px; align-items:center; backdrop-filter:blur(4px); }
+  #maju { color:#999; font-variant-numeric:tabular-nums; }
+  #salin { background:#2a2a4a; color:#dde; border:1px solid #445; border-radius:6px; padding:8px 16px; cursor:pointer; font:inherit; }
+  #hasil { flex:1; height:40px; background:#111; color:#9a9; border:1px solid #333; border-radius:6px; font:12px monospace; padding:6px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Sortir tiga laci — 30 halaman</h1>
+  <p>Bayangkan tiap halaman dikirim ke Anda sebagai hero landing page yang selesai.
+     Vonis naluri, 30–60 detik per halaman, satu duduk, jangan dibahas dulu dengan siapa pun:
+     <b>KIRIM</b> (layak terbit apa adanya) · <b>PERBAIKI</b> (ada intinya, belum layak) ·
+     <b>BUANG</b>. Laci boleh timpang — itu juga data. Klik gambar untuk ukuran penuh.</p>
+</header>
+<div id="isi"></div>
+<footer>
+  <span id="maju">0/30</span>
+  <button id="salin">salin hasil</button>
+  <textarea id="hasil" readonly placeholder="hasil muncul di sini — kirimkan teks ini"></textarea>
+</footer>
+<script>
+const N = 30, pilihan = {};
+const isi = document.getElementById('isi');
+for (let i = 1; i <= N; i++) {
+  const k = 'L' + String(i).padStart(2, '0');
+  const div = document.createElement('div');
+  div.className = 'kartu'; div.id = 'k-' + k;
+  div.innerHTML = `<div class="bar"><span class="kode">${k}</span><span class="tombol">` +
+    ['KIRIM','PERBAIKI','BUANG'].map(l =>
+      `<button class="laci" data-k="${k}" data-l="${l}">${l}</button>`).join('') +
+    `</span></div><a href="buta/${k}.png" target="_blank"><img src="buta/${k}.png" loading="lazy" alt="${k}"></a>`;
+  isi.appendChild(div);
+}
+isi.addEventListener('click', e => {
+  const b = e.target.closest('button.laci'); if (!b) return;
+  const { k, l } = b.dataset;
+  pilihan[k] = l;
+  const kartu = document.getElementById('k-' + k);
+  kartu.classList.add('terisi');
+  kartu.querySelectorAll('button.laci').forEach(x =>
+    x.className = 'laci' + (x.dataset.l === pilihan[k] ? ' aktif-' + pilihan[k] : ''));
+  segar();
+});
+function segar() {
+  const n = Object.keys(pilihan).length;
+  document.getElementById('maju').textContent = n + '/30';
+  document.getElementById('hasil').value =
+    Object.keys(pilihan).sort().map(k => k + '=' + pilihan[k]).join('\n');
+}
+document.getElementById('salin').onclick = () => {
+  segar();
+  const t = document.getElementById('hasil');
+  t.select(); document.execCommand('copy');
+};
+</script>
+</body>
+</html>

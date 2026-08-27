@@ -1,0 +1,16 @@
+{
+  "samples": [
+    { "label": "instrument-full", "png": "instrument-full-rep1.png" },
+    { "label": "instrument-full#2", "png": "instrument-full-rep2.png" },
+    { "label": "instrument-hero", "png": "instrument-hero-rep1.png" },
+    { "label": "instrument-hero#2", "png": "instrument-hero-rep2.png" },
+    { "label": "pentagram-full", "png": "pentagram-full-rep1.png" },
+    { "label": "pentagram-full#2", "png": "pentagram-full-rep2.png" },
+    { "label": "pentagram-hero", "png": "pentagram-hero-rep1.png" },
+    { "label": "pentagram-hero#2", "png": "pentagram-hero-rep2.png" },
+    { "label": "koto-full", "png": "koto-full-rep1.png" },
+    { "label": "koto-full#2", "png": "koto-full-rep2.png" },
+    { "label": "koto-hero", "png": "koto-hero-rep1.png" },
+    { "label": "koto-hero#2", "png": "koto-hero-rep2.png" }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "display": {
+    "family": "C059",
+    "stack": "C059, serif",
+    "generic": "serif",
+    "size": 52,
+    "widthDeclared": 1299.8,
+    "widthGeneric": 1079.31,
+    "deltaPx": 220.48,
+    "distinct": true,
+    "sample": "Karbon di bawah akar, terukur untuk perk"
+  },
+  "body": {
+    "family": "Adwaita Sans",
+    "stack": "\"Adwaita Sans\", sans-serif",
+    "generic": "sans-serif",
+    "size": 17,
+    "widthDeclared": 534.05,
+    "widthGeneric": 504.64,
+    "deltaPx": 29.41,
+    "distinct": true,
+    "sample": "Rimbun memetakan cadangan karbon tanah k"
+  },
+  "displayNamed": true,
+  "displayChosen": true,
+  "bodyNamed": true,
+  "bodyChosen": true,
+  "distinctAreaShare": 0.9856,
+  "textElements": 14,
+  "label": "RD4"
+}

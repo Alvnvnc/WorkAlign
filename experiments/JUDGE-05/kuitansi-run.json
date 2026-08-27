@@ -1,0 +1,49 @@
+{
+ "_apa": "Kuitansi run JUDGE-05 — apa yang dijalankan, dengan hash, sebelum segel dibuka",
+ "_tanggal": "2026-08-21T03:20:29",
+ "_izin_agent": "diberikan Alvn, 21 Agustus 2026 (preseden F227)",
+ "urutan_dijalankan": [
+  "1. rubrik.md ditulis dan di-hash",
+  "2. 48 kartu berkode dirender ke scratchpad luar-repo",
+  "3. lantai.py dan analisis.py ditulis dan di-hash SEBELUM satu jawaban hakim ada",
+  "4. pagar rubrik dijalankan pada 7 referensi -> GAGAL -> lengan B gugur",
+  "5. lengan A: 4 invokasi independen, jawaban ditulis agent langsung ke berkas",
+  "6. lantai.py dijalankan (agregat saja)",
+  "7. ramalan disegel ke ramalan-tersegel.json tanpa dibaca"
+ ],
+ "sha256": {
+  "amandemen-01.md": "ee99011fab2d2b60cf3cfb1f78f401e55bebc408b8bdca65048085496d700853",
+  "analisis-sekunder.py": "c998b575392f8f7be25388cdc4cd05332016820b8261941ffc024095b8068e47",
+  "analisis.py": "d2887733735725a6ee2c3c73b58216fbce25e12b6defc4d1112327aadb6e9a27",
+  "kuitansi-run.json": "77f9de31a2b0ca584b794759905fca1d91c12581ef5186e4da89f11934ce50b3",
+  "lantai.json": "9ef91bd771bcee2f769f0f8b22b41fcdc8a725310855858dc94a31b93391e300",
+  "lantai.py": "2912f1205ccea6207746374fc95dfbe5e09457598fb922544b68478b61caf8eb",
+  "manifes.json": "814326bfa20c437269329f11e1019f671392a0691670907b2517d34cc7dd54a1",
+  "pagar-rubrik.json": "10716386461509a9d56115fe7a8c52b1a47d769eab81edecb10ac85e4104a777",
+  "protocol.md": "be4bed1548d8b19d9ea980394313719a70c46b812b10b890aaa7e8e125d30c6c",
+  "ramalan-tersegel.json": "1ba5fabeb5a513a4652bf43678e5aa1d2b468f0b51d1af300a0d794a4028ef69",
+  "ref-peta.json": "365f1401f9c6e8e52af32a284c6acf3cd6dad3ce7085e5cd427c2cefde66cabc",
+  "rubrik.md": "40b403384d4037ead9239713f5dc28550745a9715791ccd82dcf7e10bacd488d"
+ },
+ "agent": {
+  "invokasi_total": 5,
+  "pagar_rubrik": 1,
+  "lengan_A": 4,
+  "lengan_B": 0,
+  "token_subagent": 431258,
+  "_catatan": "lengan B tidak dijalankan karena pagar rubrik gagal"
+ },
+ "segel": {
+  "dibuka": false,
+  "syarat": "KONSEP-01/verdict-s1.json DAN verdict-s2.json keduanya ada",
+  "terpenuhi_saat_ini": false
+ },
+ "amandemen_01": {
+  "berkas": "amandemen-01.md",
+  "sha256": "ee99011fab2d2b60cf3cfb1f78f401e55bebc408b8bdca65048085496d700853",
+  "skrip": "analisis-sekunder.py",
+  "skrip_sha256": "c998b575392f8f7be25388cdc4cd05332016820b8261941ffc024095b8068e47",
+  "_ditulis": "2026-08-21T04:22 — segel diverifikasi utuh (verdict-s1.json dan decision.json belum ada)",
+  "_isi": "sekunder H-terbalik dari F269; primer §6 TIDAK diubah; multiplisitas dinyatakan"
+ }
+}

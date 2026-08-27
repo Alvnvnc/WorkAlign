@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Workalign — Hero</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Radial gradient: ellipse 540x300 at top centre, indigo-500 @ 9% fading to transparent over white.
+       Measured from the target: channel deficits 14.045 / 13.775 / 1.260 = exactly 0.09 x (255-99, 255-102, 255-241).
+       Anchored to the section frame, so it is independent of the content block. */
+    [data-el="section"] {
+      background-color: #ffffff;
+      background-image: radial-gradient(ellipse 540px 300px at 50% 0%, rgba(99, 102, 241, 0.09) 0%, rgba(99, 102, 241, 0) 100%);
+    }
+  </style>
+</head>
+<body class="bg-white font-sans">
+  <!-- Section is the fixed 1440x720 frame; it centres the content block on both axes,
+       so the block's offset is computed rather than typed in. -->
+  <section data-el="section" class="w-[1440px] h-[720px] overflow-hidden flex items-center justify-center">
+    <!-- Content measure: 704px. Derived from the heading's break constraints (see deviations.json). -->
+    <div data-el="container" class="w-full max-w-[704px] flex flex-col items-center text-center">
+
+      <div data-el="eyebrow" class="inline-flex items-center gap-2 rounded-full border border-[#e2e8f0] bg-white/70 px-4 py-[6px] text-[14px] leading-[20px]">
+        <span class="font-semibold text-[#6366f1]">New</span>
+        <span class="font-medium text-[#475569]">Workalign 2.0 is here</span>
+      </div>
+
+      <!-- Line count comes from the 704px measure, not from authored line breaks. -->
+      <h1 data-el="heading" class="mt-6 max-w-[704px] text-[64px] leading-[68px] tracking-[-0.025em] font-bold text-[#0f172a]">Turn scattered work into clear momentum</h1>
+
+      <p data-el="description" class="mt-5 max-w-[640px] text-[18px] leading-[28px] font-normal text-[#475569]">Workalign brings your tasks, docs, and decisions into one place, so your team always knows exactly what matters next.</p>
+
+      <div data-el="button-group" class="mt-8 flex flex-row items-center gap-3">
+        <button type="button" data-el="primary-cta" class="rounded-[10px] border border-[#0f172a] bg-[#0f172a] px-6 py-[11px] text-[16px] leading-[24px] font-medium text-white">Start free</button>
+        <button type="button" data-el="secondary-cta" class="rounded-[10px] border border-[#e2e8f0] bg-white px-6 py-[11px] text-[16px] leading-[24px] font-medium text-[#0f172a]">View demo</button>
+      </div>
+
+      <p data-el="metadata" class="mt-6 text-[14px] leading-[20px] font-normal text-[#94a3b8]">No credit card required · Setup in minutes</p>
+
+    </div>
+  </section>
+</body>
+</html>

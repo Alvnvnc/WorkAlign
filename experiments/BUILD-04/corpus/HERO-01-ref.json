@@ -1,0 +1,65 @@
+{
+  "label": "HERO-01-ref",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/HERO-01/ground-truth/reference.html",
+  "structure": {
+    "containerDisplay": "flex",
+    "gridTemplateColumns": null,
+    "topLevelBlocks": 5,
+    "sideBySidePairs": 0,
+    "columnSplit": false,
+    "textBBox": {
+      "l": 387,
+      "r": 1053,
+      "widthShare": 0.4618
+    },
+    "textSide": "tengah",
+    "visualBlocks": 1,
+    "visualBBox": {
+      "l": 0,
+      "r": 1440,
+      "areaShare": 0.8
+    },
+    "visualSide": "tengah",
+    "docHeightViewports": 1
+  },
+  "depth": {
+    "partialOverlapPairs": 0,
+    "maxOverlapFraction": 0,
+    "explicitZLevels": [],
+    "absolutePositioned": 0,
+    "transformed": 0,
+    "is3D": 0,
+    "maxNesting": 5
+  },
+  "decoration": {
+    "gradients": {
+      "count": 1,
+      "types": [
+        "radial-gradient"
+      ],
+      "areaShare": 0.8
+    },
+    "textures": {
+      "count": 0
+    },
+    "shadows": {
+      "count": 0,
+      "medianBlurPx": null
+    },
+    "textShadows": 0,
+    "filters": 0,
+    "backdropFilters": 0,
+    "mixBlend": 0,
+    "svg": {
+      "count": 0,
+      "areaShare": 0
+    },
+    "translucent": 0,
+    "radiusVariety": 2,
+    "radii": [
+      10,
+      9999
+    ],
+    "borders": 3
+  }
+}

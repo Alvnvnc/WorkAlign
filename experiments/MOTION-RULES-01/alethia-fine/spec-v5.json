@@ -1,0 +1,3217 @@
+{
+  "target": "https://www.alethia.earth/",
+  "step": 10,
+  "band": 900,
+  "maxScroll": 200,
+  "carrierProbe": {
+    "found": 106,
+    "resolved": 99
+  },
+  "elements": [
+    {
+      "id": "t-where-ecosystem-science-and-",
+      "mode": "dom",
+      "role": "text",
+      "tag": "h1",
+      "pos": "static",
+      "label": "where ecosystem science and enterprise s",
+      "rect0": [
+        28,
+        141,
+        731,
+        205.22
+      ],
+      "fontPx": 72,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        365.5,
+        102.61
+      ],
+      "class": [
+        "flow",
+        "fade"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": -1,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 50,
+            "slope": -0.0185,
+            "res": 0
+          },
+          {
+            "y0": 50,
+            "y1": 60,
+            "slope": -0.0074,
+            "res": 0
+          },
+          {
+            "y0": 60,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-our-ecosystem-level-accounti",
+      "mode": "dom",
+      "role": "text",
+      "tag": "p",
+      "pos": "static",
+      "label": "our ecosystem-level accounting solutions",
+      "rect0": [
+        501.28,
+        222,
+        716.59,
+        208.98
+      ],
+      "fontPx": 44,
+      "visible0": false,
+      "firstVisibleY": null,
+      "heroMember": false,
+      "timeDriven": false,
+      "originPx": [
+        358.3,
+        104.49
+      ],
+      "class": [
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-from-data-chaos-to-science-b",
+      "mode": "dom",
+      "role": "text",
+      "tag": "h2",
+      "pos": "static",
+      "label": "from data chaos to science-backed, actio",
+      "rect0": [
+        409.5,
+        407.09,
+        621,
+        182.39
+      ],
+      "fontPx": 64,
+      "visible0": false,
+      "firstVisibleY": 150,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        310.5,
+        91.2
+      ],
+      "class": [
+        "static-in-scene",
+        "parallax",
+        "fade"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 140,
+            "slope": -0.01,
+            "res": 1.92
+          },
+          {
+            "y0": 140,
+            "y1": 200,
+            "slope": -0.63,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 140,
+            "slope": 0.0001,
+            "res": 0.03
+          },
+          {
+            "y0": 140,
+            "y1": 200,
+            "slope": 0.0105,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-scientific-credibility-to-co",
+      "mode": "dom",
+      "role": "text",
+      "tag": "h5",
+      "pos": "static",
+      "label": "scientific credibility to corporate clim",
+      "rect0": [
+        337.17,
+        207.03,
+        302.3,
+        91.22
+      ],
+      "fontPx": 32,
+      "visible0": false,
+      "firstVisibleY": null,
+      "heroMember": false,
+      "timeDriven": false,
+      "originPx": [
+        151.15,
+        45.61
+      ],
+      "class": [
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-a-breakthrough-in-environmen",
+      "mode": "dom",
+      "role": "text",
+      "tag": "p",
+      "pos": "static",
+      "label": "a breakthrough in environmental measurem",
+      "rect0": [
+        463.5,
+        619.48,
+        513,
+        48
+      ],
+      "fontPx": 24,
+      "visible0": false,
+      "firstVisibleY": 160,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        256.5,
+        24
+      ],
+      "class": [
+        "static-in-scene",
+        "parallax",
+        "fade"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 150,
+            "slope": 0,
+            "res": 0
+          },
+          {
+            "y0": 150,
+            "y1": 200,
+            "slope": -0.61,
+            "res": 0.6
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 150,
+            "slope": 0,
+            "res": 0
+          },
+          {
+            "y0": 150,
+            "y1": 200,
+            "slope": 0.0102,
+            "res": 0.01
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-real-time-blockchain-backed-",
+      "mode": "dom",
+      "role": "text",
+      "tag": "p",
+      "pos": "static",
+      "label": "real-time, blockchain-backed carbon inte",
+      "rect0": [
+        28,
+        172,
+        182,
+        37.78
+      ],
+      "fontPx": 14,
+      "visible0": false,
+      "firstVisibleY": null,
+      "heroMember": false,
+      "timeDriven": false,
+      "originPx": [
+        91,
+        18.89
+      ],
+      "class": [
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-scroll-to-discover",
+      "mode": "dom",
+      "role": "text",
+      "tag": "p",
+      "pos": "static",
+      "label": "scroll to discover",
+      "rect0": [
+        1308.77,
+        843.2,
+        103.23,
+        16.8
+      ],
+      "fontPx": 14,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        51.62,
+        8.4
+      ],
+      "class": [
+        "flow",
+        "fade"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": -1,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 50,
+            "slope": -0.0185,
+            "res": 0
+          },
+          {
+            "y0": 50,
+            "y1": 60,
+            "slope": -0.0074,
+            "res": 0
+          },
+          {
+            "y0": 60,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-let-s-talk",
+      "mode": "dom",
+      "role": "text",
+      "tag": "p",
+      "pos": "static",
+      "label": "let's talk",
+      "rect0": [
+        1283.98,
+        28.25,
+        90.02,
+        13.5
+      ],
+      "fontPx": 15,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        45.01,
+        6.75
+      ],
+      "class": [
+        "parallax",
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 10,
+            "slope": -7.4,
+            "res": 0
+          },
+          {
+            "y0": 10,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-let-s-talk-2",
+      "mode": "dom",
+      "role": "text",
+      "tag": "p",
+      "pos": "static",
+      "label": "let's talk",
+      "rect0": [
+        44,
+        408.47,
+        90.02,
+        13.5
+      ],
+      "fontPx": 15,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        45.01,
+        6.75
+      ],
+      "class": [
+        "flow",
+        "fade"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": -1,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 50,
+            "slope": -0.0185,
+            "res": 0
+          },
+          {
+            "y0": 50,
+            "y1": 60,
+            "slope": -0.0074,
+            "res": 0
+          },
+          {
+            "y0": 60,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-solutions",
+      "mode": "dom",
+      "role": "text",
+      "tag": "p",
+      "pos": "static",
+      "label": "solutions",
+      "rect0": [
+        519.47,
+        28.25,
+        81.02,
+        13.5
+      ],
+      "fontPx": 15,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        40.51,
+        6.75
+      ],
+      "class": [
+        "parallax",
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 10,
+            "slope": -7.4,
+            "res": 0
+          },
+          {
+            "y0": 10,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-resources",
+      "mode": "dom",
+      "role": "text",
+      "tag": "p",
+      "pos": "static",
+      "label": "resources",
+      "rect0": [
+        831.52,
+        28.25,
+        81.02,
+        13.5
+      ],
+      "fontPx": 15,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        40.51,
+        6.75
+      ],
+      "class": [
+        "parallax",
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 10,
+            "slope": -7.4,
+            "res": 0
+          },
+          {
+            "y0": 10,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-our-vision",
+      "mode": "dom",
+      "role": "text",
+      "tag": "h3",
+      "pos": "static",
+      "label": "our vision",
+      "rect0": [
+        678,
+        358.5,
+        84,
+        12.59
+      ],
+      "fontPx": 14,
+      "visible0": false,
+      "firstVisibleY": 130,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        42,
+        6.3
+      ],
+      "class": [
+        "static-in-scene",
+        "parallax",
+        "fade"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 120,
+            "slope": 0,
+            "res": 0.46
+          },
+          {
+            "y0": 120,
+            "y1": 200,
+            "slope": -0.63,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 120,
+            "slope": 0,
+            "res": 0.01
+          },
+          {
+            "y0": 120,
+            "y1": 200,
+            "slope": 0.0105,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-our-tech",
+      "mode": "dom",
+      "role": "text",
+      "tag": "p",
+      "pos": "static",
+      "label": "our tech",
+      "rect0": [
+        638.48,
+        28.25,
+        72.02,
+        13.5
+      ],
+      "fontPx": 15,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        36.01,
+        6.75
+      ],
+      "class": [
+        "parallax",
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 10,
+            "slope": -7.4,
+            "res": 0
+          },
+          {
+            "y0": 10,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "t-company",
+      "mode": "dom",
+      "role": "text",
+      "tag": "p",
+      "pos": "static",
+      "label": "company",
+      "rect0": [
+        748.5,
+        28.25,
+        63.02,
+        13.5
+      ],
+      "fontPx": 15,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        31.51,
+        6.75
+      ],
+      "class": [
+        "parallax",
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 10,
+            "slope": -7.4,
+            "res": 0
+          },
+          {
+            "y0": 10,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-video-clouds-no-20fade-webm",
+      "mode": "dom",
+      "role": "media",
+      "tag": "video",
+      "pos": "static",
+      "label": "video-clouds_no%20fade.webm",
+      "rect0": [
+        -432,
+        -270,
+        2304,
+        1440
+      ],
+      "fontPx": 12,
+      "visible0": false,
+      "firstVisibleY": null,
+      "heroMember": false,
+      "timeDriven": false,
+      "originPx": [
+        720,
+        450
+      ],
+      "class": [
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-img-dhzqqfueiwulvhbyzxuojjtc",
+      "mode": "dom",
+      "role": "media",
+      "tag": "img",
+      "pos": "static",
+      "label": "img-dhzqqfueiwulvhbyzxuojjtc.png",
+      "rect0": [
+        -431.36,
+        208.5,
+        2331.49,
+        1377
+      ],
+      "fontPx": 12,
+      "visible0": false,
+      "firstVisibleY": null,
+      "heroMember": false,
+      "timeDriven": false,
+      "originPx": [
+        777.16,
+        459
+      ],
+      "class": [
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-video-loop1-webm",
+      "mode": "dom",
+      "role": "media",
+      "tag": "video",
+      "pos": "static",
+      "label": "video-loop1.webm",
+      "rect0": [
+        -360,
+        -145,
+        2160,
+        1350
+      ],
+      "fontPx": 12,
+      "visible0": false,
+      "firstVisibleY": null,
+      "heroMember": false,
+      "timeDriven": false,
+      "originPx": [
+        720,
+        450
+      ],
+      "class": [
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-canvas",
+      "mode": "dom",
+      "role": "media",
+      "tag": "canvas",
+      "pos": "static",
+      "label": "canvas-",
+      "rect0": [
+        0,
+        0,
+        1440,
+        900
+      ],
+      "fontPx": 12,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        720,
+        450
+      ],
+      "class": [
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-video-scan-webm",
+      "mode": "dom",
+      "role": "media",
+      "tag": "video",
+      "pos": "static",
+      "label": "video-scan.webm",
+      "rect0": [
+        50.41,
+        78,
+        1339.19,
+        743.98
+      ],
+      "fontPx": 12,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        669.59,
+        371.99
+      ],
+      "class": [
+        "static-in-scene",
+        "fade"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 50,
+            "slope": 0.00185,
+            "res": 0
+          },
+          {
+            "y0": 50,
+            "y1": 200,
+            "slope": 0.00002,
+            "res": 0.005699999999999999
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 50,
+            "slope": -0.0185,
+            "res": 0
+          },
+          {
+            "y0": 50,
+            "y1": 60,
+            "slope": -0.0074,
+            "res": 0
+          },
+          {
+            "y0": 60,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-img-sdgix7vy0jdod0rxccv40axo",
+      "mode": "dom",
+      "role": "media",
+      "tag": "img",
+      "pos": "static",
+      "label": "img-sdgix7vy0jdod0rxccv40axoqm.p",
+      "rect0": [
+        1084.89,
+        512.01,
+        364.6,
+        307.97
+      ],
+      "fontPx": 12,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        153,
+        123.52
+      ],
+      "class": [
+        "static-in-scene",
+        "parallax"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 10,
+            "slope": 0,
+            "res": 0
+          },
+          {
+            "y0": 10,
+            "y1": 200,
+            "slope": 0.42,
+            "res": 1.03
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 10,
+            "slope": 0,
+            "res": 0
+          },
+          {
+            "y0": 10,
+            "y1": 200,
+            "slope": 0.67,
+            "res": 1.63
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 50,
+            "slope": 0.00017,
+            "res": 0.0074
+          },
+          {
+            "y0": 50,
+            "y1": 120,
+            "slope": 0.00488,
+            "res": 0.0034000000000000002
+          },
+          {
+            "y0": 120,
+            "y1": 200,
+            "slope": 0.00609,
+            "res": 0.005600000000000001
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-img-s8qqxboakbhqttr895qr17zl",
+      "mode": "dom",
+      "role": "media",
+      "tag": "img",
+      "pos": "static",
+      "label": "img-s8qqxboakbhqttr895qr17zlj10.",
+      "rect0": [
+        23.58,
+        461.36,
+        327.22,
+        283.27
+      ],
+      "fontPx": 12,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        180,
+        145.32
+      ],
+      "class": [
+        "parallax"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 20,
+            "slope": 0.32,
+            "res": 2.12
+          },
+          {
+            "y0": 20,
+            "y1": 200,
+            "slope": 0.93,
+            "res": 0.06
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 20,
+            "slope": -0.26,
+            "res": 1.73
+          },
+          {
+            "y0": 20,
+            "y1": 200,
+            "slope": -0.76,
+            "res": 0.05
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 90,
+            "slope": 0.00909,
+            "res": 0.0496
+          },
+          {
+            "y0": 90,
+            "y1": 160,
+            "slope": 0.00683,
+            "res": 0.0475
+          },
+          {
+            "y0": 160,
+            "y1": 170,
+            "slope": 0.01411,
+            "res": 0
+          },
+          {
+            "y0": 170,
+            "y1": 200,
+            "slope": 0.01729,
+            "res": 0.0045000000000000005
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-img-ezvhos2tsmjnztlr4qtiecbg",
+      "mode": "dom",
+      "role": "media",
+      "tag": "img",
+      "pos": "static",
+      "label": "img-ezvhos2tsmjnztlr4qtiecbgrag.",
+      "rect0": [
+        1045.97,
+        109.69,
+        183.24,
+        158.62
+      ],
+      "fontPx": 12,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        100.8,
+        81.38
+      ],
+      "class": [
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": -0.05,
+            "res": 0.49
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 20,
+            "slope": 0.3,
+            "res": 2
+          },
+          {
+            "y0": 20,
+            "y1": 200,
+            "slope": 0.88,
+            "res": 0.05
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 70,
+            "slope": 0.00535,
+            "res": 0.020499999999999997
+          },
+          {
+            "y0": 70,
+            "y1": 160,
+            "slope": 0.00287,
+            "res": 0.0397
+          },
+          {
+            "y0": 160,
+            "y1": 200,
+            "slope": 0.00999,
+            "res": 0.0088
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-svg",
+      "mode": "dom",
+      "role": "media",
+      "tag": "svg",
+      "pos": "static",
+      "label": "svg-",
+      "rect0": [
+        28,
+        13.5,
+        138,
+        43
+      ],
+      "fontPx": 12,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        69,
+        21.5
+      ],
+      "class": [
+        "parallax",
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 10,
+            "slope": -7.4,
+            "res": 0
+          },
+          {
+            "y0": 10,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-img-ll5vrt8hpdhlyfbv0ofptouj",
+      "mode": "dom",
+      "role": "media",
+      "tag": "img",
+      "pos": "static",
+      "label": "img-ll5vrt8hpdhlyfbv0ofptoujde4.",
+      "rect0": [
+        707,
+        436.75,
+        26,
+        26.5
+      ],
+      "fontPx": 12,
+      "visible0": false,
+      "firstVisibleY": null,
+      "heroMember": false,
+      "timeDriven": false,
+      "originPx": [
+        13,
+        13.25
+      ],
+      "class": [
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-svg-2",
+      "mode": "dom",
+      "role": "media",
+      "tag": "svg",
+      "pos": "static",
+      "label": "svg-",
+      "rect0": [
+        144.02,
+        402.22,
+        26,
+        26
+      ],
+      "fontPx": 12,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        13,
+        13
+      ],
+      "class": [
+        "flow",
+        "fade"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": -1,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 50,
+            "slope": -0.0185,
+            "res": 0
+          },
+          {
+            "y0": 50,
+            "y1": 60,
+            "slope": -0.0074,
+            "res": 0
+          },
+          {
+            "y0": 60,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-svg-3",
+      "mode": "dom",
+      "role": "media",
+      "tag": "svg",
+      "pos": "static",
+      "label": "svg-",
+      "rect0": [
+        608.48,
+        30.44,
+        10,
+        8
+      ],
+      "fontPx": 12,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        5,
+        4
+      ],
+      "class": [
+        "parallax",
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 10,
+            "slope": -7.4,
+            "res": 0
+          },
+          {
+            "y0": 10,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-svg-4",
+      "mode": "dom",
+      "role": "media",
+      "tag": "svg",
+      "pos": "static",
+      "label": "svg-",
+      "rect0": [
+        718.5,
+        30.44,
+        10,
+        8
+      ],
+      "fontPx": 12,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        5,
+        4
+      ],
+      "class": [
+        "parallax",
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 10,
+            "slope": -7.4,
+            "res": 0
+          },
+          {
+            "y0": 10,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m-svg-5",
+      "mode": "dom",
+      "role": "media",
+      "tag": "svg",
+      "pos": "static",
+      "label": "svg-",
+      "rect0": [
+        920.53,
+        30.44,
+        10,
+        8
+      ],
+      "fontPx": 12,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        5,
+        4
+      ],
+      "class": [
+        "parallax",
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 10,
+            "slope": -7.4,
+            "res": 0
+          },
+          {
+            "y0": 10,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-div-x",
+      "mode": "dom",
+      "role": "carrier",
+      "tag": "div",
+      "pos": "absolute",
+      "label": "div-x",
+      "rect0": [
+        -360,
+        -145,
+        2160,
+        1350
+      ],
+      "fontPx": 12,
+      "visible0": false,
+      "firstVisibleY": null,
+      "heroMember": false,
+      "timeDriven": false,
+      "originPx": [
+        720,
+        450
+      ],
+      "class": [
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-div-x-2",
+      "mode": "dom",
+      "role": "carrier",
+      "tag": "div",
+      "pos": "fixed",
+      "label": "div-x",
+      "rect0": [
+        0,
+        0,
+        1440,
+        900
+      ],
+      "fontPx": 12,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        720,
+        450
+      ],
+      "class": [
+        "pinned",
+        "fade",
+        "scale"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 50,
+            "slope": 0.00185,
+            "res": 0
+          },
+          {
+            "y0": 50,
+            "y1": 200,
+            "slope": 0.00002,
+            "res": 0.005699999999999999
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 50,
+            "slope": 0.00185,
+            "res": 0
+          },
+          {
+            "y0": 50,
+            "y1": 200,
+            "slope": 0.00002,
+            "res": 0.005699999999999999
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 50,
+            "slope": -0.0185,
+            "res": 0
+          },
+          {
+            "y0": 50,
+            "y1": 60,
+            "slope": -0.0074,
+            "res": 0
+          },
+          {
+            "y0": 60,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-div-01-gold-stan",
+      "mode": "dom",
+      "role": "carrier",
+      "tag": "div",
+      "pos": "fixed",
+      "label": "div-01-gold-stan",
+      "rect0": [
+        765.2,
+        311.69,
+        676.8,
+        276.63
+      ],
+      "fontPx": 12,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        338.4,
+        138.31
+      ],
+      "class": [
+        "pinned"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-div-x-3",
+      "mode": "dom",
+      "role": "carrier",
+      "tag": "div",
+      "pos": "absolute",
+      "label": "div-x",
+      "rect0": [
+        1049.17,
+        454.63,
+        436.04,
+        422.73
+      ],
+      "fontPx": 12,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": true,
+      "originPx": [
+        180,
+        173.07
+      ],
+      "class": [
+        "static-in-scene",
+        "parallax",
+        "scale",
+        "rotate"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 10,
+            "slope": 0,
+            "res": 0
+          },
+          {
+            "y0": 10,
+            "y1": 200,
+            "slope": 0.42,
+            "res": 1.03
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 10,
+            "slope": 0,
+            "res": 0
+          },
+          {
+            "y0": 10,
+            "y1": 200,
+            "slope": 0.67,
+            "res": 1.63
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 70,
+            "slope": 0.00218,
+            "res": 0.016
+          },
+          {
+            "y0": 70,
+            "y1": 100,
+            "slope": 0.00349,
+            "res": 0.002
+          },
+          {
+            "y0": 100,
+            "y1": 130,
+            "slope": 0.00461,
+            "res": 0.0027
+          },
+          {
+            "y0": 130,
+            "y1": 200,
+            "slope": 0.00629,
+            "res": 0.0125
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 50,
+            "slope": -0.00016,
+            "res": 0.009399999999999999
+          },
+          {
+            "y0": 50,
+            "y1": 130,
+            "slope": 0.00527,
+            "res": 0.0039000000000000003
+          },
+          {
+            "y0": 130,
+            "y1": 200,
+            "slope": 0.00625,
+            "res": 0.0031
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 10,
+            "slope": -0.0298,
+            "res": 0
+          },
+          {
+            "y0": 10,
+            "y1": 100,
+            "slope": -0.1839,
+            "res": 0.94
+          },
+          {
+            "y0": 100,
+            "y1": 120,
+            "slope": -0.0828,
+            "res": 0.06
+          },
+          {
+            "y0": 120,
+            "y1": 200,
+            "slope": -0.0118,
+            "res": 0.65
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-div-x-4",
+      "mode": "dom",
+      "role": "carrier",
+      "tag": "div",
+      "pos": "absolute",
+      "label": "div-x",
+      "rect0": [
+        19.35,
+        439.55,
+        335.68,
+        326.89
+      ],
+      "fontPx": 12,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": true,
+      "originPx": [
+        180,
+        173.07
+      ],
+      "class": [
+        "parallax",
+        "scale",
+        "rotate"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 20,
+            "slope": 0.32,
+            "res": 2.12
+          },
+          {
+            "y0": 20,
+            "y1": 200,
+            "slope": 0.93,
+            "res": 0.06
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 20,
+            "slope": -0.26,
+            "res": 1.73
+          },
+          {
+            "y0": 20,
+            "y1": 200,
+            "slope": -0.76,
+            "res": 0.05
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 60,
+            "slope": 0.00899,
+            "res": 0.0291
+          },
+          {
+            "y0": 60,
+            "y1": 160,
+            "slope": 0.00311,
+            "res": 0.0692
+          },
+          {
+            "y0": 160,
+            "y1": 170,
+            "slope": 0.01182,
+            "res": 0
+          },
+          {
+            "y0": 170,
+            "y1": 200,
+            "slope": 0.01591,
+            "res": 0.0070999999999999995
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 100,
+            "slope": 0.009,
+            "res": 0.056100000000000004
+          },
+          {
+            "y0": 100,
+            "y1": 160,
+            "slope": 0.00785,
+            "res": 0.035699999999999996
+          },
+          {
+            "y0": 160,
+            "y1": 170,
+            "slope": 0.01414,
+            "res": 0
+          },
+          {
+            "y0": 170,
+            "y1": 200,
+            "slope": 0.01689,
+            "res": 0.0036
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 50,
+            "slope": 0.108,
+            "res": 1
+          },
+          {
+            "y0": 50,
+            "y1": 100,
+            "slope": -0.1799,
+            "res": 0.95
+          },
+          {
+            "y0": 100,
+            "y1": 150,
+            "slope": -0.1638,
+            "res": 0.96
+          },
+          {
+            "y0": 150,
+            "y1": 200,
+            "slope": 0.1053,
+            "res": 0.72
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-div-solutionsour",
+      "mode": "dom",
+      "role": "carrier",
+      "tag": "div",
+      "pos": "fixed",
+      "label": "div-solutionsour",
+      "rect0": [
+        0,
+        0,
+        1440,
+        70
+      ],
+      "fontPx": 12,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": false,
+      "originPx": [
+        720,
+        35
+      ],
+      "class": [
+        "parallax",
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 10,
+            "slope": -7.4,
+            "res": 0
+          },
+          {
+            "y0": 10,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-div-x-5",
+      "mode": "dom",
+      "role": "carrier",
+      "tag": "div",
+      "pos": "absolute",
+      "label": "div-x",
+      "rect0": [
+        293.3,
+        417.31,
+        312.36,
+        314.34
+      ],
+      "fontPx": 12,
+      "visible0": false,
+      "firstVisibleY": null,
+      "heroMember": false,
+      "timeDriven": false,
+      "originPx": [
+        156.18,
+        157.17
+      ],
+      "class": [
+        "static-in-scene"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-div-x-6",
+      "mode": "dom",
+      "role": "carrier",
+      "tag": "div",
+      "pos": "absolute",
+      "label": "div-x",
+      "rect0": [
+        1043.02,
+        94.42,
+        189.16,
+        189.16
+      ],
+      "fontPx": 12,
+      "visible0": true,
+      "firstVisibleY": 0,
+      "heroMember": true,
+      "timeDriven": true,
+      "originPx": [
+        100.8,
+        100.8
+      ],
+      "class": [
+        "static-in-scene",
+        "scale",
+        "rotate"
+      ],
+      "seg": {
+        "cy": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": -0.05,
+            "res": 0.49
+          }
+        ],
+        "cx": [
+          {
+            "y0": 0,
+            "y1": 20,
+            "slope": 0.3,
+            "res": 2
+          },
+          {
+            "y0": 20,
+            "y1": 200,
+            "slope": 0.88,
+            "res": 0.05
+          }
+        ],
+        "scale": [
+          {
+            "y0": 0,
+            "y1": 60,
+            "slope": 0.0057,
+            "res": 0.0131
+          },
+          {
+            "y0": 60,
+            "y1": 110,
+            "slope": -0.00011,
+            "res": 0.022000000000000002
+          },
+          {
+            "y0": 110,
+            "y1": 150,
+            "slope": 0.00135,
+            "res": 0.0147
+          },
+          {
+            "y0": 150,
+            "y1": 200,
+            "slope": 0.00848,
+            "res": 0.025
+          }
+        ],
+        "wscale": [
+          {
+            "y0": 0,
+            "y1": 100,
+            "slope": 0.00501,
+            "res": 0.0223
+          },
+          {
+            "y0": 100,
+            "y1": 160,
+            "slope": 0.00388,
+            "res": 0.0262
+          },
+          {
+            "y0": 160,
+            "y1": 200,
+            "slope": 0.00968,
+            "res": 0.0070999999999999995
+          }
+        ],
+        "rot": [
+          {
+            "y0": 0,
+            "y1": 50,
+            "slope": 0.108,
+            "res": 1
+          },
+          {
+            "y0": 50,
+            "y1": 100,
+            "slope": -0.18,
+            "res": 0.95
+          },
+          {
+            "y0": 100,
+            "y1": 150,
+            "slope": -0.1637,
+            "res": 0.96
+          },
+          {
+            "y0": 150,
+            "y1": 200,
+            "slope": 0.1053,
+            "res": 0.72
+          }
+        ],
+        "op": [
+          {
+            "y0": 0,
+            "y1": 200,
+            "slope": 0,
+            "res": 0
+          }
+        ]
+      }
+    }
+  ]
+}

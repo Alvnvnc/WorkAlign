@@ -1,0 +1,24 @@
+{
+  "target": "https://watershed.com/",
+  "chromeTop": 108,
+  "counts": {
+    "tracked": 36,
+    "content": 23,
+    "chrome": 8,
+    "timeDrivenExcluded": 3
+  },
+  "verdict": {
+    "M1": "LULUS",
+    "M2": "LULUS",
+    "M3": "LULUS",
+    "M4": "LULUS",
+    "M5": "TIDAK DAPAT DIPERIKSA DI SINI — saluran audit struktural"
+  },
+  "violations": [],
+  "deviationsM4": [],
+  "timeDrivenExcluded": [
+    "t-guide",
+    "t-ai-s-impact-on-your-corporat",
+    "t-download-now"
+  ]
+}

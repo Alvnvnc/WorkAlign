@@ -1,0 +1,2 @@
+disembunyikan: cmp-dikenal: div.cookie-banner | cmp-dikenal: div.cookie-banner-content
+hero3: chrome 108px -> 108px, potong y=108 | div 0-108 w1440 ; nav 30-88 w772 ; div 30-88 w772 ; div 30-88 w146 ; div 30-88 w105

@@ -1,0 +1,2435 @@
+{
+  "tool": "mark-contrast",
+  "ratioMin": 3,
+  "edgeRescue": 8,
+  "viewport": [
+    1440,
+    900
+  ],
+  "results": {
+    "FT1": {
+      "n": 8,
+      "faint": 0,
+      "zeroBox": 0,
+      "zeroBoxItems": [],
+      "ratioMin": 1,
+      "belowRatio": 1,
+      "rescuedByEdge": 0,
+      "items": [],
+      "all": [
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 11,
+          "why": "bentuk-svg",
+          "box": [
+            760,
+            196,
+            14,
+            14
+          ],
+          "ratio": 4.8,
+          "deltaL": 50.3,
+          "edgeDelta": 0,
+          "fillStd": 0
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 11,
+          "why": "bentuk-svg",
+          "box": [
+            932,
+            268,
+            14,
+            14
+          ],
+          "ratio": 4.8,
+          "deltaL": 50.3,
+          "edgeDelta": 0,
+          "fillStd": 0
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 11,
+          "why": "bentuk-svg",
+          "box": [
+            1118,
+            182,
+            14,
+            14
+          ],
+          "ratio": 1,
+          "deltaL": 0,
+          "edgeDelta": 0,
+          "fillStd": 0
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 11,
+          "why": "bentuk-svg",
+          "box": [
+            842,
+            436,
+            14,
+            14
+          ],
+          "ratio": 4.8,
+          "deltaL": 50.3,
+          "edgeDelta": 0,
+          "fillStd": 0
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 11,
+          "why": "bentuk-svg",
+          "box": [
+            1042,
+            524,
+            14,
+            14
+          ],
+          "ratio": 4.8,
+          "deltaL": 50.3,
+          "edgeDelta": 0,
+          "fillStd": 0
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 11,
+          "why": "bentuk-svg",
+          "box": [
+            1224,
+            462,
+            14,
+            14
+          ],
+          "ratio": 4.8,
+          "deltaL": 50.3,
+          "edgeDelta": 0,
+          "fillStd": 0
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 11,
+          "why": "bentuk-svg",
+          "box": [
+            902,
+            654,
+            14,
+            14
+          ],
+          "ratio": 4.8,
+          "deltaL": 50.3,
+          "edgeDelta": 0,
+          "fillStd": 0
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 11,
+          "why": "bentuk-svg",
+          "box": [
+            1150,
+            702,
+            14,
+            14
+          ],
+          "ratio": 4.8,
+          "deltaL": 50.3,
+          "edgeDelta": 0,
+          "fillStd": 0
+        }
+      ]
+    },
+    "FT2": {
+      "n": 2,
+      "faint": 0,
+      "zeroBox": 0,
+      "zeroBoxItems": [],
+      "ratioMin": 1.81,
+      "belowRatio": 2,
+      "rescuedByEdge": 2,
+      "items": [],
+      "all": [
+        {
+          "tag": "circle",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 7,
+          "why": "bentuk-svg",
+          "box": [
+            905,
+            181,
+            10,
+            10
+          ],
+          "ratio": 2.04,
+          "deltaL": 23.89,
+          "edgeDelta": 8.23,
+          "fillStd": 0
+        },
+        {
+          "tag": "circle",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 7,
+          "why": "bentuk-svg",
+          "box": [
+            1047,
+            451,
+            10,
+            10
+          ],
+          "ratio": 1.81,
+          "deltaL": 19.44,
+          "edgeDelta": 14.15,
+          "fillStd": 0.04
+        }
+      ]
+    },
+    "FT3": {
+      "n": 2,
+      "faint": 0,
+      "zeroBox": 0,
+      "zeroBoxItems": [],
+      "ratioMin": 14.44,
+      "belowRatio": 0,
+      "rescuedByEdge": 0,
+      "items": [],
+      "all": [
+        {
+          "tag": "div",
+          "cls": "halftone",
+          "dataEl": null,
+          "kind": "box",
+          "sibs": 6,
+          "why": "kelompok-berulang",
+          "box": [
+            993,
+            450,
+            369,
+            414
+          ],
+          "ratio": 14.44,
+          "deltaL": 82.95,
+          "edgeDelta": 0.49,
+          "fillStd": 17.52
+        },
+        {
+          "tag": "div",
+          "cls": "backdrop-caption",
+          "dataEl": null,
+          "kind": "box",
+          "sibs": 6,
+          "why": "kelompok-berulang",
+          "box": [
+            747,
+            819,
+            615,
+            45
+          ],
+          "ratio": 16.35,
+          "deltaL": 89.05,
+          "edgeDelta": 0.4,
+          "fillStd": 14.29
+        }
+      ]
+    },
+    "FT4": {
+      "n": 48,
+      "faint": 0,
+      "zeroBox": 0,
+      "zeroBoxItems": [],
+      "ratioMin": 1.22,
+      "belowRatio": 42,
+      "rescuedByEdge": 8,
+      "items": [],
+      "all": [
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 8,
+          "why": "bentuk-svg",
+          "box": [
+            1165,
+            48,
+            177,
+            30
+          ],
+          "ratio": 1.22,
+          "deltaL": 6.48,
+          "edgeDelta": 14.64,
+          "fillStd": 14.09
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            744,
+            100,
+            93,
+            87
+          ],
+          "ratio": 1.55,
+          "deltaL": 13.64,
+          "edgeDelta": 4.01,
+          "fillStd": 0.3
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            844,
+            100,
+            93,
+            87
+          ],
+          "ratio": 1.55,
+          "deltaL": 13.64,
+          "edgeDelta": 4.01,
+          "fillStd": 0.3
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-a",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            945,
+            100,
+            92,
+            87
+          ],
+          "ratio": 1.33,
+          "deltaL": 9.35,
+          "edgeDelta": 8.3,
+          "fillStd": 0.22
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1045,
+            100,
+            92,
+            87
+          ],
+          "ratio": 1.55,
+          "deltaL": 13.64,
+          "edgeDelta": 7.69,
+          "fillStd": 0.25
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1145,
+            100,
+            93,
+            87
+          ],
+          "ratio": 1.55,
+          "deltaL": 13.64,
+          "edgeDelta": 4.01,
+          "fillStd": 0.3
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-c",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1245,
+            100,
+            93,
+            87
+          ],
+          "ratio": 2.18,
+          "deltaL": 22.98,
+          "edgeDelta": 3.31,
+          "fillStd": 0.22
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            744,
+            195,
+            93,
+            87
+          ],
+          "ratio": 1.56,
+          "deltaL": 14.16,
+          "edgeDelta": 3.28,
+          "fillStd": 0.32
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-d",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            844,
+            195,
+            93,
+            87
+          ],
+          "ratio": 1.82,
+          "deltaL": 18.2,
+          "edgeDelta": 0.38,
+          "fillStd": 17.41
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-d",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            945,
+            195,
+            92,
+            87
+          ],
+          "ratio": 1.81,
+          "deltaL": 18.08,
+          "edgeDelta": 7.78,
+          "fillStd": 25.67
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1045,
+            195,
+            92,
+            87
+          ],
+          "ratio": 1.56,
+          "deltaL": 14.04,
+          "edgeDelta": 8.65,
+          "fillStd": 26.3
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-a",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1145,
+            195,
+            93,
+            87
+          ],
+          "ratio": 1.33,
+          "deltaL": 9.41,
+          "edgeDelta": 7.51,
+          "fillStd": 0.37
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1245,
+            195,
+            93,
+            87
+          ],
+          "ratio": 1.56,
+          "deltaL": 14.16,
+          "edgeDelta": 3.28,
+          "fillStd": 0.32
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-a",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            744,
+            290,
+            93,
+            88
+          ],
+          "ratio": 1.32,
+          "deltaL": 9.57,
+          "edgeDelta": 3.5,
+          "fillStd": 0.45
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            844,
+            290,
+            93,
+            88
+          ],
+          "ratio": 1.57,
+          "deltaL": 14.61,
+          "edgeDelta": 2.48,
+          "fillStd": 28.85
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-d",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            945,
+            290,
+            92,
+            88
+          ],
+          "ratio": 3.17,
+          "deltaL": 38.65,
+          "edgeDelta": 55.27,
+          "fillStd": 31.78
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-d",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1045,
+            290,
+            92,
+            88
+          ],
+          "ratio": 14.06,
+          "deltaL": 81.85,
+          "edgeDelta": 55.27,
+          "fillStd": 31.47
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1145,
+            290,
+            93,
+            88
+          ],
+          "ratio": 1.57,
+          "deltaL": 14.61,
+          "edgeDelta": 3.08,
+          "fillStd": 0.33
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1245,
+            290,
+            93,
+            88
+          ],
+          "ratio": 1.57,
+          "deltaL": 14.61,
+          "edgeDelta": 0.85,
+          "fillStd": 0.34
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            744,
+            385,
+            93,
+            88
+          ],
+          "ratio": 1.58,
+          "deltaL": 15.15,
+          "edgeDelta": 0.18,
+          "fillStd": 0.37
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            844,
+            385,
+            93,
+            88
+          ],
+          "ratio": 1.58,
+          "deltaL": 15.15,
+          "edgeDelta": 0.67,
+          "fillStd": 0.37
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            945,
+            385,
+            92,
+            88
+          ],
+          "ratio": 1.58,
+          "deltaL": 15.15,
+          "edgeDelta": 0.69,
+          "fillStd": 0.31
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-d",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1045,
+            385,
+            92,
+            88
+          ],
+          "ratio": 1.88,
+          "deltaL": 19.9,
+          "edgeDelta": 4.05,
+          "fillStd": 0.27
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-c",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1145,
+            385,
+            93,
+            88
+          ],
+          "ratio": 2.3,
+          "deltaL": 25.39,
+          "edgeDelta": 9.57,
+          "fillStd": 0.22
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1245,
+            385,
+            93,
+            88
+          ],
+          "ratio": 1.58,
+          "deltaL": 15.15,
+          "edgeDelta": 0.18,
+          "fillStd": 0.37
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-c",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            744,
+            480,
+            93,
+            88
+          ],
+          "ratio": 2.33,
+          "deltaL": 26.07,
+          "edgeDelta": 11.03,
+          "fillStd": 0.22
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            844,
+            480,
+            93,
+            88
+          ],
+          "ratio": 1.59,
+          "deltaL": 15.69,
+          "edgeDelta": 1.99,
+          "fillStd": 0.35
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-a",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            945,
+            480,
+            92,
+            88
+          ],
+          "ratio": 1.31,
+          "deltaL": 9.74,
+          "edgeDelta": 7.51,
+          "fillStd": 0.4
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1045,
+            480,
+            92,
+            88
+          ],
+          "ratio": 1.59,
+          "deltaL": 15.69,
+          "edgeDelta": 2.11,
+          "fillStd": 0.31
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1145,
+            480,
+            93,
+            88
+          ],
+          "ratio": 1.59,
+          "deltaL": 15.69,
+          "edgeDelta": 2.08,
+          "fillStd": 0.35
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1245,
+            480,
+            93,
+            88
+          ],
+          "ratio": 1.59,
+          "deltaL": 15.69,
+          "edgeDelta": 1.51,
+          "fillStd": 0.35
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            744,
+            576,
+            93,
+            87
+          ],
+          "ratio": 1.58,
+          "deltaL": 15.89,
+          "edgeDelta": 2.76,
+          "fillStd": 0.25
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-a",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            844,
+            576,
+            93,
+            87
+          ],
+          "ratio": 1.31,
+          "deltaL": 10.15,
+          "edgeDelta": 7.33,
+          "fillStd": 0.35
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            945,
+            576,
+            92,
+            87
+          ],
+          "ratio": 1.58,
+          "deltaL": 15.89,
+          "edgeDelta": 8.59,
+          "fillStd": 0.2
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-c",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1045,
+            576,
+            92,
+            87
+          ],
+          "ratio": 2.37,
+          "deltaL": 26.96,
+          "edgeDelta": 5.28,
+          "fillStd": 0.2
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1145,
+            576,
+            93,
+            87
+          ],
+          "ratio": 1.58,
+          "deltaL": 15.89,
+          "edgeDelta": 2.76,
+          "fillStd": 0.25
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-d",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1245,
+            576,
+            93,
+            87
+          ],
+          "ratio": 1.92,
+          "deltaL": 21.32,
+          "edgeDelta": 2.18,
+          "fillStd": 13.02
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            744,
+            671,
+            93,
+            87
+          ],
+          "ratio": 1.59,
+          "deltaL": 16.32,
+          "edgeDelta": 2.36,
+          "fillStd": 0.27
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            844,
+            671,
+            93,
+            87
+          ],
+          "ratio": 1.59,
+          "deltaL": 16.32,
+          "edgeDelta": 2.36,
+          "fillStd": 0.27
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-c",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            945,
+            671,
+            92,
+            87
+          ],
+          "ratio": 2.38,
+          "deltaL": 27.44,
+          "edgeDelta": 5.18,
+          "fillStd": 0.14
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1045,
+            671,
+            92,
+            87
+          ],
+          "ratio": 1.59,
+          "deltaL": 16.32,
+          "edgeDelta": 8.59,
+          "fillStd": 0.2
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-a",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1145,
+            671,
+            93,
+            87
+          ],
+          "ratio": 1.3,
+          "deltaL": 10.11,
+          "edgeDelta": 7.34,
+          "fillStd": 0.4
+        },
+        {
+          "tag": "rect",
+          "cls": "cell cell-b",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 42,
+          "why": "bentuk-svg",
+          "box": [
+            1245,
+            671,
+            93,
+            87
+          ],
+          "ratio": 1.59,
+          "deltaL": 16.32,
+          "edgeDelta": 2.36,
+          "fillStd": 0.26
+        },
+        {
+          "tag": "rect",
+          "cls": "fill-ground",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 8,
+          "why": "bentuk-svg",
+          "box": [
+            899,
+            262,
+            228,
+            87
+          ],
+          "ratio": 7.6,
+          "deltaL": 62.72,
+          "edgeDelta": 46.49,
+          "fillStd": 21.6
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 8,
+          "why": "bentuk-svg",
+          "box": [
+            1259,
+            637,
+            75,
+            23
+          ],
+          "ratio": 2.09,
+          "deltaL": 25.64,
+          "edgeDelta": 22.33,
+          "fillStd": 20.12
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 8,
+          "why": "bentuk-svg",
+          "box": [
+            740,
+            825,
+            12,
+            12
+          ],
+          "ratio": 7.12,
+          "deltaL": 59.36,
+          "edgeDelta": 42.74,
+          "fillStd": 0
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 8,
+          "why": "bentuk-svg",
+          "box": [
+            842,
+            825,
+            12,
+            12
+          ],
+          "ratio": 3.53,
+          "deltaL": 38.85,
+          "edgeDelta": 24.09,
+          "fillStd": 0
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 8,
+          "why": "bentuk-svg",
+          "box": [
+            945,
+            825,
+            11,
+            12
+          ],
+          "ratio": 3.29,
+          "deltaL": 36.94,
+          "edgeDelta": 9.9,
+          "fillStd": 0
+        }
+      ]
+    },
+    "FT5": {
+      "n": 30,
+      "faint": 0,
+      "zeroBox": 0,
+      "zeroBoxItems": [],
+      "ratioMin": 1.12,
+      "belowRatio": 30,
+      "rescuedByEdge": 27,
+      "items": [],
+      "all": [
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            863,
+            3,
+            139,
+            144
+          ],
+          "ratio": 1.13,
+          "deltaL": 3.71,
+          "edgeDelta": 18.3,
+          "fillStd": 9.5
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            1008,
+            3,
+            139,
+            144
+          ],
+          "ratio": 1.3,
+          "deltaL": 7.63,
+          "edgeDelta": 17.18,
+          "fillStd": 9.53
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            1153,
+            3,
+            139,
+            144
+          ],
+          "ratio": 1.52,
+          "deltaL": 11.88,
+          "edgeDelta": 15.78,
+          "fillStd": 2.21
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            1298,
+            3,
+            139,
+            144
+          ],
+          "ratio": 1.16,
+          "deltaL": 4.5,
+          "edgeDelta": 17.92,
+          "fillStd": 2.47
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            863,
+            153,
+            139,
+            144
+          ],
+          "ratio": 1.28,
+          "deltaL": 7.23,
+          "edgeDelta": 17.4,
+          "fillStd": 2.3
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            1008,
+            153,
+            139,
+            144
+          ],
+          "ratio": 1.5,
+          "deltaL": 11.63,
+          "edgeDelta": 16.3,
+          "fillStd": 2.17
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            1153,
+            153,
+            139,
+            144
+          ],
+          "ratio": 1.14,
+          "deltaL": 4.09,
+          "edgeDelta": 18.59,
+          "fillStd": 2.53
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            1298,
+            153,
+            139,
+            144
+          ],
+          "ratio": 1.3,
+          "deltaL": 7.69,
+          "edgeDelta": 17.4,
+          "fillStd": 2.32
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            863,
+            303,
+            139,
+            144
+          ],
+          "ratio": 1.51,
+          "deltaL": 12.15,
+          "edgeDelta": 16.65,
+          "fillStd": 0.43
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            1008,
+            303,
+            139,
+            144
+          ],
+          "ratio": 1.14,
+          "deltaL": 4.12,
+          "edgeDelta": 19.01,
+          "fillStd": 0.45
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            1153,
+            303,
+            139,
+            144
+          ],
+          "ratio": 1.3,
+          "deltaL": 7.89,
+          "edgeDelta": 17.83,
+          "fillStd": 6.11
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            1298,
+            303,
+            139,
+            144
+          ],
+          "ratio": 1.52,
+          "deltaL": 12.3,
+          "edgeDelta": 16.57,
+          "fillStd": 4.14
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            863,
+            453,
+            139,
+            144
+          ],
+          "ratio": 1.12,
+          "deltaL": 3.82,
+          "edgeDelta": 19.54,
+          "fillStd": 2.68
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            1008,
+            453,
+            139,
+            144
+          ],
+          "ratio": 1.3,
+          "deltaL": 8.21,
+          "edgeDelta": 18.32,
+          "fillStd": 2.76
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            1153,
+            453,
+            139,
+            144
+          ],
+          "ratio": 1.5,
+          "deltaL": 12.29,
+          "edgeDelta": 17.18,
+          "fillStd": 2.37
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            1298,
+            453,
+            139,
+            144
+          ],
+          "ratio": 1.14,
+          "deltaL": 4.29,
+          "edgeDelta": 19.51,
+          "fillStd": 2.7
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            863,
+            603,
+            139,
+            144
+          ],
+          "ratio": 1.28,
+          "deltaL": 7.92,
+          "edgeDelta": 18.88,
+          "fillStd": 2.59
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            1008,
+            603,
+            139,
+            144
+          ],
+          "ratio": 1.51,
+          "deltaL": 12.87,
+          "edgeDelta": 17.36,
+          "fillStd": 2.37
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            1153,
+            603,
+            139,
+            144
+          ],
+          "ratio": 1.13,
+          "deltaL": 4.35,
+          "edgeDelta": 20.49,
+          "fillStd": 2.68
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            1298,
+            603,
+            139,
+            144
+          ],
+          "ratio": 1.29,
+          "deltaL": 8.4,
+          "edgeDelta": 18.88,
+          "fillStd": 2.56
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            863,
+            753,
+            139,
+            144
+          ],
+          "ratio": 1.46,
+          "deltaL": 12.07,
+          "edgeDelta": 18.21,
+          "fillStd": 8.74
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            1008,
+            753,
+            139,
+            144
+          ],
+          "ratio": 1.13,
+          "deltaL": 4.28,
+          "edgeDelta": 20.68,
+          "fillStd": 8.38
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            1153,
+            753,
+            139,
+            144
+          ],
+          "ratio": 1.29,
+          "deltaL": 8.51,
+          "edgeDelta": 19.09,
+          "fillStd": 3.27
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 24,
+          "why": "bentuk-svg",
+          "box": [
+            1298,
+            753,
+            139,
+            144
+          ],
+          "ratio": 1.5,
+          "deltaL": 12.99,
+          "edgeDelta": 17.79,
+          "fillStd": 2.43
+        },
+        {
+          "tag": "circle",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 3,
+          "why": "bentuk-svg",
+          "box": [
+            995,
+            125,
+            10,
+            10
+          ],
+          "ratio": 1.99,
+          "deltaL": 18.74,
+          "edgeDelta": 15.07,
+          "fillStd": 0
+        },
+        {
+          "tag": "circle",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 3,
+          "why": "bentuk-svg",
+          "box": [
+            1215,
+            345,
+            10,
+            10
+          ],
+          "ratio": 1.92,
+          "deltaL": 17.74,
+          "edgeDelta": 14.21,
+          "fillStd": 0
+        },
+        {
+          "tag": "circle",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 3,
+          "why": "bentuk-svg",
+          "box": [
+            1115,
+            555,
+            10,
+            10
+          ],
+          "ratio": 2.05,
+          "deltaL": 19.6,
+          "edgeDelta": 15.65,
+          "fillStd": 0
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 5,
+          "why": "bentuk-svg",
+          "box": [
+            875,
+            40,
+            250,
+            26
+          ],
+          "ratio": 1.73,
+          "deltaL": 19.6,
+          "edgeDelta": 0,
+          "fillStd": 18.75
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 5,
+          "why": "bentuk-svg",
+          "box": [
+            1235,
+            336,
+            92,
+            22
+          ],
+          "ratio": 1.76,
+          "deltaL": 20.13,
+          "edgeDelta": 0,
+          "fillStd": 18.99
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 5,
+          "why": "bentuk-svg",
+          "box": [
+            900,
+            800,
+            270,
+            26
+          ],
+          "ratio": 1.49,
+          "deltaL": 15.24,
+          "edgeDelta": 0,
+          "fillStd": 20.21
+        }
+      ]
+    },
+    "BT1": {
+      "n": 12,
+      "faint": 0,
+      "zeroBox": 0,
+      "zeroBoxItems": [],
+      "ratioMin": 1.06,
+      "belowRatio": 7,
+      "rescuedByEdge": 4,
+      "items": [],
+      "all": [
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 7,
+          "why": "bentuk-svg",
+          "box": [
+            828,
+            36,
+            558,
+            140
+          ],
+          "ratio": 9.32,
+          "deltaL": 68.22,
+          "edgeDelta": 0,
+          "fillStd": 21.87
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 7,
+          "why": "bentuk-svg",
+          "box": [
+            828,
+            176,
+            558,
+            150
+          ],
+          "ratio": 1.22,
+          "deltaL": 5.94,
+          "edgeDelta": 0,
+          "fillStd": 3.71
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 7,
+          "why": "bentuk-svg",
+          "box": [
+            828,
+            326,
+            558,
+            170
+          ],
+          "ratio": 1.06,
+          "deltaL": 1.86,
+          "edgeDelta": 0,
+          "fillStd": 3.76
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 7,
+          "why": "bentuk-svg",
+          "box": [
+            828,
+            496,
+            558,
+            180
+          ],
+          "ratio": 1.29,
+          "deltaL": 7.42,
+          "edgeDelta": 0,
+          "fillStd": 3.76
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 7,
+          "why": "bentuk-svg",
+          "box": [
+            828,
+            676,
+            558,
+            188
+          ],
+          "ratio": 8.13,
+          "deltaL": 64.36,
+          "edgeDelta": 0,
+          "fillStd": 19.41
+        },
+        {
+          "tag": "circle",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 4,
+          "why": "bentuk-svg",
+          "box": [
+            1052,
+            375,
+            12,
+            12
+          ],
+          "ratio": 2.87,
+          "deltaL": 29.32,
+          "edgeDelta": 29.32,
+          "fillStd": 0.17
+        },
+        {
+          "tag": "circle",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 4,
+          "why": "bentuk-svg",
+          "box": [
+            1222,
+            535,
+            12,
+            12
+          ],
+          "ratio": 2.7,
+          "deltaL": 27.47,
+          "edgeDelta": 27.47,
+          "fillStd": 0.17
+        },
+        {
+          "tag": "circle",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 4,
+          "why": "bentuk-svg",
+          "box": [
+            1002,
+            725,
+            12,
+            12
+          ],
+          "ratio": 2.09,
+          "deltaL": 20.04,
+          "edgeDelta": 20.04,
+          "fillStd": 0.13
+        },
+        {
+          "tag": "circle",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 4,
+          "why": "bentuk-svg",
+          "box": [
+            1282,
+            780,
+            12,
+            12
+          ],
+          "ratio": 2.09,
+          "deltaL": 20.04,
+          "edgeDelta": 20.04,
+          "fillStd": 0.13
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 7,
+          "why": "bentuk-svg",
+          "box": [
+            828,
+            36,
+            24,
+            828
+          ],
+          "ratio": 14.63,
+          "deltaL": 83.64,
+          "edgeDelta": 0,
+          "fillStd": 5.44
+        },
+        {
+          "tag": "div",
+          "cls": "chip chip-a",
+          "dataEl": null,
+          "kind": "box",
+          "sibs": 2,
+          "why": "kelompok-berulang",
+          "box": [
+            1202,
+            66,
+            154,
+            56
+          ],
+          "ratio": 9.32,
+          "deltaL": 68.22,
+          "edgeDelta": 0,
+          "fillStd": 14.07
+        },
+        {
+          "tag": "div",
+          "cls": "chip chip-b",
+          "dataEl": null,
+          "kind": "box",
+          "sibs": 2,
+          "why": "kelompok-berulang",
+          "box": [
+            882,
+            778,
+            184,
+            56
+          ],
+          "ratio": 8.13,
+          "deltaL": 64.36,
+          "edgeDelta": 0,
+          "fillStd": 14.24
+        }
+      ]
+    },
+    "BT2": {
+      "n": 16,
+      "faint": 0,
+      "zeroBox": 0,
+      "zeroBoxItems": [],
+      "ratioMin": 1.01,
+      "belowRatio": 9,
+      "rescuedByEdge": 4,
+      "items": [],
+      "all": [
+        {
+          "tag": "rect",
+          "cls": "band-1",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 5,
+          "why": "bentuk-svg",
+          "box": [
+            864,
+            30,
+            480,
+            210
+          ],
+          "ratio": 12.87,
+          "deltaL": 78.45,
+          "edgeDelta": 0,
+          "fillStd": 18.93
+        },
+        {
+          "tag": "rect",
+          "cls": "band-2",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 5,
+          "why": "bentuk-svg",
+          "box": [
+            864,
+            240,
+            480,
+            210
+          ],
+          "ratio": 1.73,
+          "deltaL": 14.9,
+          "edgeDelta": 0,
+          "fillStd": 14.18
+        },
+        {
+          "tag": "rect",
+          "cls": "band-3",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 5,
+          "why": "bentuk-svg",
+          "box": [
+            864,
+            450,
+            480,
+            210
+          ],
+          "ratio": 1.59,
+          "deltaL": 13.07,
+          "edgeDelta": 0,
+          "fillStd": 7.99
+        },
+        {
+          "tag": "rect",
+          "cls": "band-4",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 5,
+          "why": "bentuk-svg",
+          "box": [
+            864,
+            660,
+            480,
+            210
+          ],
+          "ratio": 2.66,
+          "deltaL": 32.58,
+          "edgeDelta": 0,
+          "fillStd": 8.68
+        },
+        {
+          "tag": "circle",
+          "cls": "sensor-node",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 5,
+          "why": "bentuk-svg",
+          "box": [
+            1101,
+            53,
+            14,
+            14
+          ],
+          "ratio": 3.03,
+          "deltaL": 32.58,
+          "edgeDelta": 45.87,
+          "fillStd": 8.5
+        },
+        {
+          "tag": "circle",
+          "cls": "sensor-node",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 5,
+          "why": "bentuk-svg",
+          "box": [
+            985,
+            281,
+            14,
+            14
+          ],
+          "ratio": 1.72,
+          "deltaL": 14.68,
+          "edgeDelta": 45.16,
+          "fillStd": 8.5
+        },
+        {
+          "tag": "circle",
+          "cls": "sensor-node",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 5,
+          "why": "bentuk-svg",
+          "box": [
+            1209,
+            485,
+            14,
+            14
+          ],
+          "ratio": 1.01,
+          "deltaL": 0.22,
+          "edgeDelta": 45.52,
+          "fillStd": 8.5
+        },
+        {
+          "tag": "circle",
+          "cls": "sensor-node",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 5,
+          "why": "bentuk-svg",
+          "box": [
+            975,
+            699,
+            14,
+            14
+          ],
+          "ratio": 1.6,
+          "deltaL": 13.29,
+          "edgeDelta": 45.52,
+          "fillStd": 8.5
+        },
+        {
+          "tag": "circle",
+          "cls": "sensor-node",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 5,
+          "why": "bentuk-svg",
+          "box": [
+            1083,
+            835,
+            14,
+            14
+          ],
+          "ratio": 1.6,
+          "deltaL": 13.29,
+          "edgeDelta": 45.52,
+          "fillStd": 8.5
+        },
+        {
+          "tag": "div",
+          "cls": "illust-plate plate-surface",
+          "dataEl": null,
+          "kind": "box",
+          "sibs": 7,
+          "why": "kelompok-berulang",
+          "box": [
+            888,
+            54,
+            56,
+            33
+          ],
+          "ratio": 12.87,
+          "deltaL": 78.45,
+          "edgeDelta": 0,
+          "fillStd": 11.69
+        },
+        {
+          "tag": "div",
+          "cls": "illust-plate illust-plate--pill plate-ve",
+          "dataEl": null,
+          "kind": "box",
+          "sibs": 7,
+          "why": "kelompok-berulang",
+          "box": [
+            1185,
+            54,
+            135,
+            35
+          ],
+          "ratio": 12.87,
+          "deltaL": 78.45,
+          "edgeDelta": 45.87,
+          "fillStd": 19.22
+        },
+        {
+          "tag": "div",
+          "cls": "illust-plate plate-d30",
+          "dataEl": null,
+          "kind": "box",
+          "sibs": 7,
+          "why": "kelompok-berulang",
+          "box": [
+            1251,
+            252,
+            69,
+            33
+          ],
+          "ratio": 7.3,
+          "deltaL": 60.55,
+          "edgeDelta": 0,
+          "fillStd": 11.87
+        },
+        {
+          "tag": "div",
+          "cls": "illust-plate plate-soc",
+          "dataEl": null,
+          "kind": "box",
+          "sibs": 7,
+          "why": "kelompok-berulang",
+          "box": [
+            888,
+            348,
+            89,
+            33
+          ],
+          "ratio": 7.3,
+          "deltaL": 60.55,
+          "edgeDelta": 0,
+          "fillStd": 13.05
+        },
+        {
+          "tag": "div",
+          "cls": "illust-plate plate-d60",
+          "dataEl": null,
+          "kind": "box",
+          "sibs": 7,
+          "why": "kelompok-berulang",
+          "box": [
+            888,
+            462,
+            69,
+            33
+          ],
+          "ratio": 4.21,
+          "deltaL": 45.65,
+          "edgeDelta": 0,
+          "fillStd": 12.5
+        },
+        {
+          "tag": "div",
+          "cls": "illust-plate plate-d90",
+          "dataEl": null,
+          "kind": "box",
+          "sibs": 7,
+          "why": "kelompok-berulang",
+          "box": [
+            1251,
+            672,
+            69,
+            33
+          ],
+          "ratio": 2.66,
+          "deltaL": 32.58,
+          "edgeDelta": 0,
+          "fillStd": 12.18
+        },
+        {
+          "tag": "div",
+          "cls": "illust-plate plate-sensors",
+          "dataEl": null,
+          "kind": "box",
+          "sibs": 7,
+          "why": "kelompok-berulang",
+          "box": [
+            888,
+            798,
+            143,
+            33
+          ],
+          "ratio": 2.66,
+          "deltaL": 32.58,
+          "edgeDelta": 0,
+          "fillStd": 13.24
+        }
+      ]
+    },
+    "BT3": {
+      "n": 1,
+      "faint": 0,
+      "zeroBox": 0,
+      "zeroBoxItems": [],
+      "ratioMin": 1.03,
+      "belowRatio": 1,
+      "rescuedByEdge": 0,
+      "items": [],
+      "all": [
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 2,
+          "why": "bentuk-svg",
+          "box": [
+            966,
+            684,
+            272,
+            86
+          ],
+          "ratio": 1.03,
+          "deltaL": 1.57,
+          "edgeDelta": 0.45,
+          "fillStd": 13.07
+        }
+      ]
+    },
+    "BT4": {
+      "n": 2,
+      "faint": 0,
+      "zeroBox": 0,
+      "zeroBoxItems": [],
+      "ratioMin": 11.2,
+      "belowRatio": 0,
+      "rescuedByEdge": 0,
+      "items": [],
+      "all": [
+        {
+          "tag": "div",
+          "cls": "plate plate-a",
+          "dataEl": null,
+          "kind": "box",
+          "sibs": 2,
+          "why": "kelompok-berulang",
+          "box": [
+            1182,
+            66,
+            138,
+            54
+          ],
+          "ratio": 13.24,
+          "deltaL": 79.55,
+          "edgeDelta": 0,
+          "fillStd": 13.61
+        },
+        {
+          "tag": "div",
+          "cls": "plate plate-b",
+          "dataEl": null,
+          "kind": "box",
+          "sibs": 2,
+          "why": "kelompok-berulang",
+          "box": [
+            841,
+            786,
+            216,
+            36
+          ],
+          "ratio": 11.2,
+          "deltaL": 73.97,
+          "edgeDelta": 0,
+          "fillStd": 9.11
+        }
+      ]
+    },
+    "BT5": {
+      "n": 7,
+      "faint": 0,
+      "zeroBox": 0,
+      "zeroBoxItems": [],
+      "ratioMin": 1,
+      "belowRatio": 4,
+      "rescuedByEdge": 2,
+      "items": [],
+      "all": [
+        {
+          "tag": "circle",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 13,
+          "why": "bentuk-svg",
+          "box": [
+            1042,
+            364,
+            12,
+            12
+          ],
+          "ratio": 1.74,
+          "deltaL": 15.12,
+          "edgeDelta": 9.27,
+          "fillStd": 11.63
+        },
+        {
+          "tag": "line",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 2,
+          "why": "bentuk-svg",
+          "box": [
+            1048,
+            300,
+            65,
+            70
+          ],
+          "ratio": 1,
+          "deltaL": 0,
+          "edgeDelta": 0,
+          "fillStd": 6.81
+        },
+        {
+          "tag": "circle",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 13,
+          "why": "bentuk-svg",
+          "box": [
+            1182,
+            624,
+            12,
+            12
+          ],
+          "ratio": 1.88,
+          "deltaL": 17.33,
+          "edgeDelta": 29.51,
+          "fillStd": 11.29
+        },
+        {
+          "tag": "line",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 2,
+          "why": "bentuk-svg",
+          "box": [
+            1168,
+            598,
+            20,
+            32
+          ],
+          "ratio": 1.02,
+          "deltaL": 0.44,
+          "edgeDelta": 0,
+          "fillStd": 9.95
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 4,
+          "why": "bentuk-svg",
+          "box": [
+            692,
+            54,
+            236,
+            30
+          ],
+          "ratio": 8.13,
+          "deltaL": 64.39,
+          "edgeDelta": 0,
+          "fillStd": 12.24
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 4,
+          "why": "bentuk-svg",
+          "box": [
+            1098,
+            242,
+            172,
+            52
+          ],
+          "ratio": 8.66,
+          "deltaL": 66.14,
+          "edgeDelta": 0,
+          "fillStd": 12.78
+        },
+        {
+          "tag": "rect",
+          "cls": "",
+          "dataEl": null,
+          "kind": "svg",
+          "sibs": 4,
+          "why": "bentuk-svg",
+          "box": [
+            1120,
+            546,
+            182,
+            52
+          ],
+          "ratio": 9.36,
+          "deltaL": 68.37,
+          "edgeDelta": 0,
+          "fillStd": 13.05
+        }
+      ]
+    }
+  }
+}

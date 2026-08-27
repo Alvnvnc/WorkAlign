@@ -1,0 +1,109 @@
+{
+  "FR1": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "FR2": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "FR3": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "FR4": {
+    "belowFold": [],
+    "occluded": [
+      {
+        "tag": "span",
+        "dataEl": null,
+        "text": "probe #482 · aktif",
+        "coveredShare": 0.78,
+        "blockers": [
+          "div.metadata-panel"
+        ]
+      }
+    ],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 1
+  },
+  "FR5": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "BR1": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "BR2": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "BR3": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [
+      {
+        "kind": "tinggiTimpang",
+        "parent": "metadata",
+        "heights": [
+          51,
+          51,
+          96
+        ],
+        "lineHeight": 20,
+        "items": [
+          "div",
+          "div",
+          "div"
+        ],
+        "text": "18.400 ha\n          Lahan Terpantau\n        \n   "
+      }
+    ],
+    "belowFoldScope": "hero",
+    "total": 1
+  },
+  "BR4": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "BR5": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  }
+}

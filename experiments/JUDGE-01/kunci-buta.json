@@ -1,0 +1,33 @@
+{
+  "_note": "KUNCI penilaian buta JUDGE-01. Ditulis SEBELUM halaman dibangun dan sebelum penilaian diberikan, supaya pemetaannya tidak bisa disesuaikan belakangan. Urutan dari sha256 label, bukan pilihan saya.",
+  "kunci": {
+    "A": {
+      "artefak": "BT3",
+      "png": "UNPIN-03/runs/BT3/render.png"
+    },
+    "B": {
+      "artefak": "CC2",
+      "png": "WHY-01/runs/CC2/render.png"
+    },
+    "C": {
+      "artefak": "CW2",
+      "png": "WHY-01/runs/CW2/render.png"
+    },
+    "D": {
+      "artefak": "HN4",
+      "png": "HARN-01/runs/HN4/render.png"
+    },
+    "E": {
+      "artefak": "FT5",
+      "png": "UNPIN-03/runs/FT5/render.png"
+    },
+    "F": {
+      "artefak": "BR5",
+      "png": "UNPIN-02/runs/BR5/render.png"
+    },
+    "G": {
+      "artefak": "FR1",
+      "png": "UNPIN-02/runs/FR1/render.png"
+    }
+  }
+}

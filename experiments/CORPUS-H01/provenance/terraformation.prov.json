@@ -1,0 +1,35 @@
+{
+  "_note": "Bukti provenans MENTAH. Alat ini tidak memvonis; aturan pelabelan dipraregistrasi terpisah.",
+  "nama": "terraformation",
+  "url": "https://terraformation.com/",
+  "finalUrl": "https://terraformation.com/",
+  "galat": null,
+  "ringkasBukti": "ALAT-BANGUN-SAJA",
+  "bukti": [
+    {
+      "kelas": "alat-bangun",
+      "builder": "webflow",
+      "nilai": "webflow"
+    }
+  ],
+  "meta": {
+    "generator": null,
+    "title": "Terraformation | Native Biodiverse Reforestation",
+    "htmlAttrs": [
+      "data-wf-domain",
+      "data-wf-page",
+      "data-wf-site",
+      "lang",
+      "class"
+    ],
+    "bodyClass": ""
+  },
+  "respHeaders": {
+    "server": "cloudflare",
+    "x-powered-by": null,
+    "status": "200"
+  },
+  "htmlBytes": 141053,
+  "htmlPath": "terraformation.html",
+  "dilabeliUlang": true
+}

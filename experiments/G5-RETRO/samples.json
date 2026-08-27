@@ -1,0 +1,165 @@
+{
+  "_note": "G5-RETRO — sebaran dalam-batch RD/RE/RF diukur surut, dibandingkan dengan pita dalam-H (VIS-01 hero-only) dan jangkar N (tanpa aturan). Tangkapan H dan N dipakai ULANG dari VIS-01 tanpa diambil ulang, jadi angka dalam-H dan dalam-N harus mereproduksi VIS-01 persis — itu kontrol pertama.",
+  "groups": {
+    "H": [
+      {
+        "label": "H-alethia",
+        "png": "../VIS-01/capture/hero/H-alethia.png"
+      },
+      {
+        "label": "H-pachama",
+        "png": "../VIS-01/capture/hero/H-pachama.png"
+      },
+      {
+        "label": "H-watershed",
+        "png": "../VIS-01/capture/hero/H-watershed.png"
+      }
+    ],
+    "Hx2": [
+      {
+        "label": "H-alethia#2",
+        "png": "../VIS-01/capture/hero/H-alethia-rep2.png"
+      },
+      {
+        "label": "H-pachama#2",
+        "png": "../VIS-01/capture/hero/H-pachama-rep2.png"
+      },
+      {
+        "label": "H-watershed#2",
+        "png": "../VIS-01/capture/hero/H-watershed-rep2.png"
+      }
+    ],
+    "N": [
+      {
+        "label": "N1",
+        "png": "../BUILD-03/measure/N1.png"
+      },
+      {
+        "label": "N2",
+        "png": "../BUILD-03/measure/N2.png"
+      },
+      {
+        "label": "N3",
+        "png": "../BUILD-03/measure/N3.png"
+      },
+      {
+        "label": "N4",
+        "png": "../BUILD-03/runs/N4/render.png"
+      },
+      {
+        "label": "N5",
+        "png": "../BUILD-03/runs/N5/render.png"
+      }
+    ],
+    "RD": [
+      {
+        "label": "RD1",
+        "png": "../DETAIL-02/runs/RD1/render.png"
+      },
+      {
+        "label": "RD2",
+        "png": "../DETAIL-02/runs/RD2/render.png"
+      },
+      {
+        "label": "RD3",
+        "png": "../DETAIL-02/runs/RD3/render.png"
+      },
+      {
+        "label": "RD4",
+        "png": "../DETAIL-02/runs/RD4/render.png"
+      },
+      {
+        "label": "RD5",
+        "png": "../DETAIL-02/runs/RD5/render.png"
+      }
+    ],
+    "RE": [
+      {
+        "label": "RE1",
+        "png": "../DETAIL-03/runs/RE1/render.png"
+      },
+      {
+        "label": "RE2",
+        "png": "../DETAIL-03/runs/RE2/render.png"
+      },
+      {
+        "label": "RE3",
+        "png": "../DETAIL-03/runs/RE3/render.png"
+      },
+      {
+        "label": "RE4",
+        "png": "../DETAIL-03/runs/RE4/render.png"
+      },
+      {
+        "label": "RE5",
+        "png": "../DETAIL-03/runs/RE5/render.png"
+      }
+    ],
+    "RF": [
+      {
+        "label": "RF1",
+        "png": "../DETAIL-04/runs/RF1/render.png"
+      },
+      {
+        "label": "RF2",
+        "png": "../DETAIL-04/runs/RF2/render.png"
+      },
+      {
+        "label": "RF3",
+        "png": "../DETAIL-04/runs/RF3/render.png"
+      },
+      {
+        "label": "RF4",
+        "png": "../DETAIL-04/runs/RF4/render.png"
+      },
+      {
+        "label": "RF5",
+        "png": "../DETAIL-04/runs/RF5/render.png"
+      }
+    ]
+  },
+  "compare": [
+    [
+      "RD",
+      "H"
+    ],
+    [
+      "RE",
+      "H"
+    ],
+    [
+      "RF",
+      "H"
+    ],
+    [
+      "RD",
+      "N"
+    ],
+    [
+      "RE",
+      "N"
+    ],
+    [
+      "RF",
+      "N"
+    ],
+    [
+      "N",
+      "H"
+    ]
+  ],
+  "controlPairs": [
+    [
+      "H-alethia",
+      "H-alethia#2"
+    ],
+    [
+      "H-pachama",
+      "H-pachama#2"
+    ],
+    [
+      "H-watershed",
+      "H-watershed#2"
+    ]
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "items": {
+    "item-01": {
+      "matched": true,
+      "runId": "item-01",
+      "centerDist": 2,
+      "dx": -2,
+      "dy": 0,
+      "dw": 0,
+      "dh": 2,
+      "aspectExpected": 0.77,
+      "aspectGot": 0.75
+    },
+    "item-02": {
+      "matched": true,
+      "runId": "item-03",
+      "centerDist": 1,
+      "dx": -1,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0,
+      "aspectExpected": 0.76,
+      "aspectGot": 0.76
+    },
+    "item-03": {
+      "matched": true,
+      "runId": "item-04",
+      "centerDist": 1,
+      "dx": -1,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0,
+      "aspectExpected": 0.77,
+      "aspectGot": 0.77
+    },
+    "item-04": {
+      "matched": true,
+      "runId": "item-08",
+      "centerDist": 1,
+      "dx": -1,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0,
+      "aspectExpected": 0.75,
+      "aspectGot": 0.75
+    },
+    "item-05": {
+      "matched": true,
+      "runId": "item-02",
+      "centerDist": 2,
+      "dx": -2,
+      "dy": 1,
+      "dw": 1,
+      "dh": 0,
+      "aspectExpected": 0.74,
+      "aspectGot": 0.75
+    },
+    "item-06": {
+      "matched": true,
+      "runId": "item-05",
+      "centerDist": 1,
+      "dx": -1,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0,
+      "aspectExpected": 0.75,
+      "aspectGot": 0.75
+    },
+    "item-07": {
+      "matched": true,
+      "runId": "item-07",
+      "centerDist": 12,
+      "dx": 8,
+      "dy": 0,
+      "dw": -8,
+      "dh": -23,
+      "aspectExpected": 0.67,
+      "aspectGot": 0.76
+    },
+    "item-08": {
+      "matched": true,
+      "runId": "item-09",
+      "centerDist": 1,
+      "dx": -1,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0,
+      "aspectExpected": 0.74,
+      "aspectGot": 0.74
+    },
+    "item-09": {
+      "matched": true,
+      "runId": "item-10",
+      "centerDist": 1,
+      "dx": -1,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0,
+      "aspectExpected": 0.75,
+      "aspectGot": 0.75
+    },
+    "item-10": {
+      "matched": true,
+      "runId": "item-12",
+      "centerDist": 20,
+      "dx": 9,
+      "dy": 36,
+      "dw": -2,
+      "dh": -35,
+      "aspectExpected": 0.55,
+      "aspectGot": 0.75
+    },
+    "item-11": {
+      "matched": true,
+      "runId": "item-13",
+      "centerDist": 1,
+      "dx": -1,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0,
+      "aspectExpected": 0.76,
+      "aspectGot": 0.76
+    },
+    "item-12": {
+      "matched": true,
+      "runId": "item-14",
+      "centerDist": 1,
+      "dx": -1,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0,
+      "aspectExpected": 0.74,
+      "aspectGot": 0.74
+    },
+    "item-13": {
+      "matched": true,
+      "runId": "item-15",
+      "centerDist": 2,
+      "dx": -2,
+      "dy": 1,
+      "dw": 1,
+      "dh": 1,
+      "aspectExpected": 0.75,
+      "aspectGot": 0.75
+    },
+    "item-14": {
+      "matched": true,
+      "runId": "item-16",
+      "centerDist": 28,
+      "dx": 48,
+      "dy": 1,
+      "dw": -49,
+      "dh": -34,
+      "aspectExpected": 0.96,
+      "aspectGot": 0.74
+    },
+    "item-15": {
+      "matched": true,
+      "runId": "item-17",
+      "centerDist": 2,
+      "dx": -2,
+      "dy": 0,
+      "dw": 1,
+      "dh": 1,
+      "aspectExpected": 0.75,
+      "aspectGot": 0.75
+    }
+  },
+  "summary": {
+    "manifestItems": 15,
+    "runItems": 18,
+    "matched": "15/15",
+    "meanAbs": {
+      "dx": 5.4,
+      "dy": 3.1,
+      "dw": 4.1,
+      "dh": 6.4,
+      "dAspect": 0
+    }
+  }
+}

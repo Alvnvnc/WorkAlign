@@ -1,0 +1,110 @@
+{
+  "label": "RK1",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/TEXT-02/runs/RK1/index.html",
+  "boxes": {
+    "total": 22,
+    "text": 15,
+    "visual": 7
+  },
+  "frame": {
+    "left": 132,
+    "right": 1308,
+    "top": 223,
+    "bottom": 677,
+    "widthShare": 0.8167,
+    "heightShare": 0.5045,
+    "marginLeft": 132,
+    "marginRight": 132,
+    "gapAbove": 223,
+    "gapBelow": 223,
+    "verticalBias": 0,
+    "sidedness": 0
+  },
+  "frameCore": {
+    "left": 132,
+    "right": 1266,
+    "top": 224,
+    "bottom": 669,
+    "widthShare": 0.7875,
+    "marginLeft": 132,
+    "marginRight": 174
+  },
+  "halves": {
+    "rightAreaShare": 0.5857,
+    "rightBoxShare": 0.6818,
+    "rightAreaShareVisual": 0.5857
+  },
+  "frameInk": {
+    "left": 180,
+    "right": 1260,
+    "widthShare": 0.75,
+    "heightShare": 0.3889,
+    "marginLeft": 180,
+    "marginRight": 180
+  },
+  "frameVisual": {
+    "left": 132,
+    "right": 1266,
+    "widthShare": 0.7875,
+    "heightShare": 0.5045,
+    "marginLeft": 132,
+    "marginRight": 174
+  },
+  "rows": {
+    "count": 3,
+    "gaps": [
+      28,
+      8
+    ]
+  },
+  "columns": {
+    "count": 2,
+    "gutters": [
+      {
+        "x": 660,
+        "width": 76
+      }
+    ],
+    "list": [
+      {
+        "xStart": 132,
+        "xEnd": 660,
+        "widthShare": 0.3667,
+        "boxes": 7,
+        "textBoxes": 5,
+        "areaShare": 0.4143
+      },
+      {
+        "xStart": 736,
+        "xEnd": 1308,
+        "widthShare": 0.3972,
+        "boxes": 15,
+        "textBoxes": 10,
+        "areaShare": 0.5857
+      }
+    ]
+  },
+  "alignment": {
+    "dominantLeft": 780,
+    "sharedLeftEdge": 0.3182
+  },
+  "textBand": {
+    "widestTextBox": 528,
+    "bodyMaxWidth": 420,
+    "headingMaxWidth": 528
+  },
+  "visualMass": {
+    "areaShare": 0.4505,
+    "largest": 0.1403
+  },
+  "excluded": {
+    "backdropBoxes": 0,
+    "fullWidthBands": 0,
+    "contentAtoms": 22
+  },
+  "backdrop": {
+    "count": 0,
+    "largestViewportShare": 0,
+    "fullBleed": false
+  }
+}

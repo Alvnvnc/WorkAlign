@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "command": "node experiments/TYPE-COLOR-02/glyph-shape-check.js experiments/TYPE-COLOR-02/conformance-1.json",
+  "runtime": {
+    "chrome_version": "149.0.7827.102",
+    "chrome_executable_path": "/usr/bin/google-chrome-stable",
+    "chrome_executable_sha256": "04e973a4c359a87ef63871ec8726e08fabe9919c60f972d5ca6f56f80a2939ed"
+  },
+  "inputs_sha256": {
+    "checker": "c2baf9d33d902518668eda028561b8d38bef3f91597fa60d558f7c521cf428fd",
+    "cases": "24dd16b057d6b035b400b8e6fd78ccd60629128be6dbcf31ff07f6a229efd4fa"
+  },
+  "method": "fixed 800x150 raster; exact RGB pixel comparison; no difference threshold",
+  "noise_floor": "two independent PNG captures per declared and generic stack must be byte-identical",
+  "cases": [
+    {
+      "id": "negative-missing-mono",
+      "kind": "negative",
+      "declared_stack": "\"Definitely Missing TYPE COLOR 02\", monospace",
+      "generic": "monospace",
+      "font_path": null,
+      "font_sha256": null,
+      "document_fonts_check": true,
+      "capture_floor": {
+        "declared_byte_identical": true,
+        "generic_byte_identical": true,
+        "declared_sha256": "f1618eb024fe66c96f752efa6cbc5f6ca1edde2c6758183c0456d18f4d0407f0",
+        "generic_sha256": "f1618eb024fe66c96f752efa6cbc5f6ca1edde2c6758183c0456d18f4d0407f0"
+      },
+      "raster": {
+        "width": 800,
+        "height": 150,
+        "pixels": 120000,
+        "different_pixels": 0,
+        "absolute_channel_delta": 0,
+        "byte_identical_raster": true
+      },
+      "expectation_passed": true
+    },
+    {
+      "id": "positive-c059",
+      "kind": "positive",
+      "declared_stack": "\"C059\", serif",
+      "generic": "serif",
+      "font_path": "/usr/share/fonts/gsfonts/C059-Roman.otf",
+      "font_sha256": "e00cc7b88f0cf25ae43f0e48de39d0043fe042b55719a3ac32669ab3369542ec",
+      "document_fonts_check": true,
+      "capture_floor": {
+        "declared_byte_identical": true,
+        "generic_byte_identical": true,
+        "declared_sha256": "fa70fa723698de974fc4c5c95a22aa551647acfd1b835b5e68a5c3cd3b2874d1",
+        "generic_sha256": "a969b58382ef211dc21da0070dd4d25a1fbc20cc0536bb43489471eaec7ca943"
+      },
+      "raster": {
+        "width": 800,
+        "height": 150,
+        "pixels": 120000,
+        "different_pixels": 19703,
+        "absolute_channel_delta": 11923911,
+        "byte_identical_raster": false
+      },
+      "expectation_passed": true
+    },
+    {
+      "id": "positive-adwaita",
+      "kind": "positive",
+      "declared_stack": "\"Adwaita Sans\", sans-serif",
+      "generic": "sans-serif",
+      "font_path": "/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf",
+      "font_sha256": "8381c33b9a44f066f2b99dba3d416a2342891e28c956a35dfd8d16ee2987e6d4",
+      "document_fonts_check": true,
+      "capture_floor": {
+        "declared_byte_identical": true,
+        "generic_byte_identical": true,
+        "declared_sha256": "44b2f80d15b3877030ec2459b63e4013ac795cc1274f7da3ea1a5bf40922ebaa",
+        "generic_sha256": "2740d9231493a13bb1d5ae38efd79f5253964f371b0685fdd329fe0be7772303"
+      },
+      "raster": {
+        "width": 800,
+        "height": 150,
+        "pixels": 120000,
+        "different_pixels": 17626,
+        "absolute_channel_delta": 10193445,
+        "byte_identical_raster": false
+      },
+      "expectation_passed": true
+    },
+    {
+      "id": "positive-jetbrains-mono",
+      "kind": "positive",
+      "declared_stack": "\"JetBrains Mono\", monospace",
+      "generic": "monospace",
+      "font_path": "/usr/share/fonts/TTF/JetBrainsMono-Regular.ttf",
+      "font_sha256": "a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f",
+      "document_fonts_check": true,
+      "capture_floor": {
+        "declared_byte_identical": true,
+        "generic_byte_identical": true,
+        "declared_sha256": "64441215e16922d74dd3b8f2eadaef50f50d7d9a52346620d08d9511307af0f3",
+        "generic_sha256": "f1618eb024fe66c96f752efa6cbc5f6ca1edde2c6758183c0456d18f4d0407f0"
+      },
+      "raster": {
+        "width": 800,
+        "height": 150,
+        "pixels": 120000,
+        "different_pixels": 10235,
+        "absolute_channel_delta": 4983687,
+        "byte_identical_raster": false
+      },
+      "expectation_passed": true
+    }
+  ],
+  "status": "pass",
+  "aggregate_score": null
+}

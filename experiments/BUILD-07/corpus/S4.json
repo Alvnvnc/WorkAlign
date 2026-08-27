@@ -1,0 +1,76 @@
+{
+  "label": "S4",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/BUILD-04/runs/S4/index.html",
+  "page": {
+    "docHeightViewports": 1,
+    "sceneCount": 1,
+    "wrapperTag": null
+  },
+  "scenes": [
+    {
+      "index": 0,
+      "tag": "section",
+      "top": 0,
+      "height": 900,
+      "heightViewports": 1,
+      "sceneBg": "rgb(243, 240, 233)",
+      "dominantBg": "rgba(28, 35, 30, 0.03)",
+      "sizes": [
+        13,
+        17,
+        26,
+        52
+      ],
+      "spacingUnique": [
+        6,
+        12,
+        18,
+        30,
+        54
+      ],
+      "textCount": 32,
+      "mediaBlocks": 2,
+      "textSide": "tengah",
+      "textWidthShare": 0.78
+    }
+  ],
+  "crossScene": {
+    "allSizes": [
+      13,
+      17,
+      26,
+      52
+    ],
+    "consecutiveTypeJaccard": [],
+    "medianConsecutiveJaccard": null,
+    "distinctBackgrounds": 1,
+    "backgrounds": [
+      "rgba(28, 35, 30, 0.03)"
+    ],
+    "sideSequence": [
+      "tengah"
+    ],
+    "alternations": 0,
+    "sceneHeights": [
+      1
+    ],
+    "heightSpread": 0
+  },
+  "components": {
+    "candidates": 14,
+    "distinctSignatures": 11,
+    "repeatedComponents": 1,
+    "repeatedInstances": 4,
+    "reuseRate": 0.286,
+    "spanningMultipleScenes": 0,
+    "top": [
+      {
+        "signature": "div|span>span|16|0|0|0|nobg|nb|ns|flex",
+        "instances": 4,
+        "scenes": [
+          0
+        ]
+      }
+    ]
+  }
+}

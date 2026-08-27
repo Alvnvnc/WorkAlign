@@ -1,0 +1,24 @@
+{
+  "_note": "SELISIH-01 — dua jangkar LANTAI-03. J = pasangan yang tugas dua-pilihan bisa pegang lintas-hari; D = yang tidak. Tangkapan dipakai APA ADANYA dari vet tiap lengan (1440x900). rep1 dan rep2 tiap lengan byte-identik (sha256 sama), jadi controlPairs memberi lantai tangkapan nol menurut konstruksi.",
+  "groups": {
+    "J": [
+      { "label": "J-B2-K", "png": "../EXPERT-PAIR-02/runs/B2-K/vet/rep1.png" },
+      { "label": "J-B2-H", "png": "../EXPERT-PAIR-02/runs/B2-H/vet/rep1.png" }
+    ],
+    "D": [
+      { "label": "D-G-K", "png": "../EXPERT-PAIR-03/runs/G-K/vet/rep1.png" },
+      { "label": "D-G-E", "png": "../EXPERT-PAIR-03/runs/G-E/vet/rep1.png" }
+    ],
+    "rep-JK": [ { "label": "J-B2-K#2", "png": "../EXPERT-PAIR-02/runs/B2-K/vet/rep2.png" } ],
+    "rep-JH": [ { "label": "J-B2-H#2", "png": "../EXPERT-PAIR-02/runs/B2-H/vet/rep2.png" } ],
+    "rep-DK": [ { "label": "D-G-K#2", "png": "../EXPERT-PAIR-03/runs/G-K/vet/rep2.png" } ],
+    "rep-DE": [ { "label": "D-G-E#2", "png": "../EXPERT-PAIR-03/runs/G-E/vet/rep2.png" } ]
+  },
+  "compare": [["J", "D"]],
+  "controlPairs": [
+    ["J-B2-K", "J-B2-K#2"],
+    ["J-B2-H", "J-B2-H#2"],
+    ["D-G-K", "D-G-K#2"],
+    ["D-G-E", "D-G-E#2"]
+  ]
+}

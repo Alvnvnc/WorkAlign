@@ -1,0 +1,31 @@
+{
+  "display": {
+    "family": "C059",
+    "stack": "C059, serif",
+    "generic": "serif",
+    "size": 52,
+    "widthDeclared": 1593.34,
+    "widthGeneric": 1297.05,
+    "deltaPx": 296.3,
+    "distinct": true,
+    "sample": "Karbon yang tersimpan di tanah kebun rak"
+  },
+  "body": {
+    "family": "Adwaita Sans",
+    "stack": "\"Adwaita Sans\", sans-serif",
+    "generic": "sans-serif",
+    "size": 17,
+    "widthDeclared": 524.06,
+    "widthGeneric": 495.16,
+    "deltaPx": 28.91,
+    "distinct": true,
+    "sample": "Rimbun memasang sensor tanah dan membaca"
+  },
+  "displayNamed": true,
+  "displayChosen": true,
+  "bodyNamed": true,
+  "bodyChosen": true,
+  "distinctAreaShare": 1,
+  "textElements": 11,
+  "label": "RT3"
+}

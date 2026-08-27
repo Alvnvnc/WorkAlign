@@ -1,0 +1,83 @@
+{
+ "url": "https://qorvia.framer.website/",
+ "rows": [
+  {
+   "tag": "div",
+   "id": "main",
+   "top": 0,
+   "bottom": 7399,
+   "h": 7399,
+   "pos": "static",
+   "struktural": false,
+   "tautan": 31,
+   "tombol": 1,
+   "judul": 11,
+   "teks": "Home Home Feature Feature Pricing Pricing Blog Blo"
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "top": 0,
+   "bottom": 7399,
+   "h": 7399,
+   "pos": "relative",
+   "struktural": false,
+   "tautan": 31,
+   "tombol": 1,
+   "judul": 11,
+   "teks": "Home Home Feature Feature Pricing Pricing Blog Blo"
+  },
+  {
+   "tag": "section",
+   "id": "",
+   "top": 0,
+   "bottom": 900,
+   "h": 900,
+   "pos": "relative",
+   "struktural": false,
+   "tautan": 1,
+   "tombol": 0,
+   "judul": 1,
+   "teks": "Scale Your SaaS with Confidence and Speed Qorvia p"
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "top": 0,
+   "bottom": 900,
+   "h": 900,
+   "pos": "absolute",
+   "struktural": false,
+   "tautan": 0,
+   "tombol": 0,
+   "judul": 0,
+   "teks": ""
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "top": 0,
+   "bottom": 900,
+   "h": 900,
+   "pos": "absolute",
+   "struktural": false,
+   "tautan": 0,
+   "tombol": 0,
+   "judul": 0,
+   "teks": ""
+  },
+  {
+   "tag": "img",
+   "id": "",
+   "top": 0,
+   "bottom": 900,
+   "h": 900,
+   "pos": "static",
+   "struktural": false,
+   "tautan": 0,
+   "tombol": 0,
+   "judul": 0,
+   "teks": ""
+  }
+ ]
+}

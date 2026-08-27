@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  /* ============================================================
+     COLOUR — empat warna dipilih untuk halaman ini, masing-masing
+     dengan alasannya sendiri (bukan nilai stok framework):
+     ============================================================ */
+  :root{
+    --ground:  #F3EEE3; /* parkamen hangat pengingat lembar survei tanah lapangan, bukan putih klinis */
+    --ink:     #2A2118; /* tanah lapisan atas basah selepas hujan — gelap tanpa jatuh ke hitam cetak */
+    --muted:   #6E6354; /* lempung setengah kering untuk teks sekunder, tanpa jatuh ke abu-abu generik */
+    --accent:  #A6491F; /* karat besi teroksidasi pada horizon tanah tropis — satu warna yang memang milik subjeknya */
+    /* --panel dan --panel-deep BUKAN warna kelima: keduanya turunan
+       campuran ink×ground (82/18 dan 90/10) untuk memberi latar
+       ilustrasi kedalaman tonal tanpa menambah palet baru. */
+    --panel:      #4E463D;
+    --panel-deep: #3E362C;
+
+    --font-display: 'C059', serif;
+    --font-body: 'Adwaita Sans', sans-serif;
+  }
+
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background:var(--ground);
+    color:var(--ink);
+    font-family:var(--font-body);
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  [data-el="section"]{
+    width:100%;
+    min-height:100vh;
+    background:var(--ground);
+    display:flex;
+    align-items:stretch;
+    justify-content:center;
+  }
+
+  [data-el="container"]{
+    width:100%;
+    max-width:1440px;
+    margin:0 auto;
+    padding:30px 54px;
+    display:grid;
+    grid-template-columns: 560px minmax(0,1fr);
+    grid-template-rows: minmax(0,1fr);
+    align-items:stretch;
+    gap:54px;
+  }
+
+  .content-col{
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center; /* M1 — pemusatan vertikal dihitung, bukan dipaku */
+    gap:24px;
+  }
+
+  [data-el="eyebrow"]{
+    font-family:var(--font-body);
+    font-size:13px;
+    line-height:1.4;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--muted);
+    font-weight:600;
+    max-width:460px;
+  }
+
+  [data-el="heading"]{
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:52px;
+    line-height:1.12;
+    letter-spacing:-0.035em;
+    color:var(--ink);
+    max-width:760px; /* M4 — batas lebar sendiri, bukan <br> */
+    margin:0;
+  }
+
+  [data-el="description"]{
+    font-family:var(--font-body);
+    font-weight:400;
+    font-size:17px;
+    line-height:1.55;
+    letter-spacing:0em;
+    color:var(--muted);
+    max-width:420px; /* wajib punya max-width sendiri */
+    margin:0;
+  }
+
+  [data-el="button-group"]{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    flex-wrap:wrap;
+  }
+
+  [data-el="primary-cta"],
+  [data-el="secondary-cta"]{
+    font-family:var(--font-body);
+    font-size:17px;
+    letter-spacing:0em;
+    font-weight:600;
+    padding:12px 30px;
+    border-radius:999px;
+    text-decoration:none;
+    display:inline-block;
+    line-height:1.3;
+    white-space:normal;
+  }
+
+  [data-el="primary-cta"]{
+    background:var(--accent);
+    color:var(--ground);
+    border:1px solid var(--accent);
+  }
+
+  [data-el="secondary-cta"]{
+    background:transparent;
+    color:var(--ink);
+    border:1px solid var(--ink);
+  }
+
+  [data-el="metadata"]{
+    display:flex;
+    margin-top:18px;
+    flex-wrap:wrap;
+  }
+
+  .stat{
+    padding:0 24px;
+    border-left:1px solid rgba(42,33,24,0.18);
+    max-width:180px;
+  }
+  .stat:first-child{ padding-left:0; border-left:none; }
+
+  .stat-value{
+    font-family:var(--font-body);
+    font-size:26px;
+    letter-spacing:-0.015em;
+    font-weight:600;
+    color:var(--ink);
+    line-height:1.2;
+  }
+
+  .stat-label{
+    font-family:var(--font-body);
+    font-size:13px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--muted);
+    font-weight:500;
+    margin-top:6px;
+    line-height:1.4;
+    max-width:160px;
+  }
+
+  /* Panel ilustrasi — backdrop wajib (>=30% viewport), dengan
+     struktur internal terlihat (D1): garis kontur + batas petak +
+     titik plot berulang (D2), bukan isian rata atau gradien halus. */
+  .field-panel{
+    position:relative;
+    height:100%;
+    width:100%;
+    border-radius:5px;
+    overflow:hidden;
+    background:var(--panel);
+  }
+  .field-panel svg{
+    display:block;
+    width:100%;
+    height:100%;
+  }
+</style>
+</head>
+<body>
+
+<section data-el="section">
+  <div data-el="container">
+
+    <div class="content-col">
+      <p data-el="eyebrow">Rimbun — pemantauan karbon tanah lapangan</p>
+
+      <h1 data-el="heading">Karbon tanah kebun rakyat, akhirnya bisa dibuktikan.</h1>
+
+      <p data-el="description">Rimbun memetakan karbon organik tanah tiap kebun swadaya, memverifikasinya tiap musim, dan menyiapkan datanya untuk klaim kredit karbon yang bisa diaudit.</p>
+
+      <div data-el="button-group">
+        <a href="#" data-el="primary-cta">Jadwalkan pemetaan</a>
+        <a href="#" data-el="secondary-cta">Lihat metodologi</a>
+      </div>
+
+      <div data-el="metadata">
+        <div class="stat">
+          <div class="stat-value">18.400 ha</div>
+          <div class="stat-label">Kebun swadaya dipantau</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">1,2 juta ton</div>
+          <div class="stat-label">CO₂e tanah terverifikasi</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">42</div>
+          <div class="stat-label">Koperasi tani mitra</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="field-panel" aria-hidden="true">
+      <svg viewBox="0 0 718 840" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="panelGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#4E463D"/>
+            <stop offset="1" stop-color="#3E362C"/>
+          </linearGradient>
+        </defs>
+
+        <rect x="0" y="0" width="718" height="840" fill="url(#panelGrad)"/>
+
+        <!-- garis kontur topografi -->
+        <path d="M-20,90 C120,60 260,120 400,80 C540,40 620,100 720,70" fill="none" stroke="#F3EEE3" stroke-width="1.3" opacity="0.45"/>
+        <path d="M-20,220 C140,180 280,250 420,210 C560,170 640,230 720,200" fill="none" stroke="#F3EEE3" stroke-width="1.3" opacity="0.36"/>
+        <path d="M-20,360 C150,320 300,380 430,340 C560,300 650,350 720,330" fill="none" stroke="#F3EEE3" stroke-width="1.3" opacity="0.30"/>
+        <path d="M-20,500 C160,460 300,520 440,480 C580,440 660,490 720,470" fill="none" stroke="#F3EEE3" stroke-width="1.3" opacity="0.24"/>
+        <path d="M-20,650 C170,610 310,670 450,630 C590,590 665,640 720,620" fill="none" stroke="#F3EEE3" stroke-width="1.3" opacity="0.19"/>
+        <path d="M-20,780 C180,750 320,800 460,770 C600,740 668,780 720,765" fill="none" stroke="#F3EEE3" stroke-width="1.3" opacity="0.15"/>
+
+        <!-- batas petak kebun -->
+        <path d="M40,150 L180,130 L210,260 L90,300 Z" fill="none" stroke="#F3EEE3" stroke-width="1.6" opacity="0.55"/>
+        <path d="M220,140 L380,110 L410,250 L260,270 Z" fill="none" stroke="#F3EEE3" stroke-width="1.6" opacity="0.6"/>
+        <path d="M60,340 L230,320 L250,470 L80,480 Z" fill="none" stroke="#F3EEE3" stroke-width="1.6" opacity="0.5"/>
+        <path d="M300,300 L470,280 L490,430 L320,440 Z" fill="none" stroke="#F3EEE3" stroke-width="1.6" opacity="0.55"/>
+        <path d="M120,520 L300,500 L330,650 L150,660 Z" fill="none" stroke="#F3EEE3" stroke-width="1.6" opacity="0.5"/>
+        <path d="M360,470 L540,450 L560,600 L390,610 Z" fill="none" stroke="#F3EEE3" stroke-width="1.6" opacity="0.6"/>
+        <path d="M180,660 L360,645 L380,790 L200,800 Z" fill="none" stroke="#F3EEE3" stroke-width="1.6" opacity="0.5"/>
+
+        <!-- titik plot berulang (D2), sebagian besar netral -->
+        <circle cx="100" cy="150" r="4.5" fill="#F3EEE3" opacity="0.95" stroke="#2A2118" stroke-width="1.2"/>
+        <circle cx="250" cy="110" r="4.5" fill="#F3EEE3" opacity="0.95" stroke="#2A2118" stroke-width="1.2"/>
+        <circle cx="330" cy="220" r="4.5" fill="#F3EEE3" opacity="0.95" stroke="#2A2118" stroke-width="1.2"/>
+        <circle cx="150" cy="320" r="4.5" fill="#F3EEE3" opacity="0.95" stroke="#2A2118" stroke-width="1.2"/>
+        <circle cx="60"  cy="460" r="4.5" fill="#F3EEE3" opacity="0.95" stroke="#2A2118" stroke-width="1.2"/>
+        <circle cx="220" cy="500" r="4.5" fill="#F3EEE3" opacity="0.95" stroke="#2A2118" stroke-width="1.2"/>
+        <circle cx="600" cy="150" r="4.5" fill="#F3EEE3" opacity="0.95" stroke="#2A2118" stroke-width="1.2"/>
+        <circle cx="650" cy="300" r="4.5" fill="#F3EEE3" opacity="0.95" stroke="#2A2118" stroke-width="1.2"/>
+        <circle cx="580" cy="460" r="4.5" fill="#F3EEE3" opacity="0.95" stroke="#2A2118" stroke-width="1.2"/>
+        <circle cx="200" cy="700" r="4.5" fill="#F3EEE3" opacity="0.95" stroke="#2A2118" stroke-width="1.2"/>
+        <circle cx="350" cy="780" r="4.5" fill="#F3EEE3" opacity="0.95" stroke="#2A2118" stroke-width="1.2"/>
+
+        <!-- dua plot ditandai (aksen), masing-masing dengan garis penunjuk ke pelatnya sendiri -->
+        <circle cx="380" cy="340" r="5.5" fill="#A6491F" opacity="1" stroke="#F3EEE3" stroke-width="1.5"/>
+        <line x1="380" y1="340" x2="445" y2="270" stroke="#F3EEE3" stroke-width="1" stroke-dasharray="2 3" opacity="0.8"/>
+
+        <circle cx="520" cy="600" r="5.5" fill="#A6491F" opacity="1" stroke="#F3EEE3" stroke-width="1.5"/>
+        <line x1="520" y1="600" x2="500" y2="568" stroke="#F3EEE3" stroke-width="1" stroke-dasharray="2 3" opacity="0.8"/>
+
+        <!-- label mikro (D3) — tiap label berdiri di atas pelat rata sendiri -->
+        <rect x="24" y="24" width="236" height="30" rx="5" fill="#F3EEE3"/>
+        <text x="38" y="43" font-family="'Adwaita Sans', sans-serif" font-size="10" letter-spacing="0.14em" fill="#6E6354" font-weight="600">AREA PANTAU — RESOLUSI 10M</text>
+
+        <rect x="430" y="212" width="172" height="52" rx="5" fill="#F3EEE3"/>
+        <text x="446" y="235" font-family="'Adwaita Sans', sans-serif" font-size="11" letter-spacing="0.12em" fill="#2A2118" font-weight="600">3,1% C-organik</text>
+        <text x="446" y="253" font-family="'Adwaita Sans', sans-serif" font-size="10" letter-spacing="0.14em" fill="#6E6354" font-weight="500">0–15 CM · PLOT 07</text>
+
+        <rect x="452" y="516" width="182" height="52" rx="5" fill="#F3EEE3"/>
+        <text x="468" y="539" font-family="'Adwaita Sans', sans-serif" font-size="11" letter-spacing="0.12em" fill="#2A2118" font-weight="600">+2,4 tCO₂e/ha</text>
+        <text x="468" y="557" font-family="'Adwaita Sans', sans-serif" font-size="10" letter-spacing="0.14em" fill="#6E6354" font-weight="500">VERIFIKASI · AGT 2026</text>
+      </svg>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

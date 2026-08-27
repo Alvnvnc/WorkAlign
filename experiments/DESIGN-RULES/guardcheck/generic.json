@@ -1,0 +1,185 @@
+{
+  "label": "generik",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/DESIGN-RULES/generic-control.html",
+  "capturedAt": null,
+  "rules": {
+    "typeScale": {
+      "sizes": [
+        14,
+        16,
+        18,
+        20,
+        48
+      ],
+      "ratios": [
+        1.143,
+        1.125,
+        1.111,
+        2.4
+      ],
+      "ratioSpread": 1.289,
+      "scaleFit": {
+        "ratio": 1.125,
+        "fit": 0.8
+      },
+      "areaShareBySize": {
+        "14": 0.0019,
+        "16": 0.0551,
+        "18": 0.0296,
+        "20": 0.0232,
+        "48": 0.0507
+      }
+    },
+    "spacing": {
+      "baseUnit": 8,
+      "uniqueValues": [
+        8,
+        16,
+        32,
+        96
+      ],
+      "histogram": {
+        "8": 2,
+        "16": 9,
+        "32": 9,
+        "96": 4
+      }
+    },
+    "colour": {
+      "bodyBg": "rgb(255, 255, 255)",
+      "palette": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "areaShare": 0.9905
+        },
+        {
+          "color": "rgb(79, 70, 229)",
+          "areaShare": 0.0076
+        },
+        {
+          "color": "rgb(224, 231, 255)",
+          "areaShare": 0.0019
+        }
+      ],
+      "accentAreaShare": 0.0119,
+      "accentChannel": "teks"
+    },
+    "radius": [
+      8
+    ],
+    "tracking": [
+      {
+        "size": 14,
+        "emTracking": 0
+      },
+      {
+        "size": 16,
+        "emTracking": 0
+      },
+      {
+        "size": 18,
+        "emTracking": 0
+      },
+      {
+        "size": 20,
+        "emTracking": 0
+      },
+      {
+        "size": 48,
+        "emTracking": 0
+      }
+    ],
+    "measureCharsPerLine": 65
+  },
+  "validity": {
+    "textElements": 11,
+    "textAreaShare": 0.1426,
+    "distinctSizes": 5,
+    "checks": [
+      {
+        "name": "cukup elemen teks",
+        "ok": false,
+        "detail": "11 elemen (min 12)"
+      },
+      {
+        "name": "cukup area teks",
+        "ok": true,
+        "detail": "14.26% viewport (min 1.50%)"
+      },
+      {
+        "name": "cukup ragam ukuran",
+        "ok": true,
+        "detail": "5 ukuran (min 3)"
+      }
+    ],
+    "valid": false
+  },
+  "axes": {
+    "bespoke": {
+      "score": null,
+      "max": 4,
+      "signals": [
+        {
+          "name": "font non-stok",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "100% ukuran font = default Tailwind"
+        },
+        {
+          "name": "spasi non-stok",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "100% nilai spasi unik = default Tailwind"
+        },
+        {
+          "name": "radius non-stok",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "radius: 8px"
+        },
+        {
+          "name": "tracking optis",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "teks besar TIDAK lebih rapat (Δ 0 em)"
+        }
+      ]
+    },
+    "coherent": {
+      "score": null,
+      "max": 4,
+      "signals": [
+        {
+          "name": "skala geometrik",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "80% ukuran pada skala rasio 1.125"
+        },
+        {
+          "name": "ritme spasi",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "≥72% spasi kelipatan 8px"
+        },
+        {
+          "name": "kehematan aksen",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "aksen (teks) menutupi 1.19% area"
+        },
+        {
+          "name": "measure terkendali",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "median ±65 karakter/baris"
+        }
+      ]
+    },
+    "verdict": "TIDAK VALID — halaman tak cukup terukur, skor ditahan",
+    "stockShares": {
+      "font": 1,
+      "spacing": 1,
+      "radius": 1
+    }
+  }
+}

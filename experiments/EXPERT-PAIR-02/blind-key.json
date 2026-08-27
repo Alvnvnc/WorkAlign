@@ -1,0 +1,61 @@
+{
+ "_apa": "Kunci buta EXPERT-PAIR-02. DIKUNCI SEBELUM satu vonis pun masuk. JANGAN DIBUKA sebelum verdict.json tersimpan.",
+ "_benih": "EXPERT-PAIR-02-blind-20260813",
+ "_aturan": "kode global = urut sha256(brief+versi+benih) -> P01..P09; label kelompok = urut sha256(brief+\"-kelompok\"+benih); urutan tampil = urut sha256(brief+versi+\"-tampil\"+benih)",
+ "kunci": {
+  "P01": {
+   "brief": "B1",
+   "versi": "K",
+   "kelompok": "B",
+   "sha256": "8ec278ae384030ac0c7452065b943e4282cc39b97f6511a1febda51f029bae09"
+  },
+  "P09": {
+   "brief": "B1",
+   "versi": "H",
+   "kelompok": "B",
+   "sha256": "3dd047bc3fcf3a4368165ec5faf4b6191a253a081cb0a940aec85d6e35934621"
+  },
+  "P03": {
+   "brief": "B1",
+   "versi": "M",
+   "kelompok": "B",
+   "sha256": "c4b98571a02636b059095c9adc3b4b031c380c6049937e1b4b3651a45aca0371"
+  },
+  "P06": {
+   "brief": "B2",
+   "versi": "K",
+   "kelompok": "A",
+   "sha256": "85af19e2012d45ab4f68d994d9ac42bc5f7aa3b0b9d22b3a905a5c143a597465"
+  },
+  "P07": {
+   "brief": "B2",
+   "versi": "H",
+   "kelompok": "A",
+   "sha256": "dd91ee2cc169a73179f05eee69170a484c7fe6d34847461a7da3c37de51b1e77"
+  },
+  "P04": {
+   "brief": "B2",
+   "versi": "M",
+   "kelompok": "A",
+   "sha256": "d2315cbcc030dee2ec9b275cc968bee559231835e8b101bcd63028dc919902c8"
+  },
+  "P08": {
+   "brief": "B3",
+   "versi": "K",
+   "kelompok": "C",
+   "sha256": "d33e247d840106780dda5bfbcbc3d46f41586bf862d4bd4591adfb6db7fa9cf1"
+  },
+  "P05": {
+   "brief": "B3",
+   "versi": "H",
+   "kelompok": "C",
+   "sha256": "b304a1e46fc26e1ad88ee27c0a6165691d33f5947d9454092262746457af5f7c"
+  },
+  "P02": {
+   "brief": "B3",
+   "versi": "M",
+   "kelompok": "C",
+   "sha256": "900307569a65024261dcc1f637db81679499ac8776f759b40e10d59e44c05feb"
+  }
+ }
+}

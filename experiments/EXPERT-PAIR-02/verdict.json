@@ -1,0 +1,27 @@
+{
+ "_apa": "Vonis buta Alvn, EXPERT-PAIR-02. Ditulis SEBELUM blind-key.json dibaca.",
+ "_tanggal": "2026-08-13",
+ "_penilai": "Alvn (satu penilai)",
+ "_kutipan_mentah": "di kelompok a, paling sedikit terasa ai adalah 4 dan 6 tapi saya prefer 4, lalu paling layak masih 4 lalu 6 dan yang tidak layak 7. kelompok b p01 paling terasa authored lalu p03 dan p09 paling alyak kirim 1. kelompok c menang di p08 unutk feel autentik dan siap kirim, lanjut ke p02 dan yang kurang p05",
+
+ "A": {
+  "authored": ["P04", "P06", "P07"],
+  "authored_catatan": "P04 dan P06 dinyatakan sama-sama paling sedikit terasa AI; P04 dipilih sebagai preferensi.",
+  "kirim": ["P04", "P06", "P07"]
+ },
+
+ "B": {
+  "authored": ["P01", "P03", "P09"],
+  "kirim": ["P01", "P03", "P09"],
+  "kirim_catatan": "Peringkat pertama diberikan bersama vonis awal; ekor P03 terhadap P09 ditanyakan terpisah dan dijawab 'P03 lalu P09', masih sebelum kunci dibaca."
+ },
+
+ "C": {
+  "authored": ["P08", "P02", "P05"],
+  "kirim": ["P08", "P02", "P05"],
+  "catatan": "Dinyatakan sama untuk feel autentik dan siap kirim."
+ },
+
+ "_status": "PRIMER dan SEKUNDER lengkap untuk ketiga kelompok.",
+ "_kunci_dibaca": false
+}

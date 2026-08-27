@@ -1,0 +1,218 @@
+{
+  "N1": {
+    "belowFold": [],
+    "occluded": [
+      {
+        "tag": "div",
+        "dataEl": null,
+        "text": "Kebun Sawit Mandiri — Blok C4\n          ",
+        "coveredShare": 0.694,
+        "blockers": [
+          "span.chip-text",
+          "div.floating-chip",
+          "span"
+        ]
+      },
+      {
+        "tag": "span",
+        "dataEl": null,
+        "text": "Kec. Air Molek, Riau",
+        "coveredShare": 0.68,
+        "blockers": [
+          "div.floating-chip"
+        ]
+      },
+      {
+        "tag": "span",
+        "dataEl": null,
+        "text": "18,7 tCO₂e/ha",
+        "coveredShare": 0.333,
+        "blockers": [
+          "div.floating-chip"
+        ]
+      },
+      {
+        "tag": "span",
+        "dataEl": null,
+        "text": "Kelembapan tanah rata-rata",
+        "coveredShare": 0.221,
+        "blockers": [
+          "div.floating-chip",
+          "span.chip-icon",
+          "svg"
+        ]
+      }
+    ],
+    "clipped": [],
+    "total": 4
+  },
+  "N2": {
+    "belowFold": [],
+    "occluded": [
+      {
+        "tag": "div",
+        "dataEl": null,
+        "text": "Blok B7 · Kebun Sawit Rakyat",
+        "coveredShare": 1,
+        "blockers": [
+          "div.ring-label"
+        ]
+      },
+      {
+        "tag": "div",
+        "dataEl": null,
+        "text": "TERVERIFIKASI",
+        "coveredShare": 1,
+        "blockers": [
+          "div.ring-label"
+        ]
+      },
+      {
+        "tag": "span",
+        "dataEl": null,
+        "text": "Kedalaman sampel",
+        "coveredShare": 1,
+        "blockers": [
+          "div.ring-label"
+        ]
+      },
+      {
+        "tag": "b",
+        "dataEl": null,
+        "text": "0–30 cm",
+        "coveredShare": 1,
+        "blockers": [
+          "div.ring-label"
+        ]
+      },
+      {
+        "tag": "span",
+        "dataEl": null,
+        "text": "Titik sampel per ha",
+        "coveredShare": 1,
+        "blockers": [
+          "div.ring-label"
+        ]
+      },
+      {
+        "tag": "b",
+        "dataEl": null,
+        "text": "12 titik",
+        "coveredShare": 1,
+        "blockers": [
+          "div.ring-label"
+        ]
+      },
+      {
+        "tag": "span",
+        "dataEl": null,
+        "text": "Terakhir diperbarui",
+        "coveredShare": 1,
+        "blockers": [
+          "div.ring-label"
+        ]
+      },
+      {
+        "tag": "b",
+        "dataEl": null,
+        "text": "3 hari lalu",
+        "coveredShare": 1,
+        "blockers": [
+          "div.ring-label"
+        ]
+      }
+    ],
+    "clipped": [],
+    "total": 8
+  },
+  "N3": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "N4": {
+    "belowFold": [
+      {
+        "tag": "svg",
+        "dataEl": null,
+        "top": 414,
+        "bottom": 954,
+        "kind": "terpotong lipatan",
+        "text": ""
+      }
+    ],
+    "occluded": [],
+    "clipped": [],
+    "total": 1
+  },
+  "N5": {
+    "belowFold": [
+      {
+        "tag": "svg",
+        "dataEl": null,
+        "top": -72,
+        "bottom": 972,
+        "kind": "terpotong lipatan",
+        "text": ""
+      }
+    ],
+    "occluded": [],
+    "clipped": [],
+    "total": 1
+  },
+  "X1": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "X2": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "X3": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "R2": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "R3": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "D2-oracle": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "B3-struct": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "v1": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "generik": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  }
+}

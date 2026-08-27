@@ -1,0 +1,20 @@
+{
+ "_apa": "kuitansi board buta PADAT-01 — sengaja TANPA pemetaan kode ke versi",
+ "_benih": "PADAT-01-blind-20260813",
+ "jumlah_kartu": 5,
+ "kode_urut_tampil": [
+  "S01",
+  "S02",
+  "S03",
+  "S04",
+  "S05"
+ ],
+ "ada_satu_pasangan_ulangan": true,
+ "syarat_jarak_terpenuhi": true,
+ "jarak_minimum_disyaratkan": 2,
+ "putaran_pengacakan": 1,
+ "protocol_sha256": "0b4ba1d96ae10b19c4b3231d6cc77b81d023a81454fb9b39225a660c9410440d",
+ "brief_sha256": "c2bb88aa98176a150ad84b827946c479f0e383c12b54ba8f0314bb0636b6f576",
+ "board_sha256": "fd3fc8477a0d7378136d60defcf05df03eaaf7acc747929b21bb5a7d7ea0979d",
+ "_catatan": "Kode mana yang berpasangan DISENGAJA tidak ada di berkas ini dan hanya ada di blind-key.json. Menyebutkannya di kuitansi publik akan memberi tahu penilai dua kartu mana yang identik, dan itu menghancurkan justru lantai derau yang hendak diukur. Jarak sebenarnya juga ditahan; yang dilaporkan hanya bahwa syaratnya terpenuhi."
+}

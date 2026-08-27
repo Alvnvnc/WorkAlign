@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "locked_on": "2026-08-11",
+  "note": "Tiga aturan penurunan baru, dinyatakan UMUM per kelas relasi. Dikunci sebelum satu baris deriver ditulis dan sebelum satu angka hasil terlihat. Ketiganya lahir dari titik buta yang COLOR-04 temukan DAN BERI NAMA SETELAH MELIHAT HASIL — itu bias yang nyata, dan pagarnya ada dua: (1) aturan ditulis per kelas relasi, tanpa satu pun pengecualian per peran atau per elemen; (2) aturan diuji juga pada halaman kedua yang belum pernah diturunkan.",
+
+  "inherits_all_rules_from": {
+    "file": "experiments/COLOR-04/protocol.md",
+    "section": "Dua penurunan yang saling memeriksa",
+    "kinds": ["text", "border", "outline", "graphic", "containment", "sibling"],
+    "policy_file": "experiments/COLOR-04/pair-policy.json",
+    "enforcement": "derive-graph2.js WAJIB mereproduksi seluruh pasangan COLOR-04 pada specimen COLOR-03 secara persis. Aturan baru hanya boleh MENAMBAH. Deriver gagal keras bila satu pasangan lama hilang atau berubah warna."
+  },
+
+  "new_rules": [
+
+    {
+      "id": "containment_flush",
+      "blind_spot_it_closes": "sebuah kotak yang rata dengan tepi induknya bersebelahan secara VISUAL dengan kakeknya; aturan containment COLOR-04 hanya menghubungkannya ke nenek moyang terdekat yang mengecat (ditemukan penurunan piksel, R4)",
+      "relation": "spasial",
+      "general_statement": "Untuk kotak B yang mengecat latarnya sendiri, dengan rantai nenek moyang yang mengecat A1 (terdekat), A2, A3, ...: untuk tiap sisi s dari {atas, kanan, bawah, kiri}, bila tepi border-box B pada sisi s berimpit dengan tepi border-box Ai pada sisi s dalam toleransi `instrument.flush_epsilon_px`, maka Ai tidak menyisakan bidang catnya sendiri di seberang B pada sisi itu, sehingga B bersebelahan juga dengan A(i+1) sepanjang sisi s. Penelusuran diteruskan ke luar selama syarat berimpit masih terpenuhi, sampai kedalaman `instrument.ancestor_walk_maximum`.",
+      "kind_emitted": "containment",
+      "binding": false,
+      "binding_basis": "SAMA seperti containment biasa: tidak ada tuntutan normatif untuk dua bidang bersarang. Aturan ini menambah KELENGKAPAN graph, bukan kegagalan. Memberinya status mengikat akan menyelundupkan kelas mengikat baru lewat pintu belakang aturan penurunan, dan itu dilarang.",
+      "diagnostic_measure": "lightness_separation",
+      "diagnostic_reference_key": "engineering.depth_separation_minimum_L",
+      "known_limit": "Aturan ini memakai keberimpitan TEPI, bukan visibilitas per piksel. Sebuah kotak yang tepinya berimpit tetapi tertutup saudara lain di depannya akan tetap menghasilkan pasangan. Penurunan piksel adalah pemeriksa silangnya; ketidaksepakatan dilaporkan sebagai angka."
+    },
+
+    {
+      "id": "text_flow",
+      "blind_spot_it_closes": "dua warna teks dalam satu aliran (`link` lawan `text-primary`); bukan adjacency spasial, jadi kedua penurunan COLOR-04 buta terhadapnya",
+      "relation": "keterbedaan, bukan spasial",
+      "general_statement": "Untuk sebuah blok B yang mengandung inline flow, dan sebuah elemen inline I di dalam B: bila `color(I)` berbeda dari warna teks aliran sekitarnya di dalam B, pasangan (warna I, warna teks sekitar) dicatat sebagai pasangan jenis `text_flow`. Warna teks sekitar didefinisikan sebagai `color` dari B sendiri, dibaca dari computed style.",
+      "kind_emitted": "text_flow",
+      "binding": "only_when_colour_only_link",
+      "binding_condition": {
+        "note": "Ditulis per kelas relasi dan dihitung dari DOM, tidak dilabeli tangan dan tidak per peran.",
+        "requires_all": [
+          "I adalah `a` dengan atribut `href` — G183 bicara tentang TAUTAN, bukan tentang sembarang dua warna teks; melebarkannya ke sembarang inline akan mengulangi persis kesalahan yang K1 COLOR-04 tangkap (menuntut kontras di tempat yang tidak menuntutnya)",
+          "TIDAK ADA isyarat non-warna terhadap teks sekitarnya"
+        ],
+        "non_colour_cue_is_any_of": [
+          "text-decoration-line berbeda (mis. underline pada I, none pada B)",
+          "font-weight berbeda >= instrument.text_flow_weight_cue_minimum_delta",
+          "font-size berbeda",
+          "font-style berbeda",
+          "font-family berbeda"
+        ],
+        "threshold_key": "wcag.colour_only_distinction_minimum",
+        "basis": "WCAG teknik G183 — bila tautan di dalam blok teks dibedakan dari teks sekitarnya HANYA lewat warna, warna itu wajib mencapai 3:1 terhadap teks sekitarnya, DI SAMPING tetap memenuhi 1.4.3 terhadap latarnya (pasangan yang terakhir itu sudah ditangkap aturan `text` dan tidak dihitung dua kali)"
+      },
+      "when_not_binding": "dicatat sebagai diagnostic dengan alasan isyarat yang ditemukan dituliskan penuh, supaya pembaca bisa menilai sendiri apakah isyarat itu memadai",
+      "declared_sensitivity": "Pilihan 'selisih bobot dihitung sebagai isyarat non-warna' menentukan pasangan mana yang mengikat. Jumlah pasangan yang BERBALIK status bila selisih bobot TIDAK dihitung sebagai isyarat WAJIB dilaporkan berdampingan dengan angka utama.",
+      "out_of_scope": "G183 juga menuntut isyarat non-warna saat hover/focus. Itu tidak dapat diturunkan dari satu render statis dan TIDAK diklaim diuji."
+    },
+
+    {
+      "id": "mark_set",
+      "blind_spot_it_closes": "dua penanda yang harus saling berbeda (seri data); juga bukan adjacency spasial",
+      "relation": "keterbedaan, bukan spasial",
+      "general_statement": "Dua elemen berada dalam satu MARK SET bila keduanya bersaudara di bawah induk yang sama, tanda tangan (tag + daftar kelas) keduanya identik, teks/label aksesibel keduanya BERBEDA, dan masing-masing mengecat satu bidang warna sendiri (latar, atau `fill`/`stroke` SVG). Setiap pasangan tak berurut dari warna penanda anggota satu mark set dicatat sebagai pasangan jenis `mark_set`.",
+      "kind_emitted": "mark_set",
+      "binding": false,
+      "binding_basis": "WCAG 1.4.1 menuntut warna bukan satu-satunya cara menyampaikan informasi, tetapi TIDAK menetapkan rasio kontras antar penanda. Tidak ada dasar standar untuk sebuah ambang di sini. Menjadikannya mengikat berarti menyebut keputusan engineering saya sendiri sebagai kepatuhan — persis yang K1 COLOR-04 tangkap pada 18 pasangan tulisan tangan.",
+      "diagnostic_measure": "oklab_distance",
+      "diagnostic_reference_key": [
+        "engineering.series_pairwise_oklab_normal_minimum",
+        "engineering.series_pairwise_oklab_cvd_minimum"
+      ],
+      "companion_check": "Ada/tidaknya isyarat non-warna antar anggota mark set (pola garis `stroke-dasharray`, bentuk, label langsung) DIHITUNG dan dilaporkan, karena itulah yang 1.4.1 benar-benar tuntut. Ia dilaporkan sebagai fakta terukur, bukan sebagai lulus/gagal."
+    }
+  ],
+
+  "forbidden": [
+    "Menambah, membuang, atau menyetel aturan setelah satu angka hasil terlihat.",
+    "Memberi pengecualian per peran atau per elemen pada aturan mana pun.",
+    "Mengubah status mengikat sebuah jenis setelah melihat lengan mana yang gagal.",
+    "Menyunting berkas apa pun di COLOR-01/, COLOR-02/, COLOR-03/, COLOR-04/, TASTE-01/, REF-01/, tools/."
+  ]
+}

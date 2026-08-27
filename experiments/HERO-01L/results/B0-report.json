@@ -1,0 +1,270 @@
+{
+  "elements": {
+    "eyebrow": {
+      "present": true,
+      "textMatch": true,
+      "geometry": {
+        "x": {
+          "expected": 613,
+          "got": 613,
+          "delta": 0
+        },
+        "y": {
+          "expected": 163,
+          "got": 164,
+          "delta": 1
+        },
+        "width": {
+          "expected": 214,
+          "got": 214,
+          "delta": 0
+        },
+        "height": {
+          "expected": 34,
+          "got": 34,
+          "delta": 0
+        }
+      },
+      "styles": {
+        "fontSize": "MATCH",
+        "fontWeight": {
+          "expected": "500",
+          "got": "400"
+        },
+        "lineHeight": "MATCH",
+        "color": {
+          "expected": "rgb(71, 85, 105)",
+          "got": "rgb(0, 0, 0)"
+        },
+        "backgroundColor": {
+          "expected": "rgba(255, 255, 255, 0.7)",
+          "got": "rgb(255, 255, 255)"
+        },
+        "borderRadius": "MATCH"
+      }
+    },
+    "heading": {
+      "present": true,
+      "textMatch": true,
+      "geometry": {
+        "x": {
+          "expected": 387,
+          "got": 384,
+          "delta": -3
+        },
+        "y": {
+          "expected": 221,
+          "got": 230,
+          "delta": 9
+        },
+        "width": {
+          "expected": 665,
+          "got": 672,
+          "delta": 7
+        },
+        "height": {
+          "expected": 136,
+          "got": 204,
+          "delta": 68
+        }
+      },
+      "styles": {
+        "fontSize": "MATCH",
+        "fontWeight": "MATCH",
+        "lineHeight": "MATCH",
+        "color": "MATCH",
+        "backgroundColor": "MATCH",
+        "borderRadius": "MATCH"
+      }
+    },
+    "description": {
+      "present": true,
+      "textMatch": true,
+      "geometry": {
+        "x": {
+          "expected": 410,
+          "got": 400,
+          "delta": -10
+        },
+        "y": {
+          "expected": 377,
+          "got": 450,
+          "delta": 73
+        },
+        "width": {
+          "expected": 620,
+          "got": 640,
+          "delta": 20
+        },
+        "height": {
+          "expected": 56,
+          "got": 56,
+          "delta": 0
+        }
+      },
+      "styles": {
+        "fontSize": "MATCH",
+        "fontWeight": "MATCH",
+        "lineHeight": "MATCH",
+        "color": "MATCH",
+        "backgroundColor": "MATCH",
+        "borderRadius": "MATCH"
+      }
+    },
+    "button-group": {
+      "present": true,
+      "textMatch": true,
+      "geometry": {
+        "x": {
+          "expected": 586,
+          "got": 587,
+          "delta": 1
+        },
+        "y": {
+          "expected": 465,
+          "got": 538,
+          "delta": 73
+        },
+        "width": {
+          "expected": 268,
+          "got": 266,
+          "delta": -2
+        },
+        "height": {
+          "expected": 48,
+          "got": 48,
+          "delta": 0
+        }
+      },
+      "styles": {
+        "fontSize": "MATCH",
+        "fontWeight": "MATCH",
+        "lineHeight": {
+          "expected": "normal",
+          "got": "24px"
+        },
+        "color": "MATCH",
+        "backgroundColor": "MATCH",
+        "borderRadius": "MATCH"
+      }
+    },
+    "primary-cta": {
+      "present": true,
+      "textMatch": true,
+      "geometry": {
+        "x": {
+          "expected": 586,
+          "got": 587,
+          "delta": 1
+        },
+        "y": {
+          "expected": 465,
+          "got": 538,
+          "delta": 73
+        },
+        "width": {
+          "expected": 122,
+          "got": 120,
+          "delta": -2
+        },
+        "height": {
+          "expected": 48,
+          "got": 48,
+          "delta": 0
+        }
+      },
+      "styles": {
+        "fontSize": "MATCH",
+        "fontWeight": "MATCH",
+        "lineHeight": "MATCH",
+        "color": "MATCH",
+        "backgroundColor": "MATCH",
+        "borderRadius": {
+          "expected": "10px",
+          "got": "12px"
+        }
+      }
+    },
+    "secondary-cta": {
+      "present": true,
+      "textMatch": true,
+      "geometry": {
+        "x": {
+          "expected": 720,
+          "got": 719,
+          "delta": -1
+        },
+        "y": {
+          "expected": 465,
+          "got": 538,
+          "delta": 73
+        },
+        "width": {
+          "expected": 134,
+          "got": 134,
+          "delta": 0
+        },
+        "height": {
+          "expected": 48,
+          "got": 48,
+          "delta": 0
+        }
+      },
+      "styles": {
+        "fontSize": "MATCH",
+        "fontWeight": "MATCH",
+        "lineHeight": "MATCH",
+        "color": "MATCH",
+        "backgroundColor": "MATCH",
+        "borderRadius": {
+          "expected": "10px",
+          "got": "12px"
+        }
+      }
+    },
+    "metadata": {
+      "present": true,
+      "textMatch": true,
+      "geometry": {
+        "x": {
+          "expected": 583,
+          "got": 583,
+          "delta": 0
+        },
+        "y": {
+          "expected": 537,
+          "got": 610,
+          "delta": 73
+        },
+        "width": {
+          "expected": 275,
+          "got": 275,
+          "delta": 0
+        },
+        "height": {
+          "expected": 20,
+          "got": 20,
+          "delta": 0
+        }
+      },
+      "styles": {
+        "fontSize": "MATCH",
+        "fontWeight": "MATCH",
+        "lineHeight": "MATCH",
+        "color": "MATCH",
+        "backgroundColor": "MATCH",
+        "borderRadius": "MATCH"
+      }
+    }
+  },
+  "summary": {
+    "elementCompleteness": "7/7",
+    "textAccuracy": "7/7",
+    "styleAccuracy": "36/42 (86%)",
+    "geometry": {
+      "meanAbsDelta": 17.5,
+      "maxAbsDelta": 73
+    },
+    "horizontalOverflow": false
+  }
+}

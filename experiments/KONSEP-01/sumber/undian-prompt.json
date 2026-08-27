@@ -1,0 +1,82 @@
+{
+ "_apa": "Undian prompt kontrol lengan P (protocol.md §3a)",
+ "_sumber": "github.com/mubbashirdevsite/3d-hero-prompts · data/prompts.json",
+ "_sumber_sha256": "75bef08b030473c3878891e8b14233f3be0f58cae47cd8080641b2d05f012c30",
+ "_tanggal_unduh": "2026-08-21",
+ "_protocol_sha256": "cfe0a8c86a7b6069edfa3412d3783dcf73baa71849787e70bbf7a8f31bfdf2fc",
+ "_benih_rumus": "sha256(\"KONSEP-01|P|\" + sha256(protocol.md))",
+ "_benih": "e19f283cc1643a910796a45a0ff5ddb650f5a6a2cf2c61b6c707f681d320b3b1",
+ "dikecualikan": [
+  {
+   "id": 8,
+   "title": "Embed a Spline 3D scene",
+   "alasan": "butuh aset/layanan pihak ketiga yang di-host di luar"
+  }
+ ],
+ "kandidat": [
+  {
+   "id": 1,
+   "title": "Floating particle galaxy",
+   "tagLabel": "Three.js"
+  },
+  {
+   "id": 2,
+   "title": "Morphing blob geometry",
+   "tagLabel": "Three.js"
+  },
+  {
+   "id": 3,
+   "title": "Scroll-driven 3D tunnel",
+   "tagLabel": "Three.js"
+  },
+  {
+   "id": 4,
+   "title": "CSS perspective card stack",
+   "tagLabel": "CSS 3D"
+  },
+  {
+   "id": 5,
+   "title": "3D text extrusion hero",
+   "tagLabel": "CSS 3D"
+  },
+  {
+   "id": 6,
+   "title": "Interactive fluid simulation",
+   "tagLabel": "Canvas 2D"
+  },
+  {
+   "id": 7,
+   "title": "Generative wave landscape",
+   "tagLabel": "Canvas 2D"
+  },
+  {
+   "id": 9,
+   "title": "GSAP ScrollTrigger 3D reveal",
+   "tagLabel": "GSAP"
+  },
+  {
+   "id": 10,
+   "title": "Holographic product display",
+   "tagLabel": "Three.js"
+  },
+  {
+   "id": 11,
+   "title": "Infinite 3D logo cube",
+   "tagLabel": "CSS 3D"
+  },
+  {
+   "id": 12,
+   "title": "Matrix rain with custom glyphs",
+   "tagLabel": "Canvas 2D"
+  }
+ ],
+ "indeks_terpilih": 8,
+ "terpilih": {
+  "id": 10,
+  "tag": "tag-three",
+  "tagLabel": "Three.js",
+  "title": "Holographic product display",
+  "desc": "A rotating 3D object with a holographic shader, grid lines, and scan animation.",
+  "prompt": "Build a Three.js holographic product-display hero:\n- Load a GLB model (or use a TorusKnotGeometry as placeholder)\n- Custom ShaderMaterial with:\n    • Fresnel edge glow (rim lighting)\n    • Horizontal scan-line animation moving upward\n    • Grid overlay in UV space\n    • Iridescent colour shift based on view angle\n- Model rotates slowly on Y axis\n- Click/drag to orbit (OrbitControls, damping enabled)\n- Dark background with a faint circular ground shadow\n- Export as a single HTML file with CDN imports"
+ }
+}

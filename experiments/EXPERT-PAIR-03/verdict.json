@@ -1,0 +1,13 @@
+{
+ "_apa": "Vonis buta EXPERT-PAIR-03, disimpan SEBELUM blind-key.json dibaca.",
+ "_mentah": "EXPERT-PAIR-03 — 1: authored 1B, kirim sama · 2: authored 2A, kirim 2A · 3: authored 3B, kirim sama · 4: authored 4A, kirim sama",
+ "_penilai": "Alvn",
+ "_tanggal": "2026-08-18",
+ "perbandingan": {
+  "1": { "authored": "1B", "kirim": "sama" },
+  "2": { "authored": "2A", "kirim": "2A" },
+  "3": { "authored": "3B", "kirim": "sama" },
+  "4": { "authored": "4A", "kirim": "sama" }
+ },
+ "_catatan": "Kode kartu belum didekode saat berkas ini ditulis. Pemetaan hanya ada di blind-key.json."
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "phase": "A",
+  "status": "human-verdict-recorded-before-key-open",
+  "judge": "Alvn",
+  "recorded_date": "2026-08-11",
+  "coherence_ranking": [
+    "R02",
+    "R04",
+    "R03",
+    "R01"
+  ],
+  "readability_hierarchy_ranking": [
+    "R02",
+    "R04",
+    "R03",
+    "R01"
+  ],
+  "source_statement": "R02 paling bagus, lalu R04, R03, dan R01 terburuk; urutan sama untuk koherensi dan readability/hierarki",
+  "aggregate_score": null
+}

@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgb(243, 240, 233)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, terukur dan bisa dipercaya. Sensor tanah dan citra satelit m"
+  },
+  "container": {
+    "box": {
+      "x": 96,
+      "y": 36,
+      "width": 1248,
+      "height": 828
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, terukur dan bisa dipercaya. Sensor tanah dan citra satelit m"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 96,
+      "y": 171,
+      "width": 660,
+      "height": 16
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(176, 74, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(176, 74, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH"
+  },
+  "heading": {
+    "box": {
+      "x": 96,
+      "y": 205,
+      "width": 660,
+      "height": 168
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "700",
+      "lineHeight": "56.16px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah kebun rakyat, terukur dan bisa dipercaya."
+  },
+  "description": {
+    "box": {
+      "x": 96,
+      "y": 398,
+      "width": 420,
+      "height": 105
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "Sensor tanah dan citra satelit mengukur simpanan karbon di kebun rakyat secara berkala, menghasilkan data yang dapat div"
+  },
+  "button-group": {
+    "box": {
+      "x": 96,
+      "y": 533,
+      "width": 660,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Mulai Pemantauan Lihat Cara Kerja"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 96,
+      "y": 534,
+      "width": 212,
+      "height": 56
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(176, 74, 30)",
+      "borderRadius": "999px",
+      "border": "0px none rgb(243, 240, 233)",
+      "textAlign": "start"
+    },
+    "text": "Mulai Pemantauan"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 326,
+      "y": 533,
+      "width": 192,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(28, 35, 30, 0.35)",
+      "textAlign": "start"
+    },
+    "text": "Lihat Cara Kerja"
+  },
+  "metadata": {
+    "box": {
+      "x": 96,
+      "y": 645,
+      "width": 660,
+      "height": 83
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "14.200 HA KEBUN RAKYAT TERPANTAU ±0,4 TCO₂E/HA PRESISI PENGUKURAN 98% AKURASI TERVERIFIKASI PIHAK KETIGA"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

@@ -1,0 +1,1083 @@
+{
+  "schema_version": 1,
+  "phase": "arm-g-frozen-before-holdout",
+  "command": "node experiments/COLOR-05/solve-a.js",
+  "solver_sha256": "6f8c0d8bd2947b00013f8309a07f2ab8fcc8a377f0bd0b2df6fce48d3ee7f515",
+  "inputs": [
+    {
+      "file": "experiments/COLOR-05/pre-run-lock.json",
+      "sha256": "43f9dab7ba3defc076807979ed7c9116891be66d9062389af8a02ef711790d49"
+    },
+    {
+      "file": "experiments/COLOR-05/graph-a.json",
+      "sha256": "1619e907802fb820692b347cae999349f9efe7fec7729ac0229240e19a234494"
+    },
+    {
+      "file": "experiments/COLOR-03/system.json",
+      "sha256": "75326bc42870304d5575b8ccc7c4d3a2c45cbc2acf2c5e9ee186ec9e54638ff5"
+    },
+    {
+      "file": "experiments/COLOR-03/role-spec-v1-resolved.json",
+      "sha256": "21d180c6b41677203391da5ae043ed923647863edfbc292270a600ac65005eb6"
+    },
+    {
+      "file": "experiments/COLOR-03/arm-b.css",
+      "sha256": "976b5fe3dc6df7ee7ddaceade1adf2e94ab8cf72bac439553d8bfc5e7570561c"
+    },
+    {
+      "file": "experiments/COLOR-03/thresholds.json",
+      "sha256": "4c3a3991f1d7272768d27e1ada3c759410dd73a820fa532558e12c7cbac995f9"
+    }
+  ],
+  "graph_a_sha256": "1619e907802fb820692b347cae999349f9efe7fec7729ac0229240e19a234494",
+  "arm_g_sha256": "ba97f270368fa9de6cb400b5bcfcceff7637d95c64da78679bad2b7ff7ae55ed",
+  "solver_accessed_only_allowlisted_inputs": true,
+  "normalized_training_constraints": 31,
+  "roles": [
+    {
+      "role": "text-primary",
+      "family": "neutral",
+      "baseline": "#2c343c",
+      "selected_step": 11,
+      "selected_hex": "#2c343c",
+      "constraint_count": 9,
+      "unsolved": false,
+      "objective": {
+        "failed_constraints": 0,
+        "summed_normalized_deficit": 0,
+        "required_distinct_collisions": 0,
+        "oklab_distance_from_baseline": 0,
+        "ramp_step": 11
+      },
+      "constraints": [
+        {
+          "key": "text|canvas|text-primary",
+          "kind": "text",
+          "endpoint": "text-primary",
+          "against": "canvas",
+          "threshold_key": "wcag.text_large_minimum",
+          "threshold": 3,
+          "against_hex": "#fbf1dc",
+          "value": 11.251563577482,
+          "passed": true,
+          "normalized_deficit": 0
+        },
+        {
+          "key": "text|code-surface|text-primary",
+          "kind": "text",
+          "endpoint": "text-primary",
+          "against": "code-surface",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#c7c1b4",
+          "value": 7.042491286764,
+          "passed": true,
+          "normalized_deficit": 0
+        },
+        {
+          "key": "text|plot-bg|text-primary",
+          "kind": "text",
+          "endpoint": "text-primary",
+          "against": "plot-bg",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#fffaee",
+          "value": 12.119246989162,
+          "passed": true,
+          "normalized_deficit": 0
+        },
+        {
+          "key": "text|row-selected|text-primary",
+          "kind": "text",
+          "endpoint": "text-primary",
+          "against": "row-selected",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#fff8f7",
+          "value": 12.035803590497,
+          "passed": true,
+          "normalized_deficit": 0
+        },
+        {
+          "key": "text|row-zebra|text-primary",
+          "kind": "text",
+          "endpoint": "text-primary",
+          "against": "row-zebra",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#ded7c6",
+          "value": 8.801434255601,
+          "passed": true,
+          "normalized_deficit": 0
+        },
+        {
+          "key": "text|surface-high|text-primary",
+          "kind": "text",
+          "endpoint": "text-primary",
+          "against": "surface-high",
+          "threshold_key": "wcag.text_large_minimum",
+          "threshold": 3,
+          "against_hex": "#fffaee",
+          "value": 12.119246989162,
+          "passed": true,
+          "normalized_deficit": 0
+        },
+        {
+          "key": "text|surface-low|text-primary",
+          "kind": "text",
+          "endpoint": "text-primary",
+          "against": "surface-low",
+          "threshold_key": "wcag.text_large_minimum",
+          "threshold": 3,
+          "against_hex": "#ded7c6",
+          "value": 8.801434255601,
+          "passed": true,
+          "normalized_deficit": 0
+        },
+        {
+          "key": "text|surface|text-primary",
+          "kind": "text",
+          "endpoint": "text-primary",
+          "against": "surface",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#ece4d1",
+          "value": 9.969477299175,
+          "passed": true,
+          "normalized_deficit": 0
+        },
+        {
+          "key": "text|table-header|text-primary",
+          "kind": "text",
+          "endpoint": "text-primary",
+          "against": "table-header",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#c7c1b4",
+          "value": 7.042491286764,
+          "passed": true,
+          "normalized_deficit": 0
+        }
+      ]
+    },
+    {
+      "role": "text-secondary",
+      "family": "neutral",
+      "baseline": "#5a5e61",
+      "selected_step": 12,
+      "selected_hex": "#050e1a",
+      "constraint_count": 7,
+      "unsolved": false,
+      "objective": {
+        "failed_constraints": 0,
+        "summed_normalized_deficit": 0,
+        "required_distinct_collisions": 0,
+        "oklab_distance_from_baseline": 0.318797738887,
+        "ramp_step": 12
+      },
+      "constraints": [
+        {
+          "key": "text|canvas|text-secondary",
+          "kind": "text",
+          "endpoint": "text-secondary",
+          "against": "canvas",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#fbf1dc",
+          "value": 17.264060893271,
+          "passed": true,
+          "normalized_deficit": 0
+        },
+        {
+          "key": "text|row-selected|text-secondary",
+          "kind": "text",
+          "endpoint": "text-secondary",
+          "against": "row-selected",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#fff8f7",
+          "value": 18.467375192336,
+          "passed": true,
+          "normalized_deficit": 0
+        },
+        {
+          "key": "text|row-zebra|text-secondary",
+          "kind": "text",
+          "endpoint": "text-secondary",
+          "against": "row-zebra",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#ded7c6",
+          "value": 13.504656120943,
+          "passed": true,
+          "normalized_deficit": 0
+        },
+        {
+          "key": "text|surface-high|text-secondary",
+          "kind": "text",
+          "endpoint": "text-secondary",
+          "against": "surface-high",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#fffaee",
+          "value": 18.595408234657,
+          "passed": true,
+          "normalized_deficit": 0
+        },
+        {
+          "key": "text|surface-low|text-secondary",
+          "kind": "text",
+          "endpoint": "text-secondary",
+          "against": "surface-low",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#ded7c6",
+          "value": 13.504656120943,
+          "passed": true,
+          "normalized_deficit": 0
+        },
+        {
+          "key": "text|surface|text-secondary",
+          "kind": "text",
+          "endpoint": "text-secondary",
+          "against": "surface",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#ece4d1",
+          "value": 15.296866251682,
+          "passed": true,
+          "normalized_deficit": 0
+        },
+        {
+          "key": "text|table-header|text-secondary",
+          "kind": "text",
+          "endpoint": "text-secondary",
+          "against": "table-header",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#c7c1b4",
+          "value": 10.805786909327,
+          "passed": true,
+          "normalized_deficit": 0
+        }
+      ]
+    },
+    {
+      "role": "text-on-action",
+      "family": "neutral",
+      "baseline": "#050e1a",
+      "selected_step": 1,
+      "selected_hex": "#fffaee",
+      "constraint_count": 4,
+      "unsolved": true,
+      "objective": {
+        "failed_constraints": 1,
+        "summed_normalized_deficit": 0.132808038664,
+        "required_distinct_collisions": 0,
+        "oklab_distance_from_baseline": 0.825566588002,
+        "ramp_step": 1
+      },
+      "constraints": [
+        {
+          "key": "text|action-hover|text-on-action",
+          "kind": "text",
+          "endpoint": "text-on-action",
+          "against": "action-hover",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#c73202",
+          "value": 5.188687039755,
+          "passed": true,
+          "normalized_deficit": 0
+        },
+        {
+          "key": "text|action-pressed|text-on-action",
+          "kind": "text",
+          "endpoint": "text-on-action",
+          "against": "action-pressed",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#a72800",
+          "value": 6.842038875728,
+          "passed": true,
+          "normalized_deficit": 0
+        },
+        {
+          "key": "text|action-rest|text-on-action",
+          "kind": "text",
+          "endpoint": "text-on-action",
+          "against": "action-rest",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#dc4e2a",
+          "value": 3.90236382601,
+          "passed": false,
+          "normalized_deficit": 0.132808038664
+        },
+        {
+          "key": "text|avatar-chip|text-on-action",
+          "kind": "text",
+          "endpoint": "text-on-action",
+          "against": "avatar-chip",
+          "threshold_key": "wcag.text_large_minimum",
+          "threshold": 3,
+          "against_hex": "#856ae9",
+          "value": 3.850752862142,
+          "passed": true,
+          "normalized_deficit": 0
+        }
+      ]
+    },
+    {
+      "role": "success-text",
+      "family": "success",
+      "baseline": "#00712a",
+      "selected_step": 10,
+      "selected_hex": "#00712a",
+      "constraint_count": 1,
+      "unsolved": false,
+      "objective": {
+        "failed_constraints": 0,
+        "summed_normalized_deficit": 0,
+        "required_distinct_collisions": 0,
+        "oklab_distance_from_baseline": 0,
+        "ramp_step": 10
+      },
+      "constraints": [
+        {
+          "key": "text|success-surface|success-text",
+          "kind": "text",
+          "endpoint": "success-text",
+          "against": "success-surface",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#e0fae2",
+          "value": 5.578555769792,
+          "passed": true,
+          "normalized_deficit": 0
+        }
+      ]
+    },
+    {
+      "role": "warning-text",
+      "family": "warning",
+      "baseline": "#795700",
+      "selected_step": 10,
+      "selected_hex": "#795700",
+      "constraint_count": 1,
+      "unsolved": false,
+      "objective": {
+        "failed_constraints": 0,
+        "summed_normalized_deficit": 0,
+        "required_distinct_collisions": 0,
+        "oklab_distance_from_baseline": 0,
+        "ramp_step": 10
+      },
+      "constraints": [
+        {
+          "key": "text|warning-surface|warning-text",
+          "kind": "text",
+          "endpoint": "warning-text",
+          "against": "warning-surface",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#fff0d6",
+          "value": 5.883334087,
+          "passed": true,
+          "normalized_deficit": 0
+        }
+      ]
+    },
+    {
+      "role": "danger-text",
+      "family": "danger",
+      "baseline": "#c62952",
+      "selected_step": 9,
+      "selected_hex": "#c62952",
+      "constraint_count": 1,
+      "unsolved": false,
+      "objective": {
+        "failed_constraints": 0,
+        "summed_normalized_deficit": 0,
+        "required_distinct_collisions": 0,
+        "oklab_distance_from_baseline": 0,
+        "ramp_step": 9
+      },
+      "constraints": [
+        {
+          "key": "text|danger-surface|danger-text",
+          "kind": "text",
+          "endpoint": "danger-text",
+          "against": "danger-surface",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#ffedee",
+          "value": 4.843612285299,
+          "passed": true,
+          "normalized_deficit": 0
+        }
+      ]
+    },
+    {
+      "role": "link",
+      "family": "primary",
+      "baseline": "#a72800",
+      "selected_step": 10,
+      "selected_hex": "#a72800",
+      "constraint_count": 1,
+      "unsolved": false,
+      "objective": {
+        "failed_constraints": 0,
+        "summed_normalized_deficit": 0,
+        "required_distinct_collisions": 0,
+        "oklab_distance_from_baseline": 0,
+        "ramp_step": 10
+      },
+      "constraints": [
+        {
+          "key": "text|link|surface",
+          "kind": "text",
+          "endpoint": "link",
+          "against": "surface",
+          "threshold_key": "wcag.text_normal_minimum",
+          "threshold": 4.5,
+          "against_hex": "#ece4d1",
+          "value": 5.628365467974,
+          "passed": true,
+          "normalized_deficit": 0
+        }
+      ]
+    },
+    {
+      "role": "border-subtle",
+      "family": "neutral",
+      "baseline": "#c7c1b4",
+      "selected_step": 5,
+      "selected_hex": "#c7c1b4",
+      "constraint_count": 0,
+      "unsolved": false,
+      "objective": {
+        "failed_constraints": 0,
+        "summed_normalized_deficit": 0,
+        "required_distinct_collisions": 0,
+        "oklab_distance_from_baseline": 0,
+        "ramp_step": 5
+      },
+      "constraints": []
+    },
+    {
+      "role": "border-strong",
+      "family": "neutral",
+      "baseline": "#6e7171",
+      "selected_step": 9,
+      "selected_hex": "#6e7171",
+      "constraint_count": 2,
+      "unsolved": false,
+      "objective": {
+        "failed_constraints": 0,
+        "summed_normalized_deficit": 0,
+        "required_distinct_collisions": 0,
+        "oklab_distance_from_baseline": 0,
+        "ramp_step": 9
+      },
+      "constraints": [
+        {
+          "key": "border|border-strong|surface",
+          "kind": "border",
+          "endpoint": "border-strong",
+          "against": "surface",
+          "threshold_key": "wcag.non_text_minimum",
+          "threshold": 3,
+          "against_hex": "#ece4d1",
+          "value": 3.88990733613,
+          "passed": true,
+          "normalized_deficit": 0
+        },
+        {
+          "key": "border|border-strong|surface-high",
+          "kind": "border",
+          "endpoint": "border-strong",
+          "against": "surface-high",
+          "threshold_key": "wcag.non_text_minimum",
+          "threshold": 3,
+          "against_hex": "#fffaee",
+          "value": 4.728708071326,
+          "passed": true,
+          "normalized_deficit": 0
+        }
+      ]
+    },
+    {
+      "role": "focus",
+      "family": "counterpoint",
+      "baseline": "#856ae9",
+      "selected_step": 11,
+      "selected_hex": "#380982",
+      "constraint_count": 2,
+      "unsolved": false,
+      "objective": {
+        "failed_constraints": 0,
+        "summed_normalized_deficit": 0,
+        "required_distinct_collisions": 0,
+        "oklab_distance_from_baseline": 0.292722799141,
+        "ramp_step": 11
+      },
+      "constraints": [
+        {
+          "key": "outline|action-rest|focus",
+          "kind": "outline",
+          "endpoint": "focus",
+          "against": "action-rest",
+          "threshold_key": "wcag.non_text_minimum",
+          "threshold": 3,
+          "against_hex": "#dc4e2a",
+          "value": 3.377635128374,
+          "passed": true,
+          "normalized_deficit": 0
+        },
+        {
+          "key": "outline|focus|surface",
+          "kind": "outline",
+          "endpoint": "focus",
+          "against": "surface",
+          "threshold_key": "wcag.non_text_minimum",
+          "threshold": 3,
+          "against_hex": "#ece4d1",
+          "value": 10.84269502163,
+          "passed": true,
+          "normalized_deficit": 0
+        }
+      ]
+    },
+    {
+      "role": "success-solid",
+      "family": "success",
+      "baseline": "#009f3f",
+      "selected_step": 8,
+      "selected_hex": "#009f3f",
+      "constraint_count": 0,
+      "unsolved": false,
+      "objective": {
+        "failed_constraints": 0,
+        "summed_normalized_deficit": 0,
+        "required_distinct_collisions": 0,
+        "oklab_distance_from_baseline": 0,
+        "ramp_step": 8
+      },
+      "constraints": []
+    },
+    {
+      "role": "warning-solid",
+      "family": "warning",
+      "baseline": "#a97b00",
+      "selected_step": 8,
+      "selected_hex": "#a97b00",
+      "constraint_count": 0,
+      "unsolved": false,
+      "objective": {
+        "failed_constraints": 0,
+        "summed_normalized_deficit": 0,
+        "required_distinct_collisions": 0,
+        "oklab_distance_from_baseline": 0,
+        "ramp_step": 8
+      },
+      "constraints": []
+    },
+    {
+      "role": "danger-solid",
+      "family": "danger",
+      "baseline": "#db4666",
+      "selected_step": 8,
+      "selected_hex": "#db4666",
+      "constraint_count": 0,
+      "unsolved": false,
+      "objective": {
+        "failed_constraints": 0,
+        "summed_normalized_deficit": 0,
+        "required_distinct_collisions": 0,
+        "oklab_distance_from_baseline": 0,
+        "ramp_step": 8
+      },
+      "constraints": []
+    },
+    {
+      "role": "tab-active-indicator",
+      "family": "primary",
+      "baseline": "#dc4e2a",
+      "selected_step": 8,
+      "selected_hex": "#dc4e2a",
+      "constraint_count": 0,
+      "unsolved": false,
+      "objective": {
+        "failed_constraints": 0,
+        "summed_normalized_deficit": 0,
+        "required_distinct_collisions": 0,
+        "oklab_distance_from_baseline": 0,
+        "ramp_step": 8
+      },
+      "constraints": []
+    },
+    {
+      "role": "series-1",
+      "family": "primary",
+      "baseline": "#dc4e2a",
+      "selected_step": 8,
+      "selected_hex": "#dc4e2a",
+      "constraint_count": 1,
+      "unsolved": false,
+      "objective": {
+        "failed_constraints": 0,
+        "summed_normalized_deficit": 0,
+        "required_distinct_collisions": 0,
+        "oklab_distance_from_baseline": 0,
+        "ramp_step": 8
+      },
+      "constraints": [
+        {
+          "key": "graphic_stroke|plot-bg|series-1",
+          "kind": "graphic_stroke",
+          "endpoint": "series-1",
+          "against": "plot-bg",
+          "threshold_key": "wcag.non_text_minimum",
+          "threshold": 3,
+          "against_hex": "#fffaee",
+          "value": 3.90236382601,
+          "passed": true,
+          "normalized_deficit": 0
+        }
+      ]
+    },
+    {
+      "role": "series-2",
+      "family": "counterpoint",
+      "baseline": "#856ae9",
+      "selected_step": 8,
+      "selected_hex": "#856ae9",
+      "constraint_count": 1,
+      "unsolved": false,
+      "objective": {
+        "failed_constraints": 0,
+        "summed_normalized_deficit": 0,
+        "required_distinct_collisions": 0,
+        "oklab_distance_from_baseline": 0,
+        "ramp_step": 8
+      },
+      "constraints": [
+        {
+          "key": "graphic_stroke|plot-bg|series-2",
+          "kind": "graphic_stroke",
+          "endpoint": "series-2",
+          "against": "plot-bg",
+          "threshold_key": "wcag.non_text_minimum",
+          "threshold": 3,
+          "against_hex": "#fffaee",
+          "value": 3.850752862142,
+          "passed": true,
+          "normalized_deficit": 0
+        }
+      ]
+    },
+    {
+      "role": "series-3",
+      "family": "success",
+      "baseline": "#003f14",
+      "selected_step": 11,
+      "selected_hex": "#003f14",
+      "constraint_count": 1,
+      "unsolved": false,
+      "objective": {
+        "failed_constraints": 0,
+        "summed_normalized_deficit": 0,
+        "required_distinct_collisions": 0,
+        "oklab_distance_from_baseline": 0,
+        "ramp_step": 11
+      },
+      "constraints": [
+        {
+          "key": "graphic_stroke|plot-bg|series-3",
+          "kind": "graphic_stroke",
+          "endpoint": "series-3",
+          "against": "plot-bg",
+          "threshold_key": "wcag.non_text_minimum",
+          "threshold": 3,
+          "against_hex": "#fffaee",
+          "value": 11.713906359873,
+          "passed": true,
+          "normalized_deficit": 0
+        }
+      ]
+    }
+  ],
+  "unsolved_roles": [
+    "text-on-action"
+  ],
+  "capacity": {
+    "baseline": {
+      "role_count": 37,
+      "distinct_rgba_declarations": 27,
+      "equivalence_classes": [
+        {
+          "rgba": "0,113,42,1",
+          "roles": [
+            "success-text"
+          ]
+        },
+        {
+          "rgba": "0,159,63,1",
+          "roles": [
+            "success-solid"
+          ]
+        },
+        {
+          "rgba": "0,63,20,1",
+          "roles": [
+            "series-3"
+          ]
+        },
+        {
+          "rgba": "110,113,113,1",
+          "roles": [
+            "border-strong"
+          ]
+        },
+        {
+          "rgba": "121,87,0,1",
+          "roles": [
+            "warning-text"
+          ]
+        },
+        {
+          "rgba": "131,132,129,1",
+          "roles": [
+            "text-disabled"
+          ]
+        },
+        {
+          "rgba": "133,106,233,1",
+          "roles": [
+            "avatar-chip",
+            "focus",
+            "series-2"
+          ]
+        },
+        {
+          "rgba": "167,40,0,1",
+          "roles": [
+            "action-pressed",
+            "link"
+          ]
+        },
+        {
+          "rgba": "169,123,0,1",
+          "roles": [
+            "warning-solid"
+          ]
+        },
+        {
+          "rgba": "176,173,163,1",
+          "roles": [
+            "control-track"
+          ]
+        },
+        {
+          "rgba": "198,41,82,1",
+          "roles": [
+            "danger-text"
+          ]
+        },
+        {
+          "rgba": "199,193,180,1",
+          "roles": [
+            "action-disabled",
+            "border-subtle",
+            "code-surface",
+            "table-header"
+          ]
+        },
+        {
+          "rgba": "199,50,2,1",
+          "roles": [
+            "action-hover"
+          ]
+        },
+        {
+          "rgba": "219,70,102,1",
+          "roles": [
+            "danger-solid"
+          ]
+        },
+        {
+          "rgba": "220,78,42,1",
+          "roles": [
+            "action-rest",
+            "series-1",
+            "tab-active-indicator"
+          ]
+        },
+        {
+          "rgba": "222,215,198,1",
+          "roles": [
+            "row-zebra",
+            "surface-low"
+          ]
+        },
+        {
+          "rgba": "224,250,226,1",
+          "roles": [
+            "success-surface"
+          ]
+        },
+        {
+          "rgba": "236,228,209,1",
+          "roles": [
+            "surface"
+          ]
+        },
+        {
+          "rgba": "251,241,220,1",
+          "roles": [
+            "canvas"
+          ]
+        },
+        {
+          "rgba": "255,237,238,1",
+          "roles": [
+            "danger-surface"
+          ]
+        },
+        {
+          "rgba": "255,240,214,1",
+          "roles": [
+            "warning-surface"
+          ]
+        },
+        {
+          "rgba": "255,248,247,1",
+          "roles": [
+            "row-selected"
+          ]
+        },
+        {
+          "rgba": "255,250,238,1",
+          "roles": [
+            "plot-bg",
+            "surface-high"
+          ]
+        },
+        {
+          "rgba": "44,52,60,1",
+          "roles": [
+            "text-primary"
+          ]
+        },
+        {
+          "rgba": "5,14,26,0.55",
+          "roles": [
+            "scrim"
+          ]
+        },
+        {
+          "rgba": "5,14,26,1",
+          "roles": [
+            "text-on-action"
+          ]
+        },
+        {
+          "rgba": "90,94,97,1",
+          "roles": [
+            "text-secondary"
+          ]
+        }
+      ],
+      "required_distinct_collisions": [],
+      "graph_edge_collisions": []
+    },
+    "g": {
+      "role_count": 37,
+      "distinct_rgba_declarations": 27,
+      "equivalence_classes": [
+        {
+          "rgba": "0,113,42,1",
+          "roles": [
+            "success-text"
+          ]
+        },
+        {
+          "rgba": "0,159,63,1",
+          "roles": [
+            "success-solid"
+          ]
+        },
+        {
+          "rgba": "0,63,20,1",
+          "roles": [
+            "series-3"
+          ]
+        },
+        {
+          "rgba": "110,113,113,1",
+          "roles": [
+            "border-strong"
+          ]
+        },
+        {
+          "rgba": "121,87,0,1",
+          "roles": [
+            "warning-text"
+          ]
+        },
+        {
+          "rgba": "131,132,129,1",
+          "roles": [
+            "text-disabled"
+          ]
+        },
+        {
+          "rgba": "133,106,233,1",
+          "roles": [
+            "avatar-chip",
+            "series-2"
+          ]
+        },
+        {
+          "rgba": "167,40,0,1",
+          "roles": [
+            "action-pressed",
+            "link"
+          ]
+        },
+        {
+          "rgba": "169,123,0,1",
+          "roles": [
+            "warning-solid"
+          ]
+        },
+        {
+          "rgba": "176,173,163,1",
+          "roles": [
+            "control-track"
+          ]
+        },
+        {
+          "rgba": "198,41,82,1",
+          "roles": [
+            "danger-text"
+          ]
+        },
+        {
+          "rgba": "199,193,180,1",
+          "roles": [
+            "action-disabled",
+            "border-subtle",
+            "code-surface",
+            "table-header"
+          ]
+        },
+        {
+          "rgba": "199,50,2,1",
+          "roles": [
+            "action-hover"
+          ]
+        },
+        {
+          "rgba": "219,70,102,1",
+          "roles": [
+            "danger-solid"
+          ]
+        },
+        {
+          "rgba": "220,78,42,1",
+          "roles": [
+            "action-rest",
+            "series-1",
+            "tab-active-indicator"
+          ]
+        },
+        {
+          "rgba": "222,215,198,1",
+          "roles": [
+            "row-zebra",
+            "surface-low"
+          ]
+        },
+        {
+          "rgba": "224,250,226,1",
+          "roles": [
+            "success-surface"
+          ]
+        },
+        {
+          "rgba": "236,228,209,1",
+          "roles": [
+            "surface"
+          ]
+        },
+        {
+          "rgba": "251,241,220,1",
+          "roles": [
+            "canvas"
+          ]
+        },
+        {
+          "rgba": "255,237,238,1",
+          "roles": [
+            "danger-surface"
+          ]
+        },
+        {
+          "rgba": "255,240,214,1",
+          "roles": [
+            "warning-surface"
+          ]
+        },
+        {
+          "rgba": "255,248,247,1",
+          "roles": [
+            "row-selected"
+          ]
+        },
+        {
+          "rgba": "255,250,238,1",
+          "roles": [
+            "plot-bg",
+            "surface-high",
+            "text-on-action"
+          ]
+        },
+        {
+          "rgba": "44,52,60,1",
+          "roles": [
+            "text-primary"
+          ]
+        },
+        {
+          "rgba": "5,14,26,0.55",
+          "roles": [
+            "scrim"
+          ]
+        },
+        {
+          "rgba": "5,14,26,1",
+          "roles": [
+            "text-secondary"
+          ]
+        },
+        {
+          "rgba": "56,9,130,1",
+          "roles": [
+            "focus"
+          ]
+        }
+      ],
+      "required_distinct_collisions": [],
+      "graph_edge_collisions": []
+    },
+    "guards": {
+      "role_count_identical": true,
+      "required_distinct_collisions_not_increased": true,
+      "distinct_rgba_declarations_not_decreased": true
+    }
+  },
+  "aggregate_score": null,
+  "note": "All edge backdrops use baseline arm B tokens, including roles mutable at another endpoint."
+}

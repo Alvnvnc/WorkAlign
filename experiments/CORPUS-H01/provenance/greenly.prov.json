@@ -1,0 +1,32 @@
+{
+  "_note": "Bukti provenans MENTAH. Alat ini tidak memvonis; aturan pelabelan dipraregistrasi terpisah.",
+  "nama": "greenly",
+  "url": "https://greenly.earth/",
+  "finalUrl": "https://greenly.earth/",
+  "galat": null,
+  "ringkasBukti": "KERANGKA-SAJA",
+  "bukti": [
+    {
+      "kelas": "kerangka",
+      "builder": "next",
+      "nilai": "next"
+    }
+  ],
+  "meta": {
+    "generator": null,
+    "title": "Réduisez l'empreinte carbone de votre entreprise - Greenly",
+    "htmlAttrs": [
+      "nonce",
+      "lang"
+    ],
+    "bodyClass": "didomi-popup-open"
+  },
+  "respHeaders": {
+    "server": "cloudflare",
+    "x-powered-by": "Next.js",
+    "status": "200"
+  },
+  "htmlBytes": 570708,
+  "htmlPath": "greenly.html",
+  "dilabeliUlang": true
+}

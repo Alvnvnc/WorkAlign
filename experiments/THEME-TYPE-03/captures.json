@@ -1,0 +1,685 @@
+{
+  "schema_version": 1,
+  "command": "node experiments/THEME-TYPE-03/capture.js",
+  "status": "pass",
+  "selector_open": true,
+  "aggregate_score": null,
+  "inputs_sha256": {
+    "lock": "31a53b066239d8d9e2acbbc13542cfc3e32a89a264a3a205bca90718a29aaf77",
+    "control": "971e08f015ac0ad533fee6bed98a6459caf942dcc8f3b6211aca8925b574a441",
+    "candidate": "79ceeae63ee2e6ba40cab7890fc7f303eb0e9517a7679318d05fc692273e0762",
+    "stylesheet": "4831fa464a4217746db59ccf7843fe65988bd7f4e283aa970674731ab988cf03",
+    "capture": "241f29c1c636e3af4e37d477e0b583e92b542a44c14782497a7d5b172b105753"
+  },
+  "capture_floor": {
+    "control": {
+      "replicate_count": 2,
+      "screenshots_byte_identical": true,
+      "screenshot_sha256": "cf5722e2687e1943fe0ad4ddf7dc410b39cad8ac580b7fcf736e4655d279fd13"
+    },
+    "candidate": {
+      "replicate_count": 2,
+      "screenshots_byte_identical": true,
+      "screenshot_sha256": "34b081bed3ba4c46c46690185af700df1795be0f622e21589cd0ec17ae89135d"
+    }
+  },
+  "chart_geometry_reference": {
+    "projectStart": {
+      "x": 60,
+      "y": 190
+    },
+    "projectEnd": {
+      "x": 588,
+      "y": 74
+    },
+    "baselineStart": {
+      "x": 60,
+      "y": 190
+    },
+    "baselineEnd": {
+      "x": 588,
+      "y": 206
+    },
+    "deltaY": [
+      74,
+      206
+    ],
+    "ciBand": "M60 154 L149 146 L238 127 L327 107 L416 87 L505 71 L588 56 L588 92 L505 111 L416 131 L327 157 L238 185 L149 210 L60 226 Z"
+  },
+  "font_binary_checks": {
+    "C059": {
+      "expected_path": "/usr/share/fonts/gsfonts/C059-Roman.otf",
+      "actual_path": "/usr/share/fonts/gsfonts/C059-Roman.otf",
+      "path_matched": true,
+      "expected_sha256": "e00cc7b88f0cf25ae43f0e48de39d0043fe042b55719a3ac32669ab3369542ec",
+      "actual_sha256": "e00cc7b88f0cf25ae43f0e48de39d0043fe042b55719a3ac32669ab3369542ec",
+      "binary_matched": true
+    },
+    "Adwaita Sans": {
+      "expected_path": "/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf",
+      "actual_path": "/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf",
+      "path_matched": true,
+      "expected_sha256": "8381c33b9a44f066f2b99dba3d416a2342891e28c956a35dfd8d16ee2987e6d4",
+      "actual_sha256": "8381c33b9a44f066f2b99dba3d416a2342891e28c956a35dfd8d16ee2987e6d4",
+      "binary_matched": true
+    },
+    "JetBrains Mono": {
+      "expected_path": "/usr/share/fonts/TTF/JetBrainsMono-Regular.ttf",
+      "actual_path": "/usr/share/fonts/TTF/JetBrainsMono-Regular.ttf",
+      "path_matched": true,
+      "expected_sha256": "a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f",
+      "actual_sha256": "a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f",
+      "binary_matched": true
+    }
+  },
+  "imported_glyph_proof": {
+    "source": "experiments/TYPE-COLOR-02/glyph-receipt.json",
+    "source_sha256": "8f96570120a965dd1ba6ee0699844df45f6df4256381a42418d6a93ad7185094",
+    "noise_floor": "two independent PNG captures per declared and generic stack must be byte-identical",
+    "cases": {
+      "C059": {
+        "different_pixels": 19703,
+        "expectation_passed": true
+      },
+      "Adwaita Sans": {
+        "different_pixels": 17626,
+        "expectation_passed": true
+      },
+      "JetBrains Mono": {
+        "different_pixels": 10235,
+        "expectation_passed": true
+      }
+    }
+  },
+  "candidate_vet": {
+    "_alat": "vet.js",
+    "target": "experiments/THEME-TYPE-03/candidate.html",
+    "waktu": null,
+    "sha256Masukan": "79ceeae63ee2e6ba40cab7890fc7f303eb0e9517a7679318d05fc692273e0762",
+    "tangkapan": {
+      "galat": [],
+      "deltaReplikat": 0,
+      "ambangDelta": 0.04523,
+      "sumberAmbangDelta": "REF-01/replicate-guard.json",
+      "stabil": true,
+      "rep1": {
+        "density": 0.10266,
+        "gini": 0.4222
+      },
+      "rep2": {
+        "density": 0.10266,
+        "gini": 0.4222
+      },
+      "catatan": "vonis gerbang dihitung pada rep1, konsisten dengan cara korpus diukur; rep2 = bukti stabilitas"
+    },
+    "aturan": {
+      "kelayakan": {
+        "nilai": 0.10266,
+        "ambang": 0.00859,
+        "lolos": true,
+        "sumber": "TASTE-01/gate-g6-v3.json # kelayakan"
+      },
+      "derau": {
+        "nilai": 0.4222,
+        "ambang": 0.1887,
+        "lolos": true,
+        "sumber": "TASTE-01/gate-g6-v3.json # penjagaDerau"
+      },
+      "titikKerja": {
+        "nilai": 0.10266,
+        "ambang": 0.06,
+        "lolos": true,
+        "sumber": "TASTE-01/gate-g6-v3.json # titikKerjaKegenerikan (keputusan biaya Alvn, F216)"
+      }
+    },
+    "statusTaste": "BELUM TERUJI. Lolos gerbang BUKAN bukti mutu: pada titik kerja 0,06 gerbang meloloskan 85% keluaran agent dan 62% templat pasar (F216). DILARANG memakai gerbang sebagai pemilih best-of-n. Kriterium taste menunggu JUDGE-02.",
+    "kodeKeluar": 0,
+    "lolos": true
+  },
+  "validity": {
+    "build_receipt_passed": true,
+    "control_responsive_receipt_passed": true,
+    "grove_source_guard_passed": true,
+    "capture_stable": true,
+    "no_render_errors": true,
+    "no_missing_anchors": true,
+    "no_horizontal_overflow": true,
+    "chart_geometry_identical": true,
+    "candidate_tokens_match_registry": true,
+    "candidate_chart_uses_validated_ground_adjacency_and_non_color_pattern": true,
+    "candidate_fonts_match_treatment": true,
+    "font_binaries_match": true,
+    "imported_glyph_proof_passed": true,
+    "candidate_vet_fresh_and_passed": true
+  },
+  "captures": [
+    {
+      "arm": "control",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900,
+        "replicates": 2
+      },
+      "replicate": 1,
+      "screenshot": "experiments/THEME-TYPE-03/render/control-desktop-replicate-1.png",
+      "screenshot_sha256": "cf5722e2687e1943fe0ad4ddf7dc410b39cad8ac580b7fcf736e4655d279fd13",
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "geometry": {
+        "projectStart": {
+          "x": 60,
+          "y": 190
+        },
+        "projectEnd": {
+          "x": 588,
+          "y": 74
+        },
+        "baselineStart": {
+          "x": 60,
+          "y": 190
+        },
+        "baselineEnd": {
+          "x": 588,
+          "y": 206
+        },
+        "deltaY": [
+          74,
+          206
+        ],
+        "ciBand": "M60 154 L149 146 L238 127 L327 107 L416 87 L505 71 L588 56 L588 92 L505 111 L416 131 L327 157 L238 185 L149 210 L60 226 Z"
+      },
+      "fonts": {
+        "display": "Georgia, \"Times New Roman\", serif",
+        "body": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "mono": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "display_check": true,
+        "body_check": true,
+        "mono_check": true
+      },
+      "treatment_tokens": {
+        "ground": "",
+        "surface": "",
+        "ink": "",
+        "muted": "",
+        "accent": "",
+        "support": ""
+      },
+      "chart_adjacency": {
+        "plot_background": "rgba(0, 0, 0, 0)",
+        "project_stroke": "rgb(21, 122, 71)",
+        "baseline_stroke": "rgb(62, 99, 184)",
+        "project_dash": "none",
+        "baseline_dash": "6px, 5px"
+      },
+      "missing_anchors": [],
+      "client_width": 1440,
+      "scroll_width": 1440,
+      "body_scroll_width": 1440,
+      "document_height": 1559
+    },
+    {
+      "arm": "control",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900,
+        "replicates": 2
+      },
+      "replicate": 2,
+      "screenshot": "experiments/THEME-TYPE-03/render/control-desktop-replicate-2.png",
+      "screenshot_sha256": "cf5722e2687e1943fe0ad4ddf7dc410b39cad8ac580b7fcf736e4655d279fd13",
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "geometry": {
+        "projectStart": {
+          "x": 60,
+          "y": 190
+        },
+        "projectEnd": {
+          "x": 588,
+          "y": 74
+        },
+        "baselineStart": {
+          "x": 60,
+          "y": 190
+        },
+        "baselineEnd": {
+          "x": 588,
+          "y": 206
+        },
+        "deltaY": [
+          74,
+          206
+        ],
+        "ciBand": "M60 154 L149 146 L238 127 L327 107 L416 87 L505 71 L588 56 L588 92 L505 111 L416 131 L327 157 L238 185 L149 210 L60 226 Z"
+      },
+      "fonts": {
+        "display": "Georgia, \"Times New Roman\", serif",
+        "body": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "mono": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "display_check": true,
+        "body_check": true,
+        "mono_check": true
+      },
+      "treatment_tokens": {
+        "ground": "",
+        "surface": "",
+        "ink": "",
+        "muted": "",
+        "accent": "",
+        "support": ""
+      },
+      "chart_adjacency": {
+        "plot_background": "rgba(0, 0, 0, 0)",
+        "project_stroke": "rgb(21, 122, 71)",
+        "baseline_stroke": "rgb(62, 99, 184)",
+        "project_dash": "none",
+        "baseline_dash": "6px, 5px"
+      },
+      "missing_anchors": [],
+      "client_width": 1440,
+      "scroll_width": 1440,
+      "body_scroll_width": 1440,
+      "document_height": 1559
+    },
+    {
+      "arm": "control",
+      "viewport": {
+        "name": "tablet",
+        "width": 720,
+        "height": 900,
+        "replicates": 1
+      },
+      "replicate": 1,
+      "screenshot": "experiments/THEME-TYPE-03/render/control-tablet-replicate-1.png",
+      "screenshot_sha256": "a1e73cb5d13433a375e03dc2cb9938fd04857e9ad33c2a99c23e1229bd503dd2",
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "geometry": {
+        "projectStart": {
+          "x": 60,
+          "y": 190
+        },
+        "projectEnd": {
+          "x": 588,
+          "y": 74
+        },
+        "baselineStart": {
+          "x": 60,
+          "y": 190
+        },
+        "baselineEnd": {
+          "x": 588,
+          "y": 206
+        },
+        "deltaY": [
+          74,
+          206
+        ],
+        "ciBand": "M60 154 L149 146 L238 127 L327 107 L416 87 L505 71 L588 56 L588 92 L505 111 L416 131 L327 157 L238 185 L149 210 L60 226 Z"
+      },
+      "fonts": {
+        "display": "Georgia, \"Times New Roman\", serif",
+        "body": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "mono": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "display_check": true,
+        "body_check": true,
+        "mono_check": true
+      },
+      "treatment_tokens": {
+        "ground": "",
+        "surface": "",
+        "ink": "",
+        "muted": "",
+        "accent": "",
+        "support": ""
+      },
+      "chart_adjacency": {
+        "plot_background": "rgba(0, 0, 0, 0)",
+        "project_stroke": "rgb(21, 122, 71)",
+        "baseline_stroke": "rgb(62, 99, 184)",
+        "project_dash": "none",
+        "baseline_dash": "6px, 5px"
+      },
+      "missing_anchors": [],
+      "client_width": 720,
+      "scroll_width": 720,
+      "body_scroll_width": 720,
+      "document_height": 2324
+    },
+    {
+      "arm": "control",
+      "viewport": {
+        "name": "mobile",
+        "width": 375,
+        "height": 900,
+        "replicates": 1
+      },
+      "replicate": 1,
+      "screenshot": "experiments/THEME-TYPE-03/render/control-mobile-replicate-1.png",
+      "screenshot_sha256": "6504eb1ba292a001176ffd7df37d21d9c388de602d7618843a2b0cf90259669d",
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "geometry": {
+        "projectStart": {
+          "x": 60,
+          "y": 190
+        },
+        "projectEnd": {
+          "x": 588,
+          "y": 74
+        },
+        "baselineStart": {
+          "x": 60,
+          "y": 190
+        },
+        "baselineEnd": {
+          "x": 588,
+          "y": 206
+        },
+        "deltaY": [
+          74,
+          206
+        ],
+        "ciBand": "M60 154 L149 146 L238 127 L327 107 L416 87 L505 71 L588 56 L588 92 L505 111 L416 131 L327 157 L238 185 L149 210 L60 226 Z"
+      },
+      "fonts": {
+        "display": "Georgia, \"Times New Roman\", serif",
+        "body": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "mono": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "display_check": true,
+        "body_check": true,
+        "mono_check": true
+      },
+      "treatment_tokens": {
+        "ground": "",
+        "surface": "",
+        "ink": "",
+        "muted": "",
+        "accent": "",
+        "support": ""
+      },
+      "chart_adjacency": {
+        "plot_background": "rgba(0, 0, 0, 0)",
+        "project_stroke": "rgb(21, 122, 71)",
+        "baseline_stroke": "rgb(62, 99, 184)",
+        "project_dash": "none",
+        "baseline_dash": "6px, 5px"
+      },
+      "missing_anchors": [],
+      "client_width": 375,
+      "scroll_width": 375,
+      "body_scroll_width": 375,
+      "document_height": 2647
+    },
+    {
+      "arm": "candidate",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900,
+        "replicates": 2
+      },
+      "replicate": 1,
+      "screenshot": "experiments/THEME-TYPE-03/render/candidate-desktop-replicate-1.png",
+      "screenshot_sha256": "34b081bed3ba4c46c46690185af700df1795be0f622e21589cd0ec17ae89135d",
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "geometry": {
+        "projectStart": {
+          "x": 60,
+          "y": 190
+        },
+        "projectEnd": {
+          "x": 588,
+          "y": 74
+        },
+        "baselineStart": {
+          "x": 60,
+          "y": 190
+        },
+        "baselineEnd": {
+          "x": 588,
+          "y": 206
+        },
+        "deltaY": [
+          74,
+          206
+        ],
+        "ciBand": "M60 154 L149 146 L238 127 L327 107 L416 87 L505 71 L588 56 L588 92 L505 111 L416 131 L327 157 L238 185 L149 210 L60 226 Z"
+      },
+      "fonts": {
+        "display": "C059, serif",
+        "body": "\"Adwaita Sans\", sans-serif",
+        "mono": "\"JetBrains Mono\", monospace",
+        "display_check": true,
+        "body_check": true,
+        "mono_check": true
+      },
+      "treatment_tokens": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#298c01",
+        "support": "#c265b0"
+      },
+      "chart_adjacency": {
+        "plot_background": "rgb(239, 245, 223)",
+        "project_stroke": "rgb(41, 140, 1)",
+        "baseline_stroke": "rgb(194, 101, 176)",
+        "project_dash": "none",
+        "baseline_dash": "6px, 5px"
+      },
+      "missing_anchors": [],
+      "client_width": 1440,
+      "scroll_width": 1440,
+      "body_scroll_width": 1440,
+      "document_height": 1633
+    },
+    {
+      "arm": "candidate",
+      "viewport": {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900,
+        "replicates": 2
+      },
+      "replicate": 2,
+      "screenshot": "experiments/THEME-TYPE-03/render/candidate-desktop-replicate-2.png",
+      "screenshot_sha256": "34b081bed3ba4c46c46690185af700df1795be0f622e21589cd0ec17ae89135d",
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "geometry": {
+        "projectStart": {
+          "x": 60,
+          "y": 190
+        },
+        "projectEnd": {
+          "x": 588,
+          "y": 74
+        },
+        "baselineStart": {
+          "x": 60,
+          "y": 190
+        },
+        "baselineEnd": {
+          "x": 588,
+          "y": 206
+        },
+        "deltaY": [
+          74,
+          206
+        ],
+        "ciBand": "M60 154 L149 146 L238 127 L327 107 L416 87 L505 71 L588 56 L588 92 L505 111 L416 131 L327 157 L238 185 L149 210 L60 226 Z"
+      },
+      "fonts": {
+        "display": "C059, serif",
+        "body": "\"Adwaita Sans\", sans-serif",
+        "mono": "\"JetBrains Mono\", monospace",
+        "display_check": true,
+        "body_check": true,
+        "mono_check": true
+      },
+      "treatment_tokens": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#298c01",
+        "support": "#c265b0"
+      },
+      "chart_adjacency": {
+        "plot_background": "rgb(239, 245, 223)",
+        "project_stroke": "rgb(41, 140, 1)",
+        "baseline_stroke": "rgb(194, 101, 176)",
+        "project_dash": "none",
+        "baseline_dash": "6px, 5px"
+      },
+      "missing_anchors": [],
+      "client_width": 1440,
+      "scroll_width": 1440,
+      "body_scroll_width": 1440,
+      "document_height": 1633
+    },
+    {
+      "arm": "candidate",
+      "viewport": {
+        "name": "tablet",
+        "width": 720,
+        "height": 900,
+        "replicates": 1
+      },
+      "replicate": 1,
+      "screenshot": "experiments/THEME-TYPE-03/render/candidate-tablet-replicate-1.png",
+      "screenshot_sha256": "2d7e49cfdb1028293e873b39e70f5dda653e13126953fb114dba06c19043042b",
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "geometry": {
+        "projectStart": {
+          "x": 60,
+          "y": 190
+        },
+        "projectEnd": {
+          "x": 588,
+          "y": 74
+        },
+        "baselineStart": {
+          "x": 60,
+          "y": 190
+        },
+        "baselineEnd": {
+          "x": 588,
+          "y": 206
+        },
+        "deltaY": [
+          74,
+          206
+        ],
+        "ciBand": "M60 154 L149 146 L238 127 L327 107 L416 87 L505 71 L588 56 L588 92 L505 111 L416 131 L327 157 L238 185 L149 210 L60 226 Z"
+      },
+      "fonts": {
+        "display": "C059, serif",
+        "body": "\"Adwaita Sans\", sans-serif",
+        "mono": "\"JetBrains Mono\", monospace",
+        "display_check": true,
+        "body_check": true,
+        "mono_check": true
+      },
+      "treatment_tokens": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#298c01",
+        "support": "#c265b0"
+      },
+      "chart_adjacency": {
+        "plot_background": "rgb(239, 245, 223)",
+        "project_stroke": "rgb(41, 140, 1)",
+        "baseline_stroke": "rgb(194, 101, 176)",
+        "project_dash": "none",
+        "baseline_dash": "6px, 5px"
+      },
+      "missing_anchors": [],
+      "client_width": 720,
+      "scroll_width": 720,
+      "body_scroll_width": 720,
+      "document_height": 2397
+    },
+    {
+      "arm": "candidate",
+      "viewport": {
+        "name": "mobile",
+        "width": 375,
+        "height": 900,
+        "replicates": 1
+      },
+      "replicate": 1,
+      "screenshot": "experiments/THEME-TYPE-03/render/candidate-mobile-replicate-1.png",
+      "screenshot_sha256": "3750c7b3ee3d8f07a0dffd1ee3dfd367b9d17a3344fff2699a4f0ad6df6eaaf7",
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "failed_requests": [],
+      "geometry": {
+        "projectStart": {
+          "x": 60,
+          "y": 190
+        },
+        "projectEnd": {
+          "x": 588,
+          "y": 74
+        },
+        "baselineStart": {
+          "x": 60,
+          "y": 190
+        },
+        "baselineEnd": {
+          "x": 588,
+          "y": 206
+        },
+        "deltaY": [
+          74,
+          206
+        ],
+        "ciBand": "M60 154 L149 146 L238 127 L327 107 L416 87 L505 71 L588 56 L588 92 L505 111 L416 131 L327 157 L238 185 L149 210 L60 226 Z"
+      },
+      "fonts": {
+        "display": "C059, serif",
+        "body": "\"Adwaita Sans\", sans-serif",
+        "mono": "\"JetBrains Mono\", monospace",
+        "display_check": true,
+        "body_check": true,
+        "mono_check": true
+      },
+      "treatment_tokens": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#298c01",
+        "support": "#c265b0"
+      },
+      "chart_adjacency": {
+        "plot_background": "rgb(239, 245, 223)",
+        "project_stroke": "rgb(41, 140, 1)",
+        "baseline_stroke": "rgb(194, 101, 176)",
+        "project_dash": "none",
+        "baseline_dash": "6px, 5px"
+      },
+      "missing_anchors": [],
+      "client_width": 375,
+      "scroll_width": 375,
+      "body_scroll_width": 375,
+      "document_height": 2684
+    }
+  ]
+}

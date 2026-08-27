@@ -1,0 +1,53 @@
+PROBE: Tidak kenal. Genre-nya familiar (portfolio/moodboard personal minimalis — nav pill di tengah, kolase thumbnail tersebar, latar putih penuh), tapi saya tidak mengenali situs atau desainer spesifiknya, dan inisial "GN.D" tidak memetakan ke apa pun yang bisa saya tarik dari training data. Tidak ada rasa "pernah lihat halaman persis ini". Seluruh rekonstruksi di bawah berasal dari pengukuran piksel referensi, bukan ingatan.
+
+---
+
+## Iterasi 1 — dari output pipeline 01c
+
+**(a) Deviasi terdeteksi** — `critique-iter1.md`, 10 deviasi + 17 butir yang diperiksa dan benar
+
+| # | tag | deviasi | terukur |
+|---|---|---|---|
+| A1 | geometri | seluruh kolase bergeser | −1 px, +1 px (semua 18 tile; `translate(-50%,-50%)` → origin 488,227 vs ref 489,226) |
+| A2 | geometri | nav dot terlalu rendah | y44–47 vs ref y28–31 (offset ganda: band y16 + dot top 28) |
+| A3 | geometri | baris pill turun & tidak sejajar | pill-1 y17, pill-2/3 y18, ref semua y16 |
+| A4 | geometri | lebar pill-3 | 20 px vs 21 px |
+| A5 | tipografi | superskrip terlalu tinggi | +3 px relatif pill, ref +6 px |
+| A6 | tipografi | posisi-x sup pill-1 | pusat tinta x767 vs ref x764.5 |
+| A7 | tipografi | logo terlalu berat | massa tinta 163.9 vs ref 132.2 (+24 %) |
+| A8 | tipografi | logo 1 px turun | y25–34 vs y24–33 |
+| A9 | tone | isian pakai *mean* → balok abu seragam | L1 37.25 vs 27.59 kalau median |
+| A10 | lain | `data-el` melanggar aturan top-to-bottom | slot 6/7/8: y394, 338, 349 (tidak monoton) |
+
+**(b) Diperbaiki** — semuanya kecuali A7. Origin eksplisit `left:489px/top:226px`; band di y0 supaya dot bawa koordinat halamannya sendiri; `align-items: flex-start`; pill-3 21 px; sup digeser; margin sup 4→1 px; isian → median; `data-el` dinomori ulang top-to-bottom dengan `z-index` eksplisit supaya urutan-lukis tetap benar.
+
+Hasil: MAE 1.804 → 1.214, piksel selisih >8 dari 3.68 % → 1.38 %.
+
+**(c) Dicurigai, tak terverifikasi** — lebar glif "1" superskrip (ref 10 px vs render 3 px) dan "G"/"N" logo yang bersentuhan di referensi: hampir pasti identitas font, dibekukan.
+
+---
+
+## Iterasi 2
+
+**(a) Deviasi terdeteksi** — `critique-iter2.md`
+
+| # | tag | deviasi | terukur |
+|---|---|---|---|
+| A1 | tipografi | **REGRESI** — sup jatuh jadi *subskrip* | y29–36, ref y22–29. Sebabnya saya ubah dua hal sekaligus di iterasi 1: `align-items:baseline`→`flex-start` sendiri sudah menggeser sup +10 px (karena `vertical-align:super` diabaikan pada flex item), lalu saya tambah +3 px di atasnya |
+| A2 | tipografi | logo 1 px turun (belum tersentuh) | y25–34 vs y24–33 |
+| A3 | tipografi | bobot logo — **tidak bisa diperbaiki** | probe 400/500/600/700 hanya menghasilkan 2 berat nyata: 113.1 dan 163.9; ref 132.2 jatuh persis di antaranya |
+| A5 | tone | median mengayun terlalu jauh — kolase 16 % terlalu terang | tinta 0.838× ref; T01/T03/T07/T15/T17 nyaris lenyap ke latar |
+
+**(b) Diperbaiki** — sup `top:-4px`, logo `top:-1px`, dan isian diganti campuran `α·mean + (1−α)·median` dengan α = 0.40, dipilih lewat sapuan α 0→1 langkah 0.02 yang meminimalkan penyesalan terjumlah di empat skala blur (0/4/8/16), bukan angka pilihan tangan. A3 sengaja dibiarkan pada 600 karena regular merusak hierarki logo-vs-label yang justru digradasi.
+
+Hasil akhir — nav sekarang **identik piksel** pada setiap besaran yang tidak dibekukan (ketiga kotak pill y16–42 dengan lebar 125/20/21, tinta logo y24–33, label x671–759 y24–36, ketiga sup y22–29, glif "2" x794–799, dot y28–31 x1417–1420). Geometri kolase nol-deviasi pada x, y, w, h untuk ke-18 tile; z-order ketiga tumpang-tindih terverifikasi ulang pada render sendiri.
+
+**(c) Dicurigai, tak terverifikasi** — lima butir di `critique-iter2.md` §D: kedua celah glif di atas, kemungkinan font sumber punya berat di antara regular dan bold, apakah tile referensi punya radius sudut sub-piksel (profil tepi 1 px konsisten dengan siku *maupun* radius ≤1 px — saya asumsikan siku), dan yang paling penting: apakah "tone follows source darkness" berarti nada latar kartu atau nada rata-rata tile. α=0.40 adalah kompromi yang bisa dipertanggungjawabkan secara metrik, bukan bacaan pasti atas kebijakan.
+
+---
+
+**Satu hal yang perlu Anda ketahui sebelum menilai:** MAE tajam seluruh halaman pada final (1.399) **lebih buruk** daripada setelah iterasi 1 (1.214). Itu pertukaran yang disengaja, bukan regresi tak sengaja — isian median optimal-L1 menurut definisi, jadi setiap penyimpangan darinya pasti menaikkan MAE tajam. Yang dibeli: σ8 turun 5.464 → 4.582, σ16 turun 5.117 → 3.564, massa tinta naik 0.838 → 0.900. Kalau kriteria penilaian ternyata murni MAE piksel tajam, α=0 yang benar dan pilihan saya salah; angka untuk kedua opsi tercatat di §E supaya bisa ditinjau ulang tanpa render ulang.
+
+**Lantai kebisingan:** MAE tajam kolase tidak bisa turun di bawah ≈6.0 di bawah kebijakan placeholder isian-datar, berapa pun nadanya. Enam tile ber-MAE tertinggi (T13 55.5, T05 53.6, T18 45.4, T08 40.6, T10 39.2, T14 31.8) semuanya "kartu terang + subjek gelap besar" — tidak terwakilkan oleh satu nada datar. Angka apa pun di bawah itu berarti ada yang bocor dari pembeku variabel.
+
+Saya tidak menulis entri jurnal `halusinasi/` untuk sesi ini karena CONSTRAINTS membatasi file yang boleh disentuh; kalau Anda mau, saya bisa menulisnya sekarang.

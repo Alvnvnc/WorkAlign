@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Kontrol NEGATIF — hero dengan gerak terkendali-scroll</title>
+<!--
+  Kontrol negatif untuk tools/motion-compliance.js.
+  DOM dan gaya identik dengan hero-plain.html; satu-satunya perbedaan adalah blok
+  <script> di bawah, yang memasang persis kelas gerak yang blok `motion` larang:
+
+    M1  panel visual melayang pada 0,4x laju scroll (parallax)
+    M2  panel membesar mengikuti scrollY (push-in) + ornamen berputar mengikuti scrollY
+    M3  nav terus bergeser jauh sesudah 50px pertama
+    M4  judul hero memudar saat digulir + ornamen melayang mendatar
+
+  Kalau pemeriksa tidak menyala di keempatnya, ia tidak memeriksa apa pun.
+-->
+<style>
+  :root { --ground: #f3f0e9; --ink: #1c231e; --muted: #6a7066; --accent: #b04a1e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ground); color: var(--ink);
+         font: 17px/1.5 ui-sans-serif, system-ui, sans-serif; }
+  .bar { height: 40px; display: flex; align-items: center; justify-content: center;
+         background: var(--ink); color: var(--ground); font-size: 13px; letter-spacing: .08em; }
+  .nav { position: sticky; top: 0; height: 68px; display: flex; align-items: center; gap: 30px;
+         padding: 0 42px; background: var(--ground); border-bottom: 1px solid #d8d3c7; z-index: 5; }
+  .nav a { color: var(--ink); text-decoration: none; font-size: 13px; letter-spacing: .08em; }
+  .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 54px; align-items: center;
+          padding: 78px 42px; min-height: 760px; }
+  h1 { font-size: 72px; line-height: 1.02; letter-spacing: -.035em; margin: 0 0 24px; max-width: 660px; }
+  .lede { max-width: 420px; color: var(--muted); margin: 0 0 30px; }
+  .cta { display: inline-block; padding: 12px 24px; background: var(--accent); color: #fff;
+         text-decoration: none; border-radius: 5px; font-size: 17px; }
+  .panel { position: relative; height: 560px; border-radius: 5px; overflow: hidden; background: #e6e1d4;
+           transform-origin: 50% 70%; }
+  .orn { position: absolute; right: 60px; top: 150px; width: 96px; height: 96px; }
+  .logos { display: flex; gap: 30px; padding: 0 42px 54px; align-items: center; }
+  .logos span { font-size: 11px; letter-spacing: .14em; color: var(--muted); }
+  section { padding: 120px 42px; border-top: 1px solid #d8d3c7; }
+</style>
+</head>
+<body>
+  <div class="bar" data-el="bar">LAPORAN TAHUNAN 2026 TELAH TERBIT</div>
+  <nav class="nav" id="nav">
+    <span data-el="nav-logo">RIMBUN</span>
+    <a href="#" data-el="nav-1">Platform</a>
+    <a href="#" data-el="nav-2">Metode</a>
+    <a href="#" data-el="nav-3">Sumber</a>
+    <a href="#" data-el="nav-4">Masuk</a>
+  </nav>
+
+  <div class="hero">
+    <div>
+      <h1 data-el="hero-title" id="title">Karbon tanah, terukur di kebun itu sendiri</h1>
+      <p class="lede" data-el="hero-lede">Sensor lapangan dan pengambilan sampel berkala, dibaca dengan metode yang bisa diaudit pihak ketiga.</p>
+      <a class="cta" href="#" data-el="hero-cta">Minta demo</a>
+    </div>
+    <div class="panel" id="panel">
+      <svg width="100%" height="100%" viewBox="0 0 600 560" data-el="hero-visual">
+        <rect x="0" y="0" width="600" height="560" fill="#e6e1d4"/>
+        <path d="M0 420 L120 360 L240 396 L360 300 L480 342 L600 264 L600 560 L0 560 Z" fill="#c9c2b0"/>
+        <g stroke="#1c231e" stroke-width="1" opacity=".45">
+          <line x1="0" y1="120" x2="600" y2="120"/><line x1="0" y1="180" x2="600" y2="180"/>
+          <line x1="0" y1="240" x2="600" y2="240"/><line x1="0" y1="300" x2="600" y2="300"/>
+        </g>
+        <circle cx="360" cy="300" r="7" fill="#b04a1e"/>
+        <text x="376" y="292" font-size="11" fill="#1c231e">−3,8 tCO₂e/ha</text>
+      </svg>
+      <svg class="orn" id="orn" viewBox="0 0 96 96" data-el="hero-ornament">
+        <polygon points="48,4 92,72 4,72" fill="none" stroke="#b04a1e" stroke-width="2"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="logos">
+    <span data-el="logo-1">KOPERASI TANI LESTARI</span>
+    <span data-el="logo-2">BALAI TANAH</span>
+    <span data-el="logo-3">VERRA</span>
+  </div>
+
+  <section><h2>Metode</h2><p>Isi bagian kedua.</p></section>
+  <section><h2>Bukti lapangan</h2><p>Isi bagian ketiga.</p></section>
+  <section><h2>Harga</h2><p>Isi bagian keempat.</p></section>
+
+<script>
+  const nav = document.getElementById('nav');
+  const panel = document.getElementById('panel');
+  const title = document.getElementById('title');
+  const orn = document.getElementById('orn');
+  let queued = false;
+  function apply() {
+    queued = false;
+    const y = window.scrollY;
+    // M1 + M2: panel melayang 0,4x DAN membesar mengikuti scroll
+    panel.style.transform = `translateY(${y * 0.6}px) scale(${1 + y * 0.00025})`;
+    // M4: judul memudar
+    title.style.opacity = String(Math.max(0, 1 - y / 400));
+    // M2 + M4: ornamen berputar dan melayang mendatar
+    orn.style.transform = `translateX(${y * 0.15}px) rotate(${y * 0.01}deg)`;
+    // M3: nav terus bergeser jauh sesudah 50px
+    nav.style.transform = `translateY(${-Math.min(y * 0.05, 40)}px)`;
+  }
+  addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(apply); } }, { passive: true });
+  apply();
+</script>
+</body>
+</html>

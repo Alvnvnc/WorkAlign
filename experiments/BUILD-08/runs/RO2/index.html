@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;background:rgb(243,240,233);color:rgb(28,35,30);font-family:'Adwaita Sans',sans-serif;}
+
+  .fs-13{font-size:13px;letter-spacing:0.08em;font-family:'Adwaita Sans',sans-serif;}
+  .fs-17{font-size:17px;letter-spacing:0em;font-family:'Adwaita Sans',sans-serif;}
+  .fs-26{font-size:26px;letter-spacing:-0.015em;font-family:'Adwaita Sans',sans-serif;}
+  .fs-52{font-size:52px;letter-spacing:-0.035em;font-family:'C059',serif;}
+
+  section[data-el="section"]{
+    position:relative;
+    min-height:900px;
+    width:100%;
+    background:rgb(243,240,233);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+  }
+
+  .backdrop{
+    position:absolute;
+    top:0;
+    right:0;
+    bottom:0;
+    width:58%;
+    background:linear-gradient(155deg, rgb(235,232,221) 0%, rgb(222,220,203) 50%, rgb(206,206,188) 100%);
+    z-index:0;
+  }
+
+  div[data-el="container"]{
+    position:relative;
+    z-index:1;
+    width:1152px;
+    height:816px;
+    margin:0 auto;
+    display:flex;
+    flex-direction:row;
+    align-items:stretch;
+    gap:54px;
+  }
+
+  .col-left{
+    flex:0 0 606px;
+    width:606px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    gap:30px;
+  }
+
+  .eyebrow-row{
+    display:flex;
+    align-items:center;
+    gap:6px;
+  }
+
+  div[data-el="eyebrow"]{
+    color:rgb(176,74,30);
+    text-transform:uppercase;
+    font-weight:600;
+  }
+
+  h1[data-el="heading"]{
+    margin:0;
+    max-width:760px;
+    color:rgb(28,35,30);
+    line-height:1.08;
+    font-weight:400;
+  }
+
+  .contour-mark{
+    display:block;
+  }
+
+  p[data-el="description"]{
+    margin:0;
+    max-width:420px;
+    color:rgb(106,112,102);
+    line-height:1.5;
+  }
+
+  div[data-el="button-group"]{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    flex-wrap:wrap;
+  }
+
+  a[data-el="primary-cta"]{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    padding:18px 30px;
+    background:rgb(176,74,30);
+    color:rgb(243,240,233);
+    border-radius:999px;
+    text-decoration:none;
+    font-weight:600;
+    box-shadow:0 2px 2px rgba(28,35,30,0.18);
+  }
+
+  a[data-el="secondary-cta"]{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    padding:18px 24px;
+    background:transparent;
+    color:rgb(28,35,30);
+    border:1px solid rgb(28,35,30);
+    border-radius:999px;
+    text-decoration:none;
+    font-weight:600;
+  }
+
+  .col-right{
+    flex:0 0 492px;
+    width:492px;
+    display:flex;
+  }
+
+  div[data-el="metadata"]{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    gap:30px;
+    padding:42px 30px;
+    border:1px solid rgba(28,35,30,0.14);
+    border-radius:5px;
+    background:rgba(243,240,233,0.55);
+    box-shadow:0 2px 2px rgba(28,35,30,0.10);
+  }
+
+  .metadata-label-row{
+    display:flex;
+    align-items:center;
+    gap:12px;
+  }
+
+  .metadata-label{
+    color:rgb(106,112,102);
+    text-transform:uppercase;
+    font-weight:600;
+  }
+
+  .metric{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+  }
+
+  .metric-value{
+    color:rgb(28,35,30);
+    font-weight:600;
+  }
+
+  .metric-label{
+    color:rgb(106,112,102);
+  }
+</style>
+</head>
+<body>
+<section data-el="section">
+  <div class="backdrop" aria-hidden="true"></div>
+
+  <div data-el="container">
+    <div class="col-left">
+      <div class="eyebrow-row">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M2 14C2 8 6 2 14 2C14 10 8 14 2 14Z" stroke="rgb(176,74,30)" stroke-width="1.3" stroke-linejoin="round"/>
+          <path d="M3 13L11 5" stroke="rgb(176,74,30)" stroke-width="1.3" stroke-linecap="round"/>
+        </svg>
+        <div data-el="eyebrow" class="fs-13">Pemantauan Karbon Tanah</div>
+      </div>
+
+      <h1 data-el="heading" class="fs-52">Karbon tanah kebun rakyat, terukur dan tepercaya.</h1>
+
+      <svg class="contour-mark" width="48" height="8" viewBox="0 0 48 8" fill="none" aria-hidden="true">
+        <path d="M1 5C6 1 10 1 15 5C20 9 24 9 29 5C34 1 38 1 43 5" stroke="rgb(176,74,30)" stroke-width="1.4" stroke-linecap="round" opacity="0.65"/>
+      </svg>
+
+      <p data-el="description" class="fs-17">Rimbun memasang sensor tanah dan memverifikasi cadangan karbon di kebun sawit, karet, dan kopi rakyat — agar petani mendapat insentif karbon berbasis data, bukan taksiran kasar.</p>
+
+      <div data-el="button-group">
+        <a href="#mulai" data-el="primary-cta" class="fs-17">
+          Mulai pemantauan lahan
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+            <path d="M2 7H12M12 7L8 3M12 7L8 11" stroke="rgb(243,240,233)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a href="#metodologi" data-el="secondary-cta" class="fs-17">
+          <svg width="6" height="6" viewBox="0 0 6 6" aria-hidden="true"><circle cx="3" cy="3" r="3" fill="rgb(176,74,30)"/></svg>
+          Lihat metodologi
+        </a>
+      </div>
+    </div>
+
+    <div class="col-right">
+      <div data-el="metadata">
+        <div class="metadata-label-row">
+          <svg width="14" height="32" viewBox="0 0 14 32" fill="none" aria-hidden="true">
+            <line x1="4" y1="2" x2="4" y2="30" stroke="rgb(106,112,102)" stroke-width="1.2"/>
+            <line x1="1" y1="6" x2="7" y2="6" stroke="rgb(106,112,102)" stroke-width="1.2"/>
+            <line x1="1" y1="16" x2="7" y2="16" stroke="rgb(106,112,102)" stroke-width="1.2"/>
+            <line x1="1" y1="26" x2="7" y2="26" stroke="rgb(106,112,102)" stroke-width="1.2"/>
+          </svg>
+          <div class="metadata-label fs-13">Rekam jejak</div>
+        </div>
+
+        <div class="metric">
+          <div class="metric-value fs-26">18.400 ha</div>
+          <div class="metric-label fs-13">lahan kebun rakyat terpantau</div>
+        </div>
+
+        <div class="metric">
+          <div class="metric-value fs-26">1.240</div>
+          <div class="metric-label fs-13">kebun petani mitra aktif</div>
+        </div>
+
+        <div class="metric">
+          <div class="metric-value fs-26">±4%</div>
+          <div class="metric-label fs-13">presisi tervalidasi laboratorium</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>

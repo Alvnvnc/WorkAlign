@@ -1,0 +1,1715 @@
+{
+  "schema_version": 2,
+  "command": "node experiments/COLOR-01/check-preview.js",
+  "source_sha256": {
+    "preview_html": "3703765e667f66f16915addaee9e258c91ec132c15c3a2c337cdd9f4886c14c5",
+    "palette_css": "5cdd4199912f8a1df1ad2c151c63c532b9c6280edc186337a2b54a49a73314d6",
+    "palette_themes_js": "9369e4fac2cb0d3cc9d489ebe73ea140cfd58a704a94b3bebe87bf69747598fe",
+    "themes_json": "b17ce88016a10a23631e56475b7c3e8fc8bc14d289951b8863e609d31fa5f206",
+    "checker": "03d105d8ecb5bf2e3d3af97c1dd547531889bb8a3243b255979184d5821e380d"
+  },
+  "render_floor": "Horizontal overflow is reported at 1 CSS px DOM resolution.",
+  "render_checks": [
+    {
+      "theme": "mineral",
+      "palette": "mineral-1",
+      "viewport": "desktop-1440x900",
+      "expectedTokens": {
+        "accent": "#e45937",
+        "ground": "#fbf1dc",
+        "ink": "#050e1a",
+        "muted": "#515f6e",
+        "support": "#8d73f0",
+        "surface": "#e3d5c2"
+      },
+      "activeTheme": "mineral",
+      "activePalette": "mineral-1",
+      "apiCurrent": {
+        "theme": "mineral",
+        "palette": "mineral-1",
+        "tokens": {
+          "accent": "#e45937",
+          "ground": "#fbf1dc",
+          "ink": "#050e1a",
+          "muted": "#515f6e",
+          "support": "#8d73f0",
+          "surface": "#e3d5c2"
+        }
+      },
+      "computedTokens": {
+        "ground": "#fbf1dc",
+        "surface": "#e3d5c2",
+        "ink": "#050e1a",
+        "muted": "#515f6e",
+        "accent": "#e45937",
+        "support": "#8d73f0"
+      },
+      "displayedTokens": {
+        "ground": "#fbf1dc",
+        "surface": "#e3d5c2",
+        "ink": "#050e1a",
+        "muted": "#515f6e",
+        "accent": "#e45937",
+        "support": "#8d73f0"
+      },
+      "pressedThemes": [
+        "mineral"
+      ],
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/mineral-mineral-1-desktop-1440x900.png",
+      "screenshot_sha256": "64547709f323b28c89c51e744f3efbfcd0245750b801fa9a5afb12105387a94f"
+    },
+    {
+      "theme": "mineral",
+      "palette": "mineral-1",
+      "viewport": "mobile-390x844",
+      "expectedTokens": {
+        "accent": "#e45937",
+        "ground": "#fbf1dc",
+        "ink": "#050e1a",
+        "muted": "#515f6e",
+        "support": "#8d73f0",
+        "surface": "#e3d5c2"
+      },
+      "activeTheme": "mineral",
+      "activePalette": "mineral-1",
+      "apiCurrent": {
+        "theme": "mineral",
+        "palette": "mineral-1",
+        "tokens": {
+          "accent": "#e45937",
+          "ground": "#fbf1dc",
+          "ink": "#050e1a",
+          "muted": "#515f6e",
+          "support": "#8d73f0",
+          "surface": "#e3d5c2"
+        }
+      },
+      "computedTokens": {
+        "ground": "#fbf1dc",
+        "surface": "#e3d5c2",
+        "ink": "#050e1a",
+        "muted": "#515f6e",
+        "accent": "#e45937",
+        "support": "#8d73f0"
+      },
+      "displayedTokens": {
+        "ground": "#fbf1dc",
+        "surface": "#e3d5c2",
+        "ink": "#050e1a",
+        "muted": "#515f6e",
+        "accent": "#e45937",
+        "support": "#8d73f0"
+      },
+      "pressedThemes": [
+        "mineral"
+      ],
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/mineral-mineral-1-mobile-390x844.png",
+      "screenshot_sha256": "1579a59e780a47c41bf7c258487f4d62e6d532f190e6f2022683ced57d1afd4b"
+    },
+    {
+      "theme": "mineral",
+      "palette": "mineral-2",
+      "viewport": "desktop-1440x900",
+      "expectedTokens": {
+        "accent": "#e25273",
+        "ground": "#faf1dc",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "support": "#297ab6",
+        "surface": "#e3d5c2"
+      },
+      "activeTheme": "mineral",
+      "activePalette": "mineral-2",
+      "apiCurrent": {
+        "theme": "mineral",
+        "palette": "mineral-2",
+        "tokens": {
+          "accent": "#e25273",
+          "ground": "#faf1dc",
+          "ink": "#020108",
+          "muted": "#515f6e",
+          "support": "#297ab6",
+          "surface": "#e3d5c2"
+        }
+      },
+      "computedTokens": {
+        "ground": "#faf1dc",
+        "surface": "#e3d5c2",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "accent": "#e25273",
+        "support": "#297ab6"
+      },
+      "displayedTokens": {
+        "ground": "#faf1dc",
+        "surface": "#e3d5c2",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "accent": "#e25273",
+        "support": "#297ab6"
+      },
+      "pressedThemes": [
+        "mineral"
+      ],
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/mineral-mineral-2-desktop-1440x900.png",
+      "screenshot_sha256": "9d9fa86791210d090aa5240cde84462c3a2c1cbd246143ea48270dec315c092c"
+    },
+    {
+      "theme": "mineral",
+      "palette": "mineral-2",
+      "viewport": "mobile-390x844",
+      "expectedTokens": {
+        "accent": "#e25273",
+        "ground": "#faf1dc",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "support": "#297ab6",
+        "surface": "#e3d5c2"
+      },
+      "activeTheme": "mineral",
+      "activePalette": "mineral-2",
+      "apiCurrent": {
+        "theme": "mineral",
+        "palette": "mineral-2",
+        "tokens": {
+          "accent": "#e25273",
+          "ground": "#faf1dc",
+          "ink": "#020108",
+          "muted": "#515f6e",
+          "support": "#297ab6",
+          "surface": "#e3d5c2"
+        }
+      },
+      "computedTokens": {
+        "ground": "#faf1dc",
+        "surface": "#e3d5c2",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "accent": "#e25273",
+        "support": "#297ab6"
+      },
+      "displayedTokens": {
+        "ground": "#faf1dc",
+        "surface": "#e3d5c2",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "accent": "#e25273",
+        "support": "#297ab6"
+      },
+      "pressedThemes": [
+        "mineral"
+      ],
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/mineral-mineral-2-mobile-390x844.png",
+      "screenshot_sha256": "7964d0df19dfa52727629896f5a4434d1ce8316ad0bdb1213b6cc37986d99f86"
+    },
+    {
+      "theme": "mineral",
+      "palette": "mineral-3",
+      "viewport": "desktop-1440x900",
+      "expectedTokens": {
+        "accent": "#e15f0a",
+        "ground": "#fbf1dc",
+        "ink": "#050e1a",
+        "muted": "#515f6e",
+        "support": "#8d73f0",
+        "surface": "#e3d5c2"
+      },
+      "activeTheme": "mineral",
+      "activePalette": "mineral-3",
+      "apiCurrent": {
+        "theme": "mineral",
+        "palette": "mineral-3",
+        "tokens": {
+          "accent": "#e15f0a",
+          "ground": "#fbf1dc",
+          "ink": "#050e1a",
+          "muted": "#515f6e",
+          "support": "#8d73f0",
+          "surface": "#e3d5c2"
+        }
+      },
+      "computedTokens": {
+        "ground": "#fbf1dc",
+        "surface": "#e3d5c2",
+        "ink": "#050e1a",
+        "muted": "#515f6e",
+        "accent": "#e15f0a",
+        "support": "#8d73f0"
+      },
+      "displayedTokens": {
+        "ground": "#fbf1dc",
+        "surface": "#e3d5c2",
+        "ink": "#050e1a",
+        "muted": "#515f6e",
+        "accent": "#e15f0a",
+        "support": "#8d73f0"
+      },
+      "pressedThemes": [
+        "mineral"
+      ],
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/mineral-mineral-3-desktop-1440x900.png",
+      "screenshot_sha256": "0449d8958a0ccf881479dbf075de6f4efa9424b523d99b76602227d5ad1b5790"
+    },
+    {
+      "theme": "mineral",
+      "palette": "mineral-3",
+      "viewport": "mobile-390x844",
+      "expectedTokens": {
+        "accent": "#e15f0a",
+        "ground": "#fbf1dc",
+        "ink": "#050e1a",
+        "muted": "#515f6e",
+        "support": "#8d73f0",
+        "surface": "#e3d5c2"
+      },
+      "activeTheme": "mineral",
+      "activePalette": "mineral-3",
+      "apiCurrent": {
+        "theme": "mineral",
+        "palette": "mineral-3",
+        "tokens": {
+          "accent": "#e15f0a",
+          "ground": "#fbf1dc",
+          "ink": "#050e1a",
+          "muted": "#515f6e",
+          "support": "#8d73f0",
+          "surface": "#e3d5c2"
+        }
+      },
+      "computedTokens": {
+        "ground": "#fbf1dc",
+        "surface": "#e3d5c2",
+        "ink": "#050e1a",
+        "muted": "#515f6e",
+        "accent": "#e15f0a",
+        "support": "#8d73f0"
+      },
+      "displayedTokens": {
+        "ground": "#fbf1dc",
+        "surface": "#e3d5c2",
+        "ink": "#050e1a",
+        "muted": "#515f6e",
+        "accent": "#e15f0a",
+        "support": "#8d73f0"
+      },
+      "pressedThemes": [
+        "mineral"
+      ],
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/mineral-mineral-3-mobile-390x844.png",
+      "screenshot_sha256": "1ffd9d051afb3bc502ad376c92f334ec6665bbcdee4ce0d5bd5e6035ad9a09fa"
+    },
+    {
+      "theme": "grove",
+      "palette": "grove-1",
+      "viewport": "desktop-1440x900",
+      "expectedTokens": {
+        "accent": "#298c01",
+        "ground": "#eff5df",
+        "ink": "#020202",
+        "muted": "#536253",
+        "support": "#c265b0",
+        "surface": "#d6dac4"
+      },
+      "activeTheme": "grove",
+      "activePalette": "grove-1",
+      "apiCurrent": {
+        "theme": "grove",
+        "palette": "grove-1",
+        "tokens": {
+          "accent": "#298c01",
+          "ground": "#eff5df",
+          "ink": "#020202",
+          "muted": "#536253",
+          "support": "#c265b0",
+          "surface": "#d6dac4"
+        }
+      },
+      "computedTokens": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#298c01",
+        "support": "#c265b0"
+      },
+      "displayedTokens": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#298c01",
+        "support": "#c265b0"
+      },
+      "pressedThemes": [
+        "grove"
+      ],
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/grove-grove-1-desktop-1440x900.png",
+      "screenshot_sha256": "df750ff651c1be103bb69434cab732c79aa3d2509f838b03ecf7c0875a50c6ba"
+    },
+    {
+      "theme": "grove",
+      "palette": "grove-1",
+      "viewport": "mobile-390x844",
+      "expectedTokens": {
+        "accent": "#298c01",
+        "ground": "#eff5df",
+        "ink": "#020202",
+        "muted": "#536253",
+        "support": "#c265b0",
+        "surface": "#d6dac4"
+      },
+      "activeTheme": "grove",
+      "activePalette": "grove-1",
+      "apiCurrent": {
+        "theme": "grove",
+        "palette": "grove-1",
+        "tokens": {
+          "accent": "#298c01",
+          "ground": "#eff5df",
+          "ink": "#020202",
+          "muted": "#536253",
+          "support": "#c265b0",
+          "surface": "#d6dac4"
+        }
+      },
+      "computedTokens": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#298c01",
+        "support": "#c265b0"
+      },
+      "displayedTokens": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#298c01",
+        "support": "#c265b0"
+      },
+      "pressedThemes": [
+        "grove"
+      ],
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/grove-grove-1-mobile-390x844.png",
+      "screenshot_sha256": "d427492f5409ab4039e2a55ab092d06937f74c84c61c8e6b7c06d8fbc4d60c5b"
+    },
+    {
+      "theme": "grove",
+      "palette": "grove-2",
+      "viewport": "desktop-1440x900",
+      "expectedTokens": {
+        "accent": "#568502",
+        "ground": "#eff5df",
+        "ink": "#020202",
+        "muted": "#536253",
+        "support": "#a86fcf",
+        "surface": "#d6dac4"
+      },
+      "activeTheme": "grove",
+      "activePalette": "grove-2",
+      "apiCurrent": {
+        "theme": "grove",
+        "palette": "grove-2",
+        "tokens": {
+          "accent": "#568502",
+          "ground": "#eff5df",
+          "ink": "#020202",
+          "muted": "#536253",
+          "support": "#a86fcf",
+          "surface": "#d6dac4"
+        }
+      },
+      "computedTokens": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#568502",
+        "support": "#a86fcf"
+      },
+      "displayedTokens": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#568502",
+        "support": "#a86fcf"
+      },
+      "pressedThemes": [
+        "grove"
+      ],
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/grove-grove-2-desktop-1440x900.png",
+      "screenshot_sha256": "6a9102779f441dd427766dc986225d17f4c7cf7142d6d47090a4bf1cbb6158bb"
+    },
+    {
+      "theme": "grove",
+      "palette": "grove-2",
+      "viewport": "mobile-390x844",
+      "expectedTokens": {
+        "accent": "#568502",
+        "ground": "#eff5df",
+        "ink": "#020202",
+        "muted": "#536253",
+        "support": "#a86fcf",
+        "surface": "#d6dac4"
+      },
+      "activeTheme": "grove",
+      "activePalette": "grove-2",
+      "apiCurrent": {
+        "theme": "grove",
+        "palette": "grove-2",
+        "tokens": {
+          "accent": "#568502",
+          "ground": "#eff5df",
+          "ink": "#020202",
+          "muted": "#536253",
+          "support": "#a86fcf",
+          "surface": "#d6dac4"
+        }
+      },
+      "computedTokens": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#568502",
+        "support": "#a86fcf"
+      },
+      "displayedTokens": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#568502",
+        "support": "#a86fcf"
+      },
+      "pressedThemes": [
+        "grove"
+      ],
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/grove-grove-2-mobile-390x844.png",
+      "screenshot_sha256": "c4612fd6e52747c9ae89ebb7ec4ba5f4457296e552ba754a362940ab873c4fcf"
+    },
+    {
+      "theme": "grove",
+      "palette": "grove-3",
+      "viewport": "desktop-1440x900",
+      "expectedTokens": {
+        "accent": "#2b8a36",
+        "ground": "#eff5df",
+        "ink": "#020202",
+        "muted": "#536253",
+        "support": "#d46080",
+        "surface": "#d6dac4"
+      },
+      "activeTheme": "grove",
+      "activePalette": "grove-3",
+      "apiCurrent": {
+        "theme": "grove",
+        "palette": "grove-3",
+        "tokens": {
+          "accent": "#2b8a36",
+          "ground": "#eff5df",
+          "ink": "#020202",
+          "muted": "#536253",
+          "support": "#d46080",
+          "surface": "#d6dac4"
+        }
+      },
+      "computedTokens": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#2b8a36",
+        "support": "#d46080"
+      },
+      "displayedTokens": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#2b8a36",
+        "support": "#d46080"
+      },
+      "pressedThemes": [
+        "grove"
+      ],
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/grove-grove-3-desktop-1440x900.png",
+      "screenshot_sha256": "65078e42f6c89a4cdbc473c4e4bb18b522c0fe6a9f8e2a86dbb6db686e0d95b5"
+    },
+    {
+      "theme": "grove",
+      "palette": "grove-3",
+      "viewport": "mobile-390x844",
+      "expectedTokens": {
+        "accent": "#2b8a36",
+        "ground": "#eff5df",
+        "ink": "#020202",
+        "muted": "#536253",
+        "support": "#d46080",
+        "surface": "#d6dac4"
+      },
+      "activeTheme": "grove",
+      "activePalette": "grove-3",
+      "apiCurrent": {
+        "theme": "grove",
+        "palette": "grove-3",
+        "tokens": {
+          "accent": "#2b8a36",
+          "ground": "#eff5df",
+          "ink": "#020202",
+          "muted": "#536253",
+          "support": "#d46080",
+          "surface": "#d6dac4"
+        }
+      },
+      "computedTokens": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#2b8a36",
+        "support": "#d46080"
+      },
+      "displayedTokens": {
+        "ground": "#eff5df",
+        "surface": "#d6dac4",
+        "ink": "#020202",
+        "muted": "#536253",
+        "accent": "#2b8a36",
+        "support": "#d46080"
+      },
+      "pressedThemes": [
+        "grove"
+      ],
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/grove-grove-3-mobile-390x844.png",
+      "screenshot_sha256": "113632c0ec7897a5d3a7f47eab13a132ab7510bac299aed4e1417f2fa31a7e6d"
+    },
+    {
+      "theme": "tide",
+      "palette": "tide-1",
+      "viewport": "desktop-1440x900",
+      "expectedTokens": {
+        "accent": "#297ab6",
+        "ground": "#dcf9f8",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "support": "#d26c28",
+        "surface": "#c2dde4"
+      },
+      "activeTheme": "tide",
+      "activePalette": "tide-1",
+      "apiCurrent": {
+        "theme": "tide",
+        "palette": "tide-1",
+        "tokens": {
+          "accent": "#297ab6",
+          "ground": "#dcf9f8",
+          "ink": "#020108",
+          "muted": "#515f6e",
+          "support": "#d26c28",
+          "surface": "#c2dde4"
+        }
+      },
+      "computedTokens": {
+        "ground": "#dcf9f8",
+        "surface": "#c2dde4",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "accent": "#297ab6",
+        "support": "#d26c28"
+      },
+      "displayedTokens": {
+        "ground": "#dcf9f8",
+        "surface": "#c2dde4",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "accent": "#297ab6",
+        "support": "#d26c28"
+      },
+      "pressedThemes": [
+        "tide"
+      ],
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/tide-tide-1-desktop-1440x900.png",
+      "screenshot_sha256": "5a2e876b92150dafe819a00b66f71614488fbe9d44e4c541e09ddd6256f7df17"
+    },
+    {
+      "theme": "tide",
+      "palette": "tide-1",
+      "viewport": "mobile-390x844",
+      "expectedTokens": {
+        "accent": "#297ab6",
+        "ground": "#dcf9f8",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "support": "#d26c28",
+        "surface": "#c2dde4"
+      },
+      "activeTheme": "tide",
+      "activePalette": "tide-1",
+      "apiCurrent": {
+        "theme": "tide",
+        "palette": "tide-1",
+        "tokens": {
+          "accent": "#297ab6",
+          "ground": "#dcf9f8",
+          "ink": "#020108",
+          "muted": "#515f6e",
+          "support": "#d26c28",
+          "surface": "#c2dde4"
+        }
+      },
+      "computedTokens": {
+        "ground": "#dcf9f8",
+        "surface": "#c2dde4",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "accent": "#297ab6",
+        "support": "#d26c28"
+      },
+      "displayedTokens": {
+        "ground": "#dcf9f8",
+        "surface": "#c2dde4",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "accent": "#297ab6",
+        "support": "#d26c28"
+      },
+      "pressedThemes": [
+        "tide"
+      ],
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/tide-tide-1-mobile-390x844.png",
+      "screenshot_sha256": "eb486ad06f9425c7ca32912c4400b8ac9d28952461bfe39f1ce4d9b4fcf8afe7"
+    },
+    {
+      "theme": "tide",
+      "palette": "tide-2",
+      "viewport": "desktop-1440x900",
+      "expectedTokens": {
+        "accent": "#197cb3",
+        "ground": "#dcf9f8",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "support": "#d26c28",
+        "surface": "#c2dde4"
+      },
+      "activeTheme": "tide",
+      "activePalette": "tide-2",
+      "apiCurrent": {
+        "theme": "tide",
+        "palette": "tide-2",
+        "tokens": {
+          "accent": "#197cb3",
+          "ground": "#dcf9f8",
+          "ink": "#020108",
+          "muted": "#515f6e",
+          "support": "#d26c28",
+          "surface": "#c2dde4"
+        }
+      },
+      "computedTokens": {
+        "ground": "#dcf9f8",
+        "surface": "#c2dde4",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "accent": "#197cb3",
+        "support": "#d26c28"
+      },
+      "displayedTokens": {
+        "ground": "#dcf9f8",
+        "surface": "#c2dde4",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "accent": "#197cb3",
+        "support": "#d26c28"
+      },
+      "pressedThemes": [
+        "tide"
+      ],
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/tide-tide-2-desktop-1440x900.png",
+      "screenshot_sha256": "2d3730ebfb88649b5e1a6fe87c0101324c60d5e51ae224f00e2b3f67381c8783"
+    },
+    {
+      "theme": "tide",
+      "palette": "tide-2",
+      "viewport": "mobile-390x844",
+      "expectedTokens": {
+        "accent": "#197cb3",
+        "ground": "#dcf9f8",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "support": "#d26c28",
+        "surface": "#c2dde4"
+      },
+      "activeTheme": "tide",
+      "activePalette": "tide-2",
+      "apiCurrent": {
+        "theme": "tide",
+        "palette": "tide-2",
+        "tokens": {
+          "accent": "#197cb3",
+          "ground": "#dcf9f8",
+          "ink": "#020108",
+          "muted": "#515f6e",
+          "support": "#d26c28",
+          "surface": "#c2dde4"
+        }
+      },
+      "computedTokens": {
+        "ground": "#dcf9f8",
+        "surface": "#c2dde4",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "accent": "#197cb3",
+        "support": "#d26c28"
+      },
+      "displayedTokens": {
+        "ground": "#dcf9f8",
+        "surface": "#c2dde4",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "accent": "#197cb3",
+        "support": "#d26c28"
+      },
+      "pressedThemes": [
+        "tide"
+      ],
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/tide-tide-2-mobile-390x844.png",
+      "screenshot_sha256": "b6bade12dd48b581b32dc09584b999b0cd62dff05ef25e982ab4fc7ac45bc83e"
+    },
+    {
+      "theme": "tide",
+      "palette": "tide-3",
+      "viewport": "desktop-1440x900",
+      "expectedTokens": {
+        "accent": "#8477f3",
+        "ground": "#dcf9f8",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "support": "#797a08",
+        "surface": "#c2dde4"
+      },
+      "activeTheme": "tide",
+      "activePalette": "tide-3",
+      "apiCurrent": {
+        "theme": "tide",
+        "palette": "tide-3",
+        "tokens": {
+          "accent": "#8477f3",
+          "ground": "#dcf9f8",
+          "ink": "#020108",
+          "muted": "#515f6e",
+          "support": "#797a08",
+          "surface": "#c2dde4"
+        }
+      },
+      "computedTokens": {
+        "ground": "#dcf9f8",
+        "surface": "#c2dde4",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "accent": "#8477f3",
+        "support": "#797a08"
+      },
+      "displayedTokens": {
+        "ground": "#dcf9f8",
+        "surface": "#c2dde4",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "accent": "#8477f3",
+        "support": "#797a08"
+      },
+      "pressedThemes": [
+        "tide"
+      ],
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/tide-tide-3-desktop-1440x900.png",
+      "screenshot_sha256": "16c502e867629d79e929bc245ce7b61a4ecafa1d031a9e33498f7a298294ad41"
+    },
+    {
+      "theme": "tide",
+      "palette": "tide-3",
+      "viewport": "mobile-390x844",
+      "expectedTokens": {
+        "accent": "#8477f3",
+        "ground": "#dcf9f8",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "support": "#797a08",
+        "surface": "#c2dde4"
+      },
+      "activeTheme": "tide",
+      "activePalette": "tide-3",
+      "apiCurrent": {
+        "theme": "tide",
+        "palette": "tide-3",
+        "tokens": {
+          "accent": "#8477f3",
+          "ground": "#dcf9f8",
+          "ink": "#020108",
+          "muted": "#515f6e",
+          "support": "#797a08",
+          "surface": "#c2dde4"
+        }
+      },
+      "computedTokens": {
+        "ground": "#dcf9f8",
+        "surface": "#c2dde4",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "accent": "#8477f3",
+        "support": "#797a08"
+      },
+      "displayedTokens": {
+        "ground": "#dcf9f8",
+        "surface": "#c2dde4",
+        "ink": "#020108",
+        "muted": "#515f6e",
+        "accent": "#8477f3",
+        "support": "#797a08"
+      },
+      "pressedThemes": [
+        "tide"
+      ],
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/tide-tide-3-mobile-390x844.png",
+      "screenshot_sha256": "e76954cbe3af6d8e28f114bd3b0156a692b94e06dea0b0afed7cb47ee56615ac"
+    },
+    {
+      "theme": "orchid",
+      "palette": "orchid-1",
+      "viewport": "desktop-1440x900",
+      "expectedTokens": {
+        "accent": "#a66ae2",
+        "ground": "#fbecff",
+        "ink": "#120916",
+        "muted": "#655868",
+        "support": "#0e8c41",
+        "surface": "#dfd2e5"
+      },
+      "activeTheme": "orchid",
+      "activePalette": "orchid-1",
+      "apiCurrent": {
+        "theme": "orchid",
+        "palette": "orchid-1",
+        "tokens": {
+          "accent": "#a66ae2",
+          "ground": "#fbecff",
+          "ink": "#120916",
+          "muted": "#655868",
+          "support": "#0e8c41",
+          "surface": "#dfd2e5"
+        }
+      },
+      "computedTokens": {
+        "ground": "#fbecff",
+        "surface": "#dfd2e5",
+        "ink": "#120916",
+        "muted": "#655868",
+        "accent": "#a66ae2",
+        "support": "#0e8c41"
+      },
+      "displayedTokens": {
+        "ground": "#fbecff",
+        "surface": "#dfd2e5",
+        "ink": "#120916",
+        "muted": "#655868",
+        "accent": "#a66ae2",
+        "support": "#0e8c41"
+      },
+      "pressedThemes": [
+        "orchid"
+      ],
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/orchid-orchid-1-desktop-1440x900.png",
+      "screenshot_sha256": "c265823f66d4e87a73438d6301e6fd3773fd53892d0f615c628c9e13cc6ca21b"
+    },
+    {
+      "theme": "orchid",
+      "palette": "orchid-1",
+      "viewport": "mobile-390x844",
+      "expectedTokens": {
+        "accent": "#a66ae2",
+        "ground": "#fbecff",
+        "ink": "#120916",
+        "muted": "#655868",
+        "support": "#0e8c41",
+        "surface": "#dfd2e5"
+      },
+      "activeTheme": "orchid",
+      "activePalette": "orchid-1",
+      "apiCurrent": {
+        "theme": "orchid",
+        "palette": "orchid-1",
+        "tokens": {
+          "accent": "#a66ae2",
+          "ground": "#fbecff",
+          "ink": "#120916",
+          "muted": "#655868",
+          "support": "#0e8c41",
+          "surface": "#dfd2e5"
+        }
+      },
+      "computedTokens": {
+        "ground": "#fbecff",
+        "surface": "#dfd2e5",
+        "ink": "#120916",
+        "muted": "#655868",
+        "accent": "#a66ae2",
+        "support": "#0e8c41"
+      },
+      "displayedTokens": {
+        "ground": "#fbecff",
+        "surface": "#dfd2e5",
+        "ink": "#120916",
+        "muted": "#655868",
+        "accent": "#a66ae2",
+        "support": "#0e8c41"
+      },
+      "pressedThemes": [
+        "orchid"
+      ],
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/orchid-orchid-1-mobile-390x844.png",
+      "screenshot_sha256": "1e95812e89f8ee22aa6fec2175e3ec358b463f970de154fa1ecca3ddb987b6cd"
+    },
+    {
+      "theme": "orchid",
+      "palette": "orchid-2",
+      "viewport": "desktop-1440x900",
+      "expectedTokens": {
+        "accent": "#8d73f0",
+        "ground": "#f2f2f2",
+        "ink": "#120916",
+        "muted": "#655868",
+        "support": "#298c01",
+        "surface": "#dfd2e5"
+      },
+      "activeTheme": "orchid",
+      "activePalette": "orchid-2",
+      "apiCurrent": {
+        "theme": "orchid",
+        "palette": "orchid-2",
+        "tokens": {
+          "accent": "#8d73f0",
+          "ground": "#f2f2f2",
+          "ink": "#120916",
+          "muted": "#655868",
+          "support": "#298c01",
+          "surface": "#dfd2e5"
+        }
+      },
+      "computedTokens": {
+        "ground": "#f2f2f2",
+        "surface": "#dfd2e5",
+        "ink": "#120916",
+        "muted": "#655868",
+        "accent": "#8d73f0",
+        "support": "#298c01"
+      },
+      "displayedTokens": {
+        "ground": "#f2f2f2",
+        "surface": "#dfd2e5",
+        "ink": "#120916",
+        "muted": "#655868",
+        "accent": "#8d73f0",
+        "support": "#298c01"
+      },
+      "pressedThemes": [
+        "orchid"
+      ],
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/orchid-orchid-2-desktop-1440x900.png",
+      "screenshot_sha256": "36f77e3bd596b257c79c4148826d3b680ea1081d3462d24a9877ef67560b0a61"
+    },
+    {
+      "theme": "orchid",
+      "palette": "orchid-2",
+      "viewport": "mobile-390x844",
+      "expectedTokens": {
+        "accent": "#8d73f0",
+        "ground": "#f2f2f2",
+        "ink": "#120916",
+        "muted": "#655868",
+        "support": "#298c01",
+        "surface": "#dfd2e5"
+      },
+      "activeTheme": "orchid",
+      "activePalette": "orchid-2",
+      "apiCurrent": {
+        "theme": "orchid",
+        "palette": "orchid-2",
+        "tokens": {
+          "accent": "#8d73f0",
+          "ground": "#f2f2f2",
+          "ink": "#120916",
+          "muted": "#655868",
+          "support": "#298c01",
+          "surface": "#dfd2e5"
+        }
+      },
+      "computedTokens": {
+        "ground": "#f2f2f2",
+        "surface": "#dfd2e5",
+        "ink": "#120916",
+        "muted": "#655868",
+        "accent": "#8d73f0",
+        "support": "#298c01"
+      },
+      "displayedTokens": {
+        "ground": "#f2f2f2",
+        "surface": "#dfd2e5",
+        "ink": "#120916",
+        "muted": "#655868",
+        "accent": "#8d73f0",
+        "support": "#298c01"
+      },
+      "pressedThemes": [
+        "orchid"
+      ],
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/orchid-orchid-2-mobile-390x844.png",
+      "screenshot_sha256": "9d1116ea422beaa114bfeacaf33f06461b799431898511f8f7c194dd9f453e0b"
+    },
+    {
+      "theme": "orchid",
+      "palette": "orchid-3",
+      "viewport": "desktop-1440x900",
+      "expectedTokens": {
+        "accent": "#c15fc7",
+        "ground": "#fbecff",
+        "ink": "#120916",
+        "muted": "#655868",
+        "support": "#0e8c41",
+        "surface": "#dfd2e5"
+      },
+      "activeTheme": "orchid",
+      "activePalette": "orchid-3",
+      "apiCurrent": {
+        "theme": "orchid",
+        "palette": "orchid-3",
+        "tokens": {
+          "accent": "#c15fc7",
+          "ground": "#fbecff",
+          "ink": "#120916",
+          "muted": "#655868",
+          "support": "#0e8c41",
+          "surface": "#dfd2e5"
+        }
+      },
+      "computedTokens": {
+        "ground": "#fbecff",
+        "surface": "#dfd2e5",
+        "ink": "#120916",
+        "muted": "#655868",
+        "accent": "#c15fc7",
+        "support": "#0e8c41"
+      },
+      "displayedTokens": {
+        "ground": "#fbecff",
+        "surface": "#dfd2e5",
+        "ink": "#120916",
+        "muted": "#655868",
+        "accent": "#c15fc7",
+        "support": "#0e8c41"
+      },
+      "pressedThemes": [
+        "orchid"
+      ],
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/orchid-orchid-3-desktop-1440x900.png",
+      "screenshot_sha256": "f63492faf23f1d5a545d424127c1fb4964e1a620a7fff476772024a48a6956d5"
+    },
+    {
+      "theme": "orchid",
+      "palette": "orchid-3",
+      "viewport": "mobile-390x844",
+      "expectedTokens": {
+        "accent": "#c15fc7",
+        "ground": "#fbecff",
+        "ink": "#120916",
+        "muted": "#655868",
+        "support": "#0e8c41",
+        "surface": "#dfd2e5"
+      },
+      "activeTheme": "orchid",
+      "activePalette": "orchid-3",
+      "apiCurrent": {
+        "theme": "orchid",
+        "palette": "orchid-3",
+        "tokens": {
+          "accent": "#c15fc7",
+          "ground": "#fbecff",
+          "ink": "#120916",
+          "muted": "#655868",
+          "support": "#0e8c41",
+          "surface": "#dfd2e5"
+        }
+      },
+      "computedTokens": {
+        "ground": "#fbecff",
+        "surface": "#dfd2e5",
+        "ink": "#120916",
+        "muted": "#655868",
+        "accent": "#c15fc7",
+        "support": "#0e8c41"
+      },
+      "displayedTokens": {
+        "ground": "#fbecff",
+        "surface": "#dfd2e5",
+        "ink": "#120916",
+        "muted": "#655868",
+        "accent": "#c15fc7",
+        "support": "#0e8c41"
+      },
+      "pressedThemes": [
+        "orchid"
+      ],
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "overflowX": false,
+      "cueAttributes": [
+        "solid",
+        "dashed"
+      ],
+      "strokeDasharrays": [
+        "none",
+        "8px, 5px"
+      ],
+      "directLabels": [
+        "Planned · dashed",
+        "Observed · solid"
+      ],
+      "tokensMatch": true,
+      "displayedTokensMatch": true,
+      "screenshot": "render-themes/orchid-orchid-3-mobile-390x844.png",
+      "screenshot_sha256": "c635650ed2891ee368ab5244c280f691ba9ca6d91879a2a21f31f53cf86c8e6b"
+    }
+  ],
+  "checks": {
+    "all_palette_viewports_rendered": {
+      "expected": 24,
+      "actual": 24,
+      "passed": true
+    },
+    "no_horizontal_overflow": {
+      "passed": true
+    },
+    "active_identity_matches_request": {
+      "passed": true
+    },
+    "computed_tokens_match_registry": {
+      "passed": true
+    },
+    "displayed_tokens_match_registry": {
+      "passed": true
+    },
+    "theme_control_matches_active_theme": {
+      "passed": true
+    },
+    "non_color_cues_present": {
+      "passed": true
+    },
+    "seeded_selection_repeats": {
+      "passed": true,
+      "themes": [
+        {
+          "theme": "mineral",
+          "first": "mineral-1",
+          "second": "mineral-1",
+          "passed": true
+        },
+        {
+          "theme": "grove",
+          "first": "grove-1",
+          "second": "grove-1",
+          "passed": true
+        },
+        {
+          "theme": "tide",
+          "first": "tide-2",
+          "second": "tide-2",
+          "passed": true
+        },
+        {
+          "theme": "orchid",
+          "first": "orchid-1",
+          "second": "orchid-1",
+          "passed": true
+        }
+      ]
+    },
+    "session_selection_stable": {
+      "passed": true,
+      "themes": [
+        {
+          "theme": "mineral",
+          "first": "mineral-2",
+          "second": "mineral-2",
+          "passed": true
+        },
+        {
+          "theme": "grove",
+          "first": "grove-2",
+          "second": "grove-2",
+          "passed": true
+        },
+        {
+          "theme": "tide",
+          "first": "tide-2",
+          "second": "tide-2",
+          "passed": true
+        },
+        {
+          "theme": "orchid",
+          "first": "orchid-2",
+          "second": "orchid-2",
+          "passed": true
+        }
+      ]
+    },
+    "randomize_changes_variant_and_tokens": {
+      "passed": true,
+      "themes": [
+        {
+          "theme": "mineral",
+          "before": "mineral-1",
+          "after": "mineral-2",
+          "paletteChanged": true,
+          "tokensChanged": true,
+          "passed": true
+        },
+        {
+          "theme": "grove",
+          "before": "grove-1",
+          "after": "grove-2",
+          "paletteChanged": true,
+          "tokensChanged": true,
+          "passed": true
+        },
+        {
+          "theme": "tide",
+          "before": "tide-1",
+          "after": "tide-2",
+          "paletteChanged": true,
+          "tokensChanged": true,
+          "passed": true
+        },
+        {
+          "theme": "orchid",
+          "before": "orchid-1",
+          "after": "orchid-2",
+          "paletteChanged": true,
+          "tokensChanged": true,
+          "passed": true
+        }
+      ]
+    },
+    "unknown_theme_falls_back_to_mineral": {
+      "passed": true,
+      "value": {
+        "theme": "mineral",
+        "palette": "mineral-1",
+        "tokens": {
+          "accent": "#e45937",
+          "ground": "#fbf1dc",
+          "ink": "#050e1a",
+          "muted": "#515f6e",
+          "support": "#8d73f0",
+          "surface": "#e3d5c2"
+        }
+      }
+    },
+    "no_browser_errors": {
+      "passed": true,
+      "page_errors": [],
+      "failed_requests": []
+    }
+  },
+  "all_passed": true
+}

@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah untuk Perkebunan Rakyat</title>
+<style>
+  :root{
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+  }
+
+  *{ box-sizing: border-box; }
+  html, body{ margin:0; padding:0; height:100%; background: var(--ground); }
+  body{
+    font-family: 'Adwaita Sans', sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+  p, h1{ margin:0; }
+  a{ text-decoration:none; }
+
+  /* ---- type scale (base 13, ratio 1.15) ---- */
+  .fs-13{ font-size:13px; letter-spacing:0.08em; }
+  .fs-17{ font-size:17px; letter-spacing:0em; }
+  .fs-26{ font-size:26px; letter-spacing:-0.015em; }
+  .fs-52{ font-size:52px; letter-spacing:-0.035em; }
+
+  [data-el="section"]{
+    position: relative;
+    min-height: 900px;
+    overflow: hidden;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding: 30px 0;
+    background: var(--ground);
+  }
+
+  .backdrop{
+    position:absolute;
+    inset:0;
+    z-index:0;
+    overflow:hidden;
+  }
+  .backdrop svg{ display:block; width:100%; height:100%; }
+
+  [data-el="container"]{
+    position:relative;
+    z-index:1;
+    width:89%;
+    max-width:1350px;
+    margin:0 auto;
+    height:816px;
+    display:flex;
+    flex-direction:row;
+    align-items:stretch;
+    gap:78px;
+  }
+
+  .content-left{
+    flex: 1.3 1 0%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    gap:24px;
+  }
+
+  .content-right{
+    flex: 1 1 0%;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    height:100%;
+  }
+
+  [data-el="eyebrow"]{
+    color: var(--accent);
+    font-family:'Adwaita Sans', sans-serif;
+    font-weight:600;
+    text-transform:uppercase;
+  }
+
+  [data-el="heading"]{
+    font-family:'C059', serif;
+    font-weight:700;
+    max-width:760px;
+    color: var(--ink);
+    line-height:1.1;
+  }
+
+  [data-el="description"]{
+    font-family:'Adwaita Sans', sans-serif;
+    max-width:420px;
+    color: var(--muted);
+    line-height:1.55;
+  }
+
+  [data-el="button-group"]{
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
+    padding-top:6px;
+  }
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:18px 30px;
+    border-radius:999px;
+    font-family:'Adwaita Sans', sans-serif;
+    font-weight:600;
+    cursor:pointer;
+  }
+  [data-el="primary-cta"]{
+    background: var(--accent);
+    color: var(--ground);
+    border: 1px solid var(--accent);
+  }
+  [data-el="secondary-cta"]{
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid var(--ink);
+  }
+
+  [data-el="metadata"]{
+    color: var(--muted);
+    font-family:'Adwaita Sans', sans-serif;
+    max-width:420px;
+    line-height:1.5;
+  }
+
+  .stats-heading{
+    color: var(--muted);
+    font-family:'Adwaita Sans', sans-serif;
+    font-weight:600;
+    text-transform:uppercase;
+  }
+
+  .stat-card{
+    background: rgba(255,255,255,0.38);
+    border: 1px solid rgba(28,35,30,0.12);
+    border-radius:5px;
+    padding:24px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+  }
+  .stat-label{
+    color: var(--muted);
+    font-family:'Adwaita Sans', sans-serif;
+    text-transform:uppercase;
+  }
+  .stat-value{
+    color: var(--ink);
+    font-family:'Adwaita Sans', sans-serif;
+    font-weight:700;
+  }
+
+  @media (max-width: 860px){
+    [data-el="container"]{
+      flex-direction:column;
+      height:auto;
+      gap:42px;
+    }
+    .content-left{ justify-content:flex-start; }
+    .content-right{ height:auto; gap:24px; }
+  }
+</style>
+</head>
+<body>
+
+<section data-el="section">
+
+  <div class="backdrop" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <radialGradient id="wash" cx="72%" cy="46%" r="62%">
+          <stop offset="0%" stop-color="rgb(231,224,205)"/>
+          <stop offset="55%" stop-color="rgb(240,236,227)"/>
+          <stop offset="100%" stop-color="rgb(243,240,233)"/>
+        </radialGradient>
+      </defs>
+      <rect x="0" y="0" width="1440" height="900" fill="url(#wash)"/>
+      <g fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.07" stroke-width="1.5">
+        <circle cx="1090" cy="430" r="110"/>
+        <circle cx="1090" cy="430" r="185"/>
+        <circle cx="1090" cy="430" r="260"/>
+        <circle cx="1090" cy="430" r="335"/>
+        <circle cx="1090" cy="430" r="410"/>
+      </g>
+      <circle cx="1090" cy="430" r="260" fill="none" stroke="rgb(176,74,30)" stroke-opacity="0.4" stroke-width="2"/>
+      <g fill="none" stroke="rgb(28,35,30)" stroke-opacity="0.05" stroke-width="1.5">
+        <path d="M -40 760 Q 300 700 640 760 T 1480 740"/>
+        <path d="M -40 810 Q 320 760 660 810 T 1480 790"/>
+      </g>
+    </svg>
+  </div>
+
+  <div data-el="container">
+
+    <div class="content-left">
+      <p data-el="eyebrow" class="fs-13">Pemantauan Karbon Tanah</p>
+
+      <h1 data-el="heading" class="fs-52">Karbon tanah kebun rakyat, terukur dan tepercaya</h1>
+
+      <p data-el="description" class="fs-17">Rimbun memantau karbon tanah perkebunan rakyat lewat sensor lapangan dan citra satelit, siap dipakai untuk klaim karbon dan audit lapangan.</p>
+
+      <div data-el="button-group">
+        <a href="#mulai" data-el="primary-cta" class="btn fs-17">Mulai Pemantauan</a>
+        <a href="#metodologi" data-el="secondary-cta" class="btn fs-17">Lihat Metodologi</a>
+      </div>
+
+      <p data-el="metadata" class="fs-13">Dipercaya 1.240 petani mitra di 9 provinsi sejak 2021.</p>
+    </div>
+
+    <div class="content-right">
+      <p class="fs-13 stats-heading">Dampak Terukur</p>
+
+      <div class="stat-card">
+        <p class="fs-13 stat-label">Lahan kebun rakyat terpantau</p>
+        <p class="fs-26 stat-value">18.400 ha</p>
+      </div>
+
+      <div class="stat-card">
+        <p class="fs-13 stat-label">Karbon tanah tervalidasi</p>
+        <p class="fs-26 stat-value">62.000 t CO₂e</p>
+      </div>
+
+      <div class="stat-card">
+        <p class="fs-13 stat-label">Akurasi validasi lapangan</p>
+        <p class="fs-26 stat-value">94%</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

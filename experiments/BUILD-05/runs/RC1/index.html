@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rimbun — Pemantauan Karbon Tanah Perkebunan Rakyat</title>
+<style>
+  :root {
+    --ground: rgb(243, 240, 233);
+    --ink: rgb(28, 35, 30);
+    --muted: rgb(106, 112, 102);
+    --accent: rgb(176, 74, 30);
+
+    --fs-eyebrow: 13px;
+    --fs-body: 17px;
+    --fs-metric: 26px;
+    --fs-display: 52px;
+
+    --tr-eyebrow: 0.08em;
+    --tr-body: 0em;
+    --tr-metric: -0.015em;
+    --tr-display: -0.035em;
+
+    --s1: 6px;
+    --s2: 12px;
+    --s3: 18px;
+    --s4: 24px;
+    --s5: 30px;
+    --s6: 42px;
+    --s7: 54px;
+    --s8: 78px;
+
+    --r-sm: 5px;
+    --r-pill: 999px;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--ground);
+  }
+
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+  }
+
+  a { color: inherit; }
+
+  /* ---------- section / backdrop ---------- */
+
+  section[data-el="section"] {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: var(--s5) var(--s8);
+    background:
+      radial-gradient(1100px 780px at 84% 6%, rgba(176, 74, 30, 0.11), transparent 60%),
+      radial-gradient(900px 700px at 4% 98%, rgba(28, 35, 30, 0.07), transparent 55%),
+      repeating-linear-gradient(115deg, rgba(28, 35, 30, 0.035) 0px, rgba(28, 35, 30, 0.035) 1px, transparent 1px, transparent 74px),
+      linear-gradient(180deg, rgb(246, 243, 236) 0%, rgb(238, 234, 224) 100%);
+  }
+
+  /* ---------- container / two-column grid ---------- */
+
+  div[data-el="container"] {
+    width: 100%;
+    max-width: 1284px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: var(--s7);
+    align-items: stretch;
+  }
+
+  .left-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: var(--s4);
+    min-width: 0;
+  }
+
+  .right-col {
+    display: flex;
+    min-width: 0;
+  }
+
+  /* ---------- eyebrow ---------- */
+
+  p[data-el="eyebrow"] {
+    display: flex;
+    align-items: center;
+    gap: var(--s2);
+    margin: 0;
+    font-size: var(--fs-eyebrow);
+    line-height: 1.4;
+    letter-spacing: var(--tr-eyebrow);
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  .eyebrow-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: var(--r-pill);
+    background: var(--accent);
+    flex: none;
+  }
+
+  /* ---------- heading ---------- */
+
+  h1[data-el="heading"] {
+    margin: 0;
+    max-width: 760px;
+    font-size: var(--fs-display);
+    line-height: 1.08;
+    letter-spacing: var(--tr-display);
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  /* ---------- description ---------- */
+
+  p[data-el="description"] {
+    margin: 0;
+    max-width: 420px;
+    font-size: var(--fs-body);
+    line-height: 1.6;
+    letter-spacing: var(--tr-body);
+    color: var(--muted);
+    font-weight: 400;
+  }
+
+  /* ---------- button group ---------- */
+
+  div[data-el="button-group"] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--s3);
+    margin-top: var(--s2);
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: normal;
+    text-decoration: none;
+    font-size: var(--fs-body);
+    letter-spacing: var(--tr-body);
+    line-height: 1;
+    font-weight: 600;
+    padding: var(--s3) var(--s5);
+    border-radius: var(--r-pill);
+  }
+
+  a[data-el="primary-cta"] {
+    background: var(--accent);
+    color: var(--ground);
+    border: 1px solid var(--accent);
+  }
+
+  a[data-el="secondary-cta"] {
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid rgba(28, 35, 30, 0.3);
+    font-weight: 500;
+  }
+
+  /* ---------- metadata / credibility stats ---------- */
+
+  dl[data-el="metadata"] {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s6) var(--s6);
+    margin: var(--s4) 0 0 0;
+    padding-top: var(--s4);
+    border-top: 1px solid rgba(28, 35, 30, 0.14);
+  }
+
+  dl[data-el="metadata"] .stat {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s1);
+    min-width: 120px;
+  }
+
+  dl[data-el="metadata"] dt {
+    margin: 0;
+    font-size: var(--fs-metric);
+    letter-spacing: var(--tr-metric);
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  dl[data-el="metadata"] dd {
+    margin: 0;
+    font-size: var(--fs-eyebrow);
+    letter-spacing: var(--tr-eyebrow);
+    color: var(--muted);
+    max-width: 160px;
+    line-height: 1.4;
+  }
+
+  /* ---------- right panel (soil-carbon profile card) ---------- */
+
+  .panel {
+    width: 100%;
+    min-height: calc(100vh - 60px);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--s5);
+    padding: var(--s6);
+    border-radius: var(--r-sm);
+    background: linear-gradient(165deg, rgba(255, 253, 248, 0.72), rgba(255, 253, 248, 0.32));
+    border: 1px solid rgba(28, 35, 30, 0.12);
+    box-shadow: 0 30px 60px -30px rgba(28, 35, 30, 0.25);
+  }
+
+  .panel-label {
+    margin: 0;
+    font-size: var(--fs-eyebrow);
+    letter-spacing: var(--tr-eyebrow);
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .panel-illustration {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .readouts {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s3);
+  }
+
+  .readout-row {
+    display: flex;
+    align-items: center;
+    gap: var(--s3);
+  }
+
+  .readout-name {
+    flex: 0 0 auto;
+    width: 136px;
+    font-size: var(--fs-body);
+    letter-spacing: var(--tr-body);
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  .readout-bar {
+    flex: 1 1 auto;
+    height: 6px;
+    border-radius: var(--r-pill);
+    background: rgba(28, 35, 30, 0.1);
+    overflow: hidden;
+  }
+
+  .readout-fill {
+    display: block;
+    height: 100%;
+    border-radius: var(--r-pill);
+    background: var(--accent);
+  }
+
+  .readout-value {
+    flex: 0 0 auto;
+    font-size: var(--fs-eyebrow);
+    letter-spacing: var(--tr-eyebrow);
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .panel-footnote {
+    margin: 0;
+    font-size: var(--fs-eyebrow);
+    letter-spacing: var(--tr-eyebrow);
+    color: var(--muted);
+  }
+
+  /* ---------- responsive safety (does not affect 1440x900 reference) ---------- */
+
+  @media (max-width: 900px) {
+    div[data-el="container"] {
+      grid-template-columns: 1fr;
+    }
+    .panel {
+      min-height: auto;
+    }
+  }
+</style>
+</head>
+<body>
+  <section data-el="section">
+    <div data-el="container">
+      <div class="left-col">
+        <p data-el="eyebrow"><span class="eyebrow-dot"></span>Karbon Tanah &middot; Perkebunan Rakyat</p>
+
+        <h1 data-el="heading">Karbon di tanah rakyat, kini terukur dan bisa dipercaya.</h1>
+
+        <p data-el="description">Rimbun memantau karbon tanah kebun rakyat lewat sensor lapangan dan citra satelit, lalu menyusun laporan yang siap diverifikasi.</p>
+
+        <div data-el="button-group">
+          <a href="#mulai" data-el="primary-cta" class="btn">Mulai Pemantauan Kebun</a>
+          <a href="#metodologi" data-el="secondary-cta" class="btn">Lihat Metodologi</a>
+        </div>
+
+        <dl data-el="metadata">
+          <div class="stat">
+            <dt>18.400 ha</dt>
+            <dd>lahan kebun rakyat dipantau</dd>
+          </div>
+          <div class="stat">
+            <dt>6.200+</dt>
+            <dd>petani mitra terverifikasi</dd>
+          </div>
+          <div class="stat">
+            <dt>&plusmn;4%</dt>
+            <dd>margin galat, diaudit pihak ketiga</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="right-col">
+        <div class="panel">
+          <p class="panel-label">Profil Karbon Tanah &middot; Blok Demo</p>
+
+          <svg class="panel-illustration" viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi kontur peta karbon tanah kebun">
+            <path d="M4 176 C 60 118, 118 196, 178 138 S 296 60, 312 28" stroke="rgba(28,35,30,0.16)" stroke-width="1.5"/>
+            <path d="M4 196 C 68 148, 128 206, 186 158 S 300 92, 316 54" stroke="rgba(28,35,30,0.12)" stroke-width="1.5"/>
+            <path d="M0 148 C 58 90, 128 168, 186 108 S 296 40, 318 14" stroke="rgba(176,74,30,0.4)" stroke-width="1.5"/>
+            <circle cx="88" cy="150" r="4" fill="rgb(176,74,30)"/>
+            <circle cx="186" cy="108" r="4" fill="rgb(28,35,30)"/>
+            <circle cx="248" cy="66" r="4" fill="rgb(28,35,30)"/>
+          </svg>
+
+          <div class="readouts">
+            <div class="readout-row">
+              <span class="readout-name">Blok Melati</span>
+              <span class="readout-bar"><span class="readout-fill" style="width: 82%"></span></span>
+              <span class="readout-value">42,3 tCO2e/ha</span>
+            </div>
+            <div class="readout-row">
+              <span class="readout-name">Blok Kenanga</span>
+              <span class="readout-bar"><span class="readout-fill" style="width: 68%"></span></span>
+              <span class="readout-value">38,1 tCO2e/ha</span>
+            </div>
+            <div class="readout-row">
+              <span class="readout-name">Blok Cempaka</span>
+              <span class="readout-bar"><span class="readout-fill" style="width: 91%"></span></span>
+              <span class="readout-value">45,6 tCO2e/ha</span>
+            </div>
+            <div class="readout-row">
+              <span class="readout-name">Blok Anggrek</span>
+              <span class="readout-bar"><span class="readout-fill" style="width: 74%"></span></span>
+              <span class="readout-value">40,7 tCO2e/ha</span>
+            </div>
+          </div>
+
+          <p class="panel-footnote">Diperbarui tiap 30 hari &middot; citra satelit + sensor tanah lapangan</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

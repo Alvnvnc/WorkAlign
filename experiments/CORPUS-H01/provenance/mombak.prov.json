@@ -1,0 +1,23 @@
+{
+  "_note": "Bukti provenans MENTAH. Alat ini tidak memvonis; aturan pelabelan dipraregistrasi terpisah.",
+  "nama": "mombak",
+  "url": "https://mombak.com/",
+  "finalUrl": "https://mombak.com/",
+  "galat": null,
+  "ringkasBukti": "TANPA-JEJAK",
+  "bukti": [],
+  "meta": {
+    "generator": null,
+    "title": "ERROR: The request could not be satisfied",
+    "htmlAttrs": [],
+    "bodyClass": ""
+  },
+  "respHeaders": {
+    "server": "CloudFront",
+    "x-powered-by": null,
+    "status": "403"
+  },
+  "htmlBytes": 923,
+  "htmlPath": "mombak.html",
+  "dilabeliUlang": true
+}

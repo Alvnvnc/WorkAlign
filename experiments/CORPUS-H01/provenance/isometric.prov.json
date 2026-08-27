@@ -1,0 +1,35 @@
+{
+  "_note": "Bukti provenans MENTAH. Alat ini tidak memvonis; aturan pelabelan dipraregistrasi terpisah.",
+  "nama": "isometric",
+  "url": "https://isometric.com/",
+  "finalUrl": "https://isometric.com/",
+  "galat": null,
+  "ringkasBukti": "ALAT-BANGUN-SAJA",
+  "bukti": [
+    {
+      "kelas": "alat-bangun",
+      "builder": "webflow",
+      "nilai": "webflow"
+    }
+  ],
+  "meta": {
+    "generator": null,
+    "title": "Isometric | Agentic certification for the industrial economy",
+    "htmlAttrs": [
+      "data-wf-domain",
+      "data-wf-page",
+      "data-wf-site",
+      "lang",
+      "class"
+    ],
+    "bodyClass": "home"
+  },
+  "respHeaders": {
+    "server": "Vercel",
+    "x-powered-by": null,
+    "status": "200"
+  },
+  "htmlBytes": 64068,
+  "htmlPath": "isometric.html",
+  "dilabeliUlang": true
+}

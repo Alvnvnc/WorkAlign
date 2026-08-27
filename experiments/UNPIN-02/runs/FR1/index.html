@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — pemantauan karbon tanah untuk perkebunan rakyat</title>
+<style>
+  :root {
+    --ground: rgb(243, 240, 233);
+    --ink: rgb(28, 35, 30);
+    --muted: rgb(106, 112, 102);
+    --accent: rgb(176, 74, 30);
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    background: var(--ground);
+  }
+  body {
+    font-family: 'Adwaita Sans', sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ---------- layout chain (M1: computed centering, flex/grid only) ---------- */
+
+  [data-el="section"] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 900px;
+    padding: 0 78px;
+    background: var(--ground);
+  }
+
+  [data-el="container"] {
+    width: 100%;
+    max-width: 1284px;
+    display: grid;
+    grid-template-columns: minmax(480px, 620px) 1fr;
+    align-items: center;
+    gap: 54px;
+  }
+
+  .content-col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* ---------- text roles on the type scale (base 13, ratio 1.15) ---------- */
+
+  [data-el="eyebrow"] {
+    font-size: 13px;
+    line-height: 1.4;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 600;
+    margin: 0 0 18px 0;
+  }
+
+  [data-el="heading"] {
+    font-family: 'C059', serif;
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    color: var(--ink);
+    max-width: 760px;
+    margin: 0 0 24px 0;
+  }
+
+  [data-el="description"] {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 17px;
+    line-height: 1.55;
+    letter-spacing: 0;
+    color: var(--ink);
+    opacity: 0.82;
+    max-width: 420px;
+    margin: 0 0 42px 0;
+  }
+
+  [data-el="button-group"] {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+    margin: 0 0 54px 0;
+  }
+
+  [data-el="primary-cta"] {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 17px;
+    letter-spacing: 0;
+    font-weight: 600;
+    color: var(--ground);
+    background: var(--accent);
+    border: none;
+    border-radius: 999px;
+    padding: 18px 30px;
+    cursor: pointer;
+  }
+
+  [data-el="secondary-cta"] {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 17px;
+    letter-spacing: 0;
+    font-weight: 600;
+    color: var(--ink);
+    background: transparent;
+    border: 1.5px solid rgba(28, 35, 30, 0.3);
+    border-radius: 999px;
+    padding: 16.5px 30px;
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  [data-el="metadata"] {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    border-top: 1px solid rgba(28, 35, 30, 0.15);
+    padding-top: 24px;
+  }
+
+  .metric {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-right: 42px;
+    margin-right: 42px;
+    border-right: 1px solid rgba(28, 35, 30, 0.15);
+  }
+  .metric:last-child {
+    border-right: none;
+    padding-right: 0;
+    margin-right: 0;
+  }
+  .metric-value {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 26px;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .metric-label {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* ---------- visual column: backdrop with visible structure (D1/D2/D3) ---------- */
+
+  .visual-col {
+    position: relative;
+    width: 100%;
+    height: 810px;
+    border-radius: 5px;
+    overflow: hidden;
+    background:
+      radial-gradient(140% 90% at 85% 8%, rgba(243, 240, 233, 0.07) 0%, rgba(243, 240, 233, 0) 45%),
+      linear-gradient(158deg, rgb(19, 25, 21) 0%, rgb(37, 44, 33) 48%, rgb(60, 55, 41) 100%);
+  }
+
+  .backdrop-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  .plate {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    background: rgb(19, 25, 21);
+    border: 1px solid rgba(243, 240, 233, 0.14);
+    border-radius: 5px;
+    padding: 12px 18px;
+  }
+
+  .plate-eyebrow {
+    top: 30px;
+    left: 30px;
+    padding: 6px 12px;
+  }
+  .plate-eyebrow .micro-11 {
+    color: rgba(243, 240, 233, 0.82);
+  }
+
+  .plate-a { top: 336px; left: 24px; }
+  .plate-b { top: 570px; left: 246px; }
+
+  .micro-11 {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ground);
+    font-weight: 600;
+    white-space: normal;
+  }
+  .micro-10 {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba(243, 240, 233, 0.6);
+    font-weight: 500;
+    white-space: normal;
+  }
+
+  .marker {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    border-radius: 999px;
+    border: 2px solid var(--accent);
+    background: rgba(19, 25, 21, 0.4);
+  }
+  .marker::before, .marker::after {
+    content: "";
+    position: absolute;
+    background: var(--accent);
+  }
+  .marker::before {
+    top: 50%; left: -8px; width: 6px; height: 1.4px; transform: translateY(-50%);
+  }
+  .marker::after {
+    top: -8px; left: 50%; width: 1.4px; height: 6px; transform: translateX(-50%);
+  }
+  .marker-a { top: 258px; left: 184px; }
+  .marker-b { top: 494px; left: 416px; }
+
+  .leader {
+    position: absolute;
+    background: rgba(243, 240, 233, 0.45);
+    height: 1px;
+    transform-origin: left center;
+  }
+  .leader-a { top: 296px; left: 96px; width: 92px; transform: rotate(23deg); }
+  .leader-b { top: 526px; left: 320px; width: 100px; transform: rotate(-17deg); }
+</style>
+</head>
+<body>
+  <section data-el="section">
+    <div data-el="container">
+
+      <div class="content-col">
+        <p data-el="eyebrow">Pemantauan Karbon Tanah</p>
+
+        <h1 data-el="heading">Karbon tanah yang tak terlihat, kini terukur dan tercatat.</h1>
+
+        <p data-el="description">Rimbun memetakan cadangan karbon tanah di perkebunan rakyat dengan data lapangan terverifikasi — dasar yang kokoh untuk kredit karbon dan keputusan agronomi.</p>
+
+        <div data-el="button-group">
+          <button data-el="primary-cta" type="button">Ajukan Pemantauan</button>
+          <a data-el="secondary-cta" href="#metodologi">Lihat Metodologi</a>
+        </div>
+
+        <div data-el="metadata">
+          <div class="metric">
+            <span class="metric-value">48.000</span>
+            <span class="metric-label">Hektare dipantau</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">1.180</span>
+            <span class="metric-label">Kebun rakyat</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">±4%</span>
+            <span class="metric-label">Galat lapangan</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="visual-col">
+        <svg class="backdrop-svg" viewBox="0 0 610 810" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="halftone" width="16" height="16" patternUnits="userSpaceOnUse">
+              <circle cx="4" cy="4" r="2.1" fill="rgba(243,240,233,0.46)" />
+              <circle cx="12" cy="12" r="1.3" fill="rgba(243,240,233,0.3)" />
+            </pattern>
+            <clipPath id="moundClip">
+              <path d="M -10,810 L -10,560 C 60,470 130,600 210,520 C 300,430 360,560 440,500 C 510,450 560,520 620,470 L 620,810 Z" />
+            </clipPath>
+          </defs>
+
+          <!-- plot grid (faint) -->
+          <g stroke="rgba(243,240,233,0.09)" stroke-width="1">
+            <line x1="0" y1="90" x2="610" y2="90" />
+            <line x1="0" y1="180" x2="610" y2="180" />
+            <line x1="0" y1="270" x2="610" y2="270" />
+            <line x1="0" y1="360" x2="610" y2="360" />
+            <line x1="0" y1="450" x2="610" y2="450" />
+            <line x1="0" y1="540" x2="610" y2="540" />
+            <line x1="0" y1="630" x2="610" y2="630" />
+            <line x1="0" y1="720" x2="610" y2="720" />
+            <line x1="76" y1="0" x2="76" y2="810" />
+            <line x1="152" y1="0" x2="152" y2="810" />
+            <line x1="228" y1="0" x2="228" y2="810" />
+            <line x1="304" y1="0" x2="304" y2="810" />
+            <line x1="380" y1="0" x2="380" y2="810" />
+            <line x1="456" y1="0" x2="456" y2="810" />
+            <line x1="532" y1="0" x2="532" y2="810" />
+          </g>
+
+          <!-- contour lines (topographic soil relief) -->
+          <g fill="none" stroke="rgba(243,240,233,0.4)" stroke-width="1.7">
+            <path d="M -20,120 C 90,60 170,150 260,100 C 360,45 460,110 640,70" />
+            <path d="M -20,190 C 100,140 190,215 280,170 C 380,120 470,180 640,150" />
+            <path d="M -20,255 C 110,215 200,280 300,235 C 400,190 480,245 640,225" opacity="0.85" />
+            <path d="M -20,610 C 90,555 160,630 250,585 C 350,535 440,600 640,560" opacity="0.7" />
+            <path d="M -20,675 C 100,630 190,695 290,650 C 390,605 480,660 640,635" opacity="0.6" />
+          </g>
+
+          <!-- halftone mound (soil density gradient) -->
+          <path d="M -10,810 L -10,560 C 60,470 130,600 210,520 C 300,430 360,560 440,500 C 510,450 560,520 620,470 L 620,810 Z"
+                fill="url(#halftone)" clip-path="url(#moundClip)" />
+
+          <!-- boundary of the halftone field, made visible -->
+          <path d="M -10,560 C 60,470 130,600 210,520 C 300,430 360,560 440,500 C 510,450 560,520 620,470"
+                fill="none" stroke="rgba(243,240,233,0.5)" stroke-width="1.8" />
+        </svg>
+
+        <div class="plate plate-eyebrow">
+          <span class="micro-11">Citra Radar &middot; Resolusi 10 M</span>
+        </div>
+
+        <div class="leader leader-a"></div>
+        <div class="marker marker-a"></div>
+        <div class="plate plate-a">
+          <span class="micro-11">&minus;2,4 tCO&#8322;e / ha</span>
+          <span class="micro-10">Petak 04 &middot; Terverifikasi</span>
+        </div>
+
+        <div class="leader leader-b"></div>
+        <div class="marker marker-b"></div>
+        <div class="plate plate-b">
+          <span class="micro-11">+18% cadangan / 2 th</span>
+          <span class="micro-10">Blok Selatan &middot; Model Radar</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</body>
+</html>

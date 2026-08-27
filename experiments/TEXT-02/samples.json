@@ -1,0 +1,144 @@
+{
+  "_": "TEXT-02: apakah blok `copy` menghentikan fakta yang dikarang, dan apakah lapisan penulisan ikut bergerak. subtractAll = dua daftar kata substansi yang diketahui di muka, dikurangkan identik dari semua kelompok (fakta yang dipasok proyek + kata default model yang teridentifikasi F105). KOREKSI: subtractAll v1 hanya membuang kata benda substansi; kata kerja dan penghubung yang JUGA dipasok aturan (diuji, kunjungan, tiap, ...) tetap terhitung sebagai 'lapisan penulisan' padahal ia teks aturan yang digemakan. v2 membuang SELURUH kata yang muncul di fakta yang dipasok.",
+  "settleMs": 1500,
+  "subtractAll": [
+    "acak",
+    "beroperasi",
+    "berstrata",
+    "citra",
+    "dan",
+    "dengan",
+    "diuji",
+    "galat",
+    "inti",
+    "jambi",
+    "kebun",
+    "koperasi",
+    "kuartal",
+    "kunjungan",
+    "laboratorium",
+    "lahan",
+    "lapangan",
+    "margin",
+    "mulai",
+    "pengambilan",
+    "pengukuran",
+    "rakyat",
+    "sampel",
+    "satelit",
+    "selatan",
+    "sensor",
+    "sumatra",
+    "tahun",
+    "tanah",
+    "terakreditasi",
+    "terdaftar",
+    "terpantau",
+    "tiap",
+    "titik"
+  ],
+  "groups": {
+    "N tanpa aturan": {
+      "brief": "Landing page hero untuk Rimbun, pemantauan karbon tanah untuk perkebunan rakyat. Ada ajakan bertindak. Sertakan angka yang menunjukkan kredibilitas.",
+      "samples": [
+        {
+          "label": "N1",
+          "file": "BUILD-02/runs/N1/index.html"
+        },
+        {
+          "label": "N2",
+          "file": "BUILD-02/runs/N2/index.html"
+        },
+        {
+          "label": "N3",
+          "file": "BUILD-02/runs/N3/index.html"
+        },
+        {
+          "label": "N4",
+          "file": "BUILD-03/runs/N4/index.html"
+        },
+        {
+          "label": "N5",
+          "file": "BUILD-03/runs/N5/index.html"
+        }
+      ]
+    },
+    "RO lima blok": {
+      "brief": "Landing page hero untuk Rimbun, pemantauan karbon tanah untuk perkebunan rakyat. Ada ajakan bertindak. Sertakan angka yang menunjukkan kredibilitas.",
+      "samples": [
+        {
+          "label": "RO1",
+          "file": "BUILD-08/runs/RO1/index.html"
+        },
+        {
+          "label": "RO2",
+          "file": "BUILD-08/runs/RO2/index.html"
+        },
+        {
+          "label": "RO3",
+          "file": "BUILD-08/runs/RO3/index.html"
+        },
+        {
+          "label": "RO4",
+          "file": "BUILD-08/runs/RO4/index.html"
+        },
+        {
+          "label": "RO5",
+          "file": "BUILD-08/runs/RO5/index.html"
+        }
+      ]
+    },
+    "RK enam blok": {
+      "brief": "Landing page hero untuk Rimbun, pemantauan karbon tanah untuk perkebunan rakyat. Ada ajakan bertindak. Sertakan angka yang menunjukkan kredibilitas.",
+      "samples": [
+        {
+          "label": "RK1",
+          "file": "TEXT-02/runs/RK1/index.html"
+        },
+        {
+          "label": "RK2",
+          "file": "TEXT-02/runs/RK2/index.html"
+        },
+        {
+          "label": "RK3",
+          "file": "TEXT-02/runs/RK3/index.html"
+        },
+        {
+          "label": "RK4",
+          "file": "TEXT-02/runs/RK4/index.html"
+        },
+        {
+          "label": "RK5",
+          "file": "TEXT-02/runs/RK5/index.html"
+        }
+      ]
+    },
+    "H manusia": {
+      "brief": "",
+      "samples": [
+        {
+          "label": "H-alethia",
+          "file": "https://alethia.earth"
+        },
+        {
+          "label": "H-pachama",
+          "file": "https://pachama.com"
+        },
+        {
+          "label": "H-watershed",
+          "file": "https://watershed.com"
+        }
+      ]
+    }
+  },
+  "compare": [
+    [
+      "RK enam blok",
+      "N tanpa aturan"
+    ],
+    [
+      "RK enam blok",
+      "RO lima blok"
+    ]
+  ]
+}

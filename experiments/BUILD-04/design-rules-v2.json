@@ -1,0 +1,173 @@
+{
+  "project": "Rimbun — pemantauan karbon tanah untuk perkebunan rakyat",
+  "derivedFrom": [
+    "alethia.earth",
+    "pachama.com",
+    "watershed.com"
+  ],
+  "typeScale": {
+    "ratio": 1.15,
+    "base": 13,
+    "sizes": [
+      {
+        "px": 13,
+        "role": "eyebrow + label metrik",
+        "step": 0
+      },
+      {
+        "px": 17,
+        "role": "body / deskripsi / teks tombol",
+        "step": 2
+      },
+      {
+        "px": 26,
+        "role": "nilai metrik",
+        "step": 5
+      },
+      {
+        "px": 52,
+        "role": "display heading",
+        "step": 10
+      }
+    ],
+    "note": "Langkah boleh dilewati; yang wajib adalah semua ukuran duduk pada SATU tangga rasio 1,15 dari basis 13. Empat ukuran, masing-masing punya tugas."
+  },
+  "tracking": {
+    "rule": "Teks kecil merenggang, teks display merapat.",
+    "byPx": {
+      "13": 0.08,
+      "17": 0,
+      "26": -0.015,
+      "52": -0.035
+    },
+    "unit": "em"
+  },
+  "spacing": {
+    "baseUnit": 6,
+    "why": "Tangga 6 terlihat di alethia (6,12,18,24,30,48,72). Ini keputusan proyek, bukan turunan data.",
+    "ladder": [
+      6,
+      12,
+      18,
+      24,
+      30,
+      42,
+      54,
+      78
+    ],
+    "rule": "setiap margin/padding/gap adalah kelipatan 6."
+  },
+  "colour": {
+    "ground": {
+      "value": "rgb(243, 240, 233)",
+      "why": "kertas hangat, bukan putih murni; menjauh dari alethia yang gelap agar aturan ini milik Rimbun, bukan salinan"
+    },
+    "ink": {
+      "value": "rgb(28, 35, 30)",
+      "why": "ketiga referensi memakai tinta gelap tak-jenuh, bukan hitam murni (alethia rgb(15,31,16) · pachama rgb(8,41,47) · watershed rgb(4,19,48))"
+    },
+    "muted": {
+      "value": "rgb(106, 112, 102)"
+    },
+    "accent": {
+      "value": "rgb(176, 74, 30)",
+      "why": "Warna laterit — tanah itu sendiri.",
+      "maxAreaShare": 0.12
+    }
+  },
+  "measure": {
+    "targetCharsPerLine": [
+      44,
+      50
+    ],
+    "descriptionMaxWidth": 420,
+    "rule": "Deskripsi wajib punya max-width sendiri."
+  },
+  "radius": {
+    "values": [
+      5,
+      999
+    ]
+  },
+  "mechanism": {
+    "rules": [
+      "pemusatan vertikal dihitung (flex), tidak pernah dipaku dengan margin-top (R1)",
+      "tidak ada white-space: nowrap pada teks yang bisa membungkus (R3)",
+      "tidak ada posisi absolut untuk tata letak (R5)",
+      "pemenggalan baris tidak boleh bergantung pada <br> tanpa max-width (R2)"
+    ]
+  },
+  "unverifiableFromRender": [
+    "alasan semantik aksen laterit — render hanya menunjukkan warnanya, bukan kenapa",
+    "keadaan hover / focus / disabled",
+    "perilaku gerak dan pemicunya",
+    "hierarki isi: angka mana yang layak jadi bukti kredibilitas",
+    "nada penulisan"
+  ],
+  "typeface": {
+    "display": {
+      "family": "Georgia, \"Times New Roman\", serif"
+    },
+    "body": {
+      "family": "\"Helvetica Neue\", Helvetica, Arial, sans-serif"
+    },
+    "rule": "JANGAN memancarkan stack UI sistem (-apple-system, BlinkMacSystemFont, system-ui, ui-sans-serif, Segoe UI). Itu bukan memilih huruf."
+  },
+  "composition": {
+    "rule": "Hero terbagi dua kolom: kolom teks dan panel visual berdampingan. Bidang kanan TIDAK BOLEH dibiarkan kosong.",
+    "textColumn": {
+      "maxWidth": 570,
+      "align": "kiri"
+    },
+    "visualPanel": {
+      "side": "kanan",
+      "minWidthPx": 348,
+      "wajib": true,
+      "isi": "diagram atau pembacaan data yang benar-benar milik produk — profil inti tanah, sebaran petak, kurva pengukuran. BUKAN hiasan abstrak."
+    },
+    "metadataRow": {
+      "posisi": "di bawah kedua kolom, membentang penuh",
+      "wajib": true
+    },
+    "why": "Halaman versi sebelumnya lolos semua pemeriksaan sambil menyisakan separuh kanan kosong; itu terbaca sebagai belum jadi, bukan sebagai ruang kosong yang disengaja.",
+    "muatViewport": "Seluruh isi — termasuk baris metrik — harus muat dalam 1440x900. Konten yang jatuh di bawah lipatan pada viewport rancangan adalah cacat."
+  },
+  "depth": {
+    "rule": "Halaman harus punya sekurangnya dua tingkat kedalaman, bukan satu bidang datar.",
+    "zLevels": {
+      "min": 2
+    },
+    "overlap": {
+      "min": 1,
+      "catatan": "sekurangnya satu elemen sengaja menumpang tindih tepi elemen lain — misalnya kartu kecil yang menggantung di tepi panel visual.",
+      "JANGAN_MENUTUPI_ISI": "Tumpang tindih hanya boleh mengenai ruang kosong atau tepi latar. Ia TIDAK BOLEH menutupi satu pun teks, angka, label, atau bagian diagram yang membawa arti. Kalau kartu menggantung akan menimpa sebuah nilai, geser kartunya atau beri ruang di panelnya — jangan biarkan nilai itu tertutup.",
+      "mengapa": "Aturan versi sebelumnya hanya menuntut 'tumpang tindih >= 1' tanpa melarang oklusi, dan sebuah artefak memenuhinya secara harfiah dengan menutupi nilai data."
+    },
+    "translucency": {
+      "diizinkan": true,
+      "catatan": "lapisan tembus pandang di atas latar dipakai untuk memisahkan tingkat, bukan sebagai efek."
+    },
+    "evidence": "z-level referensi: alethia 8 · watershed 9 · pachama 6. Halaman kami sebelumnya: 0."
+  },
+  "ornament": {
+    "illustration": {
+      "svgMin": 3,
+      "wajib": true,
+      "catatan": "ilustrasi/ikon vektor sebaris, tanpa aset eksternal.",
+      "evidence": "svg referensi: alethia 5 · watershed 4 · pachama 9. Halaman kami sebelumnya: 0."
+    },
+    "gradients": {
+      "max": 1,
+      "evidence": "gradien referensi: 0 · 1 · 0. Model tanpa aturan memakai 3–5. Batas ini menahan, bukan mendorong."
+    },
+    "shadows": {
+      "maxBlurPx": 8,
+      "evidence": "blur referensi: 0–2px. Model tanpa aturan memakai 34–45px. Bayangan boleh ada, tapi harus rapat."
+    },
+    "texture": {
+      "diizinkan": true,
+      "catatan": "boleh, halus, tak pernah menutupi teks."
+    },
+    "no3D": "JANGAN pakai perspective/translateZ/rotate3d. Referensi memakainya 0 · 0 · 2 — ia bukan penanda keahlian di domain ini."
+  }
+}

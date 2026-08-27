@@ -1,0 +1,224 @@
+[
+  {
+    "element": "meta/protocol",
+    "class": "lain",
+    "observed": "iter2 sweep MAE per scrollY: y0=17.23 y300=22.05 y600=33.70 y900=27.14 y1200=22.93 y1500=29.98 y1800=29.99 y2100=25.76 y2400=18.15 y2700=14.24 (sum 241.17)",
+    "expected": "iter1 was 24.59/29.88/36.40/34.44/24.05/33.60/33.62/29.00/21.42/19.36 (sum 286.36)",
+    "action": "no action; every scrollY improved, sum -45.19 (-15.8%). Residual MAE is dominated by placeholder-vs-3D content, which the freezer policy excludes from scoring."
+  },
+
+  {
+    "element": "flow/outro document offset",
+    "class": "koreografi",
+    "observed": "white panel edge 781 / 481 / 181 at scrollY 2100 / 2400 / 2700",
+    "expected": "reference 781 / 481 / 181",
+    "action": "CORRECT (fixed in iter1) - no change"
+  },
+  {
+    "element": "sc-steps pinning",
+    "class": "koreografi",
+    "observed": "frame(1500) vs frame(1800) MAE 0.00; docHeight 4211, scroll range 3311 >= 2700; no overflow-x",
+    "expected": "reference static across 1500..1800; range >= 2700",
+    "action": "CORRECT - no change"
+  },
+  {
+    "element": "sweep text anchors",
+    "class": "lain",
+    "observed": "12 of 13 anchors now resolve (was 3). Only 'nav' (needle 'resources') still fails: the <a> holds an inline <svg> chevron, so the link is not a childless leaf",
+    "expected": "reference resolves the nav anchor => the label lives in its own leaf element beside the chevron",
+    "action": "wrap the nav link labels in a <span> so the text node is a leaf"
+  },
+
+  {
+    "element": "nav / arrow square",
+    "class": "geometri",
+    "observed": "white square ink x1394..1414 (21px)",
+    "expected": "reference x1392..1411 (20px)",
+    "action": "size 21 -> 20px, .right gap 19 -> 17px"
+  },
+  {
+    "element": "nav / logo",
+    "class": "geometri",
+    "observed": "ink (35,21)-(157,47)",
+    "expected": "reference (35,22)-(156,48)",
+    "action": "logo top 19 -> 20px (width now correct to 1px)"
+  },
+  {
+    "element": "nav / mid links",
+    "class": "geometri",
+    "observed": "SOLUTIONS 521-616, OUR TECH 641-727, COMPANY 752-810, RESOURCES 836-931",
+    "expected": "reference 521-616 / 639-727 / 749-810 / 833-929 (inter-item gap 23, mine 25)",
+    "action": "margin-right 22 -> 21px"
+  },
+  {
+    "element": "hero-title",
+    "class": "tipografi",
+    "observed": "line rows (149,210)(217,279)(285,347); L1 ink x30..580; L2 x31..735",
+    "expected": "reference (149,210)(217,278)(286,347); L1 x30..581; L2 x33..735",
+    "action": "CORRECT to 1px on rows and on L1/L2 right edge. Residual: L2/L3 start at 31 instead of 33 - the 'S' left side bearing of the loaded Geist differs from the reference cut; not correctable without breaking the exact L1 match. Documented, no change."
+  },
+  {
+    "element": "hero-cta",
+    "class": "geometri/tone",
+    "observed": "border invisible above min-channel 85 (matches reference), interior pure background, label+square ink (46,402)-(168,427)",
+    "expected": "reference ink (45,402)-(169,427)",
+    "action": "CORRECT within 1px - no change"
+  },
+  {
+    "element": "hero-counter pills",
+    "class": "geometri",
+    "observed": "top pill (921,354)-(992,372); bottom pill (490,622)-(561,640)",
+    "expected": "reference (921,354)-(991,372); (490,622)-(560,641)",
+    "action": "CORRECT within 1px - no change"
+  },
+  {
+    "element": "hero-sub",
+    "class": "tipografi",
+    "observed": "line tops 791/815/839 exact, L1 ink width 324",
+    "expected": "reference tops 791/815/839, L1 width 325 (ink height 21 vs my 19)",
+    "action": "width and baseline grid CORRECT; the 2px ink-height shortfall is a font-cut difference at the width that matches. No change (raising the size would break the width match)."
+  },
+  {
+    "element": "hero-cue (scroll to discover)",
+    "class": "geometri",
+    "observed": "ink (1293,847)-(1415,856)",
+    "expected": "reference (1291,844)-(1411,858)",
+    "action": "left 1288 -> 1284, top 842 -> 839"
+  },
+
+  {
+    "element": "vision-title",
+    "class": "tipografi",
+    "observed": "line tops 127/169/211/253/295 (exact), L1 ink x503..1112",
+    "expected": "reference tops 127/169/212/253/295, L1 x503..1118",
+    "action": "font-size 41 -> 41.5px to close the remaining 6px (0.5%) of line width"
+  },
+  {
+    "element": "vision-label",
+    "class": "tipografi",
+    "observed": "ink (28,123)-(186,157), rows 123/136/149",
+    "expected": "reference (28,123)-(186,157), rows 123/136/148",
+    "action": "CORRECT - no change"
+  },
+  {
+    "element": "vision-chip-1..4",
+    "class": "geometri",
+    "observed": "dots (408,527)(1049,527)(46,698)(840,749) all 40px, pinned across y900/y1200",
+    "expected": "identical to reference",
+    "action": "CORRECT - no change"
+  },
+  {
+    "element": "vision-title fade @scrollY 1200",
+    "class": "koreografi",
+    "observed": "peak text brightness 207",
+    "expected": "reference 198",
+    "action": "fade target mix(1,.40) -> mix(1,.34)"
+  },
+  {
+    "element": "steps-heading",
+    "class": "tipografi",
+    "observed": "(340,169,623,201) (340,202,637,228) (339,230,427,253)",
+    "expected": "reference (340,169,621,201) (339,202,634,227) (338,230,427,253)",
+    "action": "letter-spacing -.012em -> -.016em to shed the remaining 2-3px per line"
+  },
+  {
+    "element": "step-01..05 row pitch",
+    "class": "geometri",
+    "observed": "row ink tops 325, 383, 441, 499, 559",
+    "expected": "reference 325, 383, 442, 500, 560 (reference pitch 58/59/58/60, mine a flat 58)",
+    "action": ".srow height 58 -> 58.5px"
+  },
+  {
+    "element": "step-01..05 line pairs",
+    "class": "tipografi",
+    "observed": "within-row pitch 16px, row1 line1 ink 807..1074, line2 807..879",
+    "expected": "reference pitch 16px, 807..1074, 808..880",
+    "action": "CORRECT - no change (the .srow line-height fix from iter1 holds)"
+  },
+  {
+    "element": "carbon-card",
+    "class": "geometri",
+    "observed": "panel 293..603 x 418..728",
+    "expected": "reference 293..603 x 418..728",
+    "action": "CORRECT - no change"
+  },
+
+  {
+    "element": "outro h2",
+    "class": "geometri",
+    "observed": "ink (30,327)-(659,428), rows (327,376)(380,428)",
+    "expected": "reference (30,324)-(657,424), rows (324,372)(377,424)",
+    "action": "h2 margin-top 51 -> 48px (width now correct to 2px after the iter1 tracking fix)"
+  },
+  {
+    "element": "outro cards",
+    "class": "geometri",
+    "observed": "card1 28..709, card2 730..1411; top edge y557",
+    "expected": "reference card1 28..709, card2 730..1411; top edge y547",
+    "action": "horizontal geometry CORRECT; .ogrid margin-top 130 -> 123px (net -10 after the h2 shift)"
+  },
+  {
+    "element": "outro chip label",
+    "class": "tipografi",
+    "observed": "label ink (33,253)-(138,261), width 105",
+    "expected": "reference (34,252)-(142,261), width 108",
+    "action": "chip padding-left 5 -> 6px, letter-spacing .09em -> .105em"
+  },
+
+  {
+    "element": "tone / global saturation",
+    "class": "tone",
+    "observed": "the systematic green cast is gone: y1500 mean delta +2.7/+5.9/+6.3 -> -0.3/+2.6/+3.9; y0900 +13.0/+21.6/+14.5 -> -5.6/-0.7/+0.9",
+    "expected": "near-neutral tile means as in the reference",
+    "action": "the .bg saturate(.72) + per-scene overrides worked; keep"
+  },
+  {
+    "element": "portal (y0600) blue channel",
+    "class": "tone",
+    "observed": "t20 +2.4/+6.9/+14.2, t22 -1.7/+1.3/+15.9, t10 +6.5/+6.5/+10.6 - blue runs 10-16 units hot while R/G are close",
+    "expected": "reference t20 [55.3,59.9,19.2], t22 [79.5,85.6,26.4] - very low blue",
+    "action": "the desaturation lifts blue on saturated greens; raise #portal-bg back to saturate(.88)"
+  },
+  {
+    "element": "portal (y0600) upper band",
+    "class": "komposisi",
+    "observed": "t01 -14.0/-9.7/-11.3 (aperture no longer reaches the top edge)",
+    "expected": "reference t01 [134.0,135.8,127.1]",
+    "action": "raise the aperture centre from 42% to 38% and extend its vertical radius"
+  },
+  {
+    "element": "vision (y0900/y1200) bottom-left",
+    "class": "komposisi",
+    "observed": "t20 -23.6/-15.9/-19.9 at y900 and -28.8/-20.3/-23.2 at y1200 (was +60 before iter1 - now overshot the other way)",
+    "expected": "reference t20 [81.6,83.3,71.6] @900 and [80.5,81.7,69.5] @1200",
+    "action": "underside shadow alpha .42 -> .22"
+  },
+  {
+    "element": "vision (y0900/y1200) bottom-centre",
+    "class": "tone",
+    "observed": "t21 +3.3/+13.7/+14.6 @900, +7.0/+17.7/+13.4 @1200 - still too green",
+    "expected": "reference t21 [92.3,99.2,65.9] @900",
+    "action": "#vision-bg saturate(.72) -> saturate(.60)"
+  },
+  {
+    "element": "steps (y1500/y1800) tone",
+    "class": "tone",
+    "observed": "mean -0.3/+2.6/+3.9; worst tile t11 +5.0/+7.4/+11.5",
+    "expected": "reference mean [131.7,131.9,119.4]",
+    "action": "CORRECT within ~5 units on 8 of 9 tiles - no change"
+  },
+  {
+    "element": "outro card media",
+    "class": "tone",
+    "observed": "y2700 mean +2.5/+5.9/+5.4 (was +8.5/+14.4/+7.2)",
+    "expected": "reference mean [163.8,169.5,155.2]",
+    "action": "acceptable; no further change"
+  },
+  {
+    "element": "hero (y0000) centre mass",
+    "class": "tone",
+    "observed": "t11 -20.5/-14.4/+9.9 - the centre boulder is too dark in R/G and too blue",
+    "expected": "reference t11 [93.3,91.2,35.9] (a warm, almost blue-free lit face)",
+    "action": "raise the lit face of the hero boulder and pull its blue down"
+  }
+]

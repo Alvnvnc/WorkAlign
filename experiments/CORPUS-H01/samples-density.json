@@ -1,0 +1,203 @@
+{
+  "_note": "CORPUS-H01 — sebaran density referensi pada n=13. TIDAK menetapkan ambang baru (protocol.md §2): distribusi dilaporkan utuh, kandidat ambang berdampingan.",
+  "samples": [
+    {
+      "label": "H-alethia",
+      "png": "../VIS-01/capture/hero/H-alethia.png"
+    },
+    {
+      "label": "H-pachama",
+      "png": "../VIS-01/capture/hero/H-pachama.png"
+    },
+    {
+      "label": "H-watershed",
+      "png": "../VIS-01/capture/hero/H-watershed.png"
+    },
+    {
+      "label": "H-regrow",
+      "png": "capture/regrow.png"
+    },
+    {
+      "label": "H-boomitra",
+      "png": "capture/boomitra.png"
+    },
+    {
+      "label": "H-varaha",
+      "png": "capture/varaha.png"
+    },
+    {
+      "label": "H-sylvera",
+      "png": "capture/sylvera.png"
+    },
+    {
+      "label": "H-patch",
+      "png": "capture/patch.png"
+    },
+    {
+      "label": "H-cur8",
+      "png": "capture/cur8.png"
+    },
+    {
+      "label": "H-persefoni",
+      "png": "capture/persefoni.png"
+    },
+    {
+      "label": "H-sweep",
+      "png": "capture/sweep.png"
+    },
+    {
+      "label": "H-greenly",
+      "png": "capture/greenly.png"
+    },
+    {
+      "label": "H-terraformation",
+      "png": "capture/terraformation.png"
+    },
+    {
+      "label": "N1",
+      "png": "../BUILD-03/measure/N1.png"
+    },
+    {
+      "label": "N2",
+      "png": "../BUILD-03/measure/N2.png"
+    },
+    {
+      "label": "N3",
+      "png": "../BUILD-03/measure/N3.png"
+    },
+    {
+      "label": "N4",
+      "png": "../BUILD-03/runs/N4/render.png"
+    },
+    {
+      "label": "N5",
+      "png": "../BUILD-03/runs/N5/render.png"
+    },
+    {
+      "label": "FR1",
+      "png": "../UNPIN-02/runs/FR1/render.png"
+    },
+    {
+      "label": "FR2",
+      "png": "../UNPIN-02/runs/FR2/render.png"
+    },
+    {
+      "label": "FR3",
+      "png": "../UNPIN-02/runs/FR3/render.png"
+    },
+    {
+      "label": "FR4",
+      "png": "../UNPIN-02/runs/FR4/render.png"
+    },
+    {
+      "label": "FR5",
+      "png": "../UNPIN-02/runs/FR5/render.png"
+    },
+    {
+      "label": "BR1",
+      "png": "../UNPIN-02/runs/BR1/render.png"
+    },
+    {
+      "label": "BR2",
+      "png": "../UNPIN-02/runs/BR2/render.png"
+    },
+    {
+      "label": "BR3",
+      "png": "../UNPIN-02/runs/BR3/render.png"
+    },
+    {
+      "label": "BR4",
+      "png": "../UNPIN-02/runs/BR4/render.png"
+    },
+    {
+      "label": "BR5",
+      "png": "../UNPIN-02/runs/BR5/render.png"
+    },
+    {
+      "label": "B1",
+      "png": "../UNPIN-01/runs/B1/render.png"
+    },
+    {
+      "label": "B2",
+      "png": "../UNPIN-01/runs/B2/render.png"
+    },
+    {
+      "label": "B3",
+      "png": "../UNPIN-01/runs/B3/render.png"
+    },
+    {
+      "label": "B4",
+      "png": "../UNPIN-01/runs/B4/render.png"
+    },
+    {
+      "label": "B5",
+      "png": "../UNPIN-01/runs/B5/render.png"
+    }
+  ],
+  "groups": {
+    "H": [
+      "H-alethia",
+      "H-pachama",
+      "H-watershed",
+      "H-regrow",
+      "H-boomitra",
+      "H-varaha",
+      "H-sylvera",
+      "H-patch",
+      "H-cur8",
+      "H-persefoni",
+      "H-sweep",
+      "H-greenly",
+      "H-terraformation"
+    ],
+    "mrv-tanah": [
+      "H-regrow",
+      "H-boomitra",
+      "H-varaha"
+    ],
+    "pasar-karbon": [
+      "H-sylvera",
+      "H-patch",
+      "H-cur8",
+      "H-pachama",
+      "H-alethia"
+    ],
+    "akuntansi": [
+      "H-persefoni",
+      "H-sweep",
+      "H-greenly",
+      "H-watershed"
+    ],
+    "kehutanan": [
+      "H-terraformation"
+    ],
+    "N": [
+      "N1",
+      "N2",
+      "N3",
+      "N4",
+      "N5"
+    ],
+    "FR": [
+      "FR1",
+      "FR2",
+      "FR3",
+      "FR4",
+      "FR5"
+    ],
+    "BR": [
+      "BR1",
+      "BR2",
+      "BR3",
+      "BR4",
+      "BR5"
+    ],
+    "B-batch1": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+    ]
+  }
+}

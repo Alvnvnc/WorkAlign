@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  /* ---- reset ---- */
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  html,body{height:100%;}
+  a{color:inherit;text-decoration:none;}
+
+  :root{
+    /* ground: parchment tone chosen to read as sun-dried survey paper rather than a neutral UI white */
+    --ground: rgb(238,232,219);
+    /* ink: dark desaturated soil-and-leaf green-brown, deliberately not #000 so the page reads earth-toned, not print-black */
+    --ink: rgb(30,36,26);
+    /* muted: a darkened-down warm gray pulled from ink, chosen so secondary copy recedes without becoming decorative UI gray */
+    --muted: rgb(90,89,76);
+    /* accent: a single ochre taken from the colour of a dried soil core sample, reserved only for verified/measured data points */
+    --accent: rgb(180,108,42);
+  }
+
+  body{
+    background:var(--ground);
+    color:var(--ink);
+    font-family:'Adwaita Sans', sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  /* forbidden stacks (-apple-system, system-ui, Segoe UI, ui-sans-serif, ui-serif, BlinkMacSystemFont)
+     are never used anywhere in this file; every declaration below names C059 or Adwaita Sans. */
+
+  section[data-el="section"]{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:var(--ground);
+    padding:0 78px;
+    overflow:hidden;
+  }
+
+  div[data-el="container"]{
+    width:100%;
+    height:828px;
+    display:flex;
+    align-items:stretch;
+    gap:54px;
+  }
+
+  /* ---- left column ---- */
+  .col-left{
+    flex:0 0 720px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+  }
+
+  p[data-el="eyebrow"]{
+    display:inline-flex;
+    align-items:center;
+    font-family:'Adwaita Sans', sans-serif;
+    font-size:13px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--muted);
+    font-weight:600;
+    margin-bottom:18px;
+    max-width:480px;
+  }
+  .eyebrow-dot{
+    width:6px;
+    height:6px;
+    border-radius:999px;
+    background:var(--accent);
+    display:inline-block;
+    margin-right:12px;
+    flex:0 0 auto;
+  }
+
+  h1[data-el="heading"]{
+    font-family:'C059', serif;
+    font-weight:400;
+    font-size:52px;
+    line-height:1.08;
+    letter-spacing:-0.035em;
+    color:var(--ink);
+    max-width:720px;
+    margin-bottom:24px;
+  }
+
+  p[data-el="description"]{
+    font-family:'Adwaita Sans', sans-serif;
+    font-size:17px;
+    line-height:1.55;
+    letter-spacing:0;
+    color:var(--muted);
+    max-width:420px;
+    margin-bottom:30px;
+  }
+
+  div[data-el="button-group"]{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin-bottom:42px;
+  }
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    font-family:'Adwaita Sans', sans-serif;
+    font-size:17px;
+    letter-spacing:0;
+    font-weight:600;
+    padding:12px 30px;
+    white-space:normal;
+  }
+  a[data-el="primary-cta"]{
+    background:var(--accent);
+    color:var(--ground);
+    border-radius:999px;
+    border:none;
+  }
+  a[data-el="primary-cta"]:hover{ opacity:0.92; }
+  a[data-el="secondary-cta"]{
+    background:transparent;
+    color:var(--ink);
+    border:1px solid var(--muted);
+    border-radius:5px;
+  }
+  a[data-el="secondary-cta"]:hover{ opacity:0.7; }
+
+  div[data-el="metadata"]{
+    display:flex;
+    align-items:flex-start;
+  }
+  .metric{
+    display:flex;
+    flex-direction:column;
+    padding:0 24px;
+    border-left:1px solid rgba(30,36,26,0.16);
+  }
+  .metric:first-child{
+    padding-left:0;
+    border-left:none;
+  }
+  .metric-value{
+    font-family:'Adwaita Sans', sans-serif;
+    font-size:26px;
+    letter-spacing:-0.015em;
+    font-weight:700;
+    color:var(--ink);
+  }
+  .metric-label{
+    font-family:'Adwaita Sans', sans-serif;
+    font-size:11px;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--muted);
+    font-weight:600;
+    margin-top:6px;
+  }
+
+  /* ---- right column / backdrop ---- */
+  .col-right{
+    flex:0 0 510px;
+    position:relative;
+  }
+  .backdrop{
+    position:relative;
+    width:100%;
+    height:100%;
+    border-radius:5px;
+    overflow:hidden;
+    background:rgb(30,36,26);
+  }
+  .backdrop-texture{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    display:block;
+  }
+
+  .plate{
+    position:absolute;
+    display:flex;
+    flex-direction:column;
+    background:var(--ground);
+    border-radius:5px;
+    padding:6px 12px;
+    max-width:170px;
+  }
+  .plate-title{
+    font-family:'Adwaita Sans', sans-serif;
+    font-size:11px;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--ink);
+  }
+  .plate-sub{
+    font-family:'Adwaita Sans', sans-serif;
+    font-size:10px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    font-weight:600;
+    color:var(--accent);
+    margin-top:6px;
+  }
+  .plate-a{ top:96px; left:192px; }
+  .plate-b{ top:600px; left:300px; }
+
+  .illustration-footer{
+    position:absolute;
+    left:24px;
+    right:24px;
+    bottom:24px;
+    display:flex;
+    flex-direction:column;
+  }
+  .footer-label{
+    display:inline-block;
+    align-self:flex-start;
+    font-family:'Adwaita Sans', sans-serif;
+    font-size:13px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--ink);
+    background:var(--ground);
+    border-radius:5px;
+    padding:6px 12px;
+    margin-bottom:12px;
+  }
+  .capsule-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+  }
+  .capsule{
+    font-family:'Adwaita Sans', sans-serif;
+    font-size:13px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    font-weight:600;
+    color:var(--ink);
+    background:var(--ground);
+    border-radius:999px;
+    padding:6px 12px;
+  }
+</style>
+</head>
+<body>
+<section data-el="section">
+  <div data-el="container">
+
+    <div class="col-left">
+      <p data-el="eyebrow"><span class="eyebrow-dot"></span>Pemantauan Karbon Tanah — Rimbun</p>
+
+      <h1 data-el="heading">Karbon tanah yang terukur, dari kebun rakyat ke pasar dunia.</h1>
+
+      <p data-el="description">Rimbun memantau kadar karbon tanah di perkebunan rakyat secara berkala, menghasilkan data yang bisa diverifikasi untuk pasar karbon dan insentif petani.</p>
+
+      <div data-el="button-group">
+        <a data-el="primary-cta" class="btn" href="#mulai">Mulai pemantauan</a>
+        <a data-el="secondary-cta" class="btn" href="#metodologi">Lihat metodologi</a>
+      </div>
+
+      <div data-el="metadata">
+        <div class="metric">
+          <span class="metric-value">12.400</span>
+          <span class="metric-label">Hektar terpantau</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">3.200</span>
+          <span class="metric-label">Petak kebun rakyat</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">±0,3%</span>
+          <span class="metric-label">Akurasi pengukuran</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-right">
+      <div class="backdrop">
+        <svg class="backdrop-texture" viewBox="0 0 510 828" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <rect x="0" y="0" width="510" height="828" fill="rgb(30,36,26)"/>
+          <rect x="0" y="0" width="510" height="276" fill="rgba(238,232,219,0.06)"/>
+          <rect x="0" y="276" width="510" height="276" fill="rgba(238,232,219,0.03)"/>
+          <rect x="0" y="552" width="510" height="276" fill="rgba(238,232,219,0.08)"/>
+          <line x1="0" y1="276" x2="510" y2="276" stroke="rgba(238,232,219,0.12)" stroke-width="1"/>
+          <line x1="0" y1="552" x2="510" y2="552" stroke="rgba(238,232,219,0.12)" stroke-width="1"/>
+          <g fill="rgba(238,232,219,0.5)">
+            <circle cx="40" cy="45" r="13"/>
+            <circle cx="147" cy="45" r="12"/>
+            <circle cx="254" cy="45" r="14"/>
+            <circle cx="361" cy="45" r="12"/>
+            <circle cx="468" cy="45" r="13"/>
+
+            <circle cx="40" cy="150" r="12"/>
+            <circle cx="147" cy="150" r="11"/>
+            <circle cx="361" cy="150" r="11"/>
+            <circle cx="468" cy="150" r="12"/>
+
+            <circle cx="40" cy="255" r="11"/>
+            <circle cx="147" cy="255" r="10"/>
+            <circle cx="254" cy="255" r="12"/>
+            <circle cx="361" cy="255" r="10"/>
+            <circle cx="468" cy="255" r="11"/>
+
+            <circle cx="40" cy="360" r="10"/>
+            <circle cx="147" cy="360" r="9"/>
+            <circle cx="254" cy="360" r="11"/>
+            <circle cx="361" cy="360" r="9"/>
+            <circle cx="468" cy="360" r="10"/>
+
+            <circle cx="147" cy="465" r="8"/>
+            <circle cx="254" cy="465" r="10"/>
+            <circle cx="361" cy="465" r="8"/>
+            <circle cx="468" cy="465" r="9"/>
+
+            <circle cx="40" cy="570" r="8"/>
+            <circle cx="147" cy="570" r="7"/>
+            <circle cx="254" cy="570" r="9"/>
+            <circle cx="361" cy="570" r="7"/>
+            <circle cx="468" cy="570" r="8"/>
+
+            <circle cx="40" cy="675" r="7"/>
+            <circle cx="147" cy="675" r="6"/>
+            <circle cx="254" cy="675" r="8"/>
+            <circle cx="468" cy="675" r="7"/>
+
+            <circle cx="40" cy="780" r="6"/>
+            <circle cx="147" cy="780" r="5"/>
+            <circle cx="254" cy="780" r="7"/>
+            <circle cx="361" cy="780" r="5"/>
+            <circle cx="468" cy="780" r="6"/>
+          </g>
+          <g fill="rgb(180,108,42)">
+            <circle cx="254" cy="150" r="13"/>
+            <circle cx="40" cy="465" r="9"/>
+            <circle cx="361" cy="675" r="6"/>
+          </g>
+        </svg>
+
+        <div class="plate plate-a">
+          <span class="plate-title">Petak B-052</span>
+          <span class="plate-sub">2,8 tC/ha</span>
+        </div>
+        <div class="plate plate-b">
+          <span class="plate-title">Petak D-221</span>
+          <span class="plate-sub">Terverifikasi</span>
+        </div>
+
+        <div class="illustration-footer">
+          <span class="footer-label">Petak terpantau</span>
+          <div class="capsule-row">
+            <span class="capsule">A-114</span>
+            <span class="capsule">B-052</span>
+            <span class="capsule">C-980</span>
+            <span class="capsule">D-221</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+</body>
+</html>

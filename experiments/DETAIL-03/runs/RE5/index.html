@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — pemantauan karbon tanah untuk perkebunan rakyat</title>
+<style>
+  :root{
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+  }
+  *{ box-sizing: border-box; }
+  html,body{ margin:0; padding:0; background:var(--ground); }
+  body{
+    font-family:'Adwaita Sans', sans-serif;
+    color:var(--ink);
+    font-size:17px;
+    letter-spacing:0;
+    line-height:1.5;
+  }
+  a{ color:inherit; }
+
+  [data-el="section"]{
+    position:relative;
+    display:flex;
+    align-items:stretch;
+    justify-content:center;
+    min-height:900px;
+    width:100%;
+    background:var(--ground);
+    overflow:hidden;
+  }
+
+  [data-el="container"]{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:78px;
+    width:min(92%, 1332px);
+    margin:0 auto;
+    padding:54px 0;
+  }
+
+  .text-col{
+    flex:1 1 auto;
+    min-width:0;
+  }
+
+  [data-el="eyebrow"]{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin:0;
+    font-size:13px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--muted);
+    font-weight:600;
+  }
+  .eyebrow-dot{
+    width:6px; height:6px;
+    border-radius:999px;
+    background:var(--accent);
+    display:inline-block;
+    flex:0 0 auto;
+  }
+
+  [data-el="heading"]{
+    font-family:'C059', serif;
+    font-weight:700;
+    font-size:52px;
+    letter-spacing:-0.035em;
+    line-height:1.08;
+    margin:24px 0 0 0;
+    max-width:760px;
+    color:var(--ink);
+  }
+
+  [data-el="description"]{
+    font-size:17px;
+    letter-spacing:0;
+    line-height:1.55;
+    margin:24px 0 0 0;
+    max-width:420px;
+    color:var(--ink);
+    opacity:0.82;
+  }
+
+  [data-el="button-group"]{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:18px;
+    margin:42px 0 0 0;
+  }
+
+  [data-el="primary-cta"]{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    background:var(--accent);
+    color:var(--ground);
+    font-size:17px;
+    letter-spacing:0;
+    font-weight:600;
+    padding:18px 30px;
+    border-radius:999px;
+    border:1px solid var(--accent);
+    text-decoration:none;
+  }
+
+  [data-el="secondary-cta"]{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    background:transparent;
+    color:var(--ink);
+    font-size:17px;
+    letter-spacing:0;
+    font-weight:600;
+    padding:18px 30px;
+    border-radius:999px;
+    border:1px solid rgba(28,35,30,0.32);
+    text-decoration:none;
+  }
+
+  [data-el="metadata"]{
+    display:flex;
+    flex-wrap:wrap;
+    gap:42px;
+    margin:54px 0 0 0;
+    padding-top:24px;
+    border-top:1px solid rgba(28,35,30,0.16);
+  }
+
+  .stat{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    flex:1 1 120px;
+    min-width:0;
+  }
+  .stat + .stat{
+    padding-left:42px;
+    border-left:1px solid rgba(28,35,30,0.16);
+  }
+  .stat-value{
+    font-size:26px;
+    letter-spacing:-0.015em;
+    font-weight:700;
+    color:var(--ink);
+  }
+  .stat-label{
+    font-size:13px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+
+  .illustration-col{
+    flex:0 0 600px;
+    align-self:stretch;
+    border-radius:5px;
+    overflow:hidden;
+    background:var(--ink);
+  }
+  .illustration-col svg{
+    display:block;
+    width:100%;
+    height:100%;
+  }
+  .plot-label{
+    font-family:'Adwaita Sans', sans-serif;
+  }
+</style>
+</head>
+<body>
+
+<section data-el="section">
+  <div data-el="container">
+
+    <div class="text-col">
+      <div data-el="eyebrow">
+        <span class="eyebrow-dot" aria-hidden="true"></span>
+        <span>Rimbun &middot; Pemantauan Karbon Tanah</span>
+      </div>
+
+      <h1 data-el="heading">Karbon di tanah kebun rakyat, kini terukur per petak.</h1>
+
+      <p data-el="description">Rimbun memadukan sensor tanah dan citra satelit untuk mengukur stok karbon di kebun sawit dan kopi rakyat &mdash; terverifikasi pihak ketiga, dilaporkan tiap musim panen.</p>
+
+      <div data-el="button-group">
+        <a data-el="primary-cta" href="#pemantauan">Mulai Pemantauan Lahan</a>
+        <a data-el="secondary-cta" href="#metodologi">Baca Metodologi Verifikasi</a>
+      </div>
+
+      <div data-el="metadata">
+        <div class="stat">
+          <span class="stat-value">12.480&nbsp;ha</span>
+          <span class="stat-label">Lahan Kebun Terpantau</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">2.340</span>
+          <span class="stat-label">Petani Terhubung Koperasi</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">&plusmn;3,1%</span>
+          <span class="stat-label">Margin Verifikasi Independen</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="illustration-col" aria-hidden="true">
+      <svg viewBox="0 0 600 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="bgwash" x1="0" y1="0" x2="0.4" y2="1">
+            <stop offset="0" stop-color="rgb(22,28,23)"/>
+            <stop offset="1" stop-color="rgb(41,49,42)"/>
+          </linearGradient>
+          <pattern id="measureGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M40,0 L0,0 L0,40" fill="none" stroke="rgba(243,240,233,0.12)" stroke-width="1"/>
+          </pattern>
+        </defs>
+
+        <rect x="0" y="0" width="600" height="900" fill="url(#bgwash)"/>
+
+        <!-- parcel mosaic: fragmented smallholder plots, not one contiguous block -->
+        <g stroke="rgba(243,240,233,0.5)" stroke-width="1.5" stroke-linejoin="round">
+          <path d="M18,16 L196,6 L182,164 L4,174 Z" fill="rgba(106,112,102,0.35)"/>
+          <path d="M218,16 L366,24 L382,164 L234,156 Z" fill="rgba(28,35,30,0.4)"/>
+          <path d="M418,16 L592,30 L582,164 L408,150 Z" fill="rgba(243,240,233,0.12)"/>
+          <path d="M18,196 L170,182 L182,344 L30,358 Z" fill="rgba(28,35,30,0.5)"/>
+          <path d="M218,196 L400,202 L382,344 L200,338 Z" fill="rgba(176,74,30,0.22)"/>
+          <path d="M418,196 L574,212 L582,344 L426,328 Z" fill="rgba(106,112,102,0.3)"/>
+          <path d="M18,376 L194,360 L182,524 L6,540 Z" fill="rgba(243,240,233,0.1)"/>
+          <path d="M218,376 L368,386 L382,524 L232,514 Z" fill="rgba(28,35,30,0.42)"/>
+          <path d="M418,376 L598,368 L582,524 L402,532 Z" fill="rgba(106,112,102,0.36)"/>
+          <path d="M18,556 L172,544 L182,704 L28,716 Z" fill="rgba(28,35,30,0.48)"/>
+          <path d="M218,556 L390,574 L382,704 L210,686 Z" fill="rgba(243,240,233,0.14)"/>
+          <path d="M418,556 L564,550 L582,704 L436,710 Z" fill="rgba(176,74,30,0.2)"/>
+          <path d="M18,736 L196,748 L182,884 L4,872 Z" fill="rgba(106,112,102,0.32)"/>
+          <path d="M218,736 L370,752 L382,884 L230,868 Z" fill="rgba(28,35,30,0.4)"/>
+          <path d="M418,736 L592,722 L582,884 L408,898 Z" fill="rgba(243,240,233,0.1)"/>
+        </g>
+
+        <rect x="0" y="0" width="600" height="900" fill="url(#measureGrid)"/>
+
+        <rect x="0.75" y="0.75" width="598.5" height="898.5" fill="none" stroke="rgba(243,240,233,0.25)" stroke-width="1.5"/>
+
+        <g class="plot-label" fill="rgba(243,240,233,0.85)">
+          <text x="24" y="40" font-size="11" letter-spacing="0.12em">CITRA PEMANTAUAN &middot; BLOK 12&ndash;18</text>
+        </g>
+
+        <!-- crosshair markers with micro-labels -->
+        <g class="plot-label">
+          <g stroke="var(--accent)" stroke-width="1.4">
+            <circle cx="100" cy="90" r="7" fill="none" stroke="rgb(176,74,30)"/>
+            <line x1="89" y1="90" x2="111" y2="90" stroke="rgb(176,74,30)"/>
+            <line x1="100" y1="79" x2="100" y2="101" stroke="rgb(176,74,30)"/>
+          </g>
+          <text x="118" y="86" font-size="10" letter-spacing="0.14em" fill="rgba(243,240,233,0.92)">PETAK A-04</text>
+          <text x="118" y="99" font-size="10" letter-spacing="0.14em" fill="rgba(243,240,233,0.7)">-6.4 tCO&#8322;E/HA</text>
+
+          <g stroke="rgb(176,74,30)" stroke-width="1.4">
+            <circle cx="300" cy="260" r="7" fill="none"/>
+            <line x1="289" y1="260" x2="311" y2="260"/>
+            <line x1="300" y1="249" x2="300" y2="271"/>
+          </g>
+          <text x="300" y="238" font-size="10" letter-spacing="0.14em" fill="rgba(243,240,233,0.92)" text-anchor="middle">TERVERIFIKASI</text>
+
+          <g stroke="rgb(176,74,30)" stroke-width="1.4">
+            <circle cx="480" cy="450" r="7" fill="none"/>
+            <line x1="469" y1="450" x2="491" y2="450"/>
+            <line x1="480" y1="439" x2="480" y2="461"/>
+          </g>
+          <text x="462" y="446" font-size="10" letter-spacing="0.14em" fill="rgba(243,240,233,0.92)" text-anchor="end">PETAK D-22</text>
+          <text x="462" y="459" font-size="10" letter-spacing="0.14em" fill="rgba(243,240,233,0.7)" text-anchor="end">+2.1 tCO&#8322;E/HA</text>
+
+          <g stroke="rgb(176,74,30)" stroke-width="1.4">
+            <circle cx="160" cy="620" r="7" fill="none"/>
+            <line x1="149" y1="620" x2="171" y2="620"/>
+            <line x1="160" y1="609" x2="160" y2="631"/>
+          </g>
+          <text x="178" y="616" font-size="10" letter-spacing="0.14em" fill="rgba(243,240,233,0.92)">PETAK B-14</text>
+
+          <g stroke="rgb(176,74,30)" stroke-width="1.4">
+            <circle cx="470" cy="790" r="7" fill="none"/>
+            <line x1="459" y1="790" x2="481" y2="790"/>
+            <line x1="470" y1="779" x2="470" y2="801"/>
+          </g>
+          <text x="452" y="786" font-size="10" letter-spacing="0.14em" fill="rgba(243,240,233,0.92)" text-anchor="end">PETAK C-07</text>
+          <text x="452" y="799" font-size="10" letter-spacing="0.14em" fill="rgba(243,240,233,0.7)" text-anchor="end">-4.8 tCO&#8322;E/HA</text>
+        </g>
+
+        <!-- legend: repeated small bordered units -->
+        <g class="plot-label">
+          <rect x="24" y="840" width="8" height="8" fill="rgba(176,74,30,0.55)" stroke="rgba(243,240,233,0.4)" stroke-width="1"/>
+          <text x="38" y="848" font-size="10" letter-spacing="0.14em" fill="rgba(243,240,233,0.75)">SAWIT</text>
+
+          <rect x="154" y="840" width="8" height="8" fill="rgba(106,112,102,0.6)" stroke="rgba(243,240,233,0.4)" stroke-width="1"/>
+          <text x="168" y="848" font-size="10" letter-spacing="0.14em" fill="rgba(243,240,233,0.75)">KOPI</text>
+
+          <rect x="270" y="840" width="8" height="8" fill="rgba(243,240,233,0.4)" stroke="rgba(243,240,233,0.4)" stroke-width="1"/>
+          <text x="284" y="848" font-size="10" letter-spacing="0.14em" fill="rgba(243,240,233,0.75)">NAUNGAN</text>
+        </g>
+
+        <!-- scale bar -->
+        <g class="plot-label" stroke="rgba(243,240,233,0.6)" stroke-width="1">
+          <line x1="500" y1="864" x2="576" y2="864"/>
+          <line x1="500" y1="860" x2="500" y2="868"/>
+          <line x1="576" y1="860" x2="576" y2="868"/>
+          <text x="538" y="880" font-size="10" letter-spacing="0.12em" fill="rgba(243,240,233,0.7)" text-anchor="middle" stroke="none">500 M</text>
+        </g>
+      </svg>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

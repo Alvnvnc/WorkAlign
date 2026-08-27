@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>COLOR-05 graph derivation conformance fixture</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body { padding: 24px; font-family: Arial, sans-serif; }
+    main { display: grid; grid-template-columns: repeat(3, 280px); gap: 20px; }
+    section { position: relative; width: 280px; min-height: 120px; padding: 20px; }
+    .grandparent { width: 220px; height: 80px; padding: 14px; }
+    .transparent-parent { width: 100%; height: 100%; }
+    .painted-child { width: 100%; height: 100%; }
+    .inline-flow { margin: 0; white-space: nowrap; line-height: 34px; }
+    .inline-flow span { display: inline; }
+    .series-plot { width: 240px; height: 80px; display: block; }
+    button { width: 190px; height: 54px; font: inherit; }
+    .scrim-case { overflow: hidden; }
+    .scrim-case [inert] { position: relative; z-index: 0; }
+    .scrim { position: absolute; z-index: 1; inset: 0; pointer-events: none; }
+    .svg-case svg { width: 180px; height: 80px; display: block; }
+    .alpha-panel { padding: 18px; }
+    .border-control { border-width: 5px; border-style: solid; outline: none; }
+    .outline-control { border: 0; outline-width: 5px; outline-style: solid; outline-offset: 4px; margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="grandparent" data-color-role="grand" data-color-id="grandparent">
+      <div class="transparent-parent" data-color-id="transparent-parent">
+        <div class="painted-child" data-color-role="child" data-color-id="painted-child"></div>
+      </div>
+    </section>
+
+    <section data-color-role="flow-bg" data-color-id="inline-case">
+      <p class="inline-flow" data-color-text-flow="inline-colour-only">
+        <span class="text-a" data-color-id="inline-normal">Normal coloured text</span><span class="text-b" data-color-id="inline-large">Large coloured text</span>
+      </p>
+    </section>
+
+    <section data-color-role="plot-bg" data-color-id="series-case">
+      <svg class="series-plot" viewBox="0 0 240 80" aria-label="Three series">
+        <path data-color-id="series-one" data-color-series="fixture-series" data-color-role="series-one" d="M10 64 L70 18" />
+        <path data-color-id="series-two" data-color-series="fixture-series" data-color-role="series-two" d="M85 64 L125 18" />
+        <path data-color-id="series-three" data-color-series="fixture-series" data-color-role="series-three" d="M145 64 L225 18" />
+        <g data-color-series="inherited-series">
+          <path data-color-id="inherited-series-one" data-color-role="series-one" d="M12 72 L72 76" />
+          <path data-color-id="inherited-series-two" data-color-role="series-two" d="M92 72 L152 76" />
+        </g>
+      </svg>
+    </section>
+
+    <section data-color-role="flow-bg" data-color-id="decorated-inline-case">
+      <p class="inline-flow" data-color-text-flow="decorated-colour-pair">
+        <span class="text-a" data-color-id="decorated-plain">Plain text</span><span class="text-b decorated-underlined" data-color-id="decorated-underlined">Underlined text</span>
+      </p>
+    </section>
+
+    <section data-color-role="fixture-bg" data-color-id="disabled-case">
+      <button class="disabled-control" data-color-id="disabled-control" disabled>Disabled control text</button>
+    </section>
+
+    <section class="scrim-case" data-color-role="alpha-base" data-color-id="inert-case">
+      <div inert><span class="inert-text" data-color-id="inert-text">Inert content behind scrim</span></div>
+      <div class="scrim" data-color-role="scrim" data-color-id="scrim"></div>
+    </section>
+
+    <section class="svg-case" data-color-role="svg-bg" data-color-id="svg-case">
+      <svg viewBox="0 0 180 80" aria-label="Fill and stroke specimen">
+        <circle data-color-id="fill-stroke-mark" cx="90" cy="40" r="28" />
+      </svg>
+    </section>
+
+    <section data-color-role="alpha-base" data-color-id="alpha-case">
+      <div class="alpha-panel" data-color-role="alpha-panel" data-color-id="alpha-panel">
+        <span class="alpha-text" data-color-id="alpha-text">Text on a composited backdrop</span>
+      </div>
+    </section>
+
+    <section data-color-role="fixture-bg" data-color-id="border-outline-case">
+      <button class="border-control" data-color-id="border-control" aria-label="Border control"></button>
+      <button class="outline-control" data-color-id="outline-control" aria-label="Outline control"></button>
+    </section>
+  </main>
+
+  <script id="fixture-injected-css" type="text/plain">
+:root {
+  --color-grand: #243447;
+  --color-child: #dd6b20;
+  --color-flow-bg: #fff7ed;
+  --color-text-a: #1e293b;
+  --color-text-b: #9f1239;
+  --color-plot-bg: #f8fafc;
+  --color-series-one: #075985;
+  --color-series-two: #a21caf;
+  --color-series-three: #3f6212;
+  --color-fixture-bg: #e2e8f0;
+  --color-disabled-bg: #cbd5e1;
+  --color-disabled-text: #64748b;
+  --color-alpha-base: #164e63;
+  --color-scrim: rgba(15, 23, 42, 0.62);
+  --color-inert-text: #f8fafc;
+  --color-svg-bg: #fefce8;
+  --color-svg-fill: #ca8a04;
+  --color-svg-stroke: #422006;
+  --color-alpha-panel: rgba(248, 250, 252, 0.58);
+  --color-alpha-text: #020617;
+  --color-control-bg: #f8fafc;
+  --color-border-mark: #0f766e;
+  --color-outline-mark: #7e22ce;
+}
+body { background: var(--color-fixture-bg); }
+[data-color-role="grand"] { background: var(--color-grand); }
+[data-color-role="child"] { background: var(--color-child); }
+[data-color-role="flow-bg"] { background: var(--color-flow-bg); }
+.text-a { color: var(--color-text-a); font-size: 16px; }
+.text-b { color: var(--color-text-b); font-size: 24px; font-weight: 400; }
+.decorated-underlined { font-size: 16px; text-decoration-line: underline; text-decoration-style: solid; }
+[data-color-role="plot-bg"] { background: var(--color-plot-bg); }
+[data-color-role="series-one"] { fill: none; stroke: var(--color-series-one); stroke-width: 8px; }
+[data-color-role="series-two"] { fill: none; stroke: var(--color-series-two); stroke-width: 8px; }
+[data-color-role="series-three"] { fill: none; stroke: var(--color-series-three); stroke-width: 8px; }
+[data-color-role="fixture-bg"] { background: var(--color-fixture-bg); }
+.disabled-control { border: 0; background: var(--color-disabled-bg); color: var(--color-disabled-text); }
+[data-color-role="alpha-base"] { background: var(--color-alpha-base); }
+[data-color-role="scrim"] { background: var(--color-scrim); }
+.inert-text { color: var(--color-inert-text); font-size: 18px; }
+[data-color-role="svg-bg"] { background: var(--color-svg-bg); }
+.svg-case circle { fill: var(--color-svg-fill); stroke: var(--color-svg-stroke); stroke-width: 8px; }
+[data-color-role="alpha-panel"] { background: var(--color-alpha-panel); }
+.alpha-text { color: var(--color-alpha-text); font-size: 18px; }
+.border-control, .outline-control { background: var(--color-control-bg); }
+.border-control { border-color: var(--color-border-mark); }
+.outline-control { outline-color: var(--color-outline-mark); }
+  </script>
+
+  <script id="fixture-manifest" type="application/json">
+  {
+    "roles": ["grand", "child", "flow-bg", "text-a", "text-b", "plot-bg", "series-one", "series-two", "series-three", "fixture-bg", "disabled-bg", "disabled-text", "alpha-base", "scrim", "inert-text", "svg-bg", "svg-fill", "svg-stroke", "alpha-panel", "alpha-text", "control-bg", "border-mark", "outline-mark"],
+    "required_edges": [
+      {"kind":"containment", "a":"child", "b":"grand", "site":"painted-child"},
+      {"kind":"text", "a":"text-a", "b":"flow-bg", "site":"inline-normal", "large_text":false},
+      {"kind":"text", "a":"text-b", "b":"flow-bg", "site":"inline-large", "large_text":true},
+      {"kind":"text_pair", "a":"text-a", "b":"text-b", "site":"inline-colour-only", "color_only":true, "binding":true},
+      {"kind":"text", "a":"text-a", "b":"flow-bg", "site":"decorated-plain"},
+      {"kind":"text", "a":"text-b", "b":"flow-bg", "site":"decorated-underlined"},
+      {"kind":"text_pair", "a":"text-a", "b":"text-b", "site":"decorated-colour-pair", "color_only":false, "binding":false},
+      {"kind":"graphic_stroke", "a":"series-one", "b":"plot-bg", "site":"series-one"},
+      {"kind":"graphic_stroke", "a":"series-two", "b":"plot-bg", "site":"series-two"},
+      {"kind":"graphic_stroke", "a":"series-three", "b":"plot-bg", "site":"series-three"},
+      {"kind":"graphic_stroke", "a":"series-one", "b":"plot-bg", "site":"inherited-series-one"},
+      {"kind":"graphic_stroke", "a":"series-two", "b":"plot-bg", "site":"inherited-series-two"},
+      {"kind":"series_distinction", "a":"series-one", "b":"series-two", "site":"fixture-series", "binding":false, "reference_threshold_key":"engineering.series_pairwise_oklab_normal_minimum"},
+      {"kind":"series_distinction", "a":"series-one", "b":"series-three", "site":"fixture-series", "binding":false, "reference_threshold_key":"engineering.series_pairwise_oklab_normal_minimum"},
+      {"kind":"series_distinction", "a":"series-two", "b":"series-three", "site":"fixture-series", "binding":false, "reference_threshold_key":"engineering.series_pairwise_oklab_normal_minimum"},
+      {"kind":"series_distinction", "a":"series-one", "b":"series-two", "site":"inherited-series", "binding":false, "reference_threshold_key":"engineering.series_pairwise_oklab_normal_minimum"},
+      {"kind":"graphic_fill", "a":"svg-fill", "b":"svg-bg", "site":"fill-stroke-mark"},
+      {"kind":"graphic_stroke", "a":"svg-stroke", "b":"svg-bg", "site":"fill-stroke-mark"},
+      {"kind":"text", "a":"alpha-text", "b_pattern":"composite:*", "site":"alpha-text"},
+      {"kind":"border", "variant":"outer", "a":"border-mark", "b":"fixture-bg", "site":"border-control"},
+      {"kind":"border", "variant":"inner", "a":"border-mark", "b":"control-bg", "site":"border-control"},
+      {"kind":"outline", "variant":"outer", "a":"outline-mark", "b":"fixture-bg", "site":"outline-control"},
+      {"kind":"outline", "variant":"inner", "a":"outline-mark", "b":"control-bg", "site":"outline-control"}
+    ],
+    "required_exclusions": [
+      {"kind":"text", "site":"disabled-control", "reason":"disabled"},
+      {"kind":"text", "site":"inert-text", "reason":"inert"}
+    ],
+    "forbidden_edges": [
+      {"kind":"containment", "a":"child", "b":"transparent-parent"},
+      {"kind":"text", "a":"disabled-text", "b":"disabled-bg"},
+      {"kind":"text", "a":"inert-text"}
+    ]
+  }
+  </script>
+</body>
+</html>

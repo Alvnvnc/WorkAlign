@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="id" data-theme="tide">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lintas Kota — audit jalur pejalan kaki</title>
+  <script>
+    const requestedTheme = new URLSearchParams(location.search).get('theme');
+    const allowedThemes = ['tide', 'grove', 'orchid', 'nocturne'];
+    document.documentElement.dataset.theme = allowedThemes.includes(requestedTheme) ? requestedTheme : 'tide';
+  </script>
+  <link rel="stylesheet" href="themes.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      min-width: 320px;
+      background: var(--color-ground);
+      color: var(--color-ink);
+      font-family: "Adwaita Sans", sans-serif;
+      font-size: 17px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .page { min-height: 100vh; overflow: hidden; }
+    .masthead {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      padding: 14px max(24px, 4.5vw);
+      border-bottom: 1px solid var(--color-ink);
+    }
+    .brand { display: flex; align-items: center; gap: 13px; min-width: 0; }
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px;
+      padding: 7px;
+      flex: 0 0 auto;
+      background: var(--color-ink);
+    }
+    .brand-mark i:first-child { background: var(--color-accent); }
+    .brand-mark i:last-child { background: var(--color-support); }
+    .brand-copy strong { display: block; font-size: 13px; letter-spacing: .1em; }
+    .brand-copy span { display: block; color: var(--color-muted); font-size: 11px; }
+    .issue { color: var(--color-muted); font: 11px/1.25 "JetBrains Mono", monospace; text-align: right; }
+
+    main { width: min(1340px, 91vw); margin: 0 auto; padding: 54px 0 44px; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(410px, .92fr); gap: clamp(38px, 5vw, 76px); align-items: center; }
+    .kicker { margin: 0 0 17px; color: var(--color-accent); font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    h1 {
+      max-width: 760px;
+      margin: 0 0 23px;
+      font-size: clamp(54px, 6.2vw, 92px);
+      font-weight: 600;
+      line-height: .88;
+      letter-spacing: -.055em;
+    }
+    .dek { max-width: 650px; margin: 0 0 28px; color: var(--color-muted); font-size: 18px; line-height: 1.58; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .button {
+      min-height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 21px;
+      border: 1px solid var(--color-ink);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .button.primary { background: var(--color-accent); color: var(--color-ink); border-color: var(--color-accent); }
+    .button.secondary { background: transparent; }
+
+    .route-card { position: relative; min-width: 0; background: var(--color-surface); border: 1px solid var(--color-ink); padding: 18px; box-shadow: 10px 10px 0 var(--color-support); }
+    .card-head { display: flex; justify-content: space-between; gap: 18px; align-items: start; margin-bottom: 14px; }
+    .card-head h2 { margin: 0; font-size: 14px; letter-spacing: .02em; }
+    .card-head span { color: var(--color-muted); font: 10px/1.35 "JetBrains Mono", monospace; text-align: right; }
+    .plot { border: 1px solid var(--color-ink); background: var(--color-ground); padding: 10px; }
+    .plot svg { width: 100%; height: 265px; display: block; }
+    .gridline { stroke: var(--color-muted); stroke-width: 1; opacity: .48; }
+    .axis { fill: var(--color-muted); font: 9px "JetBrains Mono", monospace; }
+    .route { fill: none; stroke-width: 4; }
+    .route-a { stroke: var(--color-accent); }
+    .route-b { stroke: var(--color-support); stroke-dasharray: 9 7; }
+    .station { fill: var(--color-ground); stroke: var(--color-ink); stroke-width: 2; }
+    .route-label { fill: var(--color-ink); font: 700 10px "JetBrains Mono", monospace; }
+    .legend { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 14px; color: var(--color-muted); font-size: 11px; }
+    .legend span { display: inline-flex; align-items: center; gap: 8px; }
+    .legend i { width: 24px; height: 4px; background: var(--color-accent); }
+    .legend .dashed { background: repeating-linear-gradient(90deg, var(--color-support) 0 7px, transparent 7px 11px); }
+
+    .metrics { display: grid; grid-template-columns: repeat(4, 1fr); margin: 56px 0 24px; border-top: 1px solid var(--color-ink); border-bottom: 1px solid var(--color-ink); }
+    .metric { min-width: 0; padding: 18px; border-right: 1px solid var(--color-ink); }
+    .metric:first-child { padding-left: 0; }
+    .metric:last-child { border-right: 0; }
+    .metric strong { display: block; font: 650 28px/1 "JetBrains Mono", monospace; }
+    .metric span { display: block; margin-top: 8px; color: var(--color-muted); font-size: 11px; }
+
+    .lower { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(330px, .75fr); gap: 24px; }
+    .ledger, .finding { background: var(--color-surface); border: 1px solid var(--color-ink); }
+    .section-head { display: flex; justify-content: space-between; gap: 18px; padding: 14px 16px; border-bottom: 1px solid var(--color-ink); }
+    .section-head h2 { margin: 0; font-size: 14px; }
+    .section-head span { color: var(--color-muted); font: 10px/1.4 "JetBrains Mono", monospace; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; min-width: 650px; border-collapse: collapse; font-size: 12px; }
+    th, td { padding: 12px 15px; text-align: left; border-bottom: 1px solid var(--color-muted); }
+    th { font: 650 10px "JetBrains Mono", monospace; letter-spacing: .05em; }
+    td { color: var(--color-muted); }
+    td strong { color: var(--color-ink); }
+    .cue { display: inline-block; width: 8px; height: 8px; margin-right: 7px; background: var(--color-accent); transform: rotate(45deg); }
+    .cue.support { background: var(--color-support); border-radius: 50%; transform: none; }
+    .finding-body { padding: 18px; }
+    .finding-number { margin: 0 0 14px; color: var(--color-support); font: 650 48px/.9 "JetBrains Mono", monospace; }
+    .finding h3 { margin: 0 0 9px; font-size: 20px; line-height: 1.1; }
+    .finding p { margin: 0; color: var(--color-muted); font-size: 13px; line-height: 1.6; }
+    .finding-code { display: block; margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--color-muted); color: var(--color-ink); font: 10px/1.5 "JetBrains Mono", monospace; }
+
+    @media (max-width: 940px) {
+      .hero, .lower { grid-template-columns: 1fr; }
+      .hero { gap: 40px; }
+      .route-card { box-shadow: 7px 7px 0 var(--color-support); }
+    }
+    @media (max-width: 600px) {
+      .masthead { min-height: 64px; padding: 10px 14px; }
+      .brand-copy span, .issue span { display: none; }
+      main { width: auto; margin: 0; padding: 34px 14px 30px; }
+      h1 { font-size: clamp(50px, 15vw, 68px); }
+      .dek { font-size: 16px; }
+      .route-card { padding: 13px; box-shadow: 6px 6px 0 var(--color-support); }
+      .plot svg { height: 220px; }
+      .metrics { grid-template-columns: 1fr 1fr; margin-top: 42px; }
+      .metric { padding: 15px 12px; border-bottom: 1px solid var(--color-ink); }
+      .metric:nth-child(2) { border-right: 0; }
+      .metric:nth-child(3), .metric:nth-child(4) { border-bottom: 0; }
+      .metric:nth-child(3) { padding-left: 0; }
+      .metric strong { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
+        <span class="brand-copy"><strong>LINTAS KOTA</strong><span>Observatorium ruang publik</span></span>
+      </div>
+      <div class="issue" data-measure="issue" data-font-role="mono">AUDIT 08/26<br><span>KORIDOR SELATAN · 4,8 KM</span></div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="kicker" data-measure="kicker" data-font-role="body">Laporan akses · koridor selatan</p>
+          <h1 data-measure="headline" data-font-role="body">Trotoar bukan ruang sisa.</h1>
+          <p class="dek" data-measure="dek" data-font-role="body">Empat puluh dua persimpangan diuji pada jam sibuk. Jalur yang terasa singkat di peta ternyata terputus oleh parkir, penyeberangan tanpa fase, dan naungan yang hilang.</p>
+          <div class="actions">
+            <a class="button primary" href="#ledger" data-measure="primary-action" data-font-role="body">Baca ledger koridor</a>
+            <a class="button secondary" href="#finding" data-measure="secondary-action" data-font-role="body">Lihat temuan utama</a>
+          </div>
+        </div>
+
+        <article class="route-card">
+          <div class="card-head"><h2>Waktu tempuh aktual</h2><span data-measure="chart-meta" data-font-role="mono">MENIT / 1,2 KM<br>SELASA · 07.00–09.00</span></div>
+          <div class="plot">
+            <svg viewBox="0 0 560 265" role="img" aria-labelledby="plot-title plot-desc">
+              <title id="plot-title">Perbandingan rute peta dan rute aksesibel</title>
+              <desc id="plot-desc">Rute peta berupa garis solid dan rute aksesibel berupa garis putus-putus, keduanya diberi label langsung.</desc>
+              <g aria-hidden="true">
+                <line class="gridline" x1="34" y1="45" x2="526" y2="45"/>
+                <line class="gridline" x1="34" y1="132" x2="526" y2="132"/>
+                <line class="gridline" x1="34" y1="219" x2="526" y2="219"/>
+                <text class="axis" x="34" y="36">PASAR</text><text class="axis" x="474" y="244">STASIUN</text>
+              </g>
+              <polyline class="route route-a" points="42,205 114,170 183,181 249,125 326,137 401,83 515,55"/>
+              <polyline class="route route-b" points="42,219 102,198 175,211 238,168 302,180 366,138 432,152 515,115"/>
+              <g aria-hidden="true"><circle class="station" cx="42" cy="205" r="6"/><circle class="station" cx="515" cy="55" r="6"/><circle class="station" cx="42" cy="219" r="6"/><circle class="station" cx="515" cy="115" r="6"/></g>
+              <text class="route-label" x="348" y="72">PETA · 14 MNT</text>
+              <text class="route-label" x="338" y="171">AKSESIBEL -- 23 MNT</text>
+            </svg>
+          </div>
+          <div class="legend"><span><i></i>Solid · rute peta</span><span><i class="dashed"></i>Dashed · rute aksesibel</span></div>
+        </article>
+      </section>
+
+      <section class="metrics" aria-label="Ringkasan audit">
+        <div class="metric"><strong data-measure="metric-1" data-font-role="mono">42</strong><span>persimpangan diuji</span></div>
+        <div class="metric"><strong data-measure="metric-2" data-font-role="mono">17</strong><span>jalur terhalang parkir</span></div>
+        <div class="metric"><strong data-measure="metric-3" data-font-role="mono">+9</strong><span>menit deviasi median</span></div>
+        <div class="metric"><strong data-measure="metric-4" data-font-role="mono">31%</strong><span>segmen dengan naungan</span></div>
+      </section>
+
+      <section class="lower">
+        <article class="ledger" id="ledger">
+          <div class="section-head"><h2>Ledger koridor</h2><span>VERIFIKASI LAPANGAN<br>10 AGT 2026</span></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Segmen</th><th>Lebar bersih</th><th>Naungan</th><th>Hambatan</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td><strong>S-03</strong></td><td>1,84 m</td><td>62%</td><td>0</td><td><span class="cue"></span>Terhubung</td></tr>
+                <tr><td><strong>S-07</strong></td><td>0,92 m</td><td>18%</td><td>4</td><td><span class="cue support"></span>Putus</td></tr>
+                <tr><td><strong>S-11</strong></td><td>1,46 m</td><td>33%</td><td>1</td><td><span class="cue"></span>Diawasi</td></tr>
+                <tr><td><strong>S-14</strong></td><td>0,76 m</td><td>09%</td><td>6</td><td><span class="cue support"></span>Putus</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <aside class="finding" id="finding">
+          <div class="section-head"><h2>Temuan utama</h2><span>F-12 · PRIORITAS</span></div>
+          <div class="finding-body">
+            <p class="finding-number" data-measure="finding-number" data-font-role="mono">09:14</p>
+            <h3 data-measure="finding-title" data-font-role="body">Rute aksesibel membayar sembilan menit tambahan.</h3>
+            <p>Selisih terbesar muncul saat jalur yang sama memaksa dua kali menyeberang untuk menghindari segmen selebar kurang dari satu meter.</p>
+            <code class="finding-code" data-measure="code" data-font-role="mono">S-07 → X-09 → S-11<br>detour = 684 m · shade = 18%</code>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

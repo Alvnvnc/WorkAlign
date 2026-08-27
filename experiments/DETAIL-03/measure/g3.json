@@ -1,0 +1,290 @@
+{
+  "RE1": {
+    "failures": [
+      {
+        "kind": "oklusi",
+        "el": "span",
+        "detail": "98% oleh rect, circle \"−3,8 tCO₂e/ha\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "oklusi",
+        "el": "span",
+        "detail": "100% oleh rect, circle, path \"Terverifikasi\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "oklusi",
+        "el": "span",
+        "detail": "100% oleh circle, rect \"0–30 cm\"",
+        "escapes": [],
+        "docOverflow": false
+      }
+    ],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [
+        {
+          "tag": "span",
+          "dataEl": null,
+          "text": "−3,8 tCO₂e/ha",
+          "coveredShare": 0.981,
+          "blockers": [
+            "rect",
+            "circle"
+          ]
+        },
+        {
+          "tag": "span",
+          "dataEl": null,
+          "text": "Terverifikasi",
+          "coveredShare": 1,
+          "blockers": [
+            "rect",
+            "circle",
+            "path"
+          ]
+        },
+        {
+          "tag": "span",
+          "dataEl": null,
+          "text": "0–30 cm",
+          "coveredShare": 1,
+          "blockers": [
+            "circle",
+            "rect"
+          ]
+        }
+      ],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "RE2": {
+    "failures": [
+      {
+        "kind": "lipatan",
+        "el": "text",
+        "detail": "y=1045..1061 \"100 cm\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "lipatan",
+        "el": "text",
+        "detail": "y=905..921 \"70–100 cm · dasar\"",
+        "escapes": [],
+        "docOverflow": false
+      }
+    ],
+    "states": 70,
+    "defects": {
+      "belowFold": [
+        {
+          "tag": "text",
+          "dataEl": null,
+          "top": 1045,
+          "bottom": 1061,
+          "kind": "seluruhnya",
+          "text": "100 cm"
+        },
+        {
+          "tag": "text",
+          "dataEl": null,
+          "top": 905,
+          "bottom": 921,
+          "kind": "seluruhnya",
+          "text": "70–100 cm · dasar"
+        }
+      ],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "RE3": {
+    "failures": [
+      {
+        "kind": "oklusi",
+        "el": "text",
+        "detail": "14% oleh rect, text \"STOK KARBON · PLOT 01\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "oklusi",
+        "el": "text",
+        "detail": "14% oleh rect, text \"STOK KARBON · PLOT 02\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "oklusi",
+        "el": "text",
+        "detail": "17% oleh rect, text \"LAJU SERAPAN · PLOT 03\"",
+        "escapes": [],
+        "docOverflow": false
+      }
+    ],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [
+        {
+          "tag": "text",
+          "dataEl": null,
+          "text": "STOK KARBON · PLOT 01",
+          "coveredShare": 0.137,
+          "blockers": [
+            "rect",
+            "text"
+          ]
+        },
+        {
+          "tag": "text",
+          "dataEl": null,
+          "text": "STOK KARBON · PLOT 02",
+          "coveredShare": 0.137,
+          "blockers": [
+            "rect",
+            "text"
+          ]
+        },
+        {
+          "tag": "text",
+          "dataEl": null,
+          "text": "LAJU SERAPAN · PLOT 03",
+          "coveredShare": 0.17,
+          "blockers": [
+            "rect",
+            "text"
+          ]
+        }
+      ],
+      "clipped": [],
+      "raggedRow": [
+        {
+          "kind": "wrap",
+          "parent": "metadata",
+          "rows": [
+            3,
+            2
+          ],
+          "items": [
+            "div",
+            "div",
+            "div",
+            "span",
+            "span"
+          ],
+          "text": "12.400\n          Hektar Kebun Dipantau\n        \n"
+        }
+      ],
+      "belowFoldScope": "hero"
+    }
+  },
+  "RE4": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [
+        {
+          "kind": "wrap",
+          "parent": "metadata",
+          "rows": [
+            2,
+            1
+          ],
+          "items": [
+            "div",
+            "div",
+            "div"
+          ],
+          "text": "18.400\n          Hektare terpantau\n        \n    "
+        }
+      ],
+      "belowFoldScope": "hero"
+    }
+  },
+  "RE5": {
+    "failures": [
+      {
+        "kind": "lipatan",
+        "el": "text",
+        "detail": "y=892..904 \"SAWIT\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "lipatan",
+        "el": "text",
+        "detail": "y=892..904 \"KOPI\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "lipatan",
+        "el": "text",
+        "detail": "y=892..904 \"NAUNGAN\"",
+        "escapes": [],
+        "docOverflow": false
+      },
+      {
+        "kind": "lipatan",
+        "el": "text",
+        "detail": "y=924..936 \"500 M\"",
+        "escapes": [],
+        "docOverflow": false
+      }
+    ],
+    "states": 70,
+    "defects": {
+      "belowFold": [
+        {
+          "tag": "text",
+          "dataEl": null,
+          "top": 892,
+          "bottom": 904,
+          "kind": "terpotong lipatan",
+          "text": "SAWIT"
+        },
+        {
+          "tag": "text",
+          "dataEl": null,
+          "top": 892,
+          "bottom": 904,
+          "kind": "terpotong lipatan",
+          "text": "KOPI"
+        },
+        {
+          "tag": "text",
+          "dataEl": null,
+          "top": 892,
+          "bottom": 904,
+          "kind": "terpotong lipatan",
+          "text": "NAUNGAN"
+        },
+        {
+          "tag": "text",
+          "dataEl": null,
+          "top": 924,
+          "bottom": 936,
+          "kind": "seluruhnya",
+          "text": "500 M"
+        }
+      ],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  }
+}

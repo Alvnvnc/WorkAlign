@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Workalign — Turn scattered work into clear momentum</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Effects Tailwind utilities cannot express cleanly */
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    .hero-bg {
+      background:
+        radial-gradient(ellipse 560px 430px at 50% 0%,
+          rgba(99, 102, 241, 0.13),
+          rgba(99, 102, 241, 0.0) 100%),
+        #ffffff;
+    }
+  </style>
+</head>
+<body class="bg-white">
+
+  <section data-el="section" class="hero-bg relative mx-auto h-[720px] w-[1440px] overflow-hidden">
+    <div data-el="container" class="flex h-full w-full flex-col items-center justify-center text-center">
+
+      <div data-el="eyebrow"
+           class="flex h-[34px] items-center gap-2.5 rounded-full border border-slate-200 bg-white px-4 shadow-sm">
+        <span class="text-sm font-semibold text-indigo-500">New</span>
+        <span class="text-sm text-slate-700">Workalign 2.0 is here</span>
+      </div>
+
+      <h1 data-el="heading"
+          class="mt-6 text-[68px] font-bold leading-[1] tracking-tight text-slate-900">
+        Turn scattered work<br>into clear momentum
+      </h1>
+
+      <p data-el="description"
+         class="mt-5 max-w-[640px] text-lg leading-7 text-slate-500">
+        Workalign brings your tasks, docs, and decisions into one place, so your<br>team always knows exactly what matters next.
+      </p>
+
+      <div data-el="button-group" class="mt-8 flex items-center gap-3.5">
+        <a href="#" data-el="primary-cta"
+           class="flex h-12 items-center rounded-lg bg-slate-900 px-6 text-base font-medium text-white">
+          Start free
+        </a>
+        <a href="#" data-el="secondary-cta"
+           class="flex h-12 items-center rounded-lg border border-slate-200 bg-white px-6 text-base font-medium text-slate-900 shadow-sm">
+          View demo
+        </a>
+      </div>
+
+      <p data-el="metadata" class="mt-6 text-[15px] text-slate-400">
+        No credit card required &middot; Setup in minutes
+      </p>
+
+    </div>
+  </section>
+
+</body>
+</html>

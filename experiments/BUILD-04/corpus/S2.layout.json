@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 1073
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN PEMANTAUAN KARBON TANAH Tanah kebun rakyat menyimpan karbon. Kami mengukurnya. Rimbun memasang titik pantau di pe"
+  },
+  "container": {
+    "box": {
+      "x": 78,
+      "y": 54,
+      "width": 1284,
+      "height": 965
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN PEMANTAUAN KARBON TANAH Tanah kebun rakyat menyimpan karbon. Kami mengukurnya. Rimbun memasang titik pantau di pe"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 78,
+      "y": 274,
+      "width": 250,
+      "height": 15
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(176, 74, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(176, 74, 30)",
+      "textAlign": "left"
+    },
+    "text": "PEMANTAUAN KARBON TANAH"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 307,
+      "width": 570,
+      "height": 168
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "400",
+      "lineHeight": "56.16px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "left"
+    },
+    "text": "Tanah kebun rakyat menyimpan karbon. Kami mengukurnya."
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 499,
+      "width": 420,
+      "height": 105
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "left"
+    },
+    "text": "Rimbun memasang titik pantau di petak kebun sawit dan karet rakyat, mengambil sampel inti tanah, lalu memverifikasi tiap"
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 646,
+      "width": 448,
+      "height": 57
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "left"
+    },
+    "text": "Jadwalkan survei kebun Lihat contoh laporan"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 647,
+      "width": 269,
+      "height": 56
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(176, 74, 30)",
+      "borderRadius": "999px",
+      "border": "0px none rgb(243, 240, 233)",
+      "textAlign": "left"
+    },
+    "text": "Jadwalkan survei kebun"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 371,
+      "y": 646,
+      "width": 154,
+      "height": 57
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "left"
+    },
+    "text": "Lihat contoh laporan"
+  },
+  "metadata": {
+    "box": {
+      "x": 78,
+      "y": 925,
+      "width": 1284,
+      "height": 94
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "12.400 ha LUAS PETAK DIPANTAU 1.860 PETANI MITRA TERDAFTAR ±0,4 tC/ha PRESISI PENGUKURAN INTI 97% SAMPEL DIVERIFIKASI LA"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "display": {
+    "family": "C059",
+    "stack": "C059, serif",
+    "generic": "serif",
+    "size": 52,
+    "widthDeclared": 1162,
+    "widthGeneric": 964.8,
+    "deltaPx": 197.2,
+    "distinct": true,
+    "sample": "Karbon tanah kebun rakyat, terukur dan t"
+  },
+  "body": {
+    "family": "Adwaita Sans",
+    "stack": "\"Adwaita Sans\", sans-serif",
+    "generic": "sans-serif",
+    "size": 17,
+    "widthDeclared": 538.52,
+    "widthGeneric": 509.33,
+    "deltaPx": 29.19,
+    "distinct": true,
+    "sample": "Rimbun memasang sensor tanah dan memveri"
+  },
+  "displayNamed": true,
+  "displayChosen": true,
+  "bodyNamed": true,
+  "bodyChosen": true,
+  "distinctAreaShare": 0.9433,
+  "textElements": 12,
+  "label": "RO2"
+}

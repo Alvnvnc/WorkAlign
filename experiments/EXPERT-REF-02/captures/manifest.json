@@ -1,0 +1,68 @@
+{
+ "samples": [
+  {
+   "label": "abeto-full",
+   "png": "abeto-full-rep1.png"
+  },
+  {
+   "label": "abeto-full#2",
+   "png": "abeto-full-rep2.png"
+  },
+  {
+   "label": "abeto-hero",
+   "png": "abeto-hero-rep1.png"
+  },
+  {
+   "label": "abeto-hero#2",
+   "png": "abeto-hero-rep2.png"
+  },
+  {
+   "label": "noomo-full",
+   "png": "noomo-full-rep1.png"
+  },
+  {
+   "label": "noomo-full#2",
+   "png": "noomo-full-rep2.png"
+  },
+  {
+   "label": "noomo-hero",
+   "png": "noomo-hero-rep1.png"
+  },
+  {
+   "label": "noomo-hero#2",
+   "png": "noomo-hero-rep2.png"
+  },
+  {
+   "label": "dontboardme-full",
+   "png": "dontboardme-full-rep1.png"
+  },
+  {
+   "label": "dontboardme-full#2",
+   "png": "dontboardme-full-rep2.png"
+  },
+  {
+   "label": "dontboardme-hero",
+   "png": "dontboardme-hero-rep1.png"
+  },
+  {
+   "label": "dontboardme-hero#2",
+   "png": "dontboardme-hero-rep2.png"
+  },
+  {
+   "label": "chungiyoo-full",
+   "png": "chungiyoo-full-rep1.png"
+  },
+  {
+   "label": "chungiyoo-full#2",
+   "png": "chungiyoo-full-rep2.png"
+  },
+  {
+   "label": "chungiyoo-hero",
+   "png": "chungiyoo-hero-rep1.png"
+  },
+  {
+   "label": "chungiyoo-hero#2",
+   "png": "chungiyoo-hero-rep2.png"
+  }
+ ]
+}

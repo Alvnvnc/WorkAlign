@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah Kebun Rakyat</title>
+<style>
+  :root{
+    /* ground: kertas arsip lapangan yang hangat — bukan putih studio, menandakan data ini berasal dari catatan lapangan */
+    --ground: rgb(236,229,216);
+    /* ink: cokelat gelap tak-jenuh seperti gambut kering — cukup gelap untuk dibaca, tidak sekeras hitam mati */
+    --ink: rgb(38,32,25);
+    /* muted: turunan hangat dari ink, dipakai untuk teks sekunder supaya tetap dalam satu keluarga warna */
+    --muted: rgb(120,106,89);
+    /* accent: terakota bekas bakar, warna tanah kaya-karbon (mis. terra preta) — metafora langsung "karbon tanah", bukan hijau-limau generik */
+    --accent: rgb(178,76,34);
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html,body{width:100%;}
+  body{
+    background:var(--ground);
+    color:var(--ink);
+    font-family:'Adwaita Sans',sans-serif;
+  }
+
+  /* tangga tipe — rasio 1,15 dari basis 13 */
+  .type-10{font-size:10px;letter-spacing:0.14em;}
+  .type-11{font-size:11px;letter-spacing:0.12em;}
+  .type-13{font-size:13px;letter-spacing:0.08em;}
+  .type-17{font-size:17px;letter-spacing:0;}
+  .type-26{font-size:26px;letter-spacing:-0.015em;}
+  .type-52{font-size:52px;letter-spacing:-0.035em;font-family:'C059',serif;}
+
+  [data-el="section"]{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:100%;
+    min-height:900px;
+    background:var(--ground);
+  }
+
+  [data-el="container"]{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    width:1248px;
+    max-width:100%;
+    padding:24px 0;
+    gap:48px;
+  }
+
+  .hero-left{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    flex:0 0 720px;
+    width:720px;
+  }
+
+  [data-el="eyebrow"]{
+    text-transform:uppercase;
+    color:var(--muted);
+    max-width:420px;
+  }
+
+  [data-el="heading"]{
+    max-width:700px;
+    margin-top:18px;
+    line-height:1.1;
+    color:var(--ink);
+    font-weight:500;
+  }
+
+  [data-el="description"]{
+    max-width:420px;
+    margin-top:24px;
+    line-height:1.5;
+    color:var(--muted);
+  }
+
+  [data-el="button-group"]{
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
+    margin-top:36px;
+  }
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:18px 36px;
+    max-width:320px;
+    text-decoration:none;
+    text-align:center;
+    cursor:pointer;
+    border:1px solid transparent;
+    font-family:'Adwaita Sans',sans-serif;
+  }
+  [data-el="primary-cta"]{
+    background:var(--accent);
+    color:var(--ground);
+    border-radius:999px;
+    border-color:var(--accent);
+  }
+  [data-el="primary-cta"]:hover{
+    background:color-mix(in srgb, var(--accent) 85%, var(--ink) 15%);
+  }
+  [data-el="secondary-cta"]{
+    background:transparent;
+    color:var(--ink);
+    border-radius:5px;
+    border-color:var(--muted);
+  }
+  [data-el="secondary-cta"]:hover{
+    background:color-mix(in srgb, var(--ink) 8%, var(--ground) 92%);
+  }
+
+  [data-el="metadata"]{
+    margin-top:48px;
+  }
+  .metadata-label{
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-bottom:12px;
+    max-width:300px;
+  }
+  .metadata-row{
+    display:flex;
+  }
+  .metric{
+    display:flex;
+    flex-direction:column;
+    padding:0 24px;
+    max-width:200px;
+  }
+  .metric:first-child{padding-left:0;}
+  .metric + .metric{
+    border-left:1px solid color-mix(in srgb, var(--ink) 18%, transparent);
+  }
+  .metric-value{
+    color:var(--accent);
+    font-weight:600;
+  }
+  .metric-unit{
+    margin-left:6px;
+    color:var(--muted);
+  }
+  .metric-caption{
+    margin-top:6px;
+    color:var(--muted);
+    max-width:160px;
+  }
+
+  /* panel ilustrasi kanan — juga berfungsi sebagai backdrop utama hero */
+  .hero-right{
+    position:relative;
+    flex:0 0 480px;
+    width:480px;
+    height:840px;
+    border-radius:5px;
+    overflow:hidden;
+  }
+  .hero-right svg{display:block;width:100%;height:100%;}
+
+  .band-1{fill:var(--ink);}
+  .band-2{fill:color-mix(in srgb, var(--ink) 80%, var(--ground) 20%);}
+  .band-3{fill:color-mix(in srgb, var(--ink) 62%, var(--ground) 38%);}
+  .band-4{fill:color-mix(in srgb, var(--ink) 45%, var(--ground) 55%);}
+  .hatch-line{stroke:var(--ground);stroke-width:1;opacity:0.28;}
+  .root-line{stroke:var(--ground);stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round;}
+  .sensor-node{fill:var(--accent);stroke:var(--ground);stroke-width:2;}
+
+  .illust-plate{
+    position:absolute;
+    background:var(--ground);
+    color:var(--ink);
+    border-radius:5px;
+    padding:6px 12px;
+    max-width:160px;
+    line-height:1.3;
+  }
+  .illust-plate--pill{
+    border-radius:999px;
+    border:1px solid var(--accent);
+    padding:6px 18px;
+  }
+  .illust-plate--pill span{text-transform:uppercase;}
+
+  .plate-surface{top:24px;left:24px;}
+  .plate-verified{top:24px;right:24px;}
+  .plate-d30{top:222px;right:24px;}
+  .plate-soc{top:318px;left:24px;}
+  .plate-d60{top:432px;left:24px;}
+  .plate-d90{top:642px;right:24px;}
+  .plate-sensors{top:768px;left:24px;}
+</style>
+</head>
+<body>
+  <section data-el="section">
+    <div data-el="container">
+      <div class="hero-left">
+        <p data-el="eyebrow" class="type-13">Pemantauan karbon tanah, langsung dari kebun rakyat</p>
+        <h1 data-el="heading" class="type-52">Karbon tanah kebun rakyat, terukur sampai ke akar.</h1>
+        <p data-el="description" class="type-17">Rimbun mengukur karbon organik tanah di kebun sawit dan karet rakyat, lewat sensor lapangan dan citra satelit — siap untuk audit karbon.</p>
+        <div data-el="button-group">
+          <a data-el="primary-cta" class="btn type-17" href="#">Ajukan Pemetaan Lahan</a>
+          <button data-el="secondary-cta" class="btn type-17" type="button">Lihat Metodologi Pengukuran</button>
+        </div>
+        <div data-el="metadata">
+          <p class="metadata-label type-13">Bukti dari lapangan</p>
+          <div class="metadata-row">
+            <div class="metric">
+              <p class="metric-value type-26">18.400<span class="metric-unit type-10">HA</span></p>
+              <p class="metric-caption type-11">Lahan kebun rakyat yang sudah dipetakan</p>
+            </div>
+            <div class="metric">
+              <p class="metric-value type-26">±0,4<span class="metric-unit type-10">T CO₂E/HA</span></p>
+              <p class="metric-caption type-11">Presisi pengukuran karbon di lapangan</p>
+            </div>
+            <div class="metric">
+              <p class="metric-value type-26">6.200<span class="metric-unit type-10">PETANI</span></p>
+              <p class="metric-caption type-11">Petani kebun rakyat menjadi mitra Rimbun</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right" aria-hidden="true">
+        <svg viewBox="0 0 480 840" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="hatch" width="10" height="10" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+              <line class="hatch-line" x1="0" y1="0" x2="0" y2="10"/>
+            </pattern>
+          </defs>
+          <rect class="band-1" x="0" y="0" width="480" height="210"/>
+          <rect class="band-2" x="0" y="210" width="480" height="210"/>
+          <rect class="band-3" x="0" y="420" width="480" height="210"/>
+          <rect class="band-4" x="0" y="630" width="480" height="210"/>
+          <rect x="0" y="0" width="480" height="840" fill="url(#hatch)"/>
+          <path class="root-line" d="M244,30 C230,110 258,170 236,250 C214,330 250,390 232,470 C214,550 246,600 228,680 C214,740 236,780 226,812"/>
+          <path class="root-line" d="M236,250 C190,270 160,268 128,258"/>
+          <path class="root-line" d="M232,470 C284,486 320,480 352,462"/>
+          <path class="root-line" d="M228,680 C176,694 146,690 118,676"/>
+          <circle class="sensor-node" cx="244" cy="30" r="7"/>
+          <circle class="sensor-node" cx="128" cy="258" r="7"/>
+          <circle class="sensor-node" cx="352" cy="462" r="7"/>
+          <circle class="sensor-node" cx="118" cy="676" r="7"/>
+          <circle class="sensor-node" cx="226" cy="812" r="7"/>
+        </svg>
+        <div class="illust-plate plate-surface"><span class="type-10">0 CM</span></div>
+        <div class="illust-plate illust-plate--pill plate-verified"><span class="type-11">Terverifikasi</span></div>
+        <div class="illust-plate plate-d30"><span class="type-10">-30 CM</span></div>
+        <div class="illust-plate plate-soc"><span class="type-11">SOC 4,8%</span></div>
+        <div class="illust-plate plate-d60"><span class="type-10">-60 CM</span></div>
+        <div class="illust-plate plate-d90"><span class="type-10">-90 CM</span></div>
+        <div class="illust-plate plate-sensors"><span class="type-11">5 titik sensor aktif</span></div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,189 @@
+{
+  "meta": {
+    "boxSemantics": "layout-box",
+    "measurementProtocol": "Ink bounding boxes and baselines were measured with luminance-threshold pixel scans of the screenshot; every text spacing was then converted from ink distance to a CSS layout value by removing half-leading (lineHeight − fontSize)/2 at each text edge (and, where a line has no descender ink, by extending the line box to its full lineHeight below the baseline), then snapped to the 4px grid.",
+    "priors": [
+      "spacing-grid: all converted margins/paddings/gaps snapped to nearest 4px multiple (34→32, 15→16, 31→32, 26→24, 163→164, button gap 13→12, paddings 6/12/16/24)",
+      "type-scale: badge 14px, paragraph 18px, button labels 16px, footnote 14px all land on the standard scale; the HEADING deviates — pixel evidence (cap height 46px, ascender 48px, x-height 34px, baseline spacing 68px) firmly indicates 64px, which was committed over the nearest scale values 60/72",
+      "weight-common: heading 700 ('T' stem ≈9px ≈ 0.14em — bold, not 800), badge 'New' 600, badge text and button labels 500, body/footnote 400",
+      "line-height priors for single-line boxed text (badge 14/20, buttons 16/24, footnote 14/20) taken from common design-system pairs since a single line inside a box cannot reveal its own line-height"
+    ],
+    "frameNote": "Full frame is 1440×900; the hero section is the top 1440×720; everything below y=720 is empty white page. All content is centered on x=719.5 and the content block (y163–y558) is vertically centered in the 720px section (block center y≈360.5 vs section center 360)."
+  },
+  "section": {
+    "width": 1440,
+    "height": 720,
+    "background": {
+      "base": "#ffffff",
+      "gradient": {
+        "shape": "radial ellipse",
+        "position": "top center (center ≈ x720, y0 — CSS '50% 0%')",
+        "peakColor": "#f1f1fd",
+        "peakColorNote": "equivalent to the accent indigo #6366f1 at ≈5% opacity over white",
+        "fadesTo": "#ffffff",
+        "extent": "≈520px horizontal half-extent (tint visible x≈200→1240 at y=0), fully white below y≈300; i.e. radial-gradient(ellipse 520px 300px at 50% 0%, #f1f1fd 0%, #ffffff 100%)",
+        "opacity": "baked into peak color; smooth falloff, no hard stops"
+      }
+    }
+  },
+  "container": {
+    "estimatedWidth": 672,
+    "widthEvidence": "heading line 2 ink is 658px wide (needs ≥658); paragraph wraps at 606px although the next word would still fit under 672, so the paragraph is separately constrained to ≈640px max-width",
+    "alignment": "horizontally centered in section (all element centers measured at x 719.5–721)",
+    "layoutDirection": "column, single centered stack",
+    "textAlignment": "center",
+    "verticalPlacement": "content block (y163–y558, 395px tall) is vertically centered within the 720px hero section (top offset 163 ≈ (720−395)/2)"
+  },
+  "elements": [
+    {
+      "type": "badge",
+      "text": "New Workalign 2.0 is here",
+      "textStyling": "'New' is a colored span: #6366f1, weight 600; remaining text 'Workalign 2.0 is here' is #475569, weight 500; ≈7px ink gap between the spans (≈8px layout gap or a wide space)",
+      "fontSize": 14,
+      "fontWeight": 500,
+      "lineHeight": 20,
+      "color": "#475569",
+      "accentColor": "#6366f1",
+      "backgroundColor": "#ffffff",
+      "border": "1px solid #e2e8f0",
+      "borderRadius": 9999,
+      "borderRadiusNote": "pill; corner scan fits r = 17 = height/2 exactly",
+      "padding": "6px 16px",
+      "paddingDerivation": "vertical (34 box − 2 border − 20 line-height)/2 = 6; horizontal: text ink inset 17px from inner edge → 16 (4px grid)",
+      "lines": 1,
+      "marginTop": 164,
+      "marginTopDerivation": "border top edge is the layout edge (no conversion): measured y=163 → 164 (4px grid); equivalently the whole block is vertically centered in the 720px section",
+      "inkObservation": {
+        "gapToPreviousInk": 163,
+        "notes": "section top (y=0) to badge top border (y=163); box y163–196 (h34), x613–826 (w214); 1px border row luminance 232 = #e2e8f0; text ink band y174–187; 'New' ink x631–661, dark text x668–808"
+      },
+      "confidence": "high",
+      "priorUsed": "spacing-grid",
+      "estimatedLayoutBox": { "x": 613, "y": 163, "width": 214, "height": 34 }
+    },
+    {
+      "type": "heading",
+      "text": "Turn scattered work into clear momentum",
+      "fontSize": 64,
+      "fontWeight": 700,
+      "lineHeight": 68,
+      "color": "#0f172a",
+      "backgroundColor": null,
+      "border": null,
+      "borderRadius": 0,
+      "lines": 2,
+      "lineBreaks": "line 1: 'Turn scattered work' (ink x414–1028, w615); line 2: 'into clear momentum' (ink x392–1049, w658); break after 'work'",
+      "marginTop": 32,
+      "marginTopDerivation": "ink 34 (badge border y196 → ascender ink top y230) − 0 (badge border is layout edge) − 2 half-leading this ((68−64)/2) = 32 ✓ on 4px grid",
+      "inkObservation": {
+        "gapToPreviousInk": 34,
+        "notes": "badge bottom border y196 to line-1 ascender ink top y230. Font forensics: cap 'T' y233–278 (capH 46 ≈ 0.72em → 64px), ascender ink top y230 (ascH 48 = 0.75em), x-height 34 ≈ 0.53em, baselines y278/y346 → baseline-to-baseline 68 = lineHeight, 'T' stem ≈9px ≈ 0.14em → weight 700 not 800"
+      },
+      "confidence": "medium",
+      "confidenceNote": "geometry/color high; fontSize is the entangled estimate — 64/68 committed from cap-height evidence even though 64 is off the given type scale",
+      "priorUsed": "weight-common",
+      "estimatedLayoutBox": { "x": 392, "y": 228, "width": 658, "height": 136 }
+    },
+    {
+      "type": "paragraph",
+      "text": "Workalign brings your tasks, docs, and decisions into one place, so your team always knows exactly what matters next.",
+      "fontSize": 18,
+      "fontWeight": 400,
+      "lineHeight": 28,
+      "color": "#475569",
+      "backgroundColor": null,
+      "border": null,
+      "borderRadius": 0,
+      "maxWidth": 640,
+      "maxWidthNote": "wrap point requires max-width in [606, ≈649] → 640 on grid",
+      "lines": 2,
+      "lineBreaks": "line 1: 'Workalign brings your tasks, docs, and decisions into one place, so your' (ink x417–1022, w606); line 2: 'team always knows exactly what matters next.' (ink x525–913, w389); break after 'so your'",
+      "marginTop": 16,
+      "marginTopDerivation": "ink 36 (heading ink bottom y347 → paragraph ink top y384); heading's last line has NO descenders so its line box extends past the ink to y=364 (baseline 346 + descent 16 + half-leading 2); paragraph layout top = 384 − 5 half-leading ((28−18)/2) = 379; 379 − 364 = 15 → 16 (4px grid). Naive half-leading-only conversion (36−2−5=29) over-reports because of the missing-descender case.",
+      "inkObservation": {
+        "gapToPreviousInk": 36,
+        "notes": "blank rows y348–383 between 'momentum' ink bottom (y347, baseline y346 + overshoot) and line-1 ascender ink top (y384); ink bands y384–401 and y412–429, tops 28px apart = lineHeight; asc+desc ink 18px = fontSize"
+      },
+      "confidence": "high",
+      "priorUsed": "type-scale + spacing-grid",
+      "estimatedLayoutBox": { "x": 417, "y": 379, "width": 606, "height": 56 }
+    },
+    {
+      "type": "button-row",
+      "text": null,
+      "layout": "horizontal row, centered; gap 12px (ink gap ≈13px between dark button right edge ≈x707 and outlined button left border x720 → 12 on grid)",
+      "lines": 1,
+      "marginTop": 32,
+      "marginTopDerivation": "ink 36 (paragraph ink bottom y429 → button top border y465) − 5 half-leading prev ((28−18)/2; last paragraph line has 'y' descenders so ink bottom ≈ content-box bottom) − 0 (button border is layout edge) = 31 → 32 (4px grid)",
+      "inkObservation": {
+        "gapToPreviousInk": 36,
+        "notes": "paragraph descender ink bottom y429 to shared button top edge y465; both buttons span y465–512 (h48), row spans x586–853, center x719.7"
+      },
+      "confidence": "medium",
+      "confidenceNote": "positions/sizes/colors high; borderRadius (corner fits r≈10–12, committed 12), label weight (500 vs 600) and padding-x are the softer estimates",
+      "priorUsed": "spacing-grid + weight-common",
+      "estimatedLayoutBox": { "x": 586, "y": 465, "width": 268, "height": 48 },
+      "children": [
+        {
+          "type": "button",
+          "text": "Start free",
+          "fontSize": 16,
+          "fontWeight": 500,
+          "lineHeight": 24,
+          "color": "#ffffff",
+          "backgroundColor": "#0f172a",
+          "border": "none",
+          "borderRadius": 12,
+          "padding": "12px 24px",
+          "paddingDerivation": "vertical (48−24)/2 = 12; horizontal: label ink x612–681 inset ≈26px from button edges x586/x707 → 24 (4px grid)",
+          "lines": 1,
+          "inkObservation": { "gapToPreviousInk": 0, "notes": "button x586–707 (w121), label cap top y483 → baseline y494 (capH ≈11.6 → 16px), label vertically centered (mid y488.5 = box mid)" },
+          "confidence": "high",
+          "priorUsed": "type-scale + spacing-grid + weight-common",
+          "estimatedLayoutBox": { "x": 586, "y": 465, "width": 121, "height": 48 }
+        },
+        {
+          "type": "button",
+          "text": "View demo",
+          "fontSize": 16,
+          "fontWeight": 500,
+          "lineHeight": 24,
+          "color": "#0f172a",
+          "backgroundColor": "#ffffff",
+          "border": "1px solid #e2e8f0",
+          "borderRadius": 12,
+          "padding": "12px 24px",
+          "paddingDerivation": "vertical (48−24−2)/2 ≈ 11–12; horizontal: label ink x745–827 inset ≈25px from borders x720/x853 → 24 (4px grid)",
+          "lines": 1,
+          "inkObservation": { "gapToPreviousInk": 13, "notes": "box x720–853 (w134), 1px #e2e8f0 border, label ink y483–494 identical metrics to primary label" },
+          "confidence": "high",
+          "priorUsed": "type-scale + spacing-grid + weight-common",
+          "estimatedLayoutBox": { "x": 720, "y": 465, "width": 134, "height": 48 }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "No credit card required · Setup in minutes",
+      "textNote": "separator is a middle dot '·' (ink at x≈740) with a space either side",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "lineHeight": 20,
+      "color": "#94a3b8",
+      "backgroundColor": null,
+      "border": null,
+      "borderRadius": 0,
+      "lines": 1,
+      "marginTop": 24,
+      "marginTopDerivation": "ink 29 (button bottom edge y512 → ascender ink top y541) − 0 (button edge is layout edge) − 3 half-leading this ((20−14)/2) = 26 → 24 (4px grid; button bottom antialiasing puts the true edge at ≈512.5, giving ≈25.5, and 24 also makes the whole content block center at exactly y360)",
+      "inkObservation": {
+        "gapToPreviousInk": 29,
+        "notes": "button bottom y512 to footnote ink top y541; ink band y541–555 (asc+desc 15px ≈ 14px font + AA), 'N' cap y542–551 (capH ≈10 ≈ 0.72×14), ink x584–855 (w272), center x719.5; core pixel color ≈ #99a8bb → antialiased #94a3b8"
+      },
+      "confidence": "medium",
+      "confidenceNote": "fontSize/color solid; marginTop sits between grid points (25.5–26 measured) and lineHeight 20 is a prior",
+      "priorUsed": "type-scale + spacing-grid",
+      "estimatedLayoutBox": { "x": 584, "y": 538, "width": 272, "height": 20 }
+    }
+  ]
+}

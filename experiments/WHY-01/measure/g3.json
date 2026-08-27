@@ -1,0 +1,516 @@
+{
+  "CC1": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [
+        {
+          "kind": "wrap",
+          "parent": "metadata",
+          "rows": [
+            2,
+            1
+          ],
+          "items": [
+            "div",
+            "div",
+            "div"
+          ],
+          "text": "18.500ha\n                Lahan terpantau\n       "
+        }
+      ],
+      "belowFoldScope": "hero"
+    }
+  },
+  "CC2": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "CC3": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "CC4": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "CC5": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "CW1": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "CW2": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "CW3": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "CW4": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "CW5": {
+    "failures": [
+      {
+        "kind": "desc",
+        "i": 0,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 1,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 2,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 3,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 4,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 5,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 6,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 7,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 8,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 9,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 10,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 11,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 12,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 13,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 14,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 15,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 16,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 2,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 17,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 18,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 2,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 19,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 20,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 21,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 22,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 23,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 0,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 2,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 1,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 2,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 1,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 3,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 4,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "viewport",
+        "id": "w1024",
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "viewport",
+        "id": "w1280",
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "560px",
+        "headingLines": 3,
+        "headingWidth": 560,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      }
+    ],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  }
+}

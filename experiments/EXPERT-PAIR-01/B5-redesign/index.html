@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Catatan penampang TS-14</title>
+<style>
+  :root {
+    --paper: #e9e3d7;
+    --ink: #191713;
+    --soil: #29231d;
+    --soil-2: #3b3025;
+    --chalk: #eee8dc;
+    --oxide: #dc6a32;
+    --muted: #6a6256;
+    --line: rgba(25,23,19,.24);
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html { background: var(--paper); }
+  body {
+    min-width: 320px;
+    background: var(--paper);
+    color: var(--ink);
+    font: 15px/1.45 "Adwaita Sans", "DejaVu Sans", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  .hero {
+    min-height: 900px;
+    height: 100vh;
+    min-height: 900px;
+    display: grid;
+    grid-template-columns: 310px minmax(0, 1fr);
+    overflow: hidden;
+  }
+  .margin {
+    position: relative;
+    z-index: 2;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 28px 30px 30px;
+    border-right: 1px solid var(--line);
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--line);
+    font-weight: 650;
+  }
+  .brand small,
+  .overline,
+  .record-label,
+  .datum dt,
+  .method b,
+  .method-no,
+  .standards,
+  .synthetic {
+    font-size: 10px;
+    line-height: 1.35;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+  }
+  .brand small { color: var(--muted); font-weight: 500; }
+  .intro {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+    flex-direction: column;
+    justify-content: center;
+    padding: 30px 0 20px;
+  }
+  .overline { color: var(--oxide); margin-bottom: 18px; }
+  h1 {
+    font-size: 47px;
+    font-weight: 520;
+    line-height: .98;
+    letter-spacing: -.055em;
+    margin-bottom: 18px;
+  }
+  .description { color: var(--muted); max-width: 28ch; }
+  .actions {
+    display: grid;
+    gap: 0;
+    margin-top: 20px;
+    border-top: 1px solid var(--ink);
+  }
+  .actions a {
+    display: flex;
+    justify-content: space-between;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 13px;
+  }
+  .actions a:first-child { color: var(--oxide); font-weight: 650; }
+  .fineprint { margin-top: 12px; color: var(--muted); font-size: 11px; }
+  .methods { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .method { padding-top: 10px; border-top: 1px solid var(--line); color: var(--muted); font-size: 9px; }
+  .method b { color: var(--oxide); display: block; margin-bottom: 5px; }
+  .standards { color: var(--muted); margin-top: 8px; }
+
+  .record {
+    position: relative;
+    min-height: 0;
+    min-width: 0;
+    background: var(--soil);
+    color: var(--chalk);
+    overflow: hidden;
+  }
+  .record-head {
+    position: absolute;
+    z-index: 5;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 88px;
+    display: grid;
+    grid-template-columns: 1.1fr 1.4fr 1fr;
+    gap: 22px;
+    align-items: center;
+    padding: 0 34px;
+    border-bottom: 1px solid rgba(238,232,220,.25);
+    background: rgba(25,23,19,.94);
+  }
+  .record-label { color: rgba(238,232,220,.66); }
+  .record-label strong { color: var(--chalk); font-size: 13px; letter-spacing: .08em; }
+  .synthetic { text-align: right; color: var(--oxide); }
+
+  .section-body {
+    position: absolute;
+    inset: 88px 0 0;
+    display: grid;
+    grid-template-columns: minmax(260px, 36%) minmax(0, 1fr);
+  }
+  .core {
+    position: relative;
+    border-right: 1px solid rgba(238,232,220,.28);
+    background: var(--soil-2);
+  }
+  .canopy {
+    position: absolute;
+    inset: 0 0 auto;
+    height: 82px;
+    border-bottom: 3px solid rgba(238,232,220,.75);
+    background:
+      repeating-linear-gradient(90deg, transparent 0 56px, rgba(238,232,220,.45) 57px 58px, transparent 59px 86px),
+      linear-gradient(180deg, #1d1b17, #29231d);
+  }
+  .canopy::before {
+    content: "";
+    position: absolute;
+    inset: 28px 0 0;
+    background: repeating-radial-gradient(ellipse at 30px 52px, transparent 0 18px, rgba(238,232,220,.35) 19px 20px, transparent 21px 58px);
+  }
+  .layers { position: absolute; inset: 82px 0 0; display: grid; grid-template-rows: 15fr 25fr 25fr 35fr; }
+  .layer {
+    position: relative;
+    border-bottom: 1px dashed rgba(238,232,220,.35);
+  }
+  .layer:nth-child(1) { background: radial-gradient(circle, rgba(238,232,220,.30) 1px, transparent 2px) 0 0/13px 13px, #30271f; }
+  .layer:nth-child(2) { background: repeating-linear-gradient(132deg, transparent 0 13px, rgba(238,232,220,.22) 14px 15px), #3b3025; }
+  .layer:nth-child(3) { background: repeating-radial-gradient(circle, transparent 0 5px, rgba(238,232,220,.17) 6px 7px, transparent 8px 17px), #342c25; }
+  .layer:nth-child(4) { background: repeating-linear-gradient(0deg, transparent 0 14px, rgba(238,232,220,.16) 15px 16px), #27231e; }
+  .layer-name { position: absolute; left: 18px; top: 14px; font-size: 10px; letter-spacing: .12em; color: rgba(238,232,220,.72); }
+  .depth-mark { position: absolute; z-index: 3; right: 14px; font-size: 9px; letter-spacing: .12em; color: rgba(238,232,220,.72); transform: translateY(-50%); }
+  .d0 { top: 82px; } .d15 { top: calc(82px + (100% - 82px) * .15); }
+  .d40 { top: calc(82px + (100% - 82px) * .40); }
+  .d70 { top: calc(82px + (100% - 82px) * .65); }
+  .d130 { top: calc(100% - 8px); }
+  .core-line {
+    position: absolute;
+    z-index: 2;
+    top: 66px;
+    bottom: 22px;
+    left: 58%;
+    width: 2px;
+    background: var(--oxide);
+  }
+  .core-line::before, .core-line::after { content: ""; position: absolute; left: -6px; width: 14px; height: 14px; border: 1px solid var(--oxide); border-radius: 50%; }
+  .core-line::before { top: 31%; } .core-line::after { top: 82%; }
+
+  .readings {
+    position: relative;
+    display: grid;
+    grid-template-rows: 1fr 1fr auto;
+    padding: 34px 42px 28px;
+  }
+  .summary { display: grid; grid-template-columns: 1.3fr .8fr .8fr; gap: 26px; align-items: start; }
+  .datum { border-top: 1px solid rgba(238,232,220,.32); padding-top: 12px; }
+  .datum dt { color: rgba(238,232,220,.58); margin-bottom: 10px; }
+  .datum dd { font-size: clamp(25px, 3vw, 46px); line-height: 1; letter-spacing: -.045em; }
+  .datum dd small { font-size: 10px; letter-spacing: .13em; text-transform: uppercase; color: rgba(238,232,220,.58); margin-left: 5px; }
+  .datum p { color: rgba(238,232,220,.60); font-size: 10px; margin-top: 9px; max-width: 22ch; }
+  .profile { align-self: center; }
+  .profile h2 { font-size: 12px; font-weight: 500; letter-spacing: .13em; text-transform: uppercase; color: rgba(238,232,220,.62); margin-bottom: 17px; }
+  .reading { display: grid; grid-template-columns: 72px minmax(0, 1fr) 60px; gap: 14px; align-items: center; padding: 9px 0; border-top: 1px solid rgba(238,232,220,.16); }
+  .reading span { font-size: 10px; letter-spacing: .09em; color: rgba(238,232,220,.62); }
+  .reading i { display: block; height: 3px; background: var(--oxide); }
+  .reading b { font-size: 13px; font-weight: 500; text-align: right; }
+  .audit {
+    align-self: end;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(238,232,220,.28);
+  }
+  .audit p { font-size: 10px; color: rgba(238,232,220,.62); }
+  .audit strong { display: block; color: var(--chalk); font-size: 11px; font-weight: 500; margin-bottom: 5px; }
+  @media (max-width: 900px) {
+    .hero { height: auto; min-height: 100vh; grid-template-columns: 1fr; overflow: visible; }
+    .margin { min-height: 720px; border-right: 0; }
+    .record { min-height: 900px; }
+    .methods { margin-top: 28px; }
+  }
+  @media (max-width: 600px) {
+    .margin { padding: 22px 20px; min-height: 680px; }
+    h1 { font-size: 42px; }
+    .record-head { height: 126px; grid-template-columns: 1fr; gap: 3px; align-content: center; padding: 18px 20px; }
+    .synthetic { text-align: left; }
+    .section-body { inset: 126px 0 0; grid-template-columns: 42% 58%; }
+    .readings { padding: 22px 16px; }
+    .summary { grid-template-columns: 1fr; gap: 12px; }
+    .summary .datum:not(:first-child) dd { font-size: 24px; }
+    .audit { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<main class="hero" data-el="section">
+  <aside class="margin">
+    <div class="brand"><span>Rimbun</span><small>Catatan lapangan 026</small></div>
+    <div class="intro">
+      <p class="overline">MRV karbon tanah · Sumatra dan Kalimantan</p>
+      <h1>Karbon di bawah kebun rakyat, akhirnya punya angka.</h1>
+      <p class="description">Rimbun mengambil inti tanah sampai 130 cm di kebun karet dan sawit rakyat, lalu menerbitkan neraca karbon yang bisa ditelusuri sampai titik ambilnya.</p>
+      <nav class="actions">
+        <a href="#ukur"><span>Minta pengukuran plot</span><span>↗</span></a>
+        <a href="#metode"><span>Baca metodologi</span><span>→</span></a>
+      </nav>
+      <p class="fineprint">Tiga plot pertama diukur tanpa biaya untuk koperasi tani.</p>
+    </div>
+    <div class="methods" id="metode">
+      <p class="method"><b>01</b>Inti tanah diambil di lima titik acak tiap hektar</p>
+      <p class="method"><b>02</b>Karbon organik diuji di laboratorium terakreditasi</p>
+      <p class="method"><b>03</b>Neraca plot terbit lengkap dengan jejak auditnya</p>
+    </div>
+    <p class="standards">VM0042 · ISO 14064-3 · IPCC 2019 · SNI 7724:2019</p>
+  </aside>
+
+  <article class="record" id="ukur" aria-label="Penampang tanah dan catatan pengukuran Plot TS-14">
+    <header class="record-head">
+      <p class="record-label"><strong>Plot TS-14</strong><br>Talang Sari, Lampung</p>
+      <p class="record-label">4°58′ S 105°12′ E · Karet rakyat · Inti 130 cm<br>Pembaruan 6 Agt 2026</p>
+      <p class="synthetic">Specimen · data demonstrasi</p>
+    </header>
+    <div class="section-body">
+      <div class="core" aria-hidden="true">
+        <div class="canopy"></div>
+        <div class="layers">
+          <div class="layer"><span class="layer-name">Horizon O/A</span></div>
+          <div class="layer"><span class="layer-name">Horizon A</span></div>
+          <div class="layer"><span class="layer-name">Horizon B</span></div>
+          <div class="layer"><span class="layer-name">70–130 cm</span></div>
+        </div>
+        <span class="depth-mark d0">0 cm</span><span class="depth-mark d15">15</span>
+        <span class="depth-mark d40">40</span><span class="depth-mark d70">70</span>
+        <span class="depth-mark d130">130</span><span class="core-line"></span>
+      </div>
+      <div class="readings">
+        <dl class="summary">
+          <div class="datum"><dt>Neraca karbon tanah</dt><dd>38,6<small>tC/ha</small></dd><p>Rerata simpanan 0–100 cm</p></div>
+          <div class="datum"><dt>Cakupan</dt><dd>1.284<small>plot</small></dd><p>Inti tanah terukur sejak 2019</p></div>
+          <div class="datum"><dt>Friksi ukur</dt><dd>±4,1<small>%</small></dd><p>Galat baku lintas plot</p></div>
+        </dl>
+        <section class="profile">
+          <h2>Karbon menurut kedalaman · tC/ha</h2>
+          <div class="reading"><span>0–15 cm</span><i style="width:100%"></i><b>18,2</b></div>
+          <div class="reading"><span>15–40</span><i style="width:63%"></i><b>11,4</b></div>
+          <div class="reading"><span>40–70</span><i style="width:34%"></i><b>6,1</b></div>
+          <div class="reading"><span>70–130</span><i style="width:16%"></i><b>2,9</b></div>
+        </section>
+        <footer class="audit">
+          <p><strong>Status nilai</strong>Diukur dan diringkas untuk specimen halaman</p>
+          <p><strong>Jejak audit</strong>Ditelusuri sampai titik ambil tanah</p>
+          <p><strong>Batas baca</strong>Angka perusahaan fiktif, bukan kinerja nyata</p>
+        </footer>
+      </div>
+    </div>
+  </article>
+</main>
+</body>
+</html>

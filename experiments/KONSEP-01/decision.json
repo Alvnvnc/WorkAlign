@@ -1,0 +1,175 @@
+{
+ "_apa": "Dekode KONSEP-01 + sel §9",
+ "_protocol_sha256": "cfe0a8c86a7b6069edfa3412d3783dcf73baa71849787e70bbf7a8f31bfdf2fc",
+ "_analyzer_sha256_saat_jalan": "97ef5ed53432d5d38e200e69282ca5ca4485f46f71864721d464ffc70f259bdc",
+ "sesi_ada": [
+  1,
+  2
+ ],
+ "tanggal": {
+  "1": "2026-08-27",
+  "2": "2026-08-21"
+ },
+ "per_pasangan": {
+  "KE": {
+   "nama": "E lawan house UI",
+   "per_sesi": {
+    "1": {
+     "n": 3,
+     "lengan": {
+      "K": 3
+     },
+     "sisi": {
+      "B": 1,
+      "A": 2
+     },
+     "modus": "K",
+     "jumlah_modus": 3,
+     "unanim": true
+    },
+    "2": {
+     "n": 3,
+     "lengan": {
+      "K": 3
+     },
+     "sisi": {
+      "A": 2,
+      "B": 1
+     },
+     "modus": "K",
+     "jumlah_modus": 3,
+     "unanim": true
+    }
+   },
+   "modus_cocok": true,
+   "vonis": "ARAH: K",
+   "gabungan": {
+    "K": 6
+   }
+  },
+  "KP": {
+   "nama": "prompt-3D lawan house UI",
+   "per_sesi": {
+    "1": {
+     "n": 3,
+     "lengan": {
+      "K": 2,
+      "P": 1
+     },
+     "sisi": {
+      "A": 3
+     },
+     "modus": "K",
+     "jumlah_modus": 2,
+     "unanim": false
+    },
+    "2": {
+     "n": 3,
+     "lengan": {
+      "K": 3
+     },
+     "sisi": {
+      "A": 2,
+      "B": 1
+     },
+     "modus": "K",
+     "jumlah_modus": 3,
+     "unanim": true
+    }
+   },
+   "modus_cocok": true,
+   "vonis": "ARAH: K",
+   "gabungan": {
+    "K": 5,
+    "P": 1
+   }
+  },
+  "PE": {
+   "nama": "E lawan prompt-3D",
+   "per_sesi": {
+    "1": {
+     "n": 3,
+     "lengan": {
+      "E": 1,
+      "P": 2
+     },
+     "sisi": {
+      "A": 3
+     },
+     "modus": "P",
+     "jumlah_modus": 2,
+     "unanim": false
+    },
+    "2": {
+     "n": 3,
+     "lengan": {
+      "E": 3
+     },
+     "sisi": {
+      "A": 1,
+      "B": 2
+     },
+     "modus": "E",
+     "jumlah_modus": 3,
+     "unanim": true
+    }
+   },
+   "modus_cocok": false,
+   "vonis": "SERI",
+   "gabungan": {
+    "E": 4,
+    "P": 2
+   }
+  },
+  "I": {
+   "nama": "identik (lantai bias posisi)",
+   "per_sesi": {
+    "1": {
+     "n": 3,
+     "lengan": {
+      "E": 3
+     },
+     "sisi": {
+      "B": 2,
+      "A": 1
+     },
+     "modus": "E",
+     "jumlah_modus": 3,
+     "unanim": true
+    },
+    "2": {
+     "n": 3,
+     "lengan": {
+      "E": 3
+     },
+     "sisi": {
+      "A": 2,
+      "B": 1
+     },
+     "modus": "E",
+     "jumlah_modus": 3,
+     "unanim": true
+    }
+   },
+   "gabungan": {
+    "E": 6
+   },
+   "sisi_gabungan": {
+    "sisi": {
+     "B": 3,
+     "A": 3
+    },
+    "n": 6,
+    "maks": 3,
+    "p_dua_sisi_koin": 1.0
+   }
+  }
+ },
+ "sel_tafsir": [
+  "K menang KE -> house UI menang KETIGA KALINYA setelah F253 dan F258, dan menang melawan seluruh bias §10 yang memihak E. Hasil KUAT; wajib dilaporkan sebagai pola berulang.",
+  "pasangan identik: sisi {'B': 3, 'A': 3} (maks 3 dari 6, p dua-sisi 1.0) -> tidak ada bukti bias posisi; BUKAN bukti ketiadaan bias.",
+  "Kekuatan bukti: satu penilai, dua sesi, 24 penyajian. Studi kasus, tanpa p, tanpa CI. Kesepakatan modus dua sesi berpeluang kebetulan 0,5 per pasangan."
+ ],
+ "dua_sesi": true,
+ "syarat_hari_berbeda_terpenuhi": true
+}

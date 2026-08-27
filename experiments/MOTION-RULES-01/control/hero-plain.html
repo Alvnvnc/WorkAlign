@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Kontrol POSITIF — hero tanpa gerak terkendali-scroll</title>
+<!--
+  Kontrol positif untuk tools/motion-compliance.js.
+  Tata letak dan pita chrome meniru pola watershed: bar utilitas tergulir habis,
+  nav berlabuh. TIDAK ADA satu pun gerak yang terikat scrollY.
+  Harapan: M1 M2 M3 M4 semuanya LULUS. Kalau tidak, pemeriksanya yang rusak.
+-->
+<style>
+  :root { --ground: #f3f0e9; --ink: #1c231e; --muted: #6a7066; --accent: #b04a1e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ground); color: var(--ink);
+         font: 17px/1.5 ui-sans-serif, system-ui, sans-serif; }
+  .bar { height: 40px; display: flex; align-items: center; justify-content: center;
+         background: var(--ink); color: var(--ground); font-size: 13px; letter-spacing: .08em; }
+  .nav { position: sticky; top: 0; height: 68px; display: flex; align-items: center; gap: 30px;
+         padding: 0 42px; background: var(--ground); border-bottom: 1px solid #d8d3c7; z-index: 5; }
+  .nav a { color: var(--ink); text-decoration: none; font-size: 13px; letter-spacing: .08em; }
+  .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 54px; align-items: center;
+          padding: 78px 42px; min-height: 760px; }
+  h1 { font-size: 72px; line-height: 1.02; letter-spacing: -.035em; margin: 0 0 24px; max-width: 660px; }
+  .lede { max-width: 420px; color: var(--muted); margin: 0 0 30px; }
+  .cta { display: inline-block; padding: 12px 24px; background: var(--accent); color: #fff;
+         text-decoration: none; border-radius: 5px; font-size: 17px; }
+  .panel { position: relative; height: 560px; border-radius: 5px; overflow: hidden; background: #e6e1d4; }
+  .logos { display: flex; gap: 30px; padding: 0 42px 54px; align-items: center; }
+  .logos span { font-size: 11px; letter-spacing: .14em; color: var(--muted); }
+  section { padding: 120px 42px; border-top: 1px solid #d8d3c7; }
+</style>
+</head>
+<body>
+  <div class="bar" data-el="bar">LAPORAN TAHUNAN 2026 TELAH TERBIT</div>
+  <nav class="nav">
+    <span data-el="nav-logo">RIMBUN</span>
+    <a href="#" data-el="nav-1">Platform</a>
+    <a href="#" data-el="nav-2">Metode</a>
+    <a href="#" data-el="nav-3">Sumber</a>
+    <a href="#" data-el="nav-4">Masuk</a>
+  </nav>
+
+  <div class="hero">
+    <div>
+      <h1 data-el="hero-title">Karbon tanah, terukur di kebun itu sendiri</h1>
+      <p class="lede" data-el="hero-lede">Sensor lapangan dan pengambilan sampel berkala, dibaca dengan metode yang bisa diaudit pihak ketiga.</p>
+      <a class="cta" href="#" data-el="hero-cta">Minta demo</a>
+    </div>
+    <div class="panel">
+      <svg width="100%" height="100%" viewBox="0 0 600 560" data-el="hero-visual">
+        <rect x="0" y="0" width="600" height="560" fill="#e6e1d4"/>
+        <path d="M0 420 L120 360 L240 396 L360 300 L480 342 L600 264 L600 560 L0 560 Z" fill="#c9c2b0"/>
+        <g stroke="#1c231e" stroke-width="1" opacity=".45">
+          <line x1="0" y1="120" x2="600" y2="120"/><line x1="0" y1="180" x2="600" y2="180"/>
+          <line x1="0" y1="240" x2="600" y2="240"/><line x1="0" y1="300" x2="600" y2="300"/>
+        </g>
+        <circle cx="360" cy="300" r="7" fill="#b04a1e"/>
+        <text x="376" y="292" font-size="11" fill="#1c231e">−3,8 tCO₂e/ha</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="logos">
+    <span data-el="logo-1">KOPERASI TANI LESTARI</span>
+    <span data-el="logo-2">BALAI TANAH</span>
+    <span data-el="logo-3">VERRA</span>
+  </div>
+
+  <section><h2>Metode</h2><p>Isi bagian kedua.</p></section>
+  <section><h2>Bukti lapangan</h2><p>Isi bagian ketiga.</p></section>
+  <section><h2>Harga</h2><p>Isi bagian keempat.</p></section>
+</body>
+</html>

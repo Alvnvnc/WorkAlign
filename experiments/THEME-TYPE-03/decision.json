@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "status": "candidate_not_promoted",
+  "scope": "one judge, paired cross-domain replication on a fictional product page",
+  "verdict_recorded_before_key_open": true,
+  "decoded_choices": {
+    "coherence": "control",
+    "readability_hierarchy": "candidate"
+  },
+  "selection_rule": {
+    "required": "candidate wins coherence and does not lose readability/hierarchy",
+    "passed": false,
+    "reason": "candidate won readability/hierarchy but control won coherence"
+  },
+  "project_guidance": {
+    "cross_domain_default": "do not promote Grove + C059",
+    "prior_specimen_choice": "Grove + C059 remains supported only for the city-audit specimen from THEME-TYPE-02",
+    "product_page": "retain the PROD-01 control treatment unless a new redesign addresses coherence and is judged again"
+  },
+  "human_defect_report": {
+    "report": "a section looked clipped between the compared pages",
+    "decoded_scope": "the thin soil-horizon strip is inherited by both control and candidate",
+    "post_verdict_diagnostic": "clipping-audit-1.json",
+    "result": "not DOM-clipped; the 1200x96 SVG scales to 26.797 CSS px at 375px viewport and about 44.267 CSS px in the two-column board, making it visually read as a cut strip",
+    "status": "presentation defect candidate, not repaired inside the completed paired run"
+  },
+  "generalization": "not supported"
+}

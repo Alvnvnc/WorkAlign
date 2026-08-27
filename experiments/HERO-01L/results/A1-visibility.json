@@ -1,0 +1,70 @@
+{
+  "perElement": {
+    "eyebrow": {
+      "deviations": [
+        "fontWeight",
+        "color"
+      ],
+      "pixelsDifferentInElementRegion": 0,
+      "verdict": "INVISIBLE"
+    },
+    "heading": {
+      "deviations": [],
+      "pixelsDifferentInElementRegion": 0,
+      "verdict": "no-deviation"
+    },
+    "description": {
+      "deviations": [
+        "x-10px",
+        "width+20px"
+      ],
+      "pixelsDifferentInElementRegion": 0,
+      "verdict": "INVISIBLE"
+    },
+    "button-group": {
+      "deviations": [
+        "lineHeight"
+      ],
+      "pixelsDifferentInElementRegion": 0,
+      "verdict": "INVISIBLE"
+    },
+    "primary-cta": {
+      "deviations": [],
+      "pixelsDifferentInElementRegion": 0,
+      "verdict": "no-deviation"
+    },
+    "secondary-cta": {
+      "deviations": [],
+      "pixelsDifferentInElementRegion": 0,
+      "verdict": "no-deviation"
+    },
+    "metadata": {
+      "deviations": [],
+      "pixelsDifferentInElementRegion": 0,
+      "verdict": "no-deviation"
+    }
+  },
+  "invisibleDeviationElements": [
+    {
+      "element": "eyebrow",
+      "deviations": [
+        "fontWeight",
+        "color"
+      ]
+    },
+    {
+      "element": "description",
+      "deviations": [
+        "x-10px",
+        "width+20px"
+      ]
+    },
+    {
+      "element": "button-group",
+      "deviations": [
+        "lineHeight"
+      ]
+    }
+  ],
+  "note": "INVISIBLE = the element region is pixel-identical despite a measured deviation. Such deviations cannot be found by any render-based critique, and are latent seeds of regime-flip failures (F8)."
+}

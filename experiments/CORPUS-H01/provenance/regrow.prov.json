@@ -1,0 +1,41 @@
+{
+  "_note": "Bukti provenans MENTAH. Alat ini tidak memvonis; aturan pelabelan dipraregistrasi terpisah.",
+  "nama": "regrow",
+  "url": "https://www.regrow.ag/",
+  "finalUrl": "https://www.regrow.ag/",
+  "galat": null,
+  "ringkasBukti": "ALAT-BANGUN-SAJA",
+  "bukti": [
+    {
+      "kelas": "alat-bangun",
+      "builder": "webflow",
+      "nilai": "webflow"
+    },
+    {
+      "kelas": "meta",
+      "builder": "meta-generator",
+      "nilai": "Webflow"
+    }
+  ],
+  "meta": {
+    "generator": "Webflow",
+    "title": "Agriculture Resilience Platform | Regrow",
+    "htmlAttrs": [
+      "data-wf-domain",
+      "data-wf-page",
+      "data-wf-site",
+      "data-wf-intellimize-customer-id",
+      "lang",
+      "class"
+    ],
+    "bodyClass": ""
+  },
+  "respHeaders": {
+    "server": "cloudflare",
+    "x-powered-by": null,
+    "status": "200"
+  },
+  "htmlBytes": 2327371,
+  "htmlPath": "regrow.html",
+  "dilabeliUlang": true
+}

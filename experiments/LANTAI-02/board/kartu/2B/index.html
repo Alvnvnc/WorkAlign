@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wedelan — rumah celup warna alam untuk kain batik</title>
+<style>
+  :root{
+    --paper:#F6F2EA; --card:#FCFAF5; --ink:#1E1913; --ink-2:#4C4234;
+    --ink-3:#7A6F5E; --line:#E0D7C7; --nila:#2F4A6B; --nila-deep:#1D2F45;
+    --warn:#9C5420;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--paper);color:var(--ink);
+       font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;
+       -webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 40px}
+  a{color:inherit;text-decoration:none}
+
+  nav{border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;gap:32px;height:64px}
+  .mark{font:700 19px Georgia,"Times New Roman",serif;letter-spacing:-.02em}
+  .mark span{color:var(--nila)}
+  .nav-links{display:flex;gap:26px;font-size:14px;color:var(--ink-2)}
+  .nav-cta{margin-left:auto;font-size:14px;border:1px solid var(--line);
+           padding:9px 16px;border-radius:3px}
+
+  /* tingkat 1 — premis */
+  .hero{padding:74px 0 0;max-width:44rem}
+  h1{font:600 46px/1.14 Georgia,"Times New Roman",serif;letter-spacing:-.018em}
+  .lede{margin-top:22px;font-size:19px;line-height:1.58;color:var(--ink-2)}
+
+  /* tingkat 2 — bukti */
+  .sheet{margin-top:52px;background:var(--card);border:1px solid var(--line);
+         border-radius:4px;overflow:hidden}
+  .sheet-head{display:flex;align-items:baseline;gap:16px;padding:20px 26px;
+              border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .sheet-title{font-weight:600;font-size:16px}
+  .sheet-sub{font-size:14px;color:var(--ink-3);margin-top:3px;max-width:62ch}
+  .spec{margin-left:auto;font:600 11.5px/1 system-ui;letter-spacing:.09em;
+        color:var(--warn);border:1px solid var(--warn);padding:6px 9px;
+        border-radius:2px}
+
+  table{width:100%;border-collapse:collapse}
+  th,td{text-align:left;padding:0;vertical-align:top}
+  thead th{font-size:14px;font-weight:600;color:var(--ink-2);
+           padding:18px 20px;border-bottom:1px solid var(--line)}
+  thead th:first-child{width:210px}
+  tbody th{font-size:16px;font-weight:600;padding:22px 20px;
+           border-bottom:1px solid var(--line)}
+  tbody th em{display:block;font:400 13.5px/1.45 Georgia,serif;
+              color:var(--ink-3);font-style:italic;margin-top:5px}
+  tbody td{border-bottom:1px solid var(--line);padding:22px 20px}
+  .swatch{height:76px;border-radius:2px;border:1px solid rgba(0,0,0,.10)}
+  .cell-note{margin-top:11px;font-size:14.5px;color:var(--ink-2);line-height:1.45}
+  .luntur{display:inline-block;font:600 12.5px/1 system-ui;letter-spacing:.03em;
+          padding:6px 9px;border-radius:2px;margin-top:9px}
+  .baik{background:#E2ECE0;color:#2A4F2E}
+  .sedang{background:#F2E7D6;color:#71501E}
+
+  /* scene berikutnya */
+  .scene{margin-top:96px;padding-top:40px;border-top:1px solid var(--line)}
+  .band{display:flex;gap:56px}
+  .band>div{flex:1}
+  .band h3{font-size:16px;font-weight:600;margin-bottom:10px}
+  .band p{font-size:15px;color:var(--ink-2);line-height:1.62}
+
+  .friction{margin-top:72px;background:var(--nila-deep);color:#E9EEF4;
+            border-radius:4px;padding:44px 46px}
+  .friction h2{font:600 25px/1.32 Georgia,serif;margin-bottom:16px;max-width:26ch}
+  .friction p{font-size:16px;line-height:1.68;color:#C6D4E2;max-width:60ch}
+
+  .act{display:flex;align-items:center;gap:22px;margin:48px 0 96px}
+  .btn{background:var(--nila);color:#fff;font-size:16px;font-weight:500;
+       padding:14px 26px;border-radius:3px}
+  .act small{font-size:14px;color:var(--ink-3)}
+
+  footer{border-top:1px solid var(--line);padding:26px 0 48px;font-size:13.5px;
+         color:var(--ink-3);line-height:1.65;max-width:80ch}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap nav-in">
+  <div class="mark">Wede<span>lan</span></div>
+  <div class="nav-links"><a href="#">Warna</a><a href="#">Fiksasi</a><a href="#">Kirim kain</a></div>
+  <a href="#" class="nav-cta">Minta contoh celup</a>
+</div></nav>
+
+<div class="wrap">
+  <div class="hero">
+    <h1>Pilih warnanya sesudah tahu seberapa kuat ia bertahan dicuci.</h1>
+    <p class="lede">Kami mencelup kain pesanan dengan warna alam. Warna akhir
+    ditentukan dua hal: dari tumbuhan apa ia diambil, dan dengan apa ia difiksasi.
+    Keduanya kami tunjukkan sebelum Anda memutuskan.</p>
+  </div>
+
+  <div class="sheet">
+    <div class="sheet-head">
+      <div>
+        <div class="sheet-title">Bagan celup — sumber warna terhadap bahan fiksasi</div>
+        <div class="sheet-sub">Warna pada layar adalah pendekatan; contoh kain fisik dikirim sebelum produksi</div>
+      </div>
+      <div class="spec">SPECIMEN · WARNA PENDEKATAN</div>
+    </div>
+
+    <table>
+      <thead><tr>
+        <th>Sumber warna</th>
+        <th>Fiksasi tawas</th>
+        <th>Fiksasi tunjung</th>
+        <th>Fiksasi kapur</th>
+      </tr></thead>
+      <tbody>
+        <tr>
+          <th>Indigofera <em>daun nila — “wedel”</em></th>
+          <td><div class="swatch" style="background:#5A7BA6"></div>
+              <div class="cell-note">Biru, ke arah muda</div>
+              <span class="luntur sedang">luntur sedang</span></td>
+          <td><div class="swatch" style="background:#23364F"></div>
+              <div class="cell-note">Biru tua</div>
+              <span class="luntur baik">luntur baik</span></td>
+          <td><div class="swatch" style="background:#3D6B6B"></div>
+              <div class="cell-note">Biru kehijauan</div>
+              <span class="luntur baik">luntur baik</span></td>
+        </tr>
+        <tr>
+          <th>Tingi <em>Ceriops tagal — kulit</em></th>
+          <td><div class="swatch" style="background:#B08968"></div>
+              <div class="cell-note">Cokelat muda</div>
+              <span class="luntur sedang">luntur sedang</span></td>
+          <td><div class="swatch" style="background:#3B2F2A"></div>
+              <div class="cell-note">Cokelat sangat tua</div>
+              <span class="luntur baik">luntur baik</span></td>
+          <td><div class="swatch" style="background:#8A5A43"></div>
+              <div class="cell-note">Cokelat kemerahan</div>
+              <span class="luntur baik">luntur baik</span></td>
+        </tr>
+        <tr>
+          <th>Jalawe <em>buah — kulit luar</em></th>
+          <td><div class="swatch" style="background:#C4A87A"></div>
+              <div class="cell-note">Krem kekuningan</div>
+              <span class="luntur sedang">luntur sedang</span></td>
+          <td><div class="swatch" style="background:#4A4636"></div>
+              <div class="cell-note">Zaitun tua</div>
+              <span class="luntur baik">luntur baik</span></td>
+          <td><div class="swatch" style="background:#94794E"></div>
+              <div class="cell-note">Kuning tanah</div>
+              <span class="luntur baik">luntur baik</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="scene">
+    <div class="band">
+      <div><h3>Tawas membeli cerah dengan ketahanan</h3>
+        <p>Fiksasi tawas menarik warna ke arah muda dan cerah, dan ketahanan
+        lunturnya sedang. Itu pertukaran, bukan cacat.</p></div>
+      <div><h3>Tunjung dan kapur menua warna</h3>
+        <p>Keduanya memberi ketahanan luntur terbaik. Tunjung menuakan; kapur
+        menggeser ke hijau dan tetap lebih tua dari warna asal.</p></div>
+      <div><h3>Pramordan tanin sebelum celup</h3>
+        <p>Ekstrak daun jambu biji terukur 1.151,5 µg/mL tanin, dan pramordan
+        daun jambu dengan pascamordan tawas memberi ketuaan warna optimum 15,52.</p></div>
+    </div>
+  </div>
+
+  <div class="friction">
+    <h2>Warna alam tidak bisa kami janjikan sama persis dua kali.</h2>
+    <p>Panen, umur daun, dan air celup berubah antar-tanggal, jadi dua kain dari
+    resep sama bisa berbeda tipis. Karena itu kami mengirim contoh celup fisik
+    lebih dulu, dan Anda menyetujui contoh itu — bukan menyetujui warna di layar,
+    yang di halaman ini pun hanya pendekatan.</p>
+  </div>
+
+  <div class="act">
+    <a href="#" class="btn">Minta contoh celup</a>
+    <small>Kain Anda sendiri diterima · katun dan sutra</small>
+  </div>
+</div>
+
+<footer><div class="wrap">
+  Wedelan adalah entitas fiktif yang dibuat untuk percobaan desain; warna pada
+  layar adalah pendekatan, bukan hasil ukur.
+  Rujukan nyata: arah warna dan fiksasi tawas, tunjung, serta kapur pada
+  Indigofera, tingi (<i>Ceriops tagal</i>), dan jalawe, Balai Besar Kerajinan dan
+  Batik; ketahanan luntur terbaik pada tunjung dan kapur tohor dan sedang pada
+  tawas; tanin daun jambu biji 1.151,5 µg/mL, ketuaan warna optimum 15,52, dan
+  ketahanan luntur cuci bernilai 4 dari uji pencelupan katun, Lestari dkk.,
+  Jurnal Rekayasa Proses UGM.
+</div></footer>
+
+</body>
+</html>
+<!-- penyama ukuran                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  -->

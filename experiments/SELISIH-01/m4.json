@@ -1,0 +1,124 @@
+{
+  "_apa": "SELISIH-01 sumbu sekunder M4 pada dua jangkar LANTAI-03",
+  "_sumber_fungsi": "EXPERT-REF-02/uji-mekanisme.js",
+  "_sumber_sha256": "ac00a49aff3e88a961c8b047abc312511895841c060de5bf880b49c176fb9e01",
+  "_potongan_sha256": "ed17641b746369497d087bcf867b6d9e90dff68451d4b7543f01e72fe67eda8d",
+  "_flag": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "waitUntil": "domcontentloaded",
+    "settle_ms": 6000,
+    "_catatan": "identik uji-mekanisme.js; tidak diubah per-halaman (F219)"
+  },
+  "penjaga_reproduksi": {
+    "lulus": true,
+    "rincian": [
+      {
+        "nama": "A1 (L14)",
+        "berkas": "../UNPIN-01/runs/A1/index.html",
+        "perananTeks": 6,
+        "blokTeks": 51,
+        "materiDominan": 6,
+        "teksBeririsanMateri": 35,
+        "tembusTepi": 0,
+        "fontTeratas": "Adwaita Sans",
+        "rentangTipe": 5.2,
+        "harusnya": 5.2,
+        "cocok": true
+      },
+      {
+        "nama": "N4 (L15)",
+        "berkas": "../BUILD-03/runs/N4/index.html",
+        "perananTeks": 5,
+        "blokTeks": 15,
+        "materiDominan": 8,
+        "teksBeririsanMateri": 15,
+        "tembusTepi": 2,
+        "fontTeratas": "Helvetica Neue",
+        "rentangTipe": 5.44,
+        "harusnya": 5.44,
+        "cocok": true
+      },
+      {
+        "nama": "B5 (L16)",
+        "berkas": "../UNPIN-01/runs/B5/index.html",
+        "perananTeks": 6,
+        "blokTeks": 56,
+        "materiDominan": 5,
+        "teksBeririsanMateri": 56,
+        "tembusTepi": 0,
+        "fontTeratas": "Adwaita Sans",
+        "rentangTipe": 5.2,
+        "harusnya": 5.2,
+        "cocok": true
+      },
+      {
+        "nama": "X1 (L18)",
+        "berkas": "../BUILD-03/runs/X1/index.html",
+        "perananTeks": 7,
+        "blokTeks": 18,
+        "materiDominan": 7,
+        "teksBeririsanMateri": 18,
+        "tembusTepi": 0,
+        "fontTeratas": "Trebuchet MS",
+        "rentangTipe": 5.04,
+        "harusnya": 5.04,
+        "cocok": true
+      }
+    ]
+  },
+  "jangkar": [
+    {
+      "nama": "J-B2-K",
+      "berkas": "../EXPERT-PAIR-02/runs/B2-K/index.html",
+      "perananTeks": 8,
+      "blokTeks": 39,
+      "materiDominan": 10,
+      "teksBeririsanMateri": 31,
+      "tembusTepi": 0,
+      "fontTeratas": "system-ui",
+      "rentangTipe": 3.81
+    },
+    {
+      "nama": "J-B2-H",
+      "berkas": "../EXPERT-PAIR-02/runs/B2-H/index.html",
+      "perananTeks": 7,
+      "blokTeks": 28,
+      "materiDominan": 7,
+      "teksBeririsanMateri": 20,
+      "tembusTepi": 0,
+      "fontTeratas": "system-ui",
+      "rentangTipe": 4
+    },
+    {
+      "nama": "D-G-K",
+      "berkas": "../EXPERT-PAIR-03/runs/G-K/index.html",
+      "perananTeks": 8,
+      "blokTeks": 24,
+      "materiDominan": 2,
+      "teksBeririsanMateri": 16,
+      "tembusTepi": 0,
+      "fontTeratas": "system-ui",
+      "rentangTipe": 3.81
+    },
+    {
+      "nama": "D-G-E",
+      "berkas": "../EXPERT-PAIR-03/runs/G-E/index.html",
+      "perananTeks": 9,
+      "blokTeks": 26,
+      "materiDominan": 2,
+      "teksBeririsanMateri": 13,
+      "tembusTepi": 2,
+      "fontTeratas": "system-ui",
+      "rentangTipe": 12.57
+    }
+  ],
+  "selisih_rentang_tipe": {
+    "J": 0.19,
+    "D": 8.76
+  },
+  "informatif_J_lebih_besar_dari_D": false,
+  "_aturan": "protocol.md §4 butir 1 dan 4 — M4 hanya ikut jadi ambang bila J > D."
+}

@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — pemantauan karbon tanah untuk perkebunan rakyat</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: rgb(243, 240, 233);
+    color: rgb(28, 35, 30);
+    font-family: 'Adwaita Sans', sans-serif;
+  }
+
+  section[data-el="section"] {
+    width: 100%;
+    min-height: 900px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(ellipse at 82% 12%, rgb(234, 230, 219) 0%, rgb(243, 240, 233) 56%);
+  }
+
+  div[data-el="container"] {
+    width: 100%;
+    max-width: 1272px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 54px;
+  }
+
+  .content-left {
+    flex: 0 1 760px;
+    max-width: 760px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .eyebrow-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  p[data-el="eyebrow"] {
+    margin: 0;
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgb(106, 112, 102);
+  }
+
+  h1[data-el="heading"] {
+    margin: 0 0 24px 0;
+    max-width: 760px;
+    font-family: 'C059', serif;
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    color: rgb(28, 35, 30);
+  }
+
+  p[data-el="description"] {
+    margin: 0 0 42px 0;
+    max-width: 420px;
+    font-family: 'Adwaita Sans', sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.55;
+    letter-spacing: 0;
+    color: rgb(28, 35, 30);
+  }
+
+  div[data-el="button-group"] {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  a[data-el="primary-cta"] {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 30px;
+    border-radius: 999px;
+    background: rgb(176, 74, 30);
+    color: rgb(243, 240, 233);
+    text-decoration: none;
+    font-family: 'Adwaita Sans', sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: 0;
+    box-shadow: 0 2px 2px rgba(28, 35, 30, 0.28);
+    border: none;
+  }
+
+  button[data-el="secondary-cta"] {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 30px;
+    border-radius: 999px;
+    background: transparent;
+    color: rgb(28, 35, 30);
+    border: 1px solid rgb(28, 35, 30);
+    font-family: 'Adwaita Sans', sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: 0;
+    cursor: pointer;
+  }
+
+  aside[data-el="metadata"] {
+    flex: 0 0 458px;
+    width: 458px;
+    min-height: 816px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    padding: 54px 42px;
+    background: rgb(236, 232, 223);
+    border: 1px solid rgba(28, 35, 30, 0.1);
+    border-radius: 5px;
+    box-shadow: 0 2px 2px rgba(28, 35, 30, 0.12);
+  }
+
+  .metadata-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 54px;
+  }
+
+  .metadata-header span {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgb(106, 112, 102);
+  }
+
+  .stat-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 42px;
+  }
+
+  .stat-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .stat-text {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .stat-value {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-weight: 700;
+    font-size: 26px;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+    color: rgb(28, 35, 30);
+  }
+
+  .stat-label {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 1.4;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgb(106, 112, 102);
+    max-width: 300px;
+  }
+
+  .metadata-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: auto;
+    padding-top: 24px;
+    border-top: 1px solid rgba(28, 35, 30, 0.12);
+  }
+
+  .metadata-footer p {
+    margin: 0;
+    font-family: 'Adwaita Sans', sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 1.5;
+    letter-spacing: 0.08em;
+    color: rgb(106, 112, 102);
+    max-width: 340px;
+  }
+
+  .icon {
+    flex: none;
+    display: block;
+  }
+</style>
+</head>
+<body>
+  <section data-el="section">
+    <div data-el="container">
+
+      <div class="content-left">
+        <div class="eyebrow-row">
+          <svg class="icon" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 20C4 11 10 4 20 4C20 13 13 20 4 20Z" fill="none" stroke="rgb(176,74,30)" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M4 20L11 13" stroke="rgb(176,74,30)" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <p data-el="eyebrow">Perkebunan rakyat · karbon tanah</p>
+        </div>
+
+        <h1 data-el="heading">Rimbun mengukur karbon tanah kebun rakyat, hektar demi hektar.</h1>
+
+        <p data-el="description">Sensor tanah dan citra satelit kami memetakan cadangan karbon di kebun rakyat — data siap pakai untuk skema insentif iklim.</p>
+
+        <div data-el="button-group">
+          <a data-el="primary-cta" href="#daftar">
+            Daftarkan Kebun Sekarang
+            <svg class="icon" width="15" height="11" viewBox="0 0 20 14" aria-hidden="true">
+              <path d="M1 7H18" stroke="rgb(243,240,233)" stroke-width="2" stroke-linecap="round"/>
+              <path d="M12 1L18 7L12 13" fill="none" stroke="rgb(243,240,233)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <button data-el="secondary-cta" type="button">
+            <svg class="icon" width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
+              <circle cx="8" cy="8" r="6.5" fill="none" stroke="rgb(28,35,30)" stroke-width="1.6"/>
+              <circle cx="8" cy="8" r="2" fill="rgb(28,35,30)"/>
+            </svg>
+            Pelajari Metodologinya
+          </button>
+        </div>
+      </div>
+
+      <aside data-el="metadata">
+        <div class="metadata-header">
+          <svg class="icon" width="17" height="20" viewBox="0 0 18 22" aria-hidden="true">
+            <path d="M4 1V21" stroke="rgb(176,74,30)" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M4 5H10" stroke="rgb(176,74,30)" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M4 11H13" stroke="rgb(176,74,30)" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M4 17H8" stroke="rgb(176,74,30)" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <span>Divalidasi di lapangan</span>
+        </div>
+
+        <ul class="stat-list">
+          <li class="stat-row">
+            <svg class="icon" width="8" height="8" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="rgb(176,74,30)"/></svg>
+            <div class="stat-text">
+              <span class="stat-value">12.400 ha</span>
+              <span class="stat-label">Lahan kebun rakyat terpantau</span>
+            </div>
+          </li>
+          <li class="stat-row">
+            <svg class="icon" width="8" height="8" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="rgb(176,74,30)"/></svg>
+            <div class="stat-text">
+              <span class="stat-value">340+</span>
+              <span class="stat-label">Kelompok tani mitra di 6 provinsi</span>
+            </div>
+          </li>
+          <li class="stat-row">
+            <svg class="icon" width="8" height="8" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="rgb(176,74,30)"/></svg>
+            <div class="stat-text">
+              <span class="stat-value">96%</span>
+              <span class="stat-label">Akurasi validasi lapangan</span>
+            </div>
+          </li>
+          <li class="stat-row">
+            <svg class="icon" width="8" height="8" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="rgb(176,74,30)"/></svg>
+            <div class="stat-text">
+              <span class="stat-value">±4,2 tCO₂/ha</span>
+              <span class="stat-label">Presisi pengukuran karbon tanah</span>
+            </div>
+          </li>
+        </ul>
+
+        <div class="metadata-footer">
+          <p>Divalidasi bersama penyuluh pertanian dan lembaga sertifikasi karbon independen.</p>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+</body>
+</html>

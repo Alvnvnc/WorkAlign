@@ -1,0 +1,71 @@
+{
+ "_apa": "Decode dan keputusan PADAT-01, ditulis setelah verdict.json tersimpan.",
+ "_verdict_sha256": "7fa24f6c5e29007841c6c27139cb43ab35ff15fae9f9745bc3fc0725e77d17e4",
+ "_protocol_sha256": "0b4ba1d96ae10b19c4b3231d6cc77b81d023a81454fb9b39225a660c9410440d",
+ "_brief_sha256": "c2bb88aa98176a150ad84b827946c479f0e383c12b54ba8f0314bb0636b6f576",
+
+ "vonis": {
+  "primer_authored": ["S02", "S03", "S01", "S04", "S05"],
+  "sekunder_kirim": ["S02", "S03", "S01", "S04", "S05"],
+  "sekunder_ditanya_terpisah_sebelum_kunci": true
+ },
+
+ "lantai_test_retest": {
+  "halaman_diulang": "A4",
+  "muncul_sebagai": ["S02", "S05"],
+  "posisi_peringkat": [1, 5],
+  "lantai": 4,
+  "maksimum_mungkin": 4,
+  "catatan": "Kedua kartu itu berkas identik byte. Penilai menempatkannya di dua ujung peringkat."
+ },
+
+ "decode": [
+  {"peringkat": 1, "kode": "S02", "versi": "A4", "dimensi": "tipe dan measure", "salinan": 2},
+  {"peringkat": 2, "kode": "S03", "versi": "A2", "dimensi": "ukuran metadata", "salinan": 1},
+  {"peringkat": 3, "kode": "S01", "versi": "K", "dimensi": "control", "salinan": 1},
+  {"peringkat": 4, "kode": "S04", "versi": "A3", "dimensi": "jarak dan pemisahan", "salinan": 1},
+  {"peringkat": 5, "kode": "S05", "versi": "A4", "dimensi": "tipe dan measure", "salinan": 1}
+ ],
+
+ "selisih_dari_control": {
+  "A2": {"selisih": -1, "melebihi_lantai": false},
+  "A3": {"selisih": 1, "melebihi_lantai": false},
+  "A4": {"selisih": 2, "melebihi_lantai": false}
+ },
+
+ "sel_tafsir_terpicu": {
+  "sel": "lantai ulangan >= 2",
+  "tafsir": "run TIDAK BERDAYA membedakan versi; tidak ada tersangka dinominasikan",
+  "catatan": "Sel ini dikunci di protocol.md §5 sebelum data ada, dan aturan §3 melarang menafsirkan selisih yang tidak melebihi lantai. Ketiga selisih yang teramati (-1, +1, +2) seluruhnya di dalam lantai 4."
+ },
+ "sel_tafsir_tidak_terpicu": [
+  "K di atas ketiga lengan, seluruh selisih di atas lantai",
+  "tepat satu lengan di bawah K melebihi lantai",
+  "ada lengan di atas K melebihi lantai",
+  "ketiga lengan di atas K",
+  "primer dan sekunder berlawanan melebihi lantai"
+ ],
+
+ "keputusan": {
+  "tersangka_dinominasikan": null,
+  "dimensi_mana_yang_merugikan": "tidak terjawab",
+  "F253_dibatalkan": false,
+  "F253_catatan": "PADAT-01 tidak membatalkan F253 dan tidak mengonfirmasinya. Kontras di sini jauh lebih kecil — satu dimensi parameter per lengan — sedangkan H di F253 menggabungkan tiga dimensi dan M mengubah copy serta jejak manusia. Lantai yang diukur di sini berlaku untuk besaran kontras ini, dan tidak otomatis berpindah ke kontras F253. Yang F253 punya dan run ini tidak: pola yang sama berulang pada TIGA brief bebas satu sama lain. Yang F253 TIDAK punya: lantai derau sama sekali."
+ },
+
+ "kepadatan_deskriptif": {
+  "_status": "deskriptif, DILARANG memilih (protocol.md §6)",
+  "K": 0.0738, "A2": 0.0712, "A3": 0.0643, "A4": 0.0680,
+  "sumber": "runs/<versi>/vet/vet-verdict.json",
+  "lantai_replikat": 0.04523,
+  "sumber_lantai": "REF-01/replicate-guard.json",
+  "catatan": "Seluruh selisih kepadatan antar-versi jauh lebih kecil daripada lantai replikat 0,04523. Bahkan sebagai angka deskriptif, keempatnya tak terbedakan."
+ },
+
+ "batas": [
+  "lantai diukur dari SATU pasangan ulangan, jadi taksirannya sendiri sangat kasar; satu pasangan mendarat di dua ujung bisa saja kebetulan",
+  "satu penilai, satu brief",
+  "aturan lantai dipraregistrasi sebelum data, jadi pemicunya sah terlepas dari kekasaran taksiran",
+  "seluruh versi berbagi satu idiom visual kartu-dan-border; teguran Alvn pada sesi yang sama menamai itu, dan kemiripan idiom adalah kandidat sebab mengapa peringkat tidak punya pegangan"
+ ]
+}

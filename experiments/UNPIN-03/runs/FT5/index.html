@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  :root{
+    --ground: rgb(243, 240, 233);
+    --ink: rgb(28, 35, 30);
+    --muted: rgb(106, 112, 102);
+    --accent: rgb(176, 74, 30);
+
+    --fs-10: 10px; --ls-10: 0.14em;
+    --fs-11: 11px; --ls-11: 0.12em;
+    --fs-13: 13px; --ls-13: 0.08em;
+    --fs-17: 17px; --ls-17: 0em;
+    --fs-26: 26px; --ls-26: -0.015em;
+    --fs-52: 52px; --ls-52: -0.035em;
+
+    --sp-6: 6px; --sp-12: 12px; --sp-18: 18px; --sp-24: 24px;
+    --sp-30: 30px; --sp-42: 42px; --sp-54: 54px; --sp-78: 78px;
+
+    --r-sm: 5px; --r-pill: 999px;
+
+    --font-display: 'C059', serif;
+    --font-body: 'Adwaita Sans', sans-serif;
+  }
+
+  *{ box-sizing: border-box; }
+  html, body{ margin:0; padding:0; height:100%; background: var(--ground); }
+  body{ font-family: var(--font-body); color: var(--ink); }
+  h1, p{ margin:0; }
+  a{ text-decoration:none; color:inherit; }
+
+  [data-el="section"]{
+    position: relative;
+    width: 100%;
+    min-height: 900px;
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    overflow: hidden;
+    background: var(--ground);
+  }
+
+  .backdrop{
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+  .backdrop svg{
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  [data-el="container"]{
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 var(--sp-78);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  [data-el="eyebrow"]{
+    font-family: var(--font-body);
+    font-size: var(--fs-13);
+    letter-spacing: var(--ls-13);
+    line-height: 1;
+    font-weight: 600;
+    color: var(--ink);
+    text-transform: uppercase;
+    max-width: 480px;
+    display: flex;
+    align-items: center;
+    gap: var(--sp-12);
+  }
+  [data-el="eyebrow"]::before{
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background: var(--accent);
+    border-radius: var(--r-sm);
+    flex: none;
+  }
+
+  [data-el="heading"]{
+    font-family: var(--font-display);
+    font-size: var(--fs-52);
+    letter-spacing: var(--ls-52);
+    line-height: 1.08;
+    font-weight: 400;
+    color: var(--ink);
+    max-width: 760px;
+    margin-top: var(--sp-18);
+  }
+
+  [data-el="description"]{
+    font-family: var(--font-body);
+    font-size: var(--fs-17);
+    letter-spacing: var(--ls-17);
+    line-height: 1.6;
+    font-weight: 400;
+    color: var(--muted);
+    max-width: 420px;
+    margin-top: var(--sp-24);
+  }
+
+  [data-el="button-group"]{
+    display: flex;
+    align-items: center;
+    gap: var(--sp-18);
+    margin-top: var(--sp-42);
+  }
+
+  [data-el="primary-cta"], [data-el="secondary-cta"]{
+    font-family: var(--font-body);
+    font-size: var(--fs-17);
+    letter-spacing: var(--ls-17);
+    font-weight: 600;
+    padding: var(--sp-18) var(--sp-30);
+    border-radius: var(--r-pill);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
+  [data-el="primary-cta"]{
+    background: var(--accent);
+    color: var(--ground);
+    border: 1px solid var(--accent);
+  }
+
+  [data-el="secondary-cta"]{
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid rgba(28, 35, 30, 0.35);
+  }
+
+  [data-el="metadata"]{
+    display: flex;
+    align-items: flex-start;
+    margin-top: var(--sp-54);
+  }
+
+  [data-el="metadata"] .stat{
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-6);
+  }
+
+  [data-el="metadata"] .stat:not(:first-child){
+    padding-left: var(--sp-42);
+    border-left: 1px solid rgba(28, 35, 30, 0.2);
+  }
+
+  [data-el="metadata"] .stat .value{
+    font-family: var(--font-body);
+    font-size: var(--fs-26);
+    letter-spacing: var(--ls-26);
+    line-height: 1.05;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  [data-el="metadata"] .stat .label{
+    font-family: var(--font-body);
+    font-size: var(--fs-11);
+    letter-spacing: var(--ls-11);
+    line-height: 1.35;
+    font-weight: 600;
+    color: var(--muted);
+    text-transform: uppercase;
+    max-width: 160px;
+  }
+</style>
+</head>
+<body>
+<section data-el="section">
+
+  <div class="backdrop" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="panelSheen" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="rgb(106,112,102)" stop-opacity="0.28"/>
+          <stop offset="1" stop-color="rgb(106,112,102)" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+
+      <rect x="860" y="0" width="580" height="900" fill="rgb(28,35,30)"/>
+      <rect x="860" y="0" width="580" height="900" fill="url(#panelSheen)"/>
+
+      <g stroke="rgb(243,240,233)" stroke-opacity="0.32" stroke-width="1.5">
+        <rect x="863" y="3" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.05"/>
+        <rect x="1008" y="3" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.09"/>
+        <rect x="1153" y="3" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.14"/>
+        <rect x="1298" y="3" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.05"/>
+
+        <rect x="863" y="153" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.09"/>
+        <rect x="1008" y="153" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.14"/>
+        <rect x="1153" y="153" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.05"/>
+        <rect x="1298" y="153" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.09"/>
+
+        <rect x="863" y="303" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.14"/>
+        <rect x="1008" y="303" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.05"/>
+        <rect x="1153" y="303" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.09"/>
+        <rect x="1298" y="303" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.14"/>
+
+        <rect x="863" y="453" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.05"/>
+        <rect x="1008" y="453" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.09"/>
+        <rect x="1153" y="453" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.14"/>
+        <rect x="1298" y="453" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.05"/>
+
+        <rect x="863" y="603" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.09"/>
+        <rect x="1008" y="603" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.14"/>
+        <rect x="1153" y="603" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.05"/>
+        <rect x="1298" y="603" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.09"/>
+
+        <rect x="863" y="753" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.14"/>
+        <rect x="1008" y="753" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.05"/>
+        <rect x="1153" y="753" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.09"/>
+        <rect x="1298" y="753" width="139" height="144" rx="5" fill="rgb(243,240,233)" fill-opacity="0.14"/>
+      </g>
+
+      <g stroke="rgb(243,240,233)" stroke-opacity="0.3" stroke-width="2" fill="none">
+        <path d="M860,110 C 1000,70 1150,150 1300,90 C 1350,70 1400,100 1440,85"/>
+        <path d="M860,280 C 1020,320 1180,240 1440,290"/>
+        <path d="M860,480 C 1000,440 1200,520 1440,460"/>
+        <path d="M860,660 C 1050,700 1220,630 1440,680"/>
+        <path d="M860,820 C 1000,790 1250,850 1440,800"/>
+      </g>
+
+      <circle cx="1000" cy="130" r="5" fill="rgb(176,74,30)"/>
+      <circle cx="1220" cy="350" r="5" fill="rgb(176,74,30)"/>
+      <circle cx="1120" cy="560" r="5" fill="rgb(176,74,30)"/>
+
+      <rect x="875" y="40" width="250" height="26" rx="5" fill="rgb(18,23,19)"/>
+      <text x="888" y="57" font-family="'Adwaita Sans',sans-serif" font-size="10" letter-spacing="0.14em" fill="rgb(243,240,233)">CITRA SATELIT · 20 CM/PIKSEL</text>
+
+      <rect x="1235" y="336" width="92" height="22" rx="5" fill="rgb(18,23,19)"/>
+      <text x="1245" y="351" font-family="'Adwaita Sans',sans-serif" font-size="10" letter-spacing="0.14em" fill="rgb(243,240,233)">PLOT B3</text>
+
+      <rect x="900" y="800" width="270" height="26" rx="5" fill="rgb(18,23,19)"/>
+      <text x="913" y="817" font-family="'Adwaita Sans',sans-serif" font-size="10" letter-spacing="0.14em" fill="rgb(243,240,233)">PEMBARUAN CITRA SETIAP 14 HARI</text>
+    </svg>
+  </div>
+
+  <div data-el="container">
+    <p data-el="eyebrow">Rimbun — Pemantauan Karbon Tanah</p>
+
+    <h1 data-el="heading">Karbon tanah kebun rakyat, terukur dan siap diverifikasi.</h1>
+
+    <p data-el="description">Rimbun memetakan dan mengukur karbon tanah kebun sawit dan kakao rakyat, lalu menerbitkan laporan yang dipercaya pembeli karbon.</p>
+
+    <div data-el="button-group">
+      <a data-el="primary-cta" href="#daftar">Daftarkan Kebun Anda</a>
+      <a data-el="secondary-cta" href="#metodologi">Lihat Cara Kerja</a>
+    </div>
+
+    <div data-el="metadata">
+      <div class="stat">
+        <span class="value">12.400</span>
+        <span class="label">Ha tanah dipantau</span>
+      </div>
+      <div class="stat">
+        <span class="value">340</span>
+        <span class="label">Kebun rakyat tergabung</span>
+      </div>
+      <div class="stat">
+        <span class="value">98%</span>
+        <span class="label">Akurasi verifikasi lapangan</span>
+      </div>
+    </div>
+  </div>
+
+</section>
+</body>
+</html>

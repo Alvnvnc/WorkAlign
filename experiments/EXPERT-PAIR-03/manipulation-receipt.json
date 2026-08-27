@@ -1,0 +1,107 @@
+{
+  "alat": "cek-mekanisme.js",
+  "ukur_disalin_dari": "../EXPERT-REF-02/uji-mekanisme.js baris 27-77",
+  "viewport": {
+    "W": 1440,
+    "H": 900
+  },
+  "settle_ms": 6000,
+  "ambang": {
+    "M4": ">=10 (rentang tipe)",
+    "M5": ">=1 (tembus tepi)"
+  },
+  "harapan": "E membawa M4 dan M5; K tidak membawa keduanya",
+  "hasil": [
+    {
+      "halaman": "T-K",
+      "brief": "T",
+      "lengan": "K",
+      "perananTeks": 8,
+      "blokTeks": 33,
+      "materiDominan": 2,
+      "teksBeririsanMateri": 25,
+      "tembusTepi": 0,
+      "fontTeratas": "system-ui",
+      "rentangTipe": 3.81,
+      "M4": false,
+      "M5": false,
+      "mendarat": true
+    },
+    {
+      "halaman": "T-E",
+      "brief": "T",
+      "lengan": "E",
+      "perananTeks": 8,
+      "blokTeks": 21,
+      "materiDominan": 2,
+      "teksBeririsanMateri": 8,
+      "tembusTepi": 2,
+      "fontTeratas": "system-ui",
+      "rentangTipe": 12.57,
+      "M4": true,
+      "M5": true,
+      "mendarat": true
+    },
+    {
+      "halaman": "G-K",
+      "brief": "G",
+      "lengan": "K",
+      "perananTeks": 8,
+      "blokTeks": 24,
+      "materiDominan": 2,
+      "teksBeririsanMateri": 16,
+      "tembusTepi": 0,
+      "fontTeratas": "system-ui",
+      "rentangTipe": 3.81,
+      "M4": false,
+      "M5": false,
+      "mendarat": true
+    },
+    {
+      "halaman": "G-E",
+      "brief": "G",
+      "lengan": "E",
+      "perananTeks": 9,
+      "blokTeks": 26,
+      "materiDominan": 2,
+      "teksBeririsanMateri": 13,
+      "tembusTepi": 2,
+      "fontTeratas": "system-ui",
+      "rentangTipe": 12.57,
+      "M4": true,
+      "M5": true,
+      "mendarat": true
+    },
+    {
+      "halaman": "K-K",
+      "brief": "K",
+      "lengan": "K",
+      "perananTeks": 8,
+      "blokTeks": 53,
+      "materiDominan": 2,
+      "teksBeririsanMateri": 45,
+      "tembusTepi": 0,
+      "fontTeratas": "system-ui",
+      "rentangTipe": 3.81,
+      "M4": false,
+      "M5": false,
+      "mendarat": true
+    },
+    {
+      "halaman": "K-E",
+      "brief": "K",
+      "lengan": "E",
+      "perananTeks": 9,
+      "blokTeks": 46,
+      "materiDominan": 3,
+      "teksBeririsanMateri": 34,
+      "tembusTepi": 3,
+      "fontTeratas": "system-ui",
+      "rentangTipe": 12.57,
+      "M4": true,
+      "M5": true,
+      "mendarat": true
+    }
+  ],
+  "seluruh_manipulasi_mendarat": true
+}

@@ -1,0 +1,18 @@
+Hasil ditulis ke `REAL-02/results/rubrik/rubric-claude.json`.
+
+| Dimensi | X | Y |
+|---|---|---|
+| Komposisi scene | **5** | 2 |
+| Sistem tipografi | **5** | 3 |
+| Koreografi/motion feel | **4** | 2 |
+| Kualitas placeholder | **4** | 3 |
+| **Total** | **18** | 10 |
+
+**Perbedaan terbesar per dimensi**
+
+- **Komposisi** — X menahan struktur dua-kolom scene "Scientific Credibility" (accordion 01–05 di kanan + glass card di kiri) dan mendaratkan blok y2700 di offset yang sama dengan reference, sedangkan pada Y accordion itu praktis lenyap (separuh kanan kosong) dan seluruh section y2700 turun ~85–90 px.
+- **Tipografi** — keduanya memakai keluarga & sistem mono yang sama, tapi X mereproduksi rag baris headline persis reference sementara Y memakai measure lebih lebar sehingga judul pecah jadi "Validating What the Ecosystem / Does Naturally" dan hierarki tergerus opacity rendah.
+- **Koreografi** — pada scrollY yang identik X sudah settled seperti reference (termasuk ghost + divider section pinned di y2700), sedangkan Y konsisten meleset fase: paragraf y0900 masih setengah larut, accordion y1500 tak terlihat, dan section pinned di y2700 sudah pudar total.
+- **Placeholder** — X menyusun massa blob mengikuti sebaran empat batu reference meski teksturnya agak "gelembung" dan rona tanah y0900 kelewat dusty pink, sementara Y didominasi satu elips raksasa yang mengubah keseimbangan whitespace hero plus halaman keseluruhan terlalu terang (meanL y2700 0.82 vs ref 0.66).
+
+Catatan metode: RMSE hanya dipakai sebagai pendukung, bukan dasar skor — di y0900 angka Y justru lebih rendah semata karena framenya lebih kosong/pucat.

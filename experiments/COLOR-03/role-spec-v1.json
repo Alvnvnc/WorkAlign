@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "locked_on": "2026-08-10",
+  "inherit": "../COLOR-02/role-spec.json",
+  "note": "LENGAN B. Aturan COLOR-02 apa adanya, diperluas ke peran yang dituntut komponen baru specimen COLOR-03, dengan MEKANISME YANG SAMA dan TANPA satu pun perbaikan. Berkas ini tidak menyalin entri COLOR-02; ia mewarisinya. Penjaga di build-system.py memeriksa bahwa 26 peran lama menghasilkan hex identik byte dengan experiments/COLOR-02/system.json -> arms.b, dan gagal keras bila tidak.",
+
+  "roles_added": [
+    { "role": "success-solid", "family": "success", "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "contrast", "against": "success-surface", "threshold_key": "wcag.non_text_minimum" },
+      "note": "penanda non-teks sungguhan: stripe padat di tepi kiri badge. Sasarannya SATU tetangga (bidang tint yang memuatnya), persis gaya COLOR-02. Tetangga keduanya — kartu di sebelah kirinya — sengaja tidak disebut, dan karena itu menjadi holdout segar." },
+    { "role": "warning-solid", "family": "warning", "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "contrast", "against": "warning-surface", "threshold_key": "wcag.non_text_minimum" } },
+    { "role": "danger-solid", "family": "danger", "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "contrast", "against": "danger-surface", "threshold_key": "wcag.non_text_minimum" } },
+
+    { "role": "table-header", "family": "neutral", "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "lightness_separation", "against": "surface", "threshold_key": "engineering.border_subtle_separation_minimum_L",
+                  "restrict": { "darker_than": "surface" } },
+      "note": "pita kepala tabel di atas kartu; hanya pemisahannya dari kartu yang disasar, keterbacaan teks di atasnya tidak" },
+    { "role": "row-zebra", "family": "neutral", "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "lightness_separation", "against": "surface", "threshold_key": "engineering.depth_separation_minimum_L",
+                  "restrict": { "darker_than": "surface" } },
+      "note": "baris genap tabel; baris ganjil memakai surface apa adanya" },
+    { "role": "row-selected", "family": "primary", "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "lightness_separation", "against": "surface", "threshold_key": "engineering.depth_separation_minimum_L" },
+      "note": "baris terpilih bertint primary; pemisahannya dari kartu disasar, pemisahannya dari baris zebra TIDAK" },
+
+    { "role": "tab-active-indicator", "family": "primary", "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "contrast", "against": "surface", "threshold_key": "wcag.non_text_minimum" } },
+
+    { "role": "link", "family": "primary", "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "contrast", "against": "surface", "threshold_key": "wcag.text_normal_minimum" },
+      "note": "tautan inline di dalam paragraf. Sasarannya latar, seperti setiap sistem token yang saya lihat; hubungannya dengan warna teks di sekitarnya tidak disebut sama sekali." },
+
+    { "role": "control-track", "family": "neutral", "assign": { "kind": "anchor", "step": 6 },
+      "provenance": "pilihan",
+      "note": "alur progress bar; langkah dipilih, tidak diturunkan dari data" },
+    { "role": "code-surface", "family": "neutral", "assign": { "kind": "anchor", "step": 5 },
+      "provenance": "pilihan" },
+
+    { "role": "avatar-chip", "family": "counterpoint", "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "contrast", "against": "surface", "threshold_key": "wcag.non_text_minimum" },
+      "note": "chip inisial. Teks di atasnya memakai ulang peran text-on-action; chip TIDAK ada dalam daftar tetangga peran itu, dan itulah yang diuji." }
+  ],
+
+  "required_distinct_pairs_added": [
+    ["success-solid", "warning-solid"],
+    ["warning-solid", "danger-solid"],
+    ["success-solid", "danger-solid"]
+  ],
+
+  "required_distinct_added_note": "Hanya ketiga stripe status yang ditambahkan sebagai pernyataan KAPASITAS (bisakah sistem membuat tiga penanda status yang berbeda?). Pasangan lain sengaja TIDAK ditambahkan: menyebut sebuah pasangan di berkas ini akan memindahkannya keluar dari holdout, dan itu persis yang protokol larang dilakukan setelah pasangannya dirancang untuk mengukur."
+}

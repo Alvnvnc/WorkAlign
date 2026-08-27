@@ -1,0 +1,31 @@
+{
+  "display": {
+    "family": "C059",
+    "stack": "C059, serif",
+    "generic": "serif",
+    "size": 52,
+    "widthDeclared": 990.45,
+    "widthGeneric": 819.94,
+    "deltaPx": 170.52,
+    "distinct": true,
+    "sample": "Karbon di tanah kebun rakyat, kini teruk"
+  },
+  "body": {
+    "family": "Adwaita Sans",
+    "stack": "\"Adwaita Sans\", sans-serif",
+    "generic": "sans-serif",
+    "size": 17,
+    "widthDeclared": 521.25,
+    "widthGeneric": 493.31,
+    "deltaPx": 27.94,
+    "distinct": true,
+    "sample": "Rimbun memantau simpanan karbon tanah da"
+  },
+  "displayNamed": true,
+  "displayChosen": true,
+  "bodyNamed": true,
+  "bodyChosen": true,
+  "distinctAreaShare": 1,
+  "textElements": 14,
+  "label": "RD3"
+}

@@ -1,0 +1,145 @@
+{
+  "project": "Rimbun — pemantauan karbon tanah untuk perkebunan rakyat",
+  "derivedFrom": [
+    "alethia.earth",
+    "pachama.com",
+    "watershed.com"
+  ],
+  "provenanceLegend": {
+    "data": "konvergen di ≥2 dari 3 referensi — temuan, bukan selera",
+    "pilihan": "referensi tidak sepakat; ini keputusan proyek, boleh dibantah",
+    "manusia": "tidak dapat ditentukan dari render mana pun (F34) — wajib dipasok manusia"
+  },
+  "typeScale": {
+    "ratio": 1.15,
+    "provenance": "data",
+    "evidence": "alethia 1,15 · pachama 1,15 · watershed 1,125",
+    "base": 13,
+    "sizes": [
+      {
+        "px": 13,
+        "role": "eyebrow + label metrik",
+        "step": 0
+      },
+      {
+        "px": 17,
+        "role": "body / deskripsi / teks tombol",
+        "step": 2
+      },
+      {
+        "px": 26,
+        "role": "nilai metrik",
+        "step": 5
+      },
+      {
+        "px": 52,
+        "role": "display heading",
+        "step": 10
+      }
+    ],
+    "note": "langkah boleh dilewati; yang wajib adalah semua ukuran duduk pada SATU tangga 1,15 dari basis 13. Empat ukuran, bukan lima: 20px sempat masuk lalu dibuang karena tak punya tugas nyata — dan 20 kebetulan nilai stok Tailwind, jadi menahannya hanya demi kelengkapan tangga akan menurunkan kekhasan tanpa imbalan."
+  },
+  "typeface": {
+    "display": {
+      "family": "Georgia, \"Times New Roman\", serif",
+      "provenance": "pilihan",
+      "why": "Ketiga referensi memakai huruf berlisensi yang tidak tersedia lokal (Geist · Telegraf+Inter · messinaSans), jadi nilainya tak bisa disalin — yang bisa disalin KEPUTUSANNYA: ketiganya menamai huruf, tak satu pun memakai stack UI sistem. Serif untuk display dipilih agar produk pengukuran terbaca editorial, bukan dasbor."
+    },
+    "body": {
+      "family": "\"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "provenance": "pilihan"
+    },
+    "rule": "JANGAN memancarkan stack UI sistem (-apple-system, BlinkMacSystemFont, system-ui, ui-sans-serif, Segoe UI). Itu bukan memilih huruf, itu menolak memilih.",
+    "referenceEvidence": {
+      "alethia.earth": "Geist",
+      "pachama.com": "Telegraf Bold display + Inter body",
+      "watershed.com": "messinaSans",
+      "stackSistem": "0% area di ketiganya"
+    }
+  },
+  "tracking": {
+    "provenance": "data",
+    "evidence": "display mengetat seiring ukuran: watershed −0,01→−0,035 · alethia −0,02→−0,05",
+    "rule": "teks kecil merenggang, teks display merapat — tidak ada framework yang memberikan ini secara default",
+    "byPx": {
+      "13": 0.08,
+      "17": 0,
+      "26": -0.015,
+      "52": -0.035
+    },
+    "unit": "em"
+  },
+  "spacing": {
+    "baseUnit": 6,
+    "provenance": "pilihan",
+    "why": "tidak ada satu pun dari empat situs produksi yang kami ukur punya baseUnit terdeteksi (alethia, pachama, watershed, gionatannese). Jadi 6px BUKAN turunan data — ia keputusan proyek. Dukungan terlemahnya: tangga 6 memang terlihat di alethia (6,12,18,24,30,48,72).",
+    "ladder": [
+      6,
+      12,
+      18,
+      24,
+      30,
+      42,
+      54,
+      78
+    ],
+    "rule": "setiap margin/padding/gap adalah kelipatan 6."
+  },
+  "colour": {
+    "ground": {
+      "value": "rgb(243, 240, 233)",
+      "provenance": "pilihan",
+      "why": "kertas hangat, bukan putih murni; menjauh dari alethia yang gelap agar aturan ini milik Rimbun, bukan salinan"
+    },
+    "ink": {
+      "value": "rgb(28, 35, 30)",
+      "provenance": "data",
+      "why": "ketiga referensi memakai tinta gelap tak-jenuh, bukan hitam murni (alethia rgb(15,31,16) · pachama rgb(8,41,47) · watershed rgb(4,19,48))"
+    },
+    "muted": {
+      "value": "rgb(106, 112, 102)",
+      "provenance": "pilihan"
+    },
+    "accent": {
+      "value": "rgb(176, 74, 30)",
+      "provenance": "manusia",
+      "why": "warna laterit — tanah itu sendiri. Tidak ada render yang bisa memberitahu bahwa aksen sebuah produk karbon tanah sebaiknya berwarna tanah. Ini justru kelas nilai yang F34 bilang wajib dipasok manusia.",
+      "maxAreaShare": 0.12,
+      "evidence": "kehematan aksen referensi: pachama 1,65% · alethia 8,46% · watershed 11,19%"
+    }
+  },
+  "measure": {
+    "targetCharsPerLine": [
+      44,
+      50
+    ],
+    "provenance": "data",
+    "evidence": "alethia 42 · pachama 41 · watershed 42 — jauh lebih sempit dari HERO-01 kami (59)",
+    "descriptionMaxWidth": 420,
+    "rule": "deskripsi WAJIB punya max-width sendiri, bukan mengandalkan lebar container (F13, F41)."
+  },
+  "radius": {
+    "values": [
+      5,
+      999
+    ],
+    "provenance": "data",
+    "evidence": "ketiga referensi memakai radius kecil (3–10px) plus satu bentuk pil; tak satu pun memakai sudut membulat besar"
+  },
+  "mechanism": {
+    "provenance": "pilihan",
+    "rules": [
+      "pemusatan vertikal dihitung (flex), tidak pernah dipaku dengan margin-top (R1)",
+      "tidak ada white-space: nowrap pada teks yang bisa membungkus (R3)",
+      "tidak ada posisi absolut untuk tata letak (R5)",
+      "pemenggalan baris tidak boleh bergantung pada <br> tanpa max-width (R2)"
+    ]
+  },
+  "unverifiableFromRender": [
+    "alasan semantik aksen laterit — render hanya menunjukkan warnanya, bukan kenapa",
+    "keadaan hover / focus / disabled",
+    "perilaku gerak dan pemicunya",
+    "hierarki isi: angka mana yang layak jadi bukti kredibilitas",
+    "nada penulisan"
+  ]
+}

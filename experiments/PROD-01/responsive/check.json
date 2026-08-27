@@ -1,0 +1,125 @@
+{
+  "tool": "PROD-01/responsive-check.js",
+  "viewports": [
+    1440,
+    720,
+    375
+  ],
+  "coordinateRule": "y = 28 + (46 - value) * 20",
+  "expected": {
+    "projectStart": {
+      "x": 60,
+      "y": 190
+    },
+    "projectEnd": {
+      "x": 588,
+      "y": 74
+    },
+    "baselineStart": {
+      "x": 60,
+      "y": 190
+    },
+    "baselineEnd": {
+      "x": 588,
+      "y": 206
+    },
+    "deltaY": [
+      74,
+      206
+    ],
+    "ciBand": "M60 154 L149 146 L238 127 L327 107 L416 87 L505 71 L588 56 L588 92 L505 111 L416 131 L327 157 L238 185 L149 210 L60 226 Z"
+  },
+  "results": [
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "overflowX": false,
+      "missingAnchors": [],
+      "pageErrors": [],
+      "geometry": {
+        "projectStart": {
+          "x": 60,
+          "y": 190
+        },
+        "projectEnd": {
+          "x": 588,
+          "y": 74
+        },
+        "baselineStart": {
+          "x": 60,
+          "y": 190
+        },
+        "baselineEnd": {
+          "x": 588,
+          "y": 206
+        },
+        "deltaY": [
+          74,
+          206
+        ],
+        "ciBand": "M60 154 L149 146 L238 127 L327 107 L416 87 L505 71 L588 56 L588 92 L505 111 L416 131 L327 157 L238 185 L149 210 L60 226 Z"
+      }
+    },
+    {
+      "width": 720,
+      "scrollWidth": 720,
+      "overflowX": false,
+      "missingAnchors": [],
+      "pageErrors": [],
+      "geometry": {
+        "projectStart": {
+          "x": 60,
+          "y": 190
+        },
+        "projectEnd": {
+          "x": 588,
+          "y": 74
+        },
+        "baselineStart": {
+          "x": 60,
+          "y": 190
+        },
+        "baselineEnd": {
+          "x": 588,
+          "y": 206
+        },
+        "deltaY": [
+          74,
+          206
+        ],
+        "ciBand": "M60 154 L149 146 L238 127 L327 107 L416 87 L505 71 L588 56 L588 92 L505 111 L416 131 L327 157 L238 185 L149 210 L60 226 Z"
+      }
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "overflowX": false,
+      "missingAnchors": [],
+      "pageErrors": [],
+      "geometry": {
+        "projectStart": {
+          "x": 60,
+          "y": 190
+        },
+        "projectEnd": {
+          "x": 588,
+          "y": 74
+        },
+        "baselineStart": {
+          "x": 60,
+          "y": 190
+        },
+        "baselineEnd": {
+          "x": 588,
+          "y": 206
+        },
+        "deltaY": [
+          74,
+          206
+        ],
+        "ciBand": "M60 154 L149 146 L238 127 L327 107 L416 87 L505 71 L588 56 L588 92 L505 111 L416 131 L327 157 L238 185 L149 210 L60 226 Z"
+      }
+    }
+  ],
+  "pass": true
+}

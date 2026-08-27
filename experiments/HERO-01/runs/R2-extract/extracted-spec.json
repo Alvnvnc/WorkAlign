@@ -1,0 +1,142 @@
+{
+  "section": {
+    "width": 1440,
+    "height": 720,
+    "background": {
+      "baseColor": "#FFFFFF",
+      "gradient": {
+        "type": "radial",
+        "shape": "ellipse",
+        "position": "center 50% (x=720px), top 0% (y=0px) of the section",
+        "horizontalRadius": 520,
+        "verticalRadius": 310,
+        "innerColor": "#6366F1 at 9% opacity (renders as #F1F1FD over white at the center point)",
+        "outerColor": "transparent (fades to #FFFFFF)",
+        "extent": "visible tint spans roughly x=200 to x=1244 at the very top edge and fades to pure white by about y=300 at the horizontal center; falloff is smooth and elliptical"
+      }
+    }
+  },
+  "container": {
+    "estimatedWidth": 768,
+    "alignment": "horizontally centered in the section (centerline x=720)",
+    "layoutDirection": "column (vertical stack)",
+    "textAlignment": "center",
+    "verticalPlacement": "content block spans y=163 to y=556, approximately vertically centered within the 720px-tall hero",
+    "contentTopOffset": 163
+  },
+  "elements": [
+    {
+      "type": "badge",
+      "text": "New Workalign 2.0 is here",
+      "textStyling": "the word 'New' is indigo #6366F1 and heavier weight (approx 600-700); the remaining text 'Workalign 2.0 is here' is #475569 at regular/medium weight; approximately a 9px space separates 'New' from 'Workalign'",
+      "fontSize": 14,
+      "fontWeight": "600 for 'New', 500 for the rest",
+      "lineHeight": 20,
+      "color": "#475569 (with 'New' in #6366F1)",
+      "backgroundColor": "#FFFFFF",
+      "border": "1px solid #E2E8F0",
+      "borderRadius": 17,
+      "borderRadiusNote": "full pill (half of the 34px height)",
+      "padding": "7px 18px",
+      "lines": 1,
+      "gapToPrevious": 163,
+      "gapToPreviousNote": "distance from the top edge of the section",
+      "estimatedBox": { "x": 613, "y": 163, "width": 214, "height": 34 }
+    },
+    {
+      "type": "heading",
+      "text": "Turn scattered work into clear momentum",
+      "textStyling": "single uniform color, no word styled differently",
+      "fontSize": 64,
+      "fontWeight": 800,
+      "lineHeight": 68,
+      "letterSpacing": "approximately -0.02em (tight)",
+      "color": "#0F172A",
+      "backgroundColor": "none",
+      "border": "none",
+      "borderRadius": 0,
+      "padding": "0",
+      "lines": 2,
+      "lineBreaks": [
+        "Line 1: 'Turn scattered work' (glyph box x=414-1028, width 615, cap-top y=233, baseline y=279)",
+        "Line 2: 'into clear momentum' (glyph box x=391-1049, width 659, baseline y=347)"
+      ],
+      "gapToPrevious": 34,
+      "estimatedBox": { "x": 391, "y": 230, "width": 659, "height": 118 }
+    },
+    {
+      "type": "paragraph",
+      "text": "Workalign brings your tasks, docs, and decisions into one place, so your team always knows exactly what matters next.",
+      "textStyling": "single uniform color, no word styled differently",
+      "fontSize": 18,
+      "fontWeight": 400,
+      "lineHeight": 28,
+      "color": "#475569",
+      "backgroundColor": "none",
+      "border": "none",
+      "borderRadius": 0,
+      "padding": "0",
+      "maxWidth": 640,
+      "lines": 2,
+      "lineBreaks": [
+        "Line 1: 'Workalign brings your tasks, docs, and decisions into one place, so your' (x=417-1022, width 606)",
+        "Line 2: 'team always knows exactly what matters next.' (x=525-913, width 389)"
+      ],
+      "gapToPrevious": 37,
+      "estimatedBox": { "x": 417, "y": 384, "width": 606, "height": 46 }
+    },
+    {
+      "type": "button-row",
+      "layout": "horizontal row, centered, 12px gap between buttons",
+      "gapBetweenButtons": 12,
+      "gapToPrevious": 36,
+      "estimatedBox": { "x": 586, "y": 465, "width": 268, "height": 48 },
+      "children": [
+        {
+          "type": "button",
+          "text": "Start free",
+          "fontSize": 16,
+          "fontWeight": 600,
+          "lineHeight": 24,
+          "color": "#FFFFFF",
+          "backgroundColor": "#0F172A",
+          "border": "none",
+          "borderRadius": 10,
+          "padding": "12px 26px",
+          "lines": 1,
+          "estimatedBox": { "x": 586, "y": 465, "width": 122, "height": 48 }
+        },
+        {
+          "type": "button",
+          "text": "View demo",
+          "fontSize": 16,
+          "fontWeight": 600,
+          "lineHeight": 24,
+          "color": "#0F172A",
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #E2E8F0",
+          "borderRadius": 10,
+          "padding": "12px 26px",
+          "lines": 1,
+          "estimatedBox": { "x": 720, "y": 465, "width": 134, "height": 48 }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "No credit card required · Setup in minutes",
+      "textStyling": "uniform color throughout; the two phrases are separated by a middle-dot character '·' with a space on each side",
+      "fontSize": 14,
+      "fontWeight": 400,
+      "lineHeight": 20,
+      "color": "#94A3B8",
+      "backgroundColor": "none",
+      "border": "none",
+      "borderRadius": 0,
+      "padding": "0",
+      "lines": 1,
+      "gapToPrevious": 29,
+      "estimatedBox": { "x": 584, "y": 541, "width": 273, "height": 15 }
+    }
+  ]
+}

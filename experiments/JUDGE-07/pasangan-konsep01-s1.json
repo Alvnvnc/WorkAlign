@@ -1,0 +1,93 @@
+{
+ "_apa": "manifes pasangan JUDGE-07 (konsep01-s1) — TANPA pemetaan ke lengan/jawaban",
+ "_ukuran": "2880x900 (dua kartu 1440x900 berdampingan, KIRI=A KANAN=B)",
+ "_protocol_sha256": "f217cc26b69eb925685ba800aa9fe685260a0305a8a64e8081120d55a20473c3",
+ "_analyzer_sha256_sebelum_vonis": "1ae0d65476a20549457aada7dd2e4638630c30464df3cc4bba09823315cdec0c",
+ "jumlah": 12,
+ "pasangan": [
+  {
+   "id": "KS1-1",
+   "png": "pasangan-png/KS1-1.png",
+   "sha256": "b9cfcdb60ab4c3395b5244d34f89436a72ccee4caabc90fd38d505590796ad3a",
+   "sha256_A": "ff10c727acb4b1b2648b74f11466e8f267a049aa61c32ebeaffa0d2d6482206e",
+   "sha256_B": "7dbb60ab8b5699ac861d559db25ef4128796ed9be832f54e4c567272fcc133ba"
+  },
+  {
+   "id": "KS1-2",
+   "png": "pasangan-png/KS1-2.png",
+   "sha256": "37fb025c9f8ad0b947e7d97a51d0e2f2516a01eacb6eedfad02e0ba01065c1bb",
+   "sha256_A": "ff10c727acb4b1b2648b74f11466e8f267a049aa61c32ebeaffa0d2d6482206e",
+   "sha256_B": "77b333ec92c9cf9a1b877455dd7f1810b208c703548d7d2cba9d83bf814f0884"
+  },
+  {
+   "id": "KS1-3",
+   "png": "pasangan-png/KS1-3.png",
+   "sha256": "7a15887421e8381c4672adf58e6c909af554dfb6413c1ed1d36f96dd9561ed6e",
+   "sha256_A": "ff10c727acb4b1b2648b74f11466e8f267a049aa61c32ebeaffa0d2d6482206e",
+   "sha256_B": "ff10c727acb4b1b2648b74f11466e8f267a049aa61c32ebeaffa0d2d6482206e"
+  },
+  {
+   "id": "KS1-4",
+   "png": "pasangan-png/KS1-4.png",
+   "sha256": "f112db289e40f78c6d59b0f3904b756e83e5357118171ebedd4d970775434884",
+   "sha256_A": "7dbb60ab8b5699ac861d559db25ef4128796ed9be832f54e4c567272fcc133ba",
+   "sha256_B": "ff10c727acb4b1b2648b74f11466e8f267a049aa61c32ebeaffa0d2d6482206e"
+  },
+  {
+   "id": "KS1-5",
+   "png": "pasangan-png/KS1-5.png",
+   "sha256": "7cdca4f458194453966fec8a971b1352f022310580f8a23faad21a671b9782f9",
+   "sha256_A": "7dbb60ab8b5699ac861d559db25ef4128796ed9be832f54e4c567272fcc133ba",
+   "sha256_B": "77b333ec92c9cf9a1b877455dd7f1810b208c703548d7d2cba9d83bf814f0884"
+  },
+  {
+   "id": "KS1-6",
+   "png": "pasangan-png/KS1-6.png",
+   "sha256": "f112db289e40f78c6d59b0f3904b756e83e5357118171ebedd4d970775434884",
+   "sha256_A": "7dbb60ab8b5699ac861d559db25ef4128796ed9be832f54e4c567272fcc133ba",
+   "sha256_B": "ff10c727acb4b1b2648b74f11466e8f267a049aa61c32ebeaffa0d2d6482206e"
+  },
+  {
+   "id": "KS1-7",
+   "png": "pasangan-png/KS1-7.png",
+   "sha256": "7cdca4f458194453966fec8a971b1352f022310580f8a23faad21a671b9782f9",
+   "sha256_A": "7dbb60ab8b5699ac861d559db25ef4128796ed9be832f54e4c567272fcc133ba",
+   "sha256_B": "77b333ec92c9cf9a1b877455dd7f1810b208c703548d7d2cba9d83bf814f0884"
+  },
+  {
+   "id": "KS1-8",
+   "png": "pasangan-png/KS1-8.png",
+   "sha256": "7405463679fd983712b1691e845a8952e432e366a187210416f5dda5e2a0791d",
+   "sha256_A": "77b333ec92c9cf9a1b877455dd7f1810b208c703548d7d2cba9d83bf814f0884",
+   "sha256_B": "ff10c727acb4b1b2648b74f11466e8f267a049aa61c32ebeaffa0d2d6482206e"
+  },
+  {
+   "id": "KS1-9",
+   "png": "pasangan-png/KS1-9.png",
+   "sha256": "53ffef76d8fa3f1f565b8faf5ac7cf1f4f339f29a5ee6103a5914deff734daf1",
+   "sha256_A": "77b333ec92c9cf9a1b877455dd7f1810b208c703548d7d2cba9d83bf814f0884",
+   "sha256_B": "7dbb60ab8b5699ac861d559db25ef4128796ed9be832f54e4c567272fcc133ba"
+  },
+  {
+   "id": "KS1-10",
+   "png": "pasangan-png/KS1-10.png",
+   "sha256": "7a15887421e8381c4672adf58e6c909af554dfb6413c1ed1d36f96dd9561ed6e",
+   "sha256_A": "ff10c727acb4b1b2648b74f11466e8f267a049aa61c32ebeaffa0d2d6482206e",
+   "sha256_B": "ff10c727acb4b1b2648b74f11466e8f267a049aa61c32ebeaffa0d2d6482206e"
+  },
+  {
+   "id": "KS1-11",
+   "png": "pasangan-png/KS1-11.png",
+   "sha256": "7405463679fd983712b1691e845a8952e432e366a187210416f5dda5e2a0791d",
+   "sha256_A": "77b333ec92c9cf9a1b877455dd7f1810b208c703548d7d2cba9d83bf814f0884",
+   "sha256_B": "ff10c727acb4b1b2648b74f11466e8f267a049aa61c32ebeaffa0d2d6482206e"
+  },
+  {
+   "id": "KS1-12",
+   "png": "pasangan-png/KS1-12.png",
+   "sha256": "7a15887421e8381c4672adf58e6c909af554dfb6413c1ed1d36f96dd9561ed6e",
+   "sha256_A": "ff10c727acb4b1b2648b74f11466e8f267a049aa61c32ebeaffa0d2d6482206e",
+   "sha256_B": "ff10c727acb4b1b2648b74f11466e8f267a049aa61c32ebeaffa0d2d6482206e"
+  }
+ ]
+}

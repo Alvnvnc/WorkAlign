@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "type": {
+    "t0": {
+      "label": "UI sans",
+      "display": "Adwaita Sans",
+      "body": "Adwaita Sans",
+      "mono": "JetBrains Mono"
+    },
+    "t1": {
+      "label": "editorial pair",
+      "display": "C059",
+      "body": "Adwaita Sans",
+      "mono": "JetBrains Mono"
+    }
+  },
+  "color": {
+    "c0": {
+      "label": "sRGB-derived A1",
+      "css": "experiments/COLOR-03/arm-a1.css"
+    },
+    "c1": {
+      "label": "semantic grammar B",
+      "css": "experiments/COLOR-03/arm-b.css"
+    }
+  },
+  "font_files": {
+    "C059": {
+      "path": "/usr/share/fonts/gsfonts/C059-Roman.otf",
+      "sha256": "e00cc7b88f0cf25ae43f0e48de39d0043fe042b55719a3ac32669ab3369542ec"
+    },
+    "Adwaita Sans": {
+      "path": "/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf",
+      "sha256": "8381c33b9a44f066f2b99dba3d416a2342891e28c956a35dfd8d16ee2987e6d4"
+    },
+    "JetBrains Mono": {
+      "path": "/usr/share/fonts/TTF/JetBrainsMono-Regular.ttf",
+      "sha256": "a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f"
+    }
+  },
+  "arms": [
+    { "id": "t0c0", "type": "t0", "color": "c0" },
+    { "id": "t0c1", "type": "t0", "color": "c1" },
+    { "id": "t1c0", "type": "t1", "color": "c0" },
+    { "id": "t1c1", "type": "t1", "color": "c1" }
+  ],
+  "selector": {
+    "primary": "human coherence ranking",
+    "secondary": "human readability/hierarchy ranking",
+    "aggregate_score": null
+  }
+}

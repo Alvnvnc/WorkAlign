@@ -1,0 +1,912 @@
+{
+  "schema_version": 1,
+  "algorithm_version": "color-03-reach-v1",
+  "command": "python3 experiments/COLOR-03/build-system.py",
+  "runtime": {
+    "python": "3.14.6",
+    "implementation": "CPython",
+    "note": "dicatat agar perbedaan floating-point lintas runtime tidak tersamarkan"
+  },
+  "determinism": {
+    "sampling": "none",
+    "randomness": "none",
+    "token_resolution": "1/255 per channel",
+    "derived_precision": "1e-12"
+  },
+  "inputs_sha256": {
+    "thresholds_json": "4c3a3991f1d7272768d27e1ada3c759410dd73a820fa532558e12c7cbac995f9",
+    "ramp_spec_json": "f0972b60cdd30e8bcee44d7e0f2579448f7a25b581dcd7f59ceb5e369ad00d53",
+    "role_spec_v1_json": "debd1786da9e5b01943ade5d711c535d2ca81267b7b54f3bd51316bbd8d51ba8",
+    "role_spec_v2_json": "d0da32b76dac6829965efab0150f812f6f3302b6e07b8d6a67315337c4c80008",
+    "arm_a_spec_json": "b933bf8154a8eb9cf955d094d35f4dda589616e95cbd167568b1b9f49ce5056b",
+    "color02_thresholds_json": "b4efa3223ae70bc8e6727011e515e85466bb95c7d2c41b8355cb0a8cfdf36d96",
+    "color02_ramp_spec_json": "286edca3864d9858120c1d750b9a033cabba21d2e8b49c8d960e85cf73f883b2",
+    "color02_role_spec_json": "5af72d6590d5c59fe96fdf8f79c2d462859e5c3ff808a69d25782cb129f1b678",
+    "color02_arm_a_spec_json": "f17a44ca78285a928d6282b3b54be0575839a156f69b662403f4da6a332b8fa7",
+    "color02_system_json": "401cf259b3ef560681d3c9b64129d403048036e328f7fd47b382d0716def40c7",
+    "color02_build_system_py": "32c9246256a7b76b8b3b3ede231b86ae80a6402d98472cd01cb9fc402678355b",
+    "color01_themes_json": "b17ce88016a10a23631e56475b7c3e8fc8bc14d289951b8863e609d31fa5f206",
+    "color01_search_palette_py": "a68bccf6f62c407a119074952bfc7f8976dff61d2d07558f8b2b346d75bcd8ed",
+    "build_system_py": "31d414b47209d6b7e76bfb59a5f77bfbfc27a1e156e39e2ea08df4da8318d96a"
+  },
+  "imported_not_copied": {
+    "colour_maths": "experiments/COLOR-01/search-palette.py",
+    "ramp_and_arm_a_machinery": "experiments/COLOR-02/build-system.py",
+    "reason": "satu implementasi untuk tiga eksperimen; selisih antar lengan tidak boleh lahir dari konversi atau ramp yang berbeda"
+  },
+  "inheritance": {
+    "ramp_spec": [
+      "/home/alvn/Documents/Riset/Workalign/experiments/COLOR-03/ramp-spec.json"
+    ],
+    "role_spec_v1": [
+      "/home/alvn/Documents/Riset/Workalign/experiments/COLOR-03/role-spec-v1.json"
+    ],
+    "role_spec_v2": [
+      "/home/alvn/Documents/Riset/Workalign/experiments/COLOR-03/role-spec-v2.json"
+    ],
+    "arm_a_spec": [
+      "/home/alvn/Documents/Riset/Workalign/experiments/COLOR-03/arm-a-spec.json"
+    ]
+  },
+  "guards": {
+    "inherited_thresholds": {
+      "source": "experiments/COLOR-02/thresholds.json",
+      "keys_checked": 14,
+      "all_identical": true,
+      "detail": {
+        "wcag.text_normal_minimum": {
+          "color03": 4.5,
+          "color02": 4.5,
+          "identical": true
+        },
+        "wcag.text_large_minimum": {
+          "color03": 3.0,
+          "color02": 3.0,
+          "identical": true
+        },
+        "wcag.non_text_minimum": {
+          "color03": 3.0,
+          "color02": 3.0,
+          "identical": true
+        },
+        "project.text_primary_target": {
+          "color03": 7.0,
+          "color02": 7.0,
+          "identical": true
+        },
+        "engineering.depth_separation_minimum_L": {
+          "color03": 0.02,
+          "color02": 0.02,
+          "identical": true
+        },
+        "engineering.border_subtle_separation_minimum_L": {
+          "color03": 0.06,
+          "color02": 0.06,
+          "identical": true
+        },
+        "engineering.series_pairwise_oklab_normal_minimum": {
+          "color03": 0.15,
+          "color02": 0.15,
+          "identical": true
+        },
+        "engineering.series_pairwise_oklab_cvd_minimum": {
+          "color03": 0.1,
+          "color02": 0.1,
+          "identical": true
+        },
+        "engineering.state_ladder_evenness_maximum_ratio": {
+          "color03": 1.5,
+          "color02": 1.5,
+          "identical": true
+        },
+        "engineering.neutral_chroma_maximum_for_area_share": {
+          "color03": 0.04,
+          "color02": 0.04,
+          "identical": true
+        },
+        "instrument.probe_window_px": {
+          "color03": 24,
+          "color02": 24,
+          "identical": true
+        },
+        "instrument.text_probe_minimum_pixel_support": {
+          "color03": 24,
+          "color02": 24,
+          "identical": true
+        },
+        "instrument.capture_replicates": {
+          "color03": 2,
+          "color02": 2,
+          "identical": true
+        },
+        "instrument.quantization_step_per_channel": {
+          "color03": 0.00392156862745098,
+          "color02": 0.00392156862745098,
+          "identical": true
+        }
+      }
+    },
+    "arm_b_reproduces_color02": {
+      "source": "experiments/COLOR-02/system.json -> arms.b",
+      "roles_compared": 26,
+      "all_identical": true
+    },
+    "v2_minus_v1": {
+      "roles_added": [],
+      "roles_removed": [],
+      "roles_changed": [
+        "focus",
+        "text-on-action"
+      ],
+      "declared": {
+        "roles_changed": 2,
+        "roles_added": 0,
+        "families_added": 0,
+        "steps_added": 0,
+        "thresholds_added": 0,
+        "note": "Kalau angka mana pun di atas selain roles_changed bukan nol, protokol COLOR-03 dilanggar dan hasilnya tidak sah."
+      }
+    }
+  },
+  "anchors": {
+    "accent": {
+      "hex": "#e45937",
+      "oklch": [
+        0.640583352307,
+        0.18008363068,
+        34.923758020879
+      ]
+    },
+    "ground": {
+      "hex": "#fbf1dc",
+      "oklch": [
+        0.960429733449,
+        0.029660483139,
+        85.56418749758
+      ]
+    },
+    "ink": {
+      "hex": "#050e1a",
+      "oklch": [
+        0.161424924586,
+        0.029677688612,
+        253.884741710829
+      ]
+    },
+    "muted": {
+      "hex": "#515f6e",
+      "oklch": [
+        0.479284540181,
+        0.029820749591,
+        250.248435628498
+      ]
+    },
+    "support": {
+      "hex": "#8d73f0",
+      "oklch": [
+        0.639352175792,
+        0.180496776721,
+        289.896128801428
+      ]
+    },
+    "surface": {
+      "hex": "#e3d5c2",
+      "oklch": [
+        0.879249323119,
+        0.029918676308,
+        75.662477263718
+      ]
+    }
+  },
+  "self_tests": {
+    "black_white_contrast": 21.0,
+    "anchor_round_trip": {
+      "accent": {
+        "hex": "#e45937",
+        "round_trip": "#e45937",
+        "identical": true
+      },
+      "ground": {
+        "hex": "#fbf1dc",
+        "round_trip": "#fbf1dc",
+        "identical": true
+      },
+      "ink": {
+        "hex": "#050e1a",
+        "round_trip": "#050e1a",
+        "identical": true
+      },
+      "muted": {
+        "hex": "#515f6e",
+        "round_trip": "#515f6e",
+        "identical": true
+      },
+      "support": {
+        "hex": "#8d73f0",
+        "round_trip": "#8d73f0",
+        "identical": true
+      },
+      "surface": {
+        "hex": "#e3d5c2",
+        "round_trip": "#e3d5c2",
+        "identical": true
+      }
+    },
+    "all_families_monotone_in_realized_lightness": true,
+    "chroma_calibration_reproduces_anchor": true,
+    "srgb_mix_midpoint": "#808080"
+  },
+  "arms": {
+    "a0": {
+      "rule_file": "role-spec-v1.json",
+      "tokens": {
+        "canvas": "#fbf1dc",
+        "surface": "#e3d5c2",
+        "surface-low": "#e3d5c2",
+        "surface-high": "#fbf1dc",
+        "plot-bg": "#fbf1dc",
+        "text-primary": "#050e1a",
+        "text-secondary": "#515f6e",
+        "border-subtle": "#515f6e",
+        "border-strong": "#050e1a",
+        "action-rest": "#e45937",
+        "action-hover": "#e45937",
+        "action-pressed": "#e45937",
+        "text-on-action": "#fbf1dc",
+        "action-disabled": "#e3d5c2",
+        "text-disabled": "#515f6e",
+        "focus": "#e45937",
+        "success-surface": "#e3d5c2",
+        "success-text": "#8d73f0",
+        "warning-surface": "#e3d5c2",
+        "warning-text": "#e45937",
+        "danger-surface": "#e3d5c2",
+        "danger-text": "#e45937",
+        "series-1": "#e45937",
+        "series-2": "#8d73f0",
+        "series-3": "#515f6e",
+        "scrim": "#050e1a",
+        "success-solid": "#8d73f0",
+        "warning-solid": "#e45937",
+        "danger-solid": "#e45937",
+        "table-header": "#e3d5c2",
+        "row-zebra": "#e3d5c2",
+        "row-selected": "#e3d5c2",
+        "tab-active-indicator": "#e45937",
+        "link": "#e45937",
+        "control-track": "#e3d5c2",
+        "code-surface": "#e3d5c2",
+        "avatar-chip": "#8d73f0"
+      },
+      "alpha": {
+        "scrim": 0.55
+      },
+      "distinct_colours": 6,
+      "role_collisions": [
+        {
+          "roles": [
+            "canvas",
+            "surface-high"
+          ],
+          "hex": "#fbf1dc"
+        },
+        {
+          "roles": [
+            "surface",
+            "surface-low"
+          ],
+          "hex": "#e3d5c2"
+        },
+        {
+          "roles": [
+            "text-primary",
+            "border-strong"
+          ],
+          "hex": "#050e1a"
+        },
+        {
+          "roles": [
+            "focus",
+            "action-rest"
+          ],
+          "hex": "#e45937"
+        },
+        {
+          "roles": [
+            "action-rest",
+            "action-hover"
+          ],
+          "hex": "#e45937"
+        },
+        {
+          "roles": [
+            "action-hover",
+            "action-pressed"
+          ],
+          "hex": "#e45937"
+        },
+        {
+          "roles": [
+            "action-rest",
+            "action-pressed"
+          ],
+          "hex": "#e45937"
+        },
+        {
+          "roles": [
+            "success-surface",
+            "warning-surface"
+          ],
+          "hex": "#e3d5c2"
+        },
+        {
+          "roles": [
+            "warning-surface",
+            "danger-surface"
+          ],
+          "hex": "#e3d5c2"
+        },
+        {
+          "roles": [
+            "success-surface",
+            "danger-surface"
+          ],
+          "hex": "#e3d5c2"
+        },
+        {
+          "roles": [
+            "warning-text",
+            "danger-text"
+          ],
+          "hex": "#e45937"
+        },
+        {
+          "roles": [
+            "warning-solid",
+            "danger-solid"
+          ],
+          "hex": "#e45937"
+        }
+      ],
+      "depth_ladder": {
+        "order_light_to_dark": [
+          "surface-high",
+          "canvas",
+          "surface",
+          "surface-low"
+        ],
+        "lightness": [
+          0.960429733449,
+          0.960429733449,
+          0.879249323119,
+          0.879249323119
+        ],
+        "gaps": [
+          0.0,
+          0.08118041033,
+          0.0
+        ],
+        "threshold_key": "engineering.depth_separation_minimum_L",
+        "threshold": 0.02,
+        "monotone": false,
+        "minimum_gap": 0.0,
+        "passed": false
+      },
+      "state_ladder": {
+        "order": [
+          "action-rest",
+          "action-hover",
+          "action-pressed"
+        ],
+        "lightness": [
+          0.640583352307,
+          0.640583352307,
+          0.640583352307
+        ],
+        "steps": [
+          0.0,
+          0.0
+        ],
+        "evenness_ratio": "inf",
+        "threshold_key": "engineering.state_ladder_evenness_maximum_ratio",
+        "threshold": 1.5,
+        "monotone": false,
+        "passed": false
+      },
+      "series": {
+        "normal_threshold_key": "engineering.series_pairwise_oklab_normal_minimum",
+        "normal_threshold": 0.15,
+        "normal": [
+          {
+            "roles": [
+              "series-1",
+              "series-2"
+            ],
+            "oklab_distance": 0.286123347206,
+            "passed": true
+          },
+          {
+            "roles": [
+              "series-1",
+              "series-3"
+            ],
+            "oklab_distance": 0.260959221421,
+            "passed": true
+          },
+          {
+            "roles": [
+              "series-2",
+              "series-3"
+            ],
+            "oklab_distance": 0.225390939038,
+            "passed": true
+          }
+        ],
+        "normal_minimum": 0.225390939038,
+        "cvd_threshold_key": "engineering.series_pairwise_oklab_cvd_minimum",
+        "cvd_threshold": 0.1,
+        "cvd_simulation_count": 99,
+        "cvd_minimum": 0.130264097027,
+        "cvd_minimum_at": {
+          "deficiency": "protan",
+          "severity": 1.0,
+          "roles": [
+            "series-1",
+            "series-3"
+          ],
+          "oklab_distance": 0.130264097027,
+          "passed": true
+        },
+        "cvd_failures": [],
+        "all_normal_passed": true,
+        "all_cvd_passed": true
+      }
+    },
+    "a1": {
+      "rule_file": "role-spec-v1.json",
+      "tokens": {
+        "canvas": "#fbf1dc",
+        "surface": "#e3d5c2",
+        "surface-low": "#d1c4b2",
+        "surface-high": "#fdf9ef",
+        "plot-bg": "#fdf7ea",
+        "text-primary": "#050e1a",
+        "text-secondary": "#515f6e",
+        "border-subtle": "#cfc8b9",
+        "border-strong": "#8c8b85",
+        "action-rest": "#e45937",
+        "action-hover": "#c94e30",
+        "action-pressed": "#ad442a",
+        "text-on-action": "#fbf1dc",
+        "action-disabled": "#f3bca2",
+        "text-disabled": "#afafab",
+        "focus": "#e45937",
+        "success-surface": "#ecdfdf",
+        "success-text": "#6a56b4",
+        "warning-surface": "#f8dcc5",
+        "warning-text": "#b6472c",
+        "danger-surface": "#f8dcc5",
+        "danger-text": "#943a24",
+        "series-1": "#e45937",
+        "series-2": "#8d73f0",
+        "series-3": "#515f6e",
+        "scrim": "#050e1a",
+        "success-solid": "#7862cc",
+        "warning-solid": "#cd5032",
+        "danger-solid": "#a03e27",
+        "table-header": "#d8cab8",
+        "row-zebra": "#dccfbc",
+        "row-selected": "#e3c9b4",
+        "tab-active-indicator": "#e45937",
+        "link": "#c24c2f",
+        "control-track": "#ccc0af",
+        "code-surface": "#d5c8b6",
+        "avatar-chip": "#8d73f0"
+      },
+      "alpha": {
+        "scrim": 0.55
+      },
+      "distinct_colours": 29,
+      "role_collisions": [
+        {
+          "roles": [
+            "focus",
+            "action-rest"
+          ],
+          "hex": "#e45937"
+        },
+        {
+          "roles": [
+            "warning-surface",
+            "danger-surface"
+          ],
+          "hex": "#f8dcc5"
+        }
+      ],
+      "depth_ladder": {
+        "order_light_to_dark": [
+          "surface-high",
+          "canvas",
+          "surface",
+          "surface-low"
+        ],
+        "lightness": [
+          0.982471345248,
+          0.960429733449,
+          0.879249323119,
+          0.826104357597
+        ],
+        "gaps": [
+          0.022041611799,
+          0.08118041033,
+          0.053144965522
+        ],
+        "threshold_key": "engineering.depth_separation_minimum_L",
+        "threshold": 0.02,
+        "monotone": true,
+        "minimum_gap": 0.022041611799,
+        "passed": true
+      },
+      "state_ladder": {
+        "order": [
+          "action-rest",
+          "action-hover",
+          "action-pressed"
+        ],
+        "lightness": [
+          0.640583352307,
+          0.583457890746,
+          0.524749588645
+        ],
+        "steps": [
+          0.057125461562,
+          0.058708302101
+        ],
+        "evenness_ratio": 1.027708144421,
+        "threshold_key": "engineering.state_ladder_evenness_maximum_ratio",
+        "threshold": 1.5,
+        "monotone": true,
+        "passed": true
+      },
+      "series": {
+        "normal_threshold_key": "engineering.series_pairwise_oklab_normal_minimum",
+        "normal_threshold": 0.15,
+        "normal": [
+          {
+            "roles": [
+              "series-1",
+              "series-2"
+            ],
+            "oklab_distance": 0.286123347206,
+            "passed": true
+          },
+          {
+            "roles": [
+              "series-1",
+              "series-3"
+            ],
+            "oklab_distance": 0.260959221421,
+            "passed": true
+          },
+          {
+            "roles": [
+              "series-2",
+              "series-3"
+            ],
+            "oklab_distance": 0.225390939038,
+            "passed": true
+          }
+        ],
+        "normal_minimum": 0.225390939038,
+        "cvd_threshold_key": "engineering.series_pairwise_oklab_cvd_minimum",
+        "cvd_threshold": 0.1,
+        "cvd_simulation_count": 99,
+        "cvd_minimum": 0.130264097027,
+        "cvd_minimum_at": {
+          "deficiency": "protan",
+          "severity": 1.0,
+          "roles": [
+            "series-1",
+            "series-3"
+          ],
+          "oklab_distance": 0.130264097027,
+          "passed": true
+        },
+        "cvd_failures": [],
+        "all_normal_passed": true,
+        "all_cvd_passed": true
+      }
+    },
+    "b": {
+      "rule_file": "role-spec-v1.json",
+      "tokens": {
+        "canvas": "#fbf1dc",
+        "surface": "#ece4d1",
+        "surface-low": "#ded7c6",
+        "surface-high": "#fffaee",
+        "plot-bg": "#fffaee",
+        "text-primary": "#2c343c",
+        "text-secondary": "#5a5e61",
+        "border-subtle": "#c7c1b4",
+        "border-strong": "#6e7171",
+        "action-rest": "#dc4e2a",
+        "action-hover": "#c73202",
+        "action-pressed": "#a72800",
+        "text-on-action": "#050e1a",
+        "action-disabled": "#c7c1b4",
+        "text-disabled": "#838481",
+        "focus": "#856ae9",
+        "success-surface": "#e0fae2",
+        "success-text": "#00712a",
+        "warning-surface": "#fff0d6",
+        "warning-text": "#795700",
+        "danger-surface": "#ffedee",
+        "danger-text": "#c62952",
+        "series-1": "#dc4e2a",
+        "series-2": "#856ae9",
+        "series-3": "#003f14",
+        "scrim": "#050e1a",
+        "success-solid": "#009f3f",
+        "warning-solid": "#a97b00",
+        "danger-solid": "#db4666",
+        "table-header": "#c7c1b4",
+        "row-zebra": "#ded7c6",
+        "row-selected": "#fff8f7",
+        "tab-active-indicator": "#dc4e2a",
+        "link": "#a72800",
+        "control-track": "#b0ada3",
+        "code-surface": "#c7c1b4",
+        "avatar-chip": "#856ae9"
+      },
+      "alpha": {
+        "scrim": 0.55
+      },
+      "distinct_colours": 26,
+      "role_collisions": [],
+      "depth_ladder": {
+        "order_light_to_dark": [
+          "surface-high",
+          "canvas",
+          "surface",
+          "surface-low"
+        ],
+        "lightness": [
+          0.985707823336,
+          0.960429733449,
+          0.920089244327,
+          0.880122430631
+        ],
+        "gaps": [
+          0.025278089887,
+          0.040340489122,
+          0.039966813696
+        ],
+        "threshold_key": "engineering.depth_separation_minimum_L",
+        "threshold": 0.02,
+        "monotone": true,
+        "minimum_gap": 0.025278089887,
+        "passed": true
+      },
+      "state_ladder": {
+        "order": [
+          "action-rest",
+          "action-hover",
+          "action-pressed"
+        ],
+        "lightness": [
+          0.613288541066,
+          0.546252746095,
+          0.479146300602
+        ],
+        "steps": [
+          0.067035794971,
+          0.067106445492
+        ],
+        "evenness_ratio": 1.001053922334,
+        "threshold_key": "engineering.state_ladder_evenness_maximum_ratio",
+        "threshold": 1.5,
+        "monotone": true,
+        "passed": true
+      },
+      "series": {
+        "normal_threshold_key": "engineering.series_pairwise_oklab_normal_minimum",
+        "normal_threshold": 0.15,
+        "normal": [
+          {
+            "roles": [
+              "series-1",
+              "series-2"
+            ],
+            "oklab_distance": 0.293264778386,
+            "passed": true
+          },
+          {
+            "roles": [
+              "series-1",
+              "series-3"
+            ],
+            "oklab_distance": 0.376267264903,
+            "passed": true
+          },
+          {
+            "roles": [
+              "series-2",
+              "series-3"
+            ],
+            "oklab_distance": 0.393426387922,
+            "passed": true
+          }
+        ],
+        "normal_minimum": 0.293264778386,
+        "cvd_threshold_key": "engineering.series_pairwise_oklab_cvd_minimum",
+        "cvd_threshold": 0.1,
+        "cvd_simulation_count": 99,
+        "cvd_minimum": 0.185012235125,
+        "cvd_minimum_at": {
+          "deficiency": "protan",
+          "severity": 1.0,
+          "roles": [
+            "series-1",
+            "series-3"
+          ],
+          "oklab_distance": 0.185012235125,
+          "passed": true
+        },
+        "cvd_failures": [],
+        "all_normal_passed": true,
+        "all_cvd_passed": true
+      }
+    },
+    "c": {
+      "rule_file": "role-spec-v2.json",
+      "tokens": {
+        "canvas": "#fbf1dc",
+        "surface": "#ece4d1",
+        "surface-low": "#ded7c6",
+        "surface-high": "#fffaee",
+        "plot-bg": "#fffaee",
+        "text-primary": "#2c343c",
+        "text-secondary": "#5a5e61",
+        "border-subtle": "#c7c1b4",
+        "border-strong": "#6e7171",
+        "action-rest": "#c73202",
+        "action-hover": "#a72800",
+        "action-pressed": "#5f1300",
+        "text-on-action": "#fffaee",
+        "action-disabled": "#c7c1b4",
+        "text-disabled": "#838481",
+        "focus": "#100031",
+        "success-surface": "#e0fae2",
+        "success-text": "#00712a",
+        "warning-surface": "#fff0d6",
+        "warning-text": "#795700",
+        "danger-surface": "#ffedee",
+        "danger-text": "#c62952",
+        "series-1": "#dc4e2a",
+        "series-2": "#856ae9",
+        "series-3": "#003f14",
+        "scrim": "#050e1a",
+        "success-solid": "#009f3f",
+        "warning-solid": "#a97b00",
+        "danger-solid": "#db4666",
+        "table-header": "#c7c1b4",
+        "row-zebra": "#ded7c6",
+        "row-selected": "#fff8f7",
+        "tab-active-indicator": "#dc4e2a",
+        "link": "#a72800",
+        "control-track": "#b0ada3",
+        "code-surface": "#c7c1b4",
+        "avatar-chip": "#856ae9"
+      },
+      "alpha": {
+        "scrim": 0.55
+      },
+      "distinct_colours": 28,
+      "role_collisions": [],
+      "depth_ladder": {
+        "order_light_to_dark": [
+          "surface-high",
+          "canvas",
+          "surface",
+          "surface-low"
+        ],
+        "lightness": [
+          0.985707823336,
+          0.960429733449,
+          0.920089244327,
+          0.880122430631
+        ],
+        "gaps": [
+          0.025278089887,
+          0.040340489122,
+          0.039966813696
+        ],
+        "threshold_key": "engineering.depth_separation_minimum_L",
+        "threshold": 0.02,
+        "monotone": true,
+        "minimum_gap": 0.025278089887,
+        "passed": true
+      },
+      "state_ladder": {
+        "order": [
+          "action-rest",
+          "action-hover",
+          "action-pressed"
+        ],
+        "lightness": [
+          0.546252746095,
+          0.479146300602,
+          0.319873836117
+        ],
+        "steps": [
+          0.067106445492,
+          0.159272464486
+        ],
+        "evenness_ratio": 2.373430202075,
+        "threshold_key": "engineering.state_ladder_evenness_maximum_ratio",
+        "threshold": 1.5,
+        "monotone": true,
+        "passed": false
+      },
+      "series": {
+        "normal_threshold_key": "engineering.series_pairwise_oklab_normal_minimum",
+        "normal_threshold": 0.15,
+        "normal": [
+          {
+            "roles": [
+              "series-1",
+              "series-2"
+            ],
+            "oklab_distance": 0.293264778386,
+            "passed": true
+          },
+          {
+            "roles": [
+              "series-1",
+              "series-3"
+            ],
+            "oklab_distance": 0.376267264903,
+            "passed": true
+          },
+          {
+            "roles": [
+              "series-2",
+              "series-3"
+            ],
+            "oklab_distance": 0.393426387922,
+            "passed": true
+          }
+        ],
+        "normal_minimum": 0.293264778386,
+        "cvd_threshold_key": "engineering.series_pairwise_oklab_cvd_minimum",
+        "cvd_threshold": 0.1,
+        "cvd_simulation_count": 99,
+        "cvd_minimum": 0.185012235125,
+        "cvd_minimum_at": {
+          "deficiency": "protan",
+          "severity": 1.0,
+          "roles": [
+            "series-1",
+            "series-3"
+          ],
+          "oklab_distance": 0.185012235125,
+          "passed": true
+        },
+        "cvd_failures": [],
+        "all_normal_passed": true,
+        "all_cvd_passed": true
+      }
+    }
+  },
+  "shared_specimen_structure": {
+    "scrim_alpha": 0.55,
+    "glass_alpha": 0.72,
+    "provenance": "pilihan",
+    "note": "Alpha panel tembus pandang dan scrim IDENTIK di ketiga lengan supaya rintangan compositing-nya sama. Nilai ini milik specimen, bukan milik satu sistem warna."
+  },
+  "claims": {
+    "constraint_status": "constraint-valid pada sasaran yang dideklarasikan berkas aturan masing-masing lengan",
+    "taste_status": "BELUM TERUJI — generator ini tidak mengklaim mutu, keindahan, atau kelayakan kirim",
+    "gate_use": "dilarang dipakai sebagai pemilih best-of-n (ATURAN-HARNESS.md 3.6)"
+  }
+}

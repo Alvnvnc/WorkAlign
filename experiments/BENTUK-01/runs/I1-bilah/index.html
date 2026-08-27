@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keropak — studio konservasi naskah lontar</title>
+<!--
+  IDIOM 1 — BILAH.
+  Geometri materi yang melahirkannya: lontar adalah bilah sangat panjang dan
+  sangat tipis, berlubang pengikat, dibaca satu per satu dari tumpukan. Maka
+  halaman ini TIDAK punya wadah: ia adalah tumpukan bilah yang menembus kedua
+  tepi layar pada rasio bilah sebenarnya, dan judulnya terukir melintasi lembar
+  berturut-turut, satu baris satu lembar — persis cara teks lontar dibaca.
+  Tanpa kartu, tanpa sudut membulat, tanpa tiga kolom, tanpa Georgia+system-ui.
+-->
+<style>
+  :root{
+    --tanah:#221C12; --daun:#C6B98F; --daun-2:#BCAE81; --daun-3:#B2A374;
+    --tinta:#191309; --tinta-2:#4A3D26; --rusak:#8A5A2B; --lubang:#221C12;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--tanah);color:var(--daun);
+       font:16px/1.6 "C059","URW Bookman",Charter,serif;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  .mono{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace}
+
+  /* --- tumpukan bilah, menembus kedua tepi --- */
+  .bilah{position:relative;width:100vw;margin-left:calc(50% - 50vw);
+         height:104px;background:var(--daun);display:flex;align-items:center;
+         padding:0 clamp(24px,7vw,140px)}
+  .bilah+.bilah{margin-top:7px}
+  .bilah.b2{background:var(--daun-2)}
+  .bilah.b3{background:var(--daun-3)}
+  .bilah::before,.bilah::after{content:"";position:absolute;top:50%;
+         width:13px;height:13px;border-radius:50%;background:var(--lubang);
+         transform:translateY(-50%);opacity:.72}
+  .bilah::before{left:clamp(10px,3.2vw,64px)}
+  .bilah::after{right:clamp(10px,3.2vw,64px)}
+
+  .ukir{color:var(--tinta);font-size:clamp(26px,4.4vw,58px);line-height:1;
+        letter-spacing:-.015em;white-space:nowrap}
+  .ukir em{font-style:normal;color:var(--rusak)}
+
+  .baris{color:var(--tinta-2);font-size:14px;letter-spacing:.01em;
+         display:flex;gap:clamp(16px,3vw,54px);align-items:baseline;
+         width:100%}
+  .baris .no{color:var(--tinta);font-size:12px;letter-spacing:.14em;
+             flex:0 0 62px}
+  .baris .isi{flex:1}
+  .baris .nilai{color:var(--tinta);font-size:13px;white-space:nowrap}
+
+  /* --- celah tanah: metadata hidup di antara bilah --- */
+  .celah{width:100vw;margin-left:calc(50% - 50vw);
+         padding:26px clamp(24px,7vw,140px);color:#9A9078;font-size:13.5px;
+         line-height:1.7;letter-spacing:.01em}
+  .celah strong{color:var(--daun);font-weight:400}
+  .celah .lebar{max-width:52ch}
+
+  .kepala{width:100vw;margin-left:calc(50% - 50vw);
+          padding:34px clamp(24px,7vw,140px) 22px;
+          display:flex;align-items:baseline;gap:22px;flex-wrap:wrap}
+  .nama{font-size:15px;letter-spacing:.34em;color:var(--daun)}
+  .kepala nav{margin-left:auto;display:flex;gap:24px;font-size:12.5px;
+              color:#8A8069;letter-spacing:.08em}
+
+  .tutup{width:100vw;margin-left:calc(50% - 50vw);
+         padding:52px clamp(24px,7vw,140px) 90px}
+  .tutup p{max-width:58ch;color:#A69C83;font-size:15px;line-height:1.75}
+  .ajak{display:inline-block;margin-top:26px;border-bottom:1px solid var(--daun);
+        padding-bottom:5px;font-size:15px;letter-spacing:.06em;color:var(--daun)}
+  .kaki{width:100vw;margin-left:calc(50% - 50vw);
+        padding:0 clamp(24px,7vw,140px) 64px;color:#6E664F;font-size:12px;
+        line-height:1.75;max-width:none}
+  .kaki div{max-width:78ch}
+</style>
+</head>
+<body>
+
+<div class="kepala">
+  <div class="nama mono">KEROPAK</div>
+  <nav class="mono"><a href="#">PEMERIKSAAN</a><a href="#">PERAWATAN</a><a href="#">PENYIMPANAN</a></nav>
+</div>
+
+<div class="bilah"><span class="ukir">Naskah diperiksa lembar</span></div>
+<div class="bilah b2"><span class="ukir">demi lembar, <em>sebelum</em></span></div>
+<div class="bilah b3"><span class="ukir">kami menyentuhnya.</span></div>
+
+<div class="celah">
+  <div class="lebar">Kami menerima lontar dari keluarga, pura, dan perpustakaan
+  daerah. Enam hari pertama tidak dipakai memperbaiki apa pun, melainkan
+  mencatat kondisi tiap lembar — karena lembar yang terlanjur dipisahkan dengan
+  keliru tidak bisa dikembalikan.</div>
+</div>
+
+<div class="bilah">
+  <div class="baris mono"><span class="no">L 07</span>
+    <span class="isi">utuh · tinta terbaca penuh</span>
+    <span class="nilai">tanpa tindakan</span></div>
+</div>
+<div class="bilah b2">
+  <div class="baris mono"><span class="no">L 17</span>
+    <span class="isi">gerek rayap, tembus dua sisi</span>
+    <span class="nilai">stabilisasi tepi</span></div>
+</div>
+<div class="bilah b3">
+  <div class="baris mono"><span class="no">L 26</span>
+    <span class="isi">menempel pada L 27</span>
+    <span class="nilai">tidak dipisah</span></div>
+</div>
+<div class="bilah">
+  <div class="baris mono"><span class="no">L 37</span>
+    <span class="isi">tidak ada saat naskah diterima</span>
+    <span class="nilai">tidak diganti</span></div>
+</div>
+
+<div class="celah">
+  <div class="lebar"><strong>Ruang simpan diukur, bukan diperkirakan.</strong>
+  Literatur preservasi lontar menganjurkan 20–24 °C dan kelembapan relatif
+  40–50 %; itu anjuran, bukan standar nasional, dan kami menuliskannya begitu.
+  Naskah pulang dalam keropak, tidak pernah dalam plastik — plastik kedap udara
+  memicu penguapan dan pertumbuhan bakteri.</div>
+</div>
+
+<div class="tutup">
+  <p>Pusat Preservasi Perpustakaan Nasional mencatat kesalahan teknik konservasi
+  dan penjilidan ulang di daerah karena tenaga terlatih sangat sedikit. Kami
+  termasuk yang tidak punya keahlian melepas lembar menempel tanpa risiko sobek,
+  jadi kami tidak melakukannya. Naskah pulang dengan dua lembar itu
+  utuh-tapi-lengket, catatan kondisinya, dan nama orang yang mungkin bisa
+  mengerjakannya.</p>
+  <a href="#" class="ajak mono">TITIPKAN NASKAH UNTUK DIPERIKSA</a>
+</div>
+
+<div class="kaki mono"><div>
+  Keropak adalah entitas fiktif yang dibuat untuk percobaan desain; nomor lembar
+  dan kondisinya adalah data demonstrasi. Rentang suhu 20–24 °C, kelembapan
+  40–50 %, larangan plastik, dan penyimpanan dalam keropak berasal dari
+  literatur preservasi lontar, bukan dari standar nasional; catatan kesalahan
+  teknik di daerah berasal dari Pusat Preservasi Perpustakaan Nasional RI.
+</div></div>
+
+</body>
+</html>

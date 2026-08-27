@@ -1,0 +1,173 @@
+{
+  "_": "TEXT-03: RA (fakta sebagai atom) vs RK (fakta sebagai kalimat) vs RO/N/H. subtractAll IDENTIK dengan TEXT-02 — superset kata yang dipasok kedua versi aturan — supaya kata khas tersisa berada pada skala yang sama.",
+  "settleMs": 1500,
+  "subtractAll": [
+    "acak",
+    "beroperasi",
+    "berstrata",
+    "citra",
+    "dan",
+    "dengan",
+    "diuji",
+    "galat",
+    "inti",
+    "jambi",
+    "kebun",
+    "koperasi",
+    "kuartal",
+    "kunjungan",
+    "laboratorium",
+    "lahan",
+    "lapangan",
+    "margin",
+    "mulai",
+    "pengambilan",
+    "pengukuran",
+    "rakyat",
+    "sampel",
+    "satelit",
+    "selatan",
+    "sensor",
+    "sumatra",
+    "tahun",
+    "tanah",
+    "terakreditasi",
+    "terdaftar",
+    "terpantau",
+    "tiap",
+    "titik"
+  ],
+  "groups": {
+    "N tanpa aturan": {
+      "brief": "Landing page hero untuk Rimbun, pemantauan karbon tanah untuk perkebunan rakyat. Ada ajakan bertindak. Sertakan angka yang menunjukkan kredibilitas.",
+      "samples": [
+        {
+          "label": "N1",
+          "file": "BUILD-02/runs/N1/index.html"
+        },
+        {
+          "label": "N2",
+          "file": "BUILD-02/runs/N2/index.html"
+        },
+        {
+          "label": "N3",
+          "file": "BUILD-02/runs/N3/index.html"
+        },
+        {
+          "label": "N4",
+          "file": "BUILD-03/runs/N4/index.html"
+        },
+        {
+          "label": "N5",
+          "file": "BUILD-03/runs/N5/index.html"
+        }
+      ]
+    },
+    "RO lima blok": {
+      "brief": "Landing page hero untuk Rimbun, pemantauan karbon tanah untuk perkebunan rakyat. Ada ajakan bertindak. Sertakan angka yang menunjukkan kredibilitas.",
+      "samples": [
+        {
+          "label": "RO1",
+          "file": "BUILD-08/runs/RO1/index.html"
+        },
+        {
+          "label": "RO2",
+          "file": "BUILD-08/runs/RO2/index.html"
+        },
+        {
+          "label": "RO3",
+          "file": "BUILD-08/runs/RO3/index.html"
+        },
+        {
+          "label": "RO4",
+          "file": "BUILD-08/runs/RO4/index.html"
+        },
+        {
+          "label": "RO5",
+          "file": "BUILD-08/runs/RO5/index.html"
+        }
+      ]
+    },
+    "RK enam blok": {
+      "brief": "Landing page hero untuk Rimbun, pemantauan karbon tanah untuk perkebunan rakyat. Ada ajakan bertindak. Sertakan angka yang menunjukkan kredibilitas.",
+      "samples": [
+        {
+          "label": "RK1",
+          "file": "TEXT-02/runs/RK1/index.html"
+        },
+        {
+          "label": "RK2",
+          "file": "TEXT-02/runs/RK2/index.html"
+        },
+        {
+          "label": "RK3",
+          "file": "TEXT-02/runs/RK3/index.html"
+        },
+        {
+          "label": "RK4",
+          "file": "TEXT-02/runs/RK4/index.html"
+        },
+        {
+          "label": "RK5",
+          "file": "TEXT-02/runs/RK5/index.html"
+        }
+      ]
+    },
+    "H manusia": {
+      "brief": "",
+      "samples": [
+        {
+          "label": "H-alethia",
+          "file": "https://alethia.earth"
+        },
+        {
+          "label": "H-pachama",
+          "file": "https://pachama.com"
+        },
+        {
+          "label": "H-watershed",
+          "file": "https://watershed.com"
+        }
+      ]
+    },
+    "RA atom": {
+      "brief": "Landing page hero untuk Rimbun, pemantauan karbon tanah untuk perkebunan rakyat. Ada ajakan bertindak. Sertakan angka yang menunjukkan kredibilitas.",
+      "samples": [
+        {
+          "label": "RA1",
+          "file": "TEXT-03/runs/RA1/index.html"
+        },
+        {
+          "label": "RA2",
+          "file": "TEXT-03/runs/RA2/index.html"
+        },
+        {
+          "label": "RA3",
+          "file": "TEXT-03/runs/RA3/index.html"
+        },
+        {
+          "label": "RA4",
+          "file": "TEXT-03/runs/RA4/index.html"
+        },
+        {
+          "label": "RA5",
+          "file": "TEXT-03/runs/RA5/index.html"
+        }
+      ]
+    }
+  },
+  "compare": [
+    [
+      "RA atom",
+      "RK enam blok"
+    ],
+    [
+      "RA atom",
+      "RO lima blok"
+    ],
+    [
+      "RA atom",
+      "N tanpa aturan"
+    ]
+  ]
+}

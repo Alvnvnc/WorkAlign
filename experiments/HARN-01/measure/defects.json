@@ -1,0 +1,116 @@
+{
+  "HC1": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "HC2": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [
+      {
+        "kind": "tinggiTimpang",
+        "parent": "metadata",
+        "heights": [
+          68,
+          52,
+          83
+        ],
+        "lineHeight": 20,
+        "items": [
+          "div",
+          "div",
+          "div"
+        ],
+        "text": "1.240 ha\n            Lahan kebun terpantau\n     "
+      }
+    ],
+    "belowFoldScope": "hero",
+    "total": 1
+  },
+  "HC3": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "HC4": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "HC5": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "HN1": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "HN2": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "HN3": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [
+      {
+        "kind": "wrap",
+        "parent": "div",
+        "rows": [
+          2,
+          1,
+          1
+        ],
+        "items": [
+          "svg",
+          "svg",
+          "div",
+          "div"
+        ],
+        "text": "+1,8 tCO₂/ha\n          Rerata / musim tanam\n    "
+      }
+    ],
+    "belowFoldScope": "hero",
+    "total": 1
+  },
+  "HN4": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  },
+  "HN5": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 0
+  }
+}

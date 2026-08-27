@@ -1,0 +1,31 @@
+{
+  "display": {
+    "family": "-apple-system",
+    "stack": "-apple-system, \"Segoe UI\", \"Helvetica Neue\", ui-sans-serif, system-ui, Roboto, Arial, sans-serif",
+    "generic": "sans-serif",
+    "size": 52,
+    "widthDeclared": 1379,
+    "widthGeneric": 1283.97,
+    "deltaPx": 95.03,
+    "distinct": true,
+    "sample": "Karbon tanah kebun rakyat, terukur dan t"
+  },
+  "body": {
+    "family": "-apple-system",
+    "stack": "-apple-system, \"Segoe UI\", \"Helvetica Neue\", ui-sans-serif, system-ui, Roboto, Arial, sans-serif",
+    "generic": "sans-serif",
+    "size": 17,
+    "widthDeclared": 541.09,
+    "widthGeneric": 503.7,
+    "deltaPx": 37.39,
+    "distinct": true,
+    "sample": "Rimbun memetakan dan mengukur karbon org"
+  },
+  "displayNamed": false,
+  "displayChosen": false,
+  "bodyNamed": false,
+  "bodyChosen": false,
+  "distinctAreaShare": 0.9843,
+  "textElements": 20,
+  "label": "RC2"
+}

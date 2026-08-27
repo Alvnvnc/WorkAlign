@@ -1,0 +1,59 @@
+{
+  "label": "R1-aturan",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/BUILD-02/runs/R1/index.html",
+  "structure": {
+    "containerDisplay": "flex",
+    "gridTemplateColumns": null,
+    "topLevelBlocks": 5,
+    "sideBySidePairs": 0,
+    "columnSplit": false,
+    "textBBox": {
+      "l": 340,
+      "r": 1100,
+      "widthShare": 0.5278
+    },
+    "textSide": "tengah",
+    "visualBlocks": 0,
+    "visualBBox": null,
+    "visualSide": null,
+    "docHeightViewports": 1
+  },
+  "depth": {
+    "partialOverlapPairs": 0,
+    "maxOverlapFraction": 0,
+    "explicitZLevels": [],
+    "absolutePositioned": 0,
+    "transformed": 0,
+    "is3D": 0,
+    "maxNesting": 6
+  },
+  "decoration": {
+    "gradients": {
+      "count": 0,
+      "types": [],
+      "areaShare": 0
+    },
+    "textures": {
+      "count": 0
+    },
+    "shadows": {
+      "count": 0,
+      "medianBlurPx": null
+    },
+    "textShadows": 0,
+    "filters": 0,
+    "backdropFilters": 0,
+    "mixBlend": 0,
+    "svg": {
+      "count": 0,
+      "areaShare": 0
+    },
+    "translucent": 0,
+    "radiusVariety": 2,
+    "radii": [
+      5,
+      999
+    ],
+    "borders": 4
+  }
+}

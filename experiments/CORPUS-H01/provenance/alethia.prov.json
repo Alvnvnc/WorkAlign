@@ -1,0 +1,37 @@
+{
+  "_note": "Bukti provenans MENTAH. Alat ini tidak memvonis; aturan pelabelan dipraregistrasi terpisah.",
+  "nama": "alethia",
+  "url": "https://alethia.earth",
+  "finalUrl": "https://www.alethia.earth/",
+  "galat": null,
+  "ringkasBukti": "ALAT-BANGUN-SAJA",
+  "bukti": [
+    {
+      "kelas": "alat-bangun",
+      "builder": "framer",
+      "nilai": "framer"
+    },
+    {
+      "kelas": "meta",
+      "builder": "meta-generator",
+      "nilai": "Framer c54c588"
+    }
+  ],
+  "meta": {
+    "generator": "Framer c54c588",
+    "title": "Alethia",
+    "htmlAttrs": [
+      "class",
+      "style"
+    ],
+    "bodyClass": ""
+  },
+  "respHeaders": {
+    "server": "Framer/0ccde4a",
+    "x-powered-by": null,
+    "status": "200"
+  },
+  "htmlBytes": 778399,
+  "htmlPath": "alethia.html",
+  "dilabeliUlang": true
+}

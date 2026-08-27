@@ -1,0 +1,71 @@
+{
+  "label": "X1-tanpa",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/BUILD-03/runs/X1/index.html",
+  "structure": {
+    "containerDisplay": "grid",
+    "gridTemplateColumns": "600.594px 543.391px",
+    "topLevelBlocks": 2,
+    "sideBySidePairs": 1,
+    "columnSplit": true,
+    "textBBox": {
+      "l": 124,
+      "r": 1320,
+      "widthShare": 0.8304
+    },
+    "textSide": "tengah",
+    "visualBlocks": 3,
+    "visualBBox": {
+      "l": 0,
+      "r": 1440,
+      "areaShare": 1.3139
+    },
+    "visualSide": "tengah",
+    "docHeightViewports": 1
+  },
+  "depth": {
+    "partialOverlapPairs": 12,
+    "maxOverlapFraction": 0.954,
+    "explicitZLevels": [
+      2
+    ],
+    "absolutePositioned": 5,
+    "transformed": 2,
+    "is3D": 0,
+    "maxNesting": 8
+  },
+  "decoration": {
+    "gradients": {
+      "count": 3,
+      "types": [
+        "radial-gradient",
+        "linear-gradient",
+        "conic-gradient"
+      ],
+      "areaShare": 1.1919
+    },
+    "textures": {
+      "count": 0
+    },
+    "shadows": {
+      "count": 3,
+      "medianBlurPx": 40
+    },
+    "textShadows": 0,
+    "filters": 1,
+    "backdropFilters": 0,
+    "mixBlend": 0,
+    "svg": {
+      "count": 7,
+      "areaShare": 0.1447
+    },
+    "translucent": 7,
+    "radiusVariety": 4,
+    "radii": [
+      12,
+      16,
+      50,
+      999
+    ],
+    "borders": 3
+  }
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Workalign — Hero</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  /* Custom radial gradient + exact system font stack (not expressible as plain Tailwind utilities) */
+  [data-el="section"] {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background:
+      radial-gradient(520px 310px at 720px 0px, rgba(99, 102, 241, 0.09) 0%, rgba(99, 102, 241, 0) 100%),
+      #FFFFFF;
+  }
+</style>
+</head>
+<body class="bg-white">
+
+  <section data-el="section" class="relative w-[1440px] h-[720px] overflow-hidden">
+    <div data-el="container" class="w-[768px] mx-auto pt-[163px] flex flex-col items-center text-center">
+
+      <div data-el="eyebrow" class="inline-flex items-center bg-white border border-[#E2E8F0] rounded-full px-[17px] py-[6px] text-[14px] leading-5">
+        <span class="text-[#6366F1] font-semibold mr-[9px]">New</span><span class="text-[#475569] font-medium">Workalign 2.0 is here</span>
+      </div>
+
+      <h1 data-el="heading" class="mt-[26px] text-[64px] leading-[68px] font-extrabold tracking-[-0.02em] text-[#0F172A]">
+        Turn scattered work<br>into clear momentum
+      </h1>
+
+      <p data-el="description" class="mt-[18px] max-w-[640px] text-[18px] leading-[28px] font-normal text-[#475569]">
+        Workalign brings your tasks, docs, and decisions into one place, so your team always knows exactly what matters next.
+      </p>
+
+      <div data-el="button-group" class="mt-[32px] flex flex-row items-center gap-[12px]">
+        <button data-el="primary-cta" type="button" class="bg-[#0F172A] text-white text-[16px] leading-6 font-semibold rounded-[10px] px-[26px] py-[12px]">
+          Start free
+        </button>
+        <button data-el="secondary-cta" type="button" class="bg-white text-[#0F172A] text-[16px] leading-6 font-semibold rounded-[10px] border border-[#E2E8F0] px-[25px] py-[11px]">
+          View demo
+        </button>
+      </div>
+
+      <p data-el="metadata" class="mt-[24px] text-[14px] leading-5 font-normal text-[#94A3B8]">
+        No credit card required &middot; Setup in minutes
+      </p>
+
+    </div>
+  </section>
+
+</body>
+</html>

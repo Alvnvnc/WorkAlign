@@ -1,0 +1,70 @@
+{
+ "_apa": "kuitansi board KONSEP-01 sesi 2 — sengaja TANPA pemetaan kode ke lengan",
+ "_benih_rumus": "sha256(\"KONSEP-01|sesi2|\" + sha256(protocol.md))",
+ "_sesi": 2,
+ "_benih": "9b5332f7b9af1ea15a70b136a73c280384ab582fa31b5e2602fadbe69203a34e",
+ "jumlah_perbandingan": 12,
+ "kode": [
+  [
+   "1A",
+   "1B"
+  ],
+  [
+   "2A",
+   "2B"
+  ],
+  [
+   "3A",
+   "3B"
+  ],
+  [
+   "4A",
+   "4B"
+  ],
+  [
+   "5A",
+   "5B"
+  ],
+  [
+   "6A",
+   "6B"
+  ],
+  [
+   "7A",
+   "7B"
+  ],
+  [
+   "8A",
+   "8B"
+  ],
+  [
+   "9A",
+   "9B"
+  ],
+  [
+   "10A",
+   "10B"
+  ],
+  [
+   "11A",
+   "11B"
+  ],
+  [
+   "12A",
+   "12B"
+  ]
+ ],
+ "ukuran_kartu_seragam_bita": 16000,
+ "protocol_sha256": "cfe0a8c86a7b6069edfa3412d3783dcf73baa71849787e70bbf7a8f31bfdf2fc",
+ "generator_sha256": "017e31e27c564ab03f3b2b316af84cb212c05856580114954f0420b56b068c3a",
+ "analyzer_sha256_sebelum_vonis": "97ef5ed53432d5d38e200e69282ca5ca4485f46f71864721d464ffc70f259bdc",
+ "jurnal_sha256": "71d5fc67be0f55e4a3c56eadd383e9abb3884602ccd390963e8ff8b9ad701cda",
+ "briefs_sha256": "15c68d602d4e86d31dc3963955921241a0c871daf9fc5c061b512c65626d4e9a",
+ "board_sha256": "6699efd8472562c6fa4b05a4e29cb767314816b6981b2c86f08774740ff41606",
+ "sha256_lengan": {
+  "K": "1f07d9a4dd79d212c03777bb28c746cd7ba780366adf8dfed35bfd9f4a266ac6",
+  "P": "7a6e6a613c4463a62e5603744e2a5e397e2ad1f0e69533891a824248198cff5e",
+  "E": "e7e29911a5d4466dce776b910321e75fe15cb94542616c8e74d85fe609f59bda"
+ },
+ "_catatan": "Kode mana milik lengan mana DISENGAJA tidak ada di berkas ini. analyzer_sha256_sebelum_vonis membuktikan skrip analisis sudah ada sebelum satu jawaban masuk."
+}

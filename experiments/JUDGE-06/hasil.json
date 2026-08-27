@@ -1,0 +1,126 @@
+{
+ "_apa": "JUDGE-06 — lantai hakim + kesepakatan dengan vonis Alvn",
+ "_protocol_sha256": "7c06a01e4e26a1cfdaa530377ffd9e7c23c47da58d282e39a7773eb1a6b0b864",
+ "_analisis_sha256": "aa20670dc3fa0931b87958fda884d413862b10cd23874077ab1d74f8b5008405",
+ "_berkas_hakim": {
+  "A-1.json": "d5c55cc9ce366a2f229da8e12c928580080fd1b281c686ced6986874a17e0a1c",
+  "A-2.json": "8c43cd4389a90563d36ccd74db498f836cc86bf413e37ed78e225e7d3af50b94",
+  "A-3.json": "9a5daef7c30a0edeb710b5f2043fcbacb91b6fa9320035472e027efe6f65a68a",
+  "A-4.json": "14b949bd475f36b39a4722beca1c2cfc8b3665778866ee27cba8fe1061c57f5b"
+ },
+ "_plafon_sumber": "F267 (MODEL-01); BAHASA-01 dan EXPERT-PAIR-03 TIDAK punya plafon terukur",
+ "lantai": {
+  "bias_posisi": {
+   "n_identik": 12,
+   "n_penilaian": 48,
+   "sisi": {
+    "A": 27,
+    "B": 21
+   },
+   "maks": 27,
+   "CI95": [
+    0.4228,
+    0.693
+   ],
+   "p_dua_sisi": 0.470879
+  },
+  "test_retest_tak_identik": {
+   "rata": 0.7692,
+   "min": 0.6538,
+   "maks": 1.0
+  },
+  "bias_panjang": {
+   "r": null,
+   "n": 104
+  }
+ },
+ "sel_tafsir": [
+  "GAGAL: selang memuat 0,5 -> TIDAK INFORMATIF (§5): daya 0,719 bahkan pada hakim seakurat oracle. DILARANG disimpulkan \"hakim AI tidak bekerja\".",
+  "HAKIM GAGAL PADA J (2/9) — pasangan berjarak preferensi TERBESAR yang proyek ini punya. Jalur hakim untuk tugas ini DITUTUP sampai alat lain diusulkan.",
+  "Pasangan D ditandai: modus manusianya sendiri BERBALIK lintas-hari (F265), jadi \"jawaban benar\" di sana bukan target yang stabil.",
+  "Bukti asimetris (§5): lulus = kuat (kebetulan 0,038); gagal = lemah (daya 0,719)."
+ ],
+ "kesepakatan_agregat": {
+  "cocok": 8,
+  "n": 26,
+  "proporsi": 0.3077,
+  "CI95": [
+   0.165,
+   0.4999
+  ],
+  "LULUS_mengecualikan_0_5": false,
+  "bendera_di_atas_plafon_JD": false
+ },
+ "kesepakatan_per_invokasi": [
+  {
+   "berkas": "A-1.json",
+   "cocok": 13,
+   "n": 26
+  },
+  {
+   "berkas": "A-2.json",
+   "cocok": 8,
+   "n": 26
+  },
+  {
+   "berkas": "A-3.json",
+   "cocok": 13,
+   "n": 26
+  },
+  {
+   "berkas": "A-4.json",
+   "cocok": 8,
+   "n": 26
+  }
+ ],
+ "per_pasangan": {
+  "J": {
+   "cocok": 2,
+   "n": 9,
+   "proporsi": 0.2222,
+   "CI95": [
+    0.0632,
+    0.5474
+   ],
+   "plafon": 0.7778
+  },
+  "D": {
+   "cocok": 3,
+   "n": 9,
+   "proporsi": 0.3333,
+   "CI95": [
+    0.1206,
+    0.6458
+   ],
+   "plafon": 0.6667
+  },
+  "BA-brief": {
+   "cocok": 1,
+   "n": 4,
+   "proporsi": 0.25,
+   "CI95": [
+    0.0456,
+    0.6994
+   ],
+   "plafon": "tidak terukur"
+  },
+  "EP-brief": {
+   "cocok": 2,
+   "n": 4,
+   "proporsi": 0.5,
+   "CI95": [
+    0.15,
+    0.85
+   ],
+   "plafon": "tidak terukur"
+  }
+ },
+ "brier": {
+  "brier": 0.362,
+  "kalibrasi": 0.1804,
+  "resolusi": 0.0322,
+  "ketidakpastian": 0.213,
+  "acuan_tetap_0_5": 0.25,
+  "acuan_oracle_p0_7222": 0.2006
+ }
+}

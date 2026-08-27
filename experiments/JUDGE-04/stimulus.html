@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Specimen</title>
+  <style>
+    /* Tokens are injected from the query string only. No registry, no theme
+       names, no hex text anywhere in this document (JUDGE-04 praregistrasi §2). */
+    :root {
+      --color-ground: #ffffff;
+      --color-surface: #eeeeee;
+      --color-ink: #000000;
+      --color-muted: #555555;
+      --color-accent: #cccccc;
+      --color-support: #aaaaaa;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--color-ink); }
+    body {
+      margin: 0;
+      color: var(--color-ink);
+      background:
+        linear-gradient(90deg, color-mix(in srgb, var(--color-ink) 7%, transparent) 1px, transparent 1px) 0 0 / 48px 48px,
+        var(--color-ground);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      line-height: 1.45;
+    }
+    body[data-invalid="true"] > .sheet { display: none; }
+    .fault { display: none; padding: 40px; font: 700 20px/1.4 Arial, sans-serif; color: #fff; background: #7a1010; }
+    body[data-invalid="true"] > .fault { display: block; }
+    button, a { font: inherit; }
+    .sheet { width: min(100% - 40px, 1240px); margin: 0 auto; padding: 28px 0 64px; }
+    .masthead {
+      display: grid;
+      grid-template-columns: 130px 1fr;
+      align-items: end;
+      gap: 24px;
+      padding: 0 0 22px;
+      border-bottom: 3px solid var(--color-ink);
+    }
+    .index { margin: 0; color: var(--color-accent); font: 700 44px/0.9 Georgia, serif; letter-spacing: -0.05em; }
+    .eyebrow { margin: 0 0 5px; color: var(--color-muted); font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+    h1 { margin: 0; max-width: 700px; font: 700 clamp(34px, 5vw, 72px)/0.94 Georgia, serif; letter-spacing: -0.045em; }
+    .lede-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(260px, 0.6fr); gap: 44px; padding: 40px 0; }
+    .lede { margin: 0; max-width: 760px; font: 400 clamp(24px, 3.2vw, 44px)/1.13 Georgia, serif; letter-spacing: -0.025em; }
+    .note { align-self: end; margin: 0; color: var(--color-muted); }
+    .swatches { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); border: 2px solid var(--color-ink); }
+    .swatch { min-height: 180px; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; border-right: 1px solid var(--color-ink); }
+    .swatch:last-child { border-right: 0; }
+    .swatch small { font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+    .ground { background: var(--color-ground); }
+    .surface { background: var(--color-surface); }
+    .ink { color: var(--color-ground); background: var(--color-ink); }
+    .muted { color: var(--color-ground); background: var(--color-muted); }
+    .accent { background: var(--color-accent); }
+    .support { background: var(--color-support); }
+    .specimen-grid { display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 24px; margin-top: 24px; }
+    .panel { border: 2px solid var(--color-ink); background: var(--color-surface); }
+    .panel-head { display: flex; justify-content: space-between; gap: 16px; padding: 13px 16px; border-bottom: 1px solid var(--color-ink); font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+    .type-body { padding: clamp(24px, 4vw, 52px); }
+    .type-body h2 { margin: 0 0 18px; max-width: 520px; font: 700 clamp(32px, 4vw, 55px)/0.98 Georgia, serif; letter-spacing: -0.04em; }
+    .type-body p { max-width: 56ch; margin: 0 0 22px; color: var(--color-muted); }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .button { min-height: 44px; border: 2px solid var(--color-ink); padding: 10px 15px; color: var(--color-ink); font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; }
+    .button-primary { background: var(--color-accent); }
+    .button-support { background: var(--color-support); }
+    .button-plain { background: transparent; }
+    .chart-wrap { padding: 22px 22px 14px; background: var(--color-ground); }
+    .chart-title { margin: 0; font: 700 28px/1 Georgia, serif; }
+    .chart-sub { margin: 6px 0 20px; color: var(--color-muted); font-size: 13px; }
+    .chart { display: block; width: 100%; height: auto; overflow: visible; }
+    .gridline { fill: none; stroke: var(--color-surface); stroke-width: 1; }
+    .axis { fill: none; stroke: var(--color-ink); stroke-width: 1.5; }
+    .series-a, .series-b { fill: none; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+    .series-a { stroke: var(--color-accent); }
+    .series-b { stroke: var(--color-support); stroke-dasharray: 14 10; }
+    .dot-a { fill: var(--color-accent); stroke: var(--color-ink); stroke-width: 2; }
+    .dot-b { fill: var(--color-support); stroke: var(--color-ink); stroke-width: 2; }
+    .chart text { fill: var(--color-muted); font: 700 13px Arial, sans-serif; }
+    .chart .direct-label { fill: var(--color-ink); font-size: 14px; }
+    .legend { display: flex; gap: 22px; flex-wrap: wrap; padding: 15px 0 0; border-top: 1px solid var(--color-surface); }
+    .legend-item { display: flex; align-items: center; gap: 9px; font-size: 12px; font-weight: 700; }
+    .key { width: 34px; height: 4px; background: var(--color-accent); }
+    .key-dashed { height: 0; background: none; border-top: 4px dashed var(--color-support); }
+    .closing { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); margin-top: 24px; border: 2px solid var(--color-ink); }
+    .closing > div { padding: 22px; }
+    .closing .left { background: var(--color-surface); }
+    .closing .right { background: var(--color-ground); border-left: 1px solid var(--color-ink); }
+    .closing h3 { margin: 0 0 10px; font: 700 22px/1.1 Georgia, serif; }
+    .closing p { margin: 0; color: var(--color-muted); max-width: 52ch; }
+    footer { display: flex; justify-content: space-between; gap: 24px; padding-top: 24px; color: var(--color-muted); font-size: 12px; }
+    footer p { margin: 0; max-width: 66ch; }
+    @media (max-width: 820px) {
+      .sheet { width: min(100% - 24px, 680px); padding-top: 18px; }
+      .masthead { grid-template-columns: 82px 1fr; gap: 14px; }
+      .index { font-size: 34px; }
+      .lede-grid, .specimen-grid { grid-template-columns: 1fr; gap: 20px; }
+      .closing { grid-template-columns: 1fr; }
+      .lede-grid { padding: 28px 0; }
+      .closing .right { border-left: 0; border-top: 1px solid var(--color-ink); }
+      .note { max-width: 50ch; }
+      .swatches { grid-template-columns: repeat(3, 1fr); }
+      .swatch { min-height: 118px; border-bottom: 1px solid var(--color-ink); }
+      .swatch:nth-child(3) { border-right: 0; }
+      .swatch:nth-child(n+4) { border-bottom: 0; }
+      footer { flex-direction: column; }
+    }
+    @media (max-width: 430px) {
+      h1 { font-size: 37px; }
+      .masthead { align-items: start; }
+      .swatches { grid-template-columns: repeat(2, 1fr); }
+      .swatch { min-height: 104px; border-right: 1px solid var(--color-ink); border-bottom: 1px solid var(--color-ink); }
+      .swatch:nth-child(2n) { border-right: 0; }
+      .swatch:nth-child(3) { border-right: 1px solid var(--color-ink); }
+      .swatch:nth-child(-n+4) { border-bottom: 1px solid var(--color-ink); }
+      .swatch:nth-child(n+5) { border-bottom: 0; }
+      .type-body, .chart-wrap { padding: 20px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="fault">STIMULUS FAULT — token query invalid. Do not judge this card.</div>
+  <main class="sheet">
+    <header class="masthead">
+      <p class="index">01</p>
+      <div>
+        <p class="eyebrow">Operating rhythm · specimen sheet</p>
+        <h1>A living field with a clear signal.</h1>
+      </div>
+    </header>
+
+    <section class="lede-grid">
+      <p class="lede">The field sets the atmosphere. Dark ink carries the argument. Two signals enter only when something must move.</p>
+      <p class="note">Secondary text sits here at normal reading size, on the paper rather than on a panel, where it has to hold its own weight.</p>
+    </section>
+
+    <section class="swatches" aria-label="Six roles">
+      <div class="swatch ground"><small>Ground</small></div>
+      <div class="swatch surface"><small>Surface</small></div>
+      <div class="swatch ink"><small>Ink</small></div>
+      <div class="swatch muted"><small>Muted</small></div>
+      <div class="swatch accent"><small>Accent</small></div>
+      <div class="swatch support"><small>Support</small></div>
+    </section>
+
+    <section class="specimen-grid">
+      <article class="panel">
+        <div class="panel-head"><span>Editorial</span><span>Ink / surface</span></div>
+        <div class="type-body">
+          <h2>Work should fit the people doing it.</h2>
+          <p>Build a clearer operating rhythm without turning the team into a dashboard. Muted text stays at normal reading size on this surface, which is where it usually fails.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#end">Start with evidence</a>
+            <a class="button button-support" href="#end">Open the model</a>
+            <a class="button button-plain" href="#end">Read method</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-head"><span>Data</span><span>Color + shape + label</span></div>
+        <div class="chart-wrap">
+          <h2 class="chart-title">Alignment over six weeks</h2>
+          <p class="chart-sub">Direct labels and stroke patterns survive without color.</p>
+          <svg class="chart" viewBox="0 0 620 360" role="img" aria-labelledby="chart-title chart-desc">
+            <title id="chart-title">Planned and observed alignment over six weeks</title>
+            <desc id="chart-desc">Observed is a solid line. Planned is a dashed line. Each line is also directly labeled.</desc>
+            <path class="gridline" d="M50 60H590M50 130H590M50 200H590M50 270H590" />
+            <path class="axis" d="M50 36V300H590" />
+            <path class="series-b" d="M55 250C130 223 160 207 230 181S350 126 410 111S520 79 580 62" />
+            <path class="series-a" d="M55 270C115 267 172 235 230 226S343 170 410 156S508 108 580 90" />
+            <circle class="dot-b" cx="580" cy="62" r="6" />
+            <circle class="dot-a" cx="580" cy="90" r="6" />
+            <text class="direct-label" x="434" y="84">Planned · dashed</text>
+            <text class="direct-label" x="430" y="181">Observed · solid</text>
+            <text x="50" y="325">W1</text><text x="155" y="325">W2</text><text x="260" y="325">W3</text><text x="365" y="325">W4</text><text x="470" y="325">W5</text><text x="570" y="325">W6</text>
+          </svg>
+          <div class="legend" aria-label="Chart legend">
+            <span class="legend-item"><i class="key" aria-hidden="true"></i>Observed · solid</span>
+            <span class="legend-item"><i class="key key-dashed" aria-hidden="true"></i>Planned · dashed</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="closing" id="end">
+      <div class="left">
+        <h3>On the panel</h3>
+        <p>The same secondary voice, one step deeper in the stack, where the paper has already been covered once.</p>
+      </div>
+      <div class="right">
+        <h3>On the paper</h3>
+        <p>And the same voice again out in the open, so the two backgrounds can be compared without moving your eyes very far.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>A specimen sheet exists to be looked at, not to be believed.</p>
+      <p>Specimen</p>
+    </footer>
+  </main>
+  <script>
+    (function () {
+      var roles = { g: 'ground', s: 'surface', i: 'ink', m: 'muted', a: 'accent', p: 'support' };
+      var query = new URLSearchParams(window.location.search);
+      var valid = true;
+      Object.keys(roles).forEach(function (key) {
+        var raw = (query.get(key) || '').replace(/^#/, '');
+        if (!/^[0-9a-fA-F]{6}$/.test(raw)) { valid = false; return; }
+        document.documentElement.style.setProperty('--color-' + roles[key], '#' + raw.toLowerCase());
+      });
+      document.body.setAttribute('data-invalid', String(!valid));
+    })();
+  </script>
+</body>
+</html>

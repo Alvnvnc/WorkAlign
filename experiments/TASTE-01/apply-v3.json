@@ -1,0 +1,370 @@
+{
+ "_note": "Penerapan G6 v3 ke seluruh artefak terukur. Ambang dibaca dari gate-g6-v3.json, tidak disalin.",
+ "gerbangV3": {
+  "kelayakan": 0.00859,
+  "derau": 0.1887,
+  "titikKerja": 0.06
+ },
+ "total": 91,
+ "lolosV2": 51,
+ "lolosV3": 77,
+ "berubah": [
+  {
+   "artefak": "BT1",
+   "exp": "UNPIN-03",
+   "density": 0.06853,
+   "gini": 0.5532,
+   "persistence": 0.9554,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "CC3",
+   "exp": "WHY-01",
+   "density": 0.07327,
+   "gini": 0.5087,
+   "persistence": 0.8726,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "CC4",
+   "exp": "WHY-01",
+   "density": 0.07582,
+   "gini": 0.5492,
+   "persistence": 0.8584,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "CC5",
+   "exp": "WHY-01",
+   "density": 0.06781,
+   "gini": 0.5368,
+   "persistence": 0.943,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "CW4",
+   "exp": "WHY-01",
+   "density": 0.06756,
+   "gini": 0.5784,
+   "persistence": 0.9402,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "FR5",
+   "exp": "CORPUS-H01",
+   "density": 0.06135,
+   "gini": 0.6363,
+   "persistence": 0.9374,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "FT2",
+   "exp": "UNPIN-03",
+   "density": 0.07503,
+   "gini": 0.5031,
+   "persistence": 0.9328,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "HC1",
+   "exp": "HARN-01",
+   "density": 0.07154,
+   "gini": 0.5386,
+   "persistence": 0.912,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "HC2",
+   "exp": "HARN-01",
+   "density": 0.06737,
+   "gini": 0.5862,
+   "persistence": 0.3585,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "HC3",
+   "exp": "HARN-01",
+   "density": 0.06307,
+   "gini": 0.6037,
+   "persistence": 0.9092,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "HC4",
+   "exp": "HARN-01",
+   "density": 0.07471,
+   "gini": 0.5238,
+   "persistence": 0.9166,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "HC5",
+   "exp": "HARN-01",
+   "density": 0.0688,
+   "gini": 0.4976,
+   "persistence": 0.9322,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "N1",
+   "exp": "CORPUS-H01",
+   "density": 0.07109,
+   "gini": 0.6414,
+   "persistence": 0.8671,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "N3",
+   "exp": "CORPUS-H01",
+   "density": 0.07816,
+   "gini": 0.5956,
+   "persistence": 0.1306,
+   "v2": false,
+   "v3": true,
+   "sebab": "penjaga v2"
+  },
+  {
+   "artefak": "N4",
+   "exp": "CORPUS-H01",
+   "density": 0.0654,
+   "gini": 0.6579,
+   "persistence": 0.8862,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "RC1",
+   "exp": "DETAIL-01",
+   "density": 0.06389,
+   "gini": 0.5602,
+   "persistence": 0.7124,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "RC2",
+   "exp": "DETAIL-01",
+   "density": 0.06163,
+   "gini": 0.5777,
+   "persistence": 0.7959,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "RE1",
+   "exp": "DETAIL-03",
+   "density": 0.07349,
+   "gini": 0.5269,
+   "persistence": 0.9245,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "RE2",
+   "exp": "DETAIL-03",
+   "density": 0.06439,
+   "gini": 0.5499,
+   "persistence": 0.8895,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "RF2",
+   "exp": "DETAIL-04",
+   "density": 0.06634,
+   "gini": 0.5463,
+   "persistence": 0.8467,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "RT1",
+   "exp": "DETAIL-02",
+   "density": 0.06075,
+   "gini": 0.6118,
+   "persistence": 0.7153,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "RT2",
+   "exp": "DETAIL-02",
+   "density": 0.06571,
+   "gini": 0.5515,
+   "persistence": 0.851,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "RT3",
+   "exp": "DETAIL-02",
+   "density": 0.06071,
+   "gini": 0.6367,
+   "persistence": 0.9281,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "S1",
+   "exp": "DETAIL-01",
+   "density": 0.06475,
+   "gini": 0.6342,
+   "persistence": 0.8037,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "X1",
+   "exp": "DETAIL-01",
+   "density": 0.06005,
+   "gini": 0.6552,
+   "persistence": 0.2689,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  },
+  {
+   "artefak": "X3",
+   "exp": "DETAIL-01",
+   "density": 0.06141,
+   "gini": 0.6519,
+   "persistence": 0.6891,
+   "v2": false,
+   "v3": true,
+   "sebab": "lantai v2 lebih tinggi"
+  }
+ ],
+ "perLengan": {
+  "A": {
+   "n": 5,
+   "v2": 5,
+   "v3": 5
+  },
+  "B": {
+   "n": 5,
+   "v2": 5,
+   "v3": 5
+  },
+  "BR": {
+   "n": 5,
+   "v2": 4,
+   "v3": 4
+  },
+  "BT": {
+   "n": 5,
+   "v2": 4,
+   "v3": 5
+  },
+  "CC": {
+   "n": 5,
+   "v2": 2,
+   "v3": 5
+  },
+  "CW": {
+   "n": 5,
+   "v2": 4,
+   "v3": 5
+  },
+  "FR": {
+   "n": 5,
+   "v2": 4,
+   "v3": 5
+  },
+  "FT": {
+   "n": 5,
+   "v2": 4,
+   "v3": 5
+  },
+  "HC": {
+   "n": 5,
+   "v2": 0,
+   "v3": 5
+  },
+  "HN": {
+   "n": 5,
+   "v2": 5,
+   "v3": 5
+  },
+  "N": {
+   "n": 5,
+   "v2": 2,
+   "v3": 5
+  },
+  "R": {
+   "n": 5,
+   "v2": 0,
+   "v3": 0
+  },
+  "RC": {
+   "n": 5,
+   "v2": 0,
+   "v3": 2
+  },
+  "RD": {
+   "n": 5,
+   "v2": 5,
+   "v3": 5
+  },
+  "RE": {
+   "n": 5,
+   "v2": 3,
+   "v3": 5
+  },
+  "RF": {
+   "n": 5,
+   "v2": 4,
+   "v3": 5
+  },
+  "RT": {
+   "n": 5,
+   "v2": 0,
+   "v3": 3
+  },
+  "S": {
+   "n": 3,
+   "v2": 0,
+   "v3": 1
+  },
+  "X": {
+   "n": 3,
+   "v2": 0,
+   "v3": 2
+  }
+ }
+}

@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 720
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderRadius": "0px",
+      "border": "0px solid rgb(229, 231, 235)",
+      "textAlign": "start"
+    },
+    "text": "New Workalign 2.0 is here Turn scattered work into clear momentum Workalign brings your tasks, docs, and decisions into "
+  },
+  "container": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 720
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px solid rgb(229, 231, 235)",
+      "textAlign": "center"
+    },
+    "text": "New Workalign 2.0 is here Turn scattered work into clear momentum Workalign brings your tasks, docs, and decisions into "
+  },
+  "eyebrow": {
+    "box": {
+      "x": 613,
+      "y": 162,
+      "width": 213,
+      "height": 34
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderRadius": "9999px",
+      "border": "1px solid rgb(226, 232, 240)",
+      "textAlign": "center"
+    },
+    "text": "New Workalign 2.0 is here"
+  },
+  "heading": {
+    "box": {
+      "x": 367,
+      "y": 220,
+      "width": 707,
+      "height": 136
+    },
+    "styles": {
+      "fontSize": "68px",
+      "fontWeight": "700",
+      "lineHeight": "68px",
+      "color": "rgb(15, 23, 42)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px solid rgb(229, 231, 235)",
+      "textAlign": "center"
+    },
+    "text": "Turn scattered work into clear momentum"
+  },
+  "description": {
+    "box": {
+      "x": 417,
+      "y": 376,
+      "width": 606,
+      "height": 56
+    },
+    "styles": {
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "28px",
+      "color": "rgb(100, 116, 139)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px solid rgb(229, 231, 235)",
+      "textAlign": "center"
+    },
+    "text": "Workalign brings your tasks, docs, and decisions into one place, so your team always knows exactly what matters next."
+  },
+  "button-group": {
+    "box": {
+      "x": 586,
+      "y": 464,
+      "width": 268,
+      "height": 48
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "color": "rgb(0, 0, 0)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px solid rgb(229, 231, 235)",
+      "textAlign": "center"
+    },
+    "text": "Start free View demo"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 586,
+      "y": 464,
+      "width": 120,
+      "height": 48
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "lineHeight": "24px",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgb(15, 23, 42)",
+      "borderRadius": "8px",
+      "border": "0px solid rgb(229, 231, 235)",
+      "textAlign": "center"
+    },
+    "text": "Start free"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 720,
+      "y": 464,
+      "width": 134,
+      "height": 48
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "lineHeight": "24px",
+      "color": "rgb(15, 23, 42)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderRadius": "8px",
+      "border": "1px solid rgb(226, 232, 240)",
+      "textAlign": "center"
+    },
+    "text": "View demo"
+  },
+  "metadata": {
+    "box": {
+      "x": 573,
+      "y": 536,
+      "width": 294,
+      "height": 23
+    },
+    "styles": {
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "lineHeight": "22.5px",
+      "color": "rgb(148, 163, 184)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px solid rgb(229, 231, 235)",
+      "textAlign": "center"
+    },
+    "text": "No credit card required · Setup in minutes"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

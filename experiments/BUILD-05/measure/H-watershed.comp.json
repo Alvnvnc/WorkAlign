@@ -1,0 +1,97 @@
+{
+  "label": "H-watershed",
+  "source": "https://watershed.com",
+  "boxes": {
+    "total": 50,
+    "text": 20,
+    "visual": 30
+  },
+  "frame": {
+    "left": 21,
+    "right": 1440,
+    "top": 14,
+    "bottom": 900,
+    "widthShare": 0.9854,
+    "heightShare": 0.9844,
+    "marginLeft": 21,
+    "marginRight": 0,
+    "gapAbove": 14,
+    "gapBelow": 0,
+    "verticalBias": 0.0156,
+    "sidedness": 0.0146
+  },
+  "frameCore": {
+    "left": 132,
+    "right": 1296,
+    "top": 54,
+    "bottom": 900,
+    "widthShare": 0.8084,
+    "marginLeft": 132,
+    "marginRight": 144
+  },
+  "halves": {
+    "rightAreaShare": 0.5143,
+    "rightBoxShare": 0.34,
+    "rightAreaShareVisual": 0.2502
+  },
+  "frameInk": {
+    "left": 120,
+    "right": 1320,
+    "widthShare": 0.8333,
+    "heightShare": 0.8222,
+    "marginLeft": 120,
+    "marginRight": 120
+  },
+  "frameVisual": {
+    "left": 52,
+    "right": 1296,
+    "widthShare": 0.8639,
+    "heightShare": 0.9844,
+    "marginLeft": 52,
+    "marginRight": 144
+  },
+  "rows": {
+    "count": 4,
+    "gaps": [
+      24,
+      144
+    ]
+  },
+  "columns": {
+    "count": 1,
+    "gutters": [],
+    "list": [
+      {
+        "xStart": 21,
+        "xEnd": 1440,
+        "widthShare": 0.9854,
+        "boxes": 50,
+        "textBoxes": 20,
+        "areaShare": 1
+      }
+    ]
+  },
+  "alignment": {
+    "dominantLeft": 144,
+    "sharedLeftEdge": 0.18
+  },
+  "textBand": {
+    "widestTextBox": 850,
+    "bodyMaxWidth": 672,
+    "headingMaxWidth": 850
+  },
+  "visualMass": {
+    "areaShare": 0.7584,
+    "largest": 0.144
+  },
+  "excluded": {
+    "backdropBoxes": 1,
+    "fullWidthBands": 2,
+    "contentAtoms": 50
+  },
+  "backdrop": {
+    "count": 1,
+    "largestViewportShare": 0.7978,
+    "fullBleed": false
+  }
+}

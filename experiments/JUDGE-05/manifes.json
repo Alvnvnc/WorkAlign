@@ -1,0 +1,222 @@
+{
+ "_apa": "manifes perbandingan JUDGE-05 \u2014 TANPA pemetaan kode ke lengan",
+ "jumlah": 24,
+ "banding": [
+  {
+   "id": "s1-01",
+   "sesi": 1,
+   "n": 1,
+   "A": "s1-1A",
+   "B": "s1-1B",
+   "kodeA": "1A",
+   "kodeB": "1B"
+  },
+  {
+   "id": "s1-02",
+   "sesi": 1,
+   "n": 2,
+   "A": "s1-2A",
+   "B": "s1-2B",
+   "kodeA": "2A",
+   "kodeB": "2B"
+  },
+  {
+   "id": "s1-03",
+   "sesi": 1,
+   "n": 3,
+   "A": "s1-3A",
+   "B": "s1-3B",
+   "kodeA": "3A",
+   "kodeB": "3B"
+  },
+  {
+   "id": "s1-04",
+   "sesi": 1,
+   "n": 4,
+   "A": "s1-4A",
+   "B": "s1-4B",
+   "kodeA": "4A",
+   "kodeB": "4B"
+  },
+  {
+   "id": "s1-05",
+   "sesi": 1,
+   "n": 5,
+   "A": "s1-5A",
+   "B": "s1-5B",
+   "kodeA": "5A",
+   "kodeB": "5B"
+  },
+  {
+   "id": "s1-06",
+   "sesi": 1,
+   "n": 6,
+   "A": "s1-6A",
+   "B": "s1-6B",
+   "kodeA": "6A",
+   "kodeB": "6B"
+  },
+  {
+   "id": "s1-07",
+   "sesi": 1,
+   "n": 7,
+   "A": "s1-7A",
+   "B": "s1-7B",
+   "kodeA": "7A",
+   "kodeB": "7B"
+  },
+  {
+   "id": "s1-08",
+   "sesi": 1,
+   "n": 8,
+   "A": "s1-8A",
+   "B": "s1-8B",
+   "kodeA": "8A",
+   "kodeB": "8B"
+  },
+  {
+   "id": "s1-09",
+   "sesi": 1,
+   "n": 9,
+   "A": "s1-9A",
+   "B": "s1-9B",
+   "kodeA": "9A",
+   "kodeB": "9B"
+  },
+  {
+   "id": "s1-10",
+   "sesi": 1,
+   "n": 10,
+   "A": "s1-10A",
+   "B": "s1-10B",
+   "kodeA": "10A",
+   "kodeB": "10B"
+  },
+  {
+   "id": "s1-11",
+   "sesi": 1,
+   "n": 11,
+   "A": "s1-11A",
+   "B": "s1-11B",
+   "kodeA": "11A",
+   "kodeB": "11B"
+  },
+  {
+   "id": "s1-12",
+   "sesi": 1,
+   "n": 12,
+   "A": "s1-12A",
+   "B": "s1-12B",
+   "kodeA": "12A",
+   "kodeB": "12B"
+  },
+  {
+   "id": "s2-01",
+   "sesi": 2,
+   "n": 1,
+   "A": "s2-1A",
+   "B": "s2-1B",
+   "kodeA": "1A",
+   "kodeB": "1B"
+  },
+  {
+   "id": "s2-02",
+   "sesi": 2,
+   "n": 2,
+   "A": "s2-2A",
+   "B": "s2-2B",
+   "kodeA": "2A",
+   "kodeB": "2B"
+  },
+  {
+   "id": "s2-03",
+   "sesi": 2,
+   "n": 3,
+   "A": "s2-3A",
+   "B": "s2-3B",
+   "kodeA": "3A",
+   "kodeB": "3B"
+  },
+  {
+   "id": "s2-04",
+   "sesi": 2,
+   "n": 4,
+   "A": "s2-4A",
+   "B": "s2-4B",
+   "kodeA": "4A",
+   "kodeB": "4B"
+  },
+  {
+   "id": "s2-05",
+   "sesi": 2,
+   "n": 5,
+   "A": "s2-5A",
+   "B": "s2-5B",
+   "kodeA": "5A",
+   "kodeB": "5B"
+  },
+  {
+   "id": "s2-06",
+   "sesi": 2,
+   "n": 6,
+   "A": "s2-6A",
+   "B": "s2-6B",
+   "kodeA": "6A",
+   "kodeB": "6B"
+  },
+  {
+   "id": "s2-07",
+   "sesi": 2,
+   "n": 7,
+   "A": "s2-7A",
+   "B": "s2-7B",
+   "kodeA": "7A",
+   "kodeB": "7B"
+  },
+  {
+   "id": "s2-08",
+   "sesi": 2,
+   "n": 8,
+   "A": "s2-8A",
+   "B": "s2-8B",
+   "kodeA": "8A",
+   "kodeB": "8B"
+  },
+  {
+   "id": "s2-09",
+   "sesi": 2,
+   "n": 9,
+   "A": "s2-9A",
+   "B": "s2-9B",
+   "kodeA": "9A",
+   "kodeB": "9B"
+  },
+  {
+   "id": "s2-10",
+   "sesi": 2,
+   "n": 10,
+   "A": "s2-10A",
+   "B": "s2-10B",
+   "kodeA": "10A",
+   "kodeB": "10B"
+  },
+  {
+   "id": "s2-11",
+   "sesi": 2,
+   "n": 11,
+   "A": "s2-11A",
+   "B": "s2-11B",
+   "kodeA": "11A",
+   "kodeB": "11B"
+  },
+  {
+   "id": "s2-12",
+   "sesi": 2,
+   "n": 12,
+   "A": "s2-12A",
+   "B": "s2-12B",
+   "kodeA": "12A",
+   "kodeB": "12B"
+  }
+ ]
+}

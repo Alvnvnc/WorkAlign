@@ -1,0 +1,42 @@
+{
+ "_apa": "kuitansi manipulasi BAHASA-01",
+ "_protocol_sha256": "86fda9f763fe710cf2d75953f8a9af79ac7cc2185d44ef0f92dd62658d536a13",
+ "_briefs_sha256": "1115b29a6492bc0a7701e3890e05f5dd535f12c96eab2a5c46327fb50dacdfbf",
+ "per_brief": {
+  "M": {
+   "S_lolos_cek_bahasa": true,
+   "K_gagal_cek_bahasa": true,
+   "copy_multiset_identik": true,
+   "aria_identik": true,
+   "sha256": {
+    "K": "fa03e717e0546bbd702b64d825e9ea622c46e2a3fa54c677d4394a485abd639f",
+    "S": "4071ed6712ffd66b8e86623186ecac90594401fed702f4b11f1ca76097b6d7cf"
+   },
+   "lulus": true
+  },
+  "B": {
+   "S_lolos_cek_bahasa": true,
+   "K_gagal_cek_bahasa": true,
+   "copy_multiset_identik": true,
+   "aria_identik": true,
+   "sha256": {
+    "K": "0a4cf259b6aaad8a040d2fa884665f81669ff080bacbe9ad8fa373ea4606cb74",
+    "S": "ecc34472d88ece65bcf76b5668e26ac6609c58008a1aae4b56e1bffa5a82c6ee"
+   },
+   "lulus": true
+  },
+  "W": {
+   "S_lolos_cek_bahasa": true,
+   "K_gagal_cek_bahasa": true,
+   "copy_multiset_identik": true,
+   "aria_identik": true,
+   "sha256": {
+    "K": "00bc8bc25a84c673688effdb92a2c0f7a5fa889aa88ab9b8e8ac4b1458972cd7",
+    "S": "192c355076ed4ccb81fe4238c03546be7d74b488a3d51654c6a514050e56839d"
+   },
+   "lulus": true
+  }
+ },
+ "lulus_semua": true,
+ "_catatan": "Lulus berarti manipulasi mendarat sesuai praregistrasi §3. Ia tidak menyatakan apa pun tentang mutu."
+}

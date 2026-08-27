@@ -1,0 +1,40 @@
+/* Generated THEME-TYPE-03 treatment. The soil horizon remains domain material. */
+:root {
+  --tt-ground: #eff5df;
+  --tt-surface: #d6dac4;
+  --tt-ink: #020202;
+  --tt-muted: #536253;
+  --tt-accent: #298c01;
+  --tt-support: #c265b0;
+  --paper: var(--tt-ground);
+  --card: var(--tt-surface);
+  --ink: var(--tt-ink);
+  --ink-2: var(--tt-muted);
+  --ink-3: var(--tt-muted);
+  --line: var(--tt-muted);
+  --green: var(--tt-accent);
+  --green-deep: var(--tt-accent);
+  --blue: var(--tt-support);
+  --accent: var(--tt-support);
+}
+body { font-family: "Adwaita Sans", sans-serif; }
+.mark, h1, .stat .n, h2, .col .no, .reg-row { font-family: "C059", serif; }
+.chart-unit, .legend, .chart-foot, .micro, .scenario-note { font-family: "JetBrains Mono", monospace; }
+section.method { background: var(--tt-surface); }
+.chart-card { box-shadow: 0 1px 0 rgba(2,2,2,.06), 0 12px 32px -18px rgba(2,2,2,.22); }
+.chart-card svg { background: var(--tt-ground); }
+.legend > span:first-child .chip { background: var(--tt-accent) !important; }
+.legend > span:last-child .chip { background: var(--tt-support) !important; }
+.chart-card svg > g:first-of-type { stroke: var(--tt-muted); opacity: .34; }
+.chart-card svg > g:nth-of-type(2),
+.chart-card svg > g:nth-of-type(3),
+.chart-card svg > g:nth-of-type(5) { fill: var(--tt-muted); }
+#ci-band { fill: var(--tt-accent); }
+#baseline-line { stroke: var(--tt-support); }
+#project-line { stroke: var(--tt-accent); }
+#round-1, #round-2, #round-3 { fill: var(--tt-accent); stroke: var(--tt-surface); }
+#delta-line { stroke: var(--tt-support); }
+.chart-card svg > g:last-of-type rect { fill: var(--tt-ink); }
+.chart-card svg > g:last-of-type text:first-of-type { fill: var(--tt-ground); }
+.chart-card svg > g:last-of-type text:last-of-type { fill: var(--tt-surface); }
+footer .mark span { color: var(--tt-accent) !important; }

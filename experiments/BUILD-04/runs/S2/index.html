@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  :root{
+    --ground: rgb(243, 240, 233);
+    --ink:    rgb(28, 35, 30);
+    --muted:  rgb(106, 112, 102);
+    --accent: rgb(176, 74, 30);
+
+    --font-display: Georgia, "Times New Roman", serif;
+    --font-body: "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+    --s6: 6px; --s12: 12px; --s18: 18px; --s24: 24px;
+    --s30: 30px; --s42: 42px; --s54: 54px; --s78: 78px;
+
+    --r-sm: 5px; --r-pill: 999px;
+  }
+
+  *{ box-sizing: border-box; }
+  html, body{ margin:0; padding:0; }
+  body{
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a, button{ font-family: inherit; }
+
+  /* ---------- section / container ---------- */
+
+  section[data-el="section"]{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 900px;
+    width: 100%;
+    padding: var(--s54) var(--s78);
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  /* subtle texture — grain, sits at the base z-level, never over text */
+  section[data-el="section"]::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    opacity: 0.5;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84'%3E%3Ccircle cx='2' cy='2' r='1' fill='%231c231e' fill-opacity='0.05'/%3E%3Ccircle cx='42' cy='24' r='1' fill='%231c231e' fill-opacity='0.05'/%3E%3Ccircle cx='20' cy='52' r='1' fill='%231c231e' fill-opacity='0.05'/%3E%3Ccircle cx='64' cy='66' r='1' fill='%231c231e' fill-opacity='0.05'/%3E%3C/svg%3E");
+  }
+
+  div[data-el="container"]{
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1284px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--s54);
+  }
+
+  /* ---------- hero row: text column + visual panel ---------- */
+
+  .hero-row{
+    display: flex;
+    align-items: center;
+    gap: var(--s54);
+    width: 100%;
+  }
+
+  .text-column{
+    flex: 0 1 570px;
+    max-width: 570px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .brandmark{
+    display: flex;
+    align-items: center;
+    gap: var(--s12);
+    margin: 0 0 var(--s30) 0;
+  }
+  .brandmark span{
+    font-size: 17px;
+    letter-spacing: 0;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  [data-el="eyebrow"]{
+    display: flex;
+    align-items: center;
+    gap: var(--s12);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+    margin: 0 0 var(--s18) 0;
+  }
+
+  [data-el="heading"]{
+    font-family: var(--font-display);
+    font-size: 52px;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    color: var(--ink);
+    margin: 0 0 var(--s24) 0;
+    font-weight: 400;
+  }
+
+  [data-el="description"]{
+    font-family: var(--font-body);
+    font-size: 17px;
+    letter-spacing: 0;
+    line-height: 1.55;
+    color: var(--muted);
+    max-width: 420px;
+    margin: 0 0 var(--s42) 0;
+  }
+
+  [data-el="button-group"]{
+    display: flex;
+    align-items: center;
+    gap: var(--s24);
+  }
+
+  [data-el="primary-cta"]{
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s12);
+    font-size: 17px;
+    letter-spacing: 0;
+    color: var(--ground);
+    background: var(--accent);
+    border: none;
+    border-radius: var(--r-pill);
+    padding: var(--s18) var(--s30);
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(28, 35, 30, 0.18);
+  }
+  [data-el="primary-cta"] svg{ flex: none; }
+
+  [data-el="secondary-cta"]{
+    display: inline-flex;
+    align-items: center;
+    font-size: 17px;
+    letter-spacing: 0;
+    color: var(--ink);
+    text-decoration: none;
+    padding: var(--s18) 0;
+    border-bottom: 1px solid rgba(28, 35, 30, 0.35);
+  }
+
+  /* ---------- visual panel ---------- */
+
+  .visual-panel{
+    position: relative;
+    flex: 1 1 auto;
+    min-width: 348px;
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(180deg, rgba(243,240,233,0.9) 0%, rgba(196, 184, 158, 0.42) 100%);
+    border: 1px solid rgba(28, 35, 30, 0.10);
+    border-radius: var(--r-sm);
+    padding: var(--s42) var(--s30) var(--s30);
+    box-shadow: 0 6px 8px rgba(28, 35, 30, 0.10);
+    overflow: visible;
+  }
+
+  .panel-caption{
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 var(--s18) 0;
+  }
+
+  .panel-diagram{
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* floating card — the one deliberate overlap, absolutely positioned by design */
+  .floating-card{
+    position: absolute;
+    left: calc(var(--s42) * -1);
+    bottom: calc(var(--s30) * -1);
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: var(--s12);
+    background: rgba(243, 240, 233, 0.92);
+    border: 1px solid rgba(28, 35, 30, 0.12);
+    border-radius: var(--r-sm);
+    padding: var(--s12) var(--s18);
+    box-shadow: 0 4px 8px rgba(28, 35, 30, 0.16);
+  }
+  .floating-card .fc-text{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .floating-card .fc-label{
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .floating-card .fc-value{
+    font-family: var(--font-display);
+    font-size: 26px;
+    letter-spacing: -0.015em;
+    color: var(--accent);
+  }
+
+  /* ---------- metadata row ---------- */
+
+  [data-el="metadata"]{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    padding-top: var(--s42);
+    border-top: 1px solid rgba(28, 35, 30, 0.14);
+    gap: var(--s54);
+  }
+
+  .stat{
+    display: flex;
+    flex-direction: column;
+    gap: var(--s6);
+    flex: 1 1 180px;
+  }
+  .stat-value{
+    font-family: var(--font-display);
+    font-size: 26px;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+  .stat-label{
+    display: flex;
+    align-items: center;
+    gap: var(--s6);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .stat-label svg{ flex: none; }
+</style>
+</head>
+<body>
+
+<section data-el="section">
+  <div data-el="container">
+
+    <div class="hero-row">
+
+      <div class="text-column">
+
+        <div class="brandmark">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M11 1C6 4 4 8.5 4 12.5C4 16.6 7.1 20 11 20C14.9 20 18 16.6 18 12.5C18 8.5 16 4 11 1Z" fill="rgb(176,74,30)" fill-opacity="0.16" stroke="rgb(176,74,30)" stroke-width="1.4"/>
+            <path d="M11 20V9" stroke="rgb(28,35,30)" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M11 13L7.5 10.5" stroke="rgb(28,35,30)" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M11 16L14.5 13.5" stroke="rgb(28,35,30)" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+          <span>RIMBUN</span>
+        </div>
+
+        <p data-el="eyebrow">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="7" cy="7" r="6" stroke="rgb(176,74,30)" stroke-width="1.3"/>
+            <circle cx="7" cy="7" r="2" fill="rgb(176,74,30)"/>
+          </svg>
+          Pemantauan karbon tanah
+        </p>
+
+        <h1 data-el="heading">Tanah kebun rakyat menyimpan karbon. Kami mengukurnya.</h1>
+
+        <p data-el="description">Rimbun memasang titik pantau di petak kebun sawit dan karet rakyat, mengambil sampel inti tanah, lalu memverifikasi tiap angka karbon di laboratorium sebelum diterbitkan.</p>
+
+        <div data-el="button-group">
+          <a data-el="primary-cta" href="#survei">
+            Jadwalkan survei kebun
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M3 8H13" stroke="rgb(243,240,233)" stroke-width="1.6" stroke-linecap="round"/>
+              <path d="M9 4L13 8L9 12" stroke="rgb(243,240,233)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a data-el="secondary-cta" href="#laporan">Lihat contoh laporan</a>
+        </div>
+
+      </div>
+
+      <div class="visual-panel">
+        <p class="panel-caption">Profil inti tanah — petak A-114</p>
+
+        <svg class="panel-diagram" viewBox="0 0 320 380" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram profil karbon inti tanah menurut kedalaman">
+          <!-- soil horizon bands -->
+          <rect x="56" y="16" width="248" height="108" fill="rgb(28,35,30)" fill-opacity="0.10"/>
+          <rect x="56" y="124" width="248" height="108" fill="rgb(28,35,30)" fill-opacity="0.06"/>
+          <rect x="56" y="232" width="248" height="108" fill="rgb(28,35,30)" fill-opacity="0.035"/>
+
+          <!-- depth axis -->
+          <line x1="56" y1="16" x2="56" y2="340" stroke="rgb(28,35,30)" stroke-opacity="0.4" stroke-width="1"/>
+          <line x1="56" y1="340" x2="304" y2="340" stroke="rgb(28,35,30)" stroke-opacity="0.4" stroke-width="1"/>
+
+          <text x="30" y="20" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="0.08em" fill="rgb(106,112,102)">0</text>
+          <text x="20" y="128" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="0.08em" fill="rgb(106,112,102)">10cm</text>
+          <text x="20" y="236" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="0.08em" fill="rgb(106,112,102)">20cm</text>
+          <text x="20" y="344" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="0.08em" fill="rgb(106,112,102)">30cm</text>
+
+          <!-- carbon concentration curve, plotted against depth -->
+          <path d="M244 24 C 226 60, 214 76, 198 112 C 182 148, 168 168, 150 208 C 132 248, 122 268, 104 308 C 94 328, 88 334, 80 340"
+                stroke="rgb(176,74,30)" stroke-width="2" stroke-linecap="round"/>
+
+          <circle cx="244" cy="24" r="4" fill="rgb(176,74,30)"/>
+          <circle cx="198" cy="112" r="4" fill="rgb(176,74,30)"/>
+          <circle cx="150" cy="208" r="4" fill="rgb(176,74,30)"/>
+          <circle cx="104" cy="308" r="6" fill="rgb(176,74,30)" fill-opacity="0.18" stroke="rgb(176,74,30)" stroke-width="1.6"/>
+          <circle cx="80" cy="340" r="4" fill="rgb(176,74,30)"/>
+
+          <text x="252" y="20" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="-0.015em" fill="rgb(28,35,30)">4,1%</text>
+          <text x="206" y="108" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="-0.015em" fill="rgb(28,35,30)">2,6%</text>
+          <text x="158" y="204" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="-0.015em" fill="rgb(28,35,30)">1,7%</text>
+
+          <text x="150" y="368" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="0.08em" fill="rgb(106,112,102)">karbon organik menurut kedalaman</text>
+        </svg>
+
+        <div class="floating-card">
+          <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="13" cy="13" r="12" stroke="rgb(176,74,30)" stroke-width="1.3" stroke-opacity="0.5"/>
+            <path d="M13 6C10 8 8.5 10.7 8.5 13.2C8.5 15.7 10.5 17.5 13 17.5C15.5 17.5 17.5 15.7 17.5 13.2C17.5 10.7 16 8 13 6Z" fill="rgb(176,74,30)" fill-opacity="0.2" stroke="rgb(176,74,30)" stroke-width="1.2"/>
+          </svg>
+          <div class="fc-text">
+            <span class="fc-label">Petak A-114</span>
+            <span class="fc-value">38,6 tC/ha</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div data-el="metadata">
+      <div class="stat">
+        <span class="stat-value">12.400 ha</span>
+        <span class="stat-label">luas petak dipantau</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">1.860</span>
+        <span class="stat-label">petani mitra terdaftar</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">±0,4 tC/ha</span>
+        <span class="stat-label">presisi pengukuran inti</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">97%</span>
+        <span class="stat-label">
+          <svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="6.5" cy="6.5" r="6" stroke="rgb(106,112,102)" stroke-width="1"/>
+            <path d="M3.8 6.6L5.6 8.4L9.2 4.8" stroke="rgb(106,112,102)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          sampel diverifikasi lab
+        </span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

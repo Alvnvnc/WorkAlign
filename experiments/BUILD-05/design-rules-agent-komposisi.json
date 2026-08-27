@@ -1,0 +1,144 @@
+{
+  "project": "Rimbun — pemantauan karbon tanah untuk perkebunan rakyat",
+  "derivedFrom": [
+    "alethia.earth",
+    "pachama.com",
+    "watershed.com"
+  ],
+  "typeScale": {
+    "ratio": 1.15,
+    "base": 13,
+    "sizes": [
+      {
+        "px": 13,
+        "role": "eyebrow + label metrik",
+        "step": 0
+      },
+      {
+        "px": 17,
+        "role": "body / deskripsi / teks tombol",
+        "step": 2
+      },
+      {
+        "px": 26,
+        "role": "nilai metrik",
+        "step": 5
+      },
+      {
+        "px": 52,
+        "role": "display heading",
+        "step": 10
+      }
+    ],
+    "note": "Langkah boleh dilewati; yang wajib adalah semua ukuran duduk pada SATU tangga rasio 1,15 dari basis 13. Empat ukuran, masing-masing punya tugas."
+  },
+  "tracking": {
+    "rule": "Teks kecil merenggang, teks display merapat.",
+    "byPx": {
+      "13": 0.08,
+      "17": 0,
+      "26": -0.015,
+      "52": -0.035
+    },
+    "unit": "em"
+  },
+  "spacing": {
+    "baseUnit": 6,
+    "why": "Tangga 6 terlihat di alethia (6,12,18,24,30,48,72). Ini keputusan proyek, bukan turunan data.",
+    "ladder": [
+      6,
+      12,
+      18,
+      24,
+      30,
+      42,
+      54,
+      78
+    ],
+    "rule": "setiap margin/padding/gap adalah kelipatan 6."
+  },
+  "colour": {
+    "ground": {
+      "value": "rgb(243, 240, 233)",
+      "why": "kertas hangat, bukan putih murni; menjauh dari alethia yang gelap agar aturan ini milik Rimbun, bukan salinan"
+    },
+    "ink": {
+      "value": "rgb(28, 35, 30)",
+      "why": "ketiga referensi memakai tinta gelap tak-jenuh, bukan hitam murni (alethia rgb(15,31,16) · pachama rgb(8,41,47) · watershed rgb(4,19,48))"
+    },
+    "muted": {
+      "value": "rgb(106, 112, 102)"
+    },
+    "accent": {
+      "value": "rgb(176, 74, 30)",
+      "why": "Warna laterit — tanah itu sendiri.",
+      "maxAreaShare": 0.12
+    }
+  },
+  "measure": {
+    "targetCharsPerLine": [
+      44,
+      50
+    ],
+    "descriptionMaxWidth": 420,
+    "rule": "Deskripsi wajib punya max-width sendiri."
+  },
+  "radius": {
+    "values": [
+      5,
+      999
+    ]
+  },
+  "composition": {
+    "derivedFrom": "pengukuran komposisi hero pada alethia.earth, pachama.com, watershed.com",
+    "why": "Sebuah sistem desain bukan hanya daftar nilai. Ketiga referensi sepakat pada beberapa keputusan susunan, dan keputusan itu ditulis di sini supaya halaman ini mewarisi susunannya, bukan hanya warnanya.",
+    "frame": {
+      "contentWidthShare": {
+        "min": 0.8
+      },
+      "marginMaxPx": 144,
+      "why": "referensi 0,95 · 0,94 · 0,81 lebar; margin terbesar yang terukur watershed 132/144",
+      "rule": "Atom isi (teks, tombol, kartu, ilustrasi) membentang minimal 80% lebar viewport. Margin kiri maupun kanan tidak lebih dari 144px."
+    },
+    "verticalFill": {
+      "contentHeightShare": {
+        "min": 0.9
+      },
+      "why": "referensi 1,00 · 0,97 · 0,98 — hero mengisi tinggi viewport, bukan separuhnya",
+      "rule": "Isi menempati minimal 90% tinggi viewport 900px. Hero yang berhenti di tengah layar adalah pelanggaran."
+    },
+    "halves": {
+      "rightHalfAreaShare": {
+        "min": 0.3
+      },
+      "why": "referensi 0,34 · 0,31 · 0,53 — paruh kanan tidak pernah kosong di satu pun dari tiga situs",
+      "rule": "Minimal 30% luas atom isi berpusat di paruh kanan viewport (x > 720)."
+    },
+    "headingBand": {
+      "maxWidthPx": 760,
+      "why": "referensi 731 · 668 · 850; heading tidak pernah membentang penuh lebar",
+      "rule": "Heading punya max-width sendiri, sekitar 760px — bukan selebar container, dan bukan dipenggal dengan <br>."
+    },
+    "backdrop": {
+      "required": true,
+      "minViewportShare": 0.3,
+      "why": "3 dari 3 referensi memakai backdrop besar (1,00 · 0,34 · 0,80 pangsa viewport)",
+      "rule": "Ada satu bidang latar besar (≥30% viewport) di belakang isi. Harness melarang aset jaringan, jadi backdrop dibuat dari gradien CSS atau SVG inline — bukan gambar eksternal."
+    }
+  },
+  "mechanism": {
+    "rules": [
+      "pemusatan vertikal dihitung (flex), tidak pernah dipaku dengan margin-top",
+      "tidak ada white-space: nowrap pada teks yang bisa membungkus",
+      "tidak ada posisi absolut untuk tata letak",
+      "pemenggalan baris tidak boleh bergantung pada <br> tanpa max-width"
+    ]
+  },
+  "unverifiableFromRender": [
+    "alasan semantik aksen laterit — render hanya menunjukkan warnanya, bukan kenapa",
+    "keadaan hover / focus / disabled",
+    "perilaku gerak dan pemicunya",
+    "hierarki isi: angka mana yang layak jadi bukti kredibilitas",
+    "nada penulisan"
+  ]
+}

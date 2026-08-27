@@ -1,0 +1,27 @@
+{
+ "perLaci": {
+  "KIRIM": {
+   "n": 16,
+   "rata": 73.4
+  },
+  "PERBAIKI": {
+   "n": 12,
+   "rata": 72.3
+  },
+  "BUANG": {
+   "n": 2,
+   "rata": 65.5
+  }
+ },
+ "primer": {
+  "d": 7.92,
+  "lo": -63.45,
+  "hi": 79.28,
+  "df": 1.1,
+  "se": 5.96,
+  "sel": "CI memuat 0"
+ },
+ "sekunder": {
+  "rhoSkorLaci": 0.192
+ }
+}

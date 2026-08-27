@@ -1,0 +1,31 @@
+{
+  "display": {
+    "family": "C059",
+    "stack": "C059, serif",
+    "generic": "serif",
+    "size": 60.48,
+    "widthDeclared": 1382.19,
+    "widthGeneric": 1143.89,
+    "deltaPx": 238.3,
+    "distinct": true,
+    "sample": "Garis air surut. Akar bakau mulai memega"
+  },
+  "body": {
+    "family": "Adwaita Sans",
+    "stack": "\"Adwaita Sans\", sans-serif",
+    "generic": "sans-serif",
+    "size": 17,
+    "widthDeclared": 514.58,
+    "widthGeneric": 486.69,
+    "deltaPx": 27.89,
+    "distinct": true,
+    "sample": "Enam bulan setelah penanaman ulang, tran"
+  },
+  "displayNamed": true,
+  "displayChosen": true,
+  "bodyNamed": true,
+  "bodyChosen": true,
+  "distinctAreaShare": 0.799,
+  "textElements": 61,
+  "label": "t1c0"
+}

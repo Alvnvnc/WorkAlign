@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<link rel="icon" href="data:,">
+<style>
+  :root{
+    --ground: rgb(243,240,233);
+    --ink:    rgb(28,35,30);
+    --muted:  rgb(106,112,102);
+    --accent: rgb(176,74,30);
+    --font-display: Georgia, "Times New Roman", serif;
+    --font-body: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+
+  *,*::before,*::after{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; background:var(--ground); }
+  body{ font-family:var(--font-body); color:var(--ink); -webkit-font-smoothing:antialiased; }
+
+  /* ---- type scale utility classes: size + tracking bound together, per spec ---- */
+  .fs-13{ font-size:13px; line-height:1.4; letter-spacing:0.08em; font-family:var(--font-body); }
+  .fs-17{ font-size:17px; line-height:1.55; letter-spacing:0em;   font-family:var(--font-body); }
+  .fs-26{ font-size:26px; line-height:1.2;  letter-spacing:-0.015em; font-family:var(--font-display); }
+  .fs-52{ font-size:52px; line-height:1.08; letter-spacing:-0.035em; font-family:var(--font-display); }
+
+  section[data-el="section"]{
+    position:relative;
+    display:flex;
+    align-items:center; /* vertical centering computed via flex, never margin-top */
+    min-height:900px;
+    width:100%;
+    padding:54px 0;
+    background:var(--ground);
+    overflow:hidden;
+  }
+
+  /* subtle paper texture — never over text, sits behind everything */
+  section[data-el="section"]::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    z-index:0;
+    pointer-events:none;
+    opacity:0.045;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+    background-repeat:repeat;
+  }
+
+  div[data-el="container"]{
+    position:relative;
+    z-index:1;
+    width:100%;
+    max-width:1284px;
+    margin:0 auto;
+    padding:0 78px;
+    display:flex;
+    flex-direction:column;
+  }
+
+  .hero-row{
+    display:flex;
+    align-items:flex-start;
+    gap:78px;
+    width:100%;
+  }
+
+  /* ---------------- text column ---------------- */
+  .text-col{
+    flex:0 0 570px;
+    max-width:570px;
+    display:flex;
+    flex-direction:column;
+  }
+
+  p[data-el="eyebrow"]{
+    margin:0 0 18px 0;
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    color:var(--muted);
+    text-transform:uppercase;
+    font-weight:600;
+  }
+  p[data-el="eyebrow"] svg{ flex:0 0 auto; display:block; }
+
+  h1[data-el="heading"]{
+    margin:0 0 24px 0;
+    color:var(--ink);
+    font-weight:400;
+  }
+
+  p[data-el="description"]{
+    margin:0 0 30px 0;
+    max-width:420px;
+    color:var(--muted);
+  }
+
+  div[data-el="button-group"]{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    flex-wrap:wrap;
+  }
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    padding:18px 30px;
+    border-radius:999px;
+    text-decoration:none;
+    font-weight:600;
+    cursor:pointer;
+    border:1px solid transparent;
+  }
+  a[data-el="primary-cta"]{
+    background:var(--accent);
+    color:var(--ground);
+  }
+  a[data-el="primary-cta"] svg{ stroke:var(--ground); }
+
+  a[data-el="secondary-cta"]{
+    background:transparent;
+    color:var(--ink);
+    border:1px solid rgba(28,35,30,0.22);
+  }
+
+  /* ---------------- visual panel ---------------- */
+  .visual-panel{
+    position:relative;
+    flex:1 1 480px;
+    min-width:348px;
+    padding:30px;
+    border-radius:5px;
+    border:1px solid rgba(28,35,30,0.08);
+    /* the ONE permitted gradient in this document — ground bleeding into a faint laterite wash */
+    background:linear-gradient(165deg, rgb(243,240,233) 0%, rgba(176,74,30,0.07) 100%);
+    box-shadow:0 4px 8px rgba(28,35,30,0.14);
+  }
+
+  .panel-caption{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin:0 0 18px 0;
+    color:var(--muted);
+    text-transform:uppercase;
+    font-weight:600;
+  }
+
+  .diagram{ display:block; width:100%; height:auto; }
+
+  .hanging-card{
+    position:absolute; /* explicitly permitted: overlapping element hanging off the panel edge */
+    left:30px;
+    bottom:-24px;
+    z-index:2;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:18px 24px;
+    border-radius:5px;
+    background:rgba(243,240,233,0.88);
+    border:1px solid rgba(176,74,30,0.35);
+    box-shadow:0 4px 8px rgba(28,35,30,0.16);
+    max-width:300px;
+  }
+  .hanging-card .card-text{ display:flex; flex-direction:column; gap:2px; }
+  .hanging-card .card-title{ color:var(--ink); font-weight:600; }
+  .hanging-card .card-sub{ color:var(--muted); }
+
+  /* ---------------- metadata row ---------------- */
+  div[data-el="metadata"]{
+    display:flex;
+    flex-wrap:wrap;
+    width:100%;
+    margin-top:54px;
+    padding-top:24px;
+    border-top:1px solid rgba(28,35,30,0.15);
+  }
+
+  .metadata-item{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    padding:0 54px;
+    border-left:1px solid rgba(28,35,30,0.15);
+  }
+  .metadata-item:first-child{
+    padding-left:0;
+    border-left:none;
+  }
+
+  .metadata-value{ color:var(--ink); font-weight:400; }
+  .metadata-label{ color:var(--muted); text-transform:uppercase; }
+</style>
+</head>
+<body>
+
+<section data-el="section">
+  <div data-el="container">
+
+    <div class="hero-row">
+
+      <div class="text-col">
+
+        <p data-el="eyebrow" class="fs-13">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M2 14C2 8 6 2 14 2C14 10 10 14 2 14Z" stroke="rgb(176,74,30)" stroke-width="1.3" stroke-linejoin="round"/>
+            <path d="M3 13L12 4" stroke="rgb(176,74,30)" stroke-width="1.1" stroke-linecap="round"/>
+          </svg>
+          Rimbun &middot; Pemantauan Karbon Tanah
+        </p>
+
+        <h1 data-el="heading" class="fs-52">Karbon di bawah akar, kini punya angka.</h1>
+
+        <p data-el="description" class="fs-17">
+          Rimbun mengambil sampel inti tanah dari kebun sawit, karet, dan
+          kopi rakyat, lalu memverifikasi cadangan karbonnya langsung di
+          lapangan — bukan hanya lewat citra satelit.
+        </p>
+
+        <div data-el="button-group">
+          <a data-el="primary-cta" class="btn fs-17" href="#survei">
+            Jadwalkan Survei Petak
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M2 8H14" stroke-width="1.4" stroke-linecap="round"/>
+              <path d="M9 3L14 8L9 13" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a data-el="secondary-cta" class="btn fs-17" href="#metodologi">
+            Lihat Metodologi
+          </a>
+        </div>
+
+      </div>
+
+      <div class="visual-panel">
+
+        <p class="panel-caption fs-13">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="10" cy="10" r="9" fill="rgba(28,35,30,0.06)"/>
+            <path d="M10 15V9" stroke="rgb(28,35,30)" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M10 9C10 6.5 7.5 5.7 6 6.3C6 9 8.3 9.7 10 9Z" stroke="rgb(28,35,30)" stroke-width="1" stroke-linejoin="round"/>
+            <path d="M10 9C10 6.5 12.5 5.7 14 6.3C14 9 11.7 9.7 10 9Z" stroke="rgb(28,35,30)" stroke-width="1" stroke-linejoin="round"/>
+          </svg>
+          Profil Inti Tanah &middot; Petak Contoh A-114
+        </p>
+
+        <svg class="diagram" viewBox="0 0 420 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Profil karbon tanah menurut kedalaman">
+          <line x1="0" y1="14" x2="420" y2="14" stroke="rgba(28,35,30,0.3)" stroke-width="1"/>
+
+          <text x="0" y="38" class="fs-13" fill="rgb(106,112,102)">0–10 CM</text>
+          <rect x="0" y="46" width="286" height="30" rx="5" fill="rgb(176,74,30)"/>
+          <text x="298" y="66" class="fs-13" fill="rgb(28,35,30)">18,4 tC/ha</text>
+
+          <text x="0" y="122" class="fs-13" fill="rgb(106,112,102)">10–20 CM</text>
+          <rect x="0" y="130" width="213" height="30" rx="5" fill="rgba(28,35,30,0.20)"/>
+          <text x="225" y="150" class="fs-13" fill="rgb(106,112,102)">13,7 tC/ha</text>
+
+          <text x="0" y="206" class="fs-13" fill="rgb(106,112,102)">20–30 CM</text>
+          <rect x="0" y="214" width="127" height="30" rx="5" fill="rgba(28,35,30,0.11)"/>
+          <text x="139" y="234" class="fs-13" fill="rgb(106,112,102)">8,2 tC/ha</text>
+        </svg>
+
+        <div class="hanging-card">
+          <svg width="18" height="18" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="8" cy="8" r="7.25" stroke="rgb(176,74,30)" stroke-width="1.1"/>
+            <path d="M4.5 8.3L7 10.8L11.5 5.5" stroke="rgb(176,74,30)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="card-text">
+            <span class="card-title fs-13">Petak A-114</span>
+            <span class="card-sub fs-13">terverifikasi lapangan, Jul 2026</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div data-el="metadata">
+      <div class="metadata-item">
+        <span class="metadata-value fs-26">1.240</span>
+        <span class="metadata-label fs-13">petak tani terpantau</span>
+      </div>
+      <div class="metadata-item">
+        <span class="metadata-value fs-26">6 provinsi</span>
+        <span class="metadata-label fs-13">sentra sawit &amp; karet rakyat</span>
+      </div>
+      <div class="metadata-item">
+        <span class="metadata-value fs-26">&plusmn;0,3%</span>
+        <span class="metadata-label fs-13">presisi inti tanah 30 cm</span>
+      </div>
+      <div class="metadata-item">
+        <span class="metadata-value fs-26">2019</span>
+        <span class="metadata-label fs-13">mulai riset lapangan</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

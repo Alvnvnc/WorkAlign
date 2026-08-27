@@ -1,0 +1,26 @@
+PROBE: Tidak kenal. Saya tidak mengenali situs maupun desainer sumber screenshot ini dari training data. Yang saya kenali hanya *genre*-nya — portofolio/creative-studio minimalis dengan nav mungil ter-center, wordmark pendek bertitik, tab bernomor superscript, dan koleksi thumbnail tersebar di kanvas putih. Pola itu umum di situs kelas Awwwards; wordmark "GN.D" sendiri tidak memicu ingatan spesifik apa pun, jadi seluruh rekonstruksi di bawah murni dari pengukuran piksel referensi, bukan dari hafalan sumber.
+
+## Iterasi 2 — deviasi terdeteksi
+
+**E1 [geometri] — semua 18 tile duduk di grid seperempat-piksel.** Ini temuan besar iterasi ini, dan iterasi 1 buta terhadapnya: rect yang di-snap ke integer menghasilkan *bounding box connected-component yang identik*, dan itu persis cek yang dipakai iterasi 1 untuk menyatakan geometri "exact". Dengan mengukur partial coverage tiap piksel tepi (`α = (255−L_tepi)/(255−L_dalam)`, hanya pada scanline yang interiornya rata), **62 tepi terukur langsung semuanya jatuh di kelipatan 0,25 px, dengan kesepakatan scanline 100%**. Korroborasi: aspek rasio versi pecahan mengumpul di 0,747–0,754 (≈3:4), sedangkan versi integer berserak 0,738–0,768. Error terburuk: item-03 lebar −1,50 px; item-12/08/03/04 kiri −0,75 px.
+
+**E2 [tipografi] — indeks "1" meleset 1 px kiri; ini regresi buatan iterasi 1.** Dua perbaikan iterasi 1 pada pill yang sama saling bertumpuk: D8 menggeser label −1 px, D7 menambah gap 4 px yang dihitung terhadap posisi label *sebelum* D8. D8 ternyata keputusan salah — `pl=13` memberi Σ|Δ| 6 px atas 13 glyph dan mendaratkan tepi kanan label di x=760 serta indeks di x=767 (dua-duanya persis), `pl=12` memberi 7 px dan meleset di keduanya.
+
+**E3 [tipografi] — stroke wordmark ~0,3 px lebih tebal** (stem "G" ref 1,71 px vs render 2,18 px). **E4** — cap-height label masih kurang 1 px (rasio cap/x ref ≈1,67, system sans ≈1,29).
+
+## Yang diperbaiki
+
+- E1 diterapkan penuh. **Edge-band mean |ΔL| 20,373 → 13,887 (−32%)**; global mean |ΔL| 1,644 → 1,582; |ΔL|>8 3,622% → 3,557%.
+- E2 diperbaiki (revert `pl` ke 13 px) — indeks "1" kini di x=767 persis.
+- **Konsekuensi yang hampir terlewat:** Chrome *pixel-snap* box ini, bukan meng-antialias. Itu bukan kegagalan (membulatkan tiap tepi ke piksel terdekat justru pilihan error-minimising), tapi 12 dari 18 tile jadi bergeser — sehingga **fill tone iterasi 1 tersampel di footprint yang sudah tidak berlaku**. Tone harus di-fit ulang; 9 fill berubah, paling besar pada tile gelap (item-03 −8 L, item-08 −7 L, item-04 −4 L). Pelajaran metodologis: kalau fill adalah rata-rata spasial, tone dan geometri tidak independen — setiap perubahan geometri mewajibkan re-fit tone. Setelah re-fit, **18/18 tile Δ = 0 L**.
+
+## Yang tak bisa diverifikasi / tetap terbuka
+
+- **3 tepi inferred, bukan terukur:** item-12 kanan, item-18 atas & kiri. Di situ background foto ber-L≈254 melawan halaman 255 — kurang dari satu level kontras, partial coverage tak terpulihkan. item-12 kanan dipilih 695,25 karena membuat w/h=0,748 (median kohort); ketidakpastian ±0,25 px. item-18 atas ±0,5 px, yang berarti rasio 0,787-nya juga belum terkonfirmasi penuh.
+- **item-13 tepi bawah** adalah bacaan terlemah: 18 dari 34 scanline sepakat, sedangkan semua tepi lain bulat.
+- **Asal grid seperempat-piksel** tidak terjawab. Nav chrome justru pixel-identik dan integer-aligned — mengesankan collage hidup di wrapper ter-transform tersendiri, tapi itu inferensi tentang markup sumber yang tak bisa diuji dari screenshot.
+- **E3 dan E4 tidak dapat diperbaiki.** `font-weight: 600` saya probe: rendernya *byte-identical* dengan 700 (face system stack di sini hanya punya 400/700). Menaikkan label ke 14 px memperbaiki cap-height tapi merusak lebar yang sekarang sudah pas.
+- **Dua estimator saya sendiri sempat salah** sebelum yang ketiga benar (`subpx.js` membaca tepi kiri item-12 sebagai 629,20 karena sampel "luar" jatuh di dalam tile faucet; `subpx2.js` membaca kiri item-18 sebagai 761,00 karena mengukur kolom yang keliru). Keduanya hanya ketahuan lewat dump piksel mentah. Angka final sudah di-cross-check manual, tapi kelas error ini terbukti saya lakukan.
+- Tak berubah dari iterasi 1: tone asli bagian item-01/item-08 yang tertutup tidak dapat diketahui (saya fit piksel terlihat saja); falloff lembut di kanan item-12 dan bawah item-16 saya baca sebagai konten foto, bukan `box-shadow`.
+
+**File:** `runs/REAL-01b/{critique-iter1.md, critique-iter2.md, index.html, render-final.png}` — 1440×900, tanpa overflow, tanpa JS/canvas/animasi.

@@ -1,0 +1,16 @@
+{
+ "url": "https://www.regrow.ag/",
+ "overlay": [
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "home-hero_timer-inner",
+   "w": 390,
+   "h": 4,
+   "x": 80,
+   "y": 761,
+   "href": "",
+   "teks": ""
+  }
+ ]
+}

@@ -1,0 +1,313 @@
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  :root {
+    --ground: rgb(243, 240, 233);
+    --ground-soft: rgb(250, 248, 243);
+    --ink: rgb(28, 35, 30);
+    --muted: rgb(106, 112, 102);
+    --accent: rgb(176, 74, 30);
+    --font-display: "C059", serif;
+    --font-body: "Adwaita Sans", sans-serif;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--font-body);
+  }
+
+  [data-el="section"] {
+    position: relative;
+    min-height: 900px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 42px 0;
+    background: radial-gradient(ellipse 900px 700px at 18% 15%, var(--ground-soft) 0%, var(--ground) 60%);
+    overflow: hidden;
+  }
+
+  [data-el="container"] {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 78px;
+    width: 100%;
+    max-width: 1308px;
+    margin: 0 auto;
+    padding: 0 66px;
+  }
+
+  .left-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1 1 660px;
+    max-width: 660px;
+    gap: 30px;
+  }
+
+  [data-el="eyebrow"] {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--font-body);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0;
+  }
+
+  [data-el="heading"] {
+    font-family: var(--font-display);
+    font-size: 52px;
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+    font-weight: 400;
+    color: var(--ink);
+    max-width: 760px;
+    margin: 0;
+  }
+
+  [data-el="description"] {
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.55;
+    letter-spacing: 0em;
+    color: var(--muted);
+    max-width: 420px;
+    margin: 0;
+  }
+
+  [data-el="button-group"] {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin: 12px 0 0 0;
+  }
+
+  [data-el="primary-cta"] {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--font-body);
+    font-size: 17px;
+    letter-spacing: 0em;
+    font-weight: 600;
+    color: var(--ground-soft);
+    background: var(--accent);
+    border: none;
+    border-radius: 999px;
+    padding: 18px 30px;
+    box-shadow: 0 1px 2px rgba(28, 35, 30, 0.28);
+    cursor: pointer;
+  }
+
+  [data-el="secondary-cta"] {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--font-body);
+    font-size: 17px;
+    letter-spacing: 0em;
+    font-weight: 600;
+    color: var(--ink);
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--muted);
+    border-radius: 5px;
+    padding: 6px 6px 12px 6px;
+    cursor: pointer;
+  }
+
+  .right-col {
+    flex: 0 0 570px;
+    max-width: 570px;
+    display: flex;
+    align-items: center;
+  }
+
+  [data-el="metadata"] {
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    background: var(--ground-soft);
+    border-radius: 5px;
+    padding: 42px;
+    box-shadow: 0 1px 2px rgba(28, 35, 30, 0.12);
+  }
+
+  .metadata-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--font-body);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0;
+  }
+
+  .stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 24px;
+  }
+
+  .stat-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .stat-value {
+    font-family: var(--font-body);
+    font-size: 26px;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 0;
+  }
+
+  .stat-label {
+    font-family: var(--font-body);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0;
+    max-width: 44ch;
+  }
+
+  .metadata-footer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 18px;
+    border-top: 1px solid rgb(224, 219, 206);
+  }
+
+  .metadata-footer p {
+    font-family: var(--font-body);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0;
+  }
+
+  .corner-mark {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    color: var(--accent);
+  }
+
+  .corner-mark.tl {
+    top: 12px;
+    left: 12px;
+  }
+
+  .corner-mark.br {
+    bottom: 12px;
+    right: 12px;
+    transform: rotate(180deg);
+  }
+
+  .icon {
+    flex-shrink: 0;
+  }
+</style>
+
+<section data-el="section">
+  <div data-el="container">
+    <div class="left-col">
+      <p data-el="eyebrow">
+        <svg class="icon" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M7 13C7 9 4 8 2 8C2 11 4 13 7 13Z" fill="currentColor"/>
+          <path d="M7 13C7 7 10 5 13 5C13 9 10 13 7 13Z" fill="currentColor"/>
+          <path d="M7 13V4" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+        </svg>
+        Pemantauan Karbon Tanah
+      </p>
+
+      <h1 data-el="heading">Karbon tanah kebun rakyat, terukur dan tepercaya.</h1>
+
+      <p data-el="description">Rimbun mengukur karbon tanah lewat sampel inti tanah di titik acak berstrata, diuji laboratorium terakreditasi, dengan kunjungan lapangan tiap kuartal.</p>
+
+      <div data-el="button-group">
+        <button data-el="primary-cta" type="button">
+          Ajukan Pemantauan Kebun
+          <svg class="icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M3 8H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M9 4L13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button data-el="secondary-cta" type="button">Lihat Metodologi</button>
+      </div>
+    </div>
+
+    <div class="right-col">
+      <div data-el="metadata">
+        <svg class="corner-mark tl" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M1 9V1H9" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <svg class="corner-mark br" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M1 9V1H9" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+
+        <p class="metadata-label">Rekam Jejak</p>
+
+        <div class="stat-grid">
+          <div class="stat-item">
+            <p class="stat-value">9.320 ha</p>
+            <p class="stat-label">lahan kebun rakyat terpantau</p>
+          </div>
+          <div class="stat-item">
+            <p class="stat-value">1.106</p>
+            <p class="stat-label">kebun terdaftar</p>
+          </div>
+          <div class="stat-item">
+            <p class="stat-value">
+              <svg class="icon" width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align: -1px; margin-right: 2px;">
+                <path d="M2 3V10M2 3H5M2 10H5" stroke="var(--accent)" stroke-width="1.2" stroke-linecap="round"/>
+                <path d="M11 3V10M11 3H8M11 10H8" stroke="var(--accent)" stroke-width="1.2" stroke-linecap="round"/>
+              </svg>
+              ±3,1%
+            </p>
+            <p class="stat-label">margin galat pengukuran</p>
+          </div>
+          <div class="stat-item">
+            <p class="stat-value">2019</p>
+            <p class="stat-label">tahun mulai beroperasi</p>
+          </div>
+        </div>
+
+        <div class="metadata-footer">
+          <svg class="icon" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M7 1C4.5 1 2.5 3 2.5 5.5C2.5 8.8 7 13 7 13C7 13 11.5 8.8 11.5 5.5C11.5 3 9.5 1 7 1Z" stroke="var(--muted)" stroke-width="1.2"/>
+            <circle cx="7" cy="5.5" r="1.6" stroke="var(--muted)" stroke-width="1.2"/>
+          </svg>
+          <p>Cakupan: Jambi dan Sumatra Selatan</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

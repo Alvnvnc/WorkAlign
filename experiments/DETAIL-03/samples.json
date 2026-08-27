@@ -1,0 +1,220 @@
+{
+  "_note": "DETAIL-03: kondisi RE ditambahkan; sampel lain tak berubah.",
+  "samples": [
+    {
+      "label": "H-alethia",
+      "png": "../VIS-01/capture/hero/H-alethia.png"
+    },
+    {
+      "label": "H-pachama",
+      "png": "../VIS-01/capture/hero/H-pachama.png"
+    },
+    {
+      "label": "H-watershed",
+      "png": "../VIS-01/capture/hero/H-watershed.png"
+    },
+    {
+      "label": "N1",
+      "png": "../BUILD-03/measure/N1.png"
+    },
+    {
+      "label": "N2",
+      "png": "../BUILD-03/measure/N2.png"
+    },
+    {
+      "label": "N3",
+      "png": "../BUILD-03/measure/N3.png"
+    },
+    {
+      "label": "N4",
+      "png": "../BUILD-03/runs/N4/render.png"
+    },
+    {
+      "label": "N5",
+      "png": "../BUILD-03/runs/N5/render.png"
+    },
+    {
+      "label": "R1",
+      "png": "../BUILD-03/measure/R1.png"
+    },
+    {
+      "label": "R2",
+      "png": "../BUILD-03/measure/R2.png"
+    },
+    {
+      "label": "R3",
+      "png": "../BUILD-03/measure/R3.png"
+    },
+    {
+      "label": "R4",
+      "png": "../BUILD-03/runs/R4/render.png"
+    },
+    {
+      "label": "R5",
+      "png": "../BUILD-03/runs/R5/render.png"
+    },
+    {
+      "label": "S1",
+      "png": "../BUILD-04/corpus/S1.png"
+    },
+    {
+      "label": "S2",
+      "png": "../BUILD-04/corpus/S2.png"
+    },
+    {
+      "label": "S3",
+      "png": "../BUILD-04/corpus/S3.png"
+    },
+    {
+      "label": "RC1",
+      "png": "../BUILD-05/runs/RC1/render.png"
+    },
+    {
+      "label": "RC2",
+      "png": "../BUILD-05/runs/RC2/render.png"
+    },
+    {
+      "label": "RC3",
+      "png": "../BUILD-05/runs/RC3/render.png"
+    },
+    {
+      "label": "RC4",
+      "png": "../BUILD-05/runs/RC4/render.png"
+    },
+    {
+      "label": "RC5",
+      "png": "../BUILD-05/runs/RC5/render.png"
+    },
+    {
+      "label": "X1",
+      "png": "../BUILD-03/runs/X1/render.png"
+    },
+    {
+      "label": "X2",
+      "png": "../BUILD-03/runs/X2/render.png"
+    },
+    {
+      "label": "X3",
+      "png": "../BUILD-03/runs/X3/render.png"
+    },
+    {
+      "label": "RD1",
+      "png": "../DETAIL-02/runs/RD1/render.png"
+    },
+    {
+      "label": "RD2",
+      "png": "../DETAIL-02/runs/RD2/render.png"
+    },
+    {
+      "label": "RD3",
+      "png": "../DETAIL-02/runs/RD3/render.png"
+    },
+    {
+      "label": "RD4",
+      "png": "../DETAIL-02/runs/RD4/render.png"
+    },
+    {
+      "label": "RD5",
+      "png": "../DETAIL-02/runs/RD5/render.png"
+    },
+    {
+      "label": "RT1",
+      "png": "../BUILD-06/runs/RT1/render.png"
+    },
+    {
+      "label": "RT2",
+      "png": "../BUILD-06/runs/RT2/render.png"
+    },
+    {
+      "label": "RT3",
+      "png": "../BUILD-06/runs/RT3/render.png"
+    },
+    {
+      "label": "RT4",
+      "png": "../BUILD-06/runs/RT4/render.png"
+    },
+    {
+      "label": "RT5",
+      "png": "../BUILD-06/runs/RT5/render.png"
+    },
+    {
+      "label": "RE1",
+      "png": "../DETAIL-03/runs/RE1/render.png"
+    },
+    {
+      "label": "RE2",
+      "png": "../DETAIL-03/runs/RE2/render.png"
+    },
+    {
+      "label": "RE3",
+      "png": "../DETAIL-03/runs/RE3/render.png"
+    },
+    {
+      "label": "RE4",
+      "png": "../DETAIL-03/runs/RE4/render.png"
+    },
+    {
+      "label": "RE5",
+      "png": "../DETAIL-03/runs/RE5/render.png"
+    }
+  ],
+  "groups": {
+    "H": [
+      "H-alethia",
+      "H-pachama",
+      "H-watershed"
+    ],
+    "N": [
+      "N1",
+      "N2",
+      "N3",
+      "N4",
+      "N5"
+    ],
+    "R": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5"
+    ],
+    "S": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "RC": [
+      "RC1",
+      "RC2",
+      "RC3",
+      "RC4",
+      "RC5"
+    ],
+    "X": [
+      "X1",
+      "X2",
+      "X3"
+    ],
+    "RD": [
+      "RD1",
+      "RD2",
+      "RD3",
+      "RD4",
+      "RD5"
+    ],
+    "RT": [
+      "RT1",
+      "RT2",
+      "RT3",
+      "RT4",
+      "RT5"
+    ],
+    "RE": [
+      "RE1",
+      "RE2",
+      "RE3",
+      "RE4",
+      "RE5"
+    ]
+  }
+}

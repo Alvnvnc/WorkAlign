@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "locked_on": "2026-08-10",
+  "note": "Peran semantik COLOR-02 dan SASARAN yang dioptimalkan generator. Dibaca build-system.py. Berkas ini sengaja TIDAK memuat graph adjacency audit; graph itu ada di adjacency-spec.json dan hanya dibaca auditor (klausul asimetri F58).",
+
+  "resolution_order_is_significant": true,
+  "search_semantics": {
+    "light_to_dark": "pindai langkah 1 (paling terang) menuju 12 (paling gelap), ambil langkah PERTAMA yang memenuhi sasaran",
+    "note": "kontras minimum yang cukup, bukan kontras maksimum — pendekatan yang sama dipakai Leonardo (F242)"
+  },
+
+  "roles": [
+    { "role": "canvas",          "family": "neutral",      "assign": { "kind": "anchor", "step": 2 } },
+    { "role": "surface",         "family": "neutral",      "assign": { "kind": "anchor", "step": 3 } },
+    { "role": "surface-low",     "family": "neutral",      "assign": { "kind": "anchor", "step": 4 } },
+    { "role": "surface-high",    "family": "neutral",      "assign": { "kind": "anchor", "step": 1 } },
+    { "role": "plot-bg",         "family": "neutral",      "assign": { "kind": "anchor", "step": 1 } },
+
+    { "role": "text-primary",    "family": "neutral",      "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "contrast", "against": "surface", "threshold_key": "project.text_primary_target" } },
+    { "role": "text-secondary",  "family": "neutral",      "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "contrast", "against": "surface", "threshold_key": "wcag.text_normal_minimum" } },
+
+    { "role": "border-subtle",   "family": "neutral",      "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "lightness_separation", "against": "surface", "threshold_key": "engineering.border_subtle_separation_minimum_L",
+                  "restrict": { "darker_than": "surface" },
+                  "note": "Tanpa restrict, aturan 'langkah pertama yang memenuhi' akan memilih langkah paling terang — garis pemisah yang lebih terang daripada bidangnya sendiri pada tema terang. Restrict ditambahkan sebelum generator pertama kali dijalankan, sebelum satu pun warna hasil terlihat; ia mempersempit ruang pencarian, tidak melonggarkan ambang." } },
+    { "role": "border-strong",   "family": "neutral",      "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "contrast", "against": "surface", "threshold_key": "wcag.non_text_minimum" } },
+
+    { "role": "action-rest",     "family": "primary",      "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "contrast", "against": "surface", "threshold_key": "wcag.non_text_minimum" } },
+    { "role": "action-hover",    "family": "primary",      "assign": { "kind": "offset", "from": "action-rest", "steps": 1 },
+      "provenance": "pilihan",
+      "note": "state adalah posisi langkah di ramp yang dikurasi, bukan brightness() acak (Radix, F242). Besar offset adalah pilihan; kontras hasilnya TIDAK dioptimalkan dan menjadi holdout." },
+    { "role": "action-pressed",  "family": "primary",      "assign": { "kind": "offset", "from": "action-rest", "steps": 2 },
+      "provenance": "pilihan" },
+    { "role": "text-on-action",  "family": "neutral",      "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "contrast", "against": "action-rest", "threshold_key": "wcag.text_normal_minimum" } },
+
+    { "role": "action-disabled", "family": "neutral",      "assign": { "kind": "anchor", "step": 5 },
+      "requirement": "informational",
+      "note": "WCAG 1.4.3/1.4.11 mengecualikan kontrol nonaktif; diukur tetapi tidak dihitung sebagai kegagalan" },
+    { "role": "text-disabled",   "family": "neutral",      "assign": { "kind": "anchor", "step": 8 },
+      "requirement": "informational" },
+
+    { "role": "focus",           "family": "counterpoint", "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "contrast", "against": "surface", "threshold_key": "wcag.non_text_minimum" },
+      "note": "keluarga counterpoint, bukan primary — supaya cincin fokus tidak sewarna aksi yang dilingkarinya (Carbon: focus adalah token tersendiri, F242). Kontras focus terhadap action-rest adalah holdout." },
+
+    { "role": "success-surface", "family": "success",      "assign": { "kind": "anchor", "step": 2 } },
+    { "role": "success-text",    "family": "success",      "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "contrast", "against": "success-surface", "threshold_key": "wcag.text_normal_minimum" } },
+    { "role": "warning-surface", "family": "warning",      "assign": { "kind": "anchor", "step": 2 } },
+    { "role": "warning-text",    "family": "warning",      "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "contrast", "against": "warning-surface", "threshold_key": "wcag.text_normal_minimum" } },
+    { "role": "danger-surface",  "family": "danger",       "assign": { "kind": "anchor", "step": 2 } },
+    { "role": "danger-text",     "family": "danger",       "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "contrast", "against": "danger-surface", "threshold_key": "wcag.text_normal_minimum" } },
+
+    { "role": "series-1",        "family": "primary",      "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "contrast", "against": "plot-bg", "threshold_key": "wcag.non_text_minimum" } },
+    { "role": "series-2",        "family": "counterpoint", "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "contrast", "against": "plot-bg", "threshold_key": "wcag.non_text_minimum" } },
+    { "role": "series-3",        "family": "success",      "assign": { "kind": "search", "direction": "light_to_dark" },
+      "target": { "kind": "contrast", "against": "plot-bg", "threshold_key": "wcag.non_text_minimum" } },
+
+    { "role": "scrim",           "family": "neutral",      "assign": { "kind": "anchor", "step": 12 },
+      "alpha": 0.55, "provenance": "pilihan" }
+  ],
+
+  "series_separation": {
+    "members": ["series-1", "series-2", "series-3"],
+    "normal_threshold_key": "engineering.series_pairwise_oklab_normal_minimum",
+    "cvd_threshold_key": "engineering.series_pairwise_oklab_cvd_minimum",
+    "note": "dihitung pada nilai token oleh generator; auditor mengulangnya pada piksel hasil compositing",
+    "solver": {
+      "kind": "joint_lexicographic",
+      "candidates_per_member": "seluruh langkah yang memenuhi sasaran kontras anggota itu terhadap plot-bg",
+      "order": "odometer dalam urutan members; anggota pertama berpindah paling lambat, sehingga solusi yang dipilih adalah yang paling awal secara leksikografis dalam arti light_to_dark",
+      "note": "Ditambahkan sebagai iterasi 1 setelah run pertama: constraint CVD sudah dideklarasikan di sini sejak awal tetapi generator hanya MELAPORKANNYA, tidak menegakkannya, sehingga lengan B keluar dengan minimum 0,034 di bawah ambangnya sendiri. Yang berubah adalah penegakan constraint yang sudah ada; tidak ada ambang, keluarga, atau langkah baru."
+    }
+  },
+
+  "depth_ladder": {
+    "order_light_to_dark": ["surface-high", "canvas", "surface", "surface-low"],
+    "threshold_key": "engineering.depth_separation_minimum_L",
+    "note": "hierarki kedalaman wajib monoton dalam L dan terpisah minimal ambang; Carbon memberi layer peran tersendiri (F242)"
+  },
+
+  "state_ladder": {
+    "order": ["action-rest", "action-hover", "action-pressed"],
+    "evenness_threshold_key": "engineering.state_ladder_evenness_maximum_ratio",
+    "note": "kerataan diukur sebagai rasio langkah delta-L terbesar terhadap terkecil; ini yang membedakan tangga ramp dari campur sRGB"
+  },
+
+  "required_distinct_pairs": [
+    ["canvas", "surface"], ["canvas", "surface-low"], ["canvas", "surface-high"],
+    ["surface", "surface-low"], ["surface", "surface-high"], ["surface-low", "surface-high"],
+    ["text-primary", "text-secondary"], ["text-primary", "text-disabled"],
+    ["text-primary", "border-strong"], ["border-subtle", "border-strong"],
+    ["focus", "action-rest"],
+    ["action-rest", "action-hover"], ["action-hover", "action-pressed"], ["action-rest", "action-pressed"],
+    ["action-rest", "action-disabled"],
+    ["success-surface", "warning-surface"], ["warning-surface", "danger-surface"], ["success-surface", "danger-surface"],
+    ["success-text", "warning-text"], ["warning-text", "danger-text"], ["success-text", "danger-text"],
+    ["series-1", "series-2"], ["series-2", "series-3"], ["series-1", "series-3"]
+  ],
+
+  "required_distinct_note": "Dipakai untuk MENGHITUNG tabrakan peran per lengan (P1). Dua peran dinyatakan bertabrakan bila byte RGB-nya identik. Ini pernyataan kapasitas, bukan pernyataan mutu."
+}

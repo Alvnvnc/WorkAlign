@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keropak — studio konservasi naskah lontar</title>
+<!--
+  IDIOM 3 — LEMBAR TUNGGAL.
+  Geometri materi yang melahirkannya: satu bilah lontar berbanding sekitar 12:1,
+  jauh lebih panjang daripada lebar layar mana pun. Maka satu lembar diambil
+  keluar dari tumpukan dan disajikan pada skala ekstrem, MIRING melintasi
+  viewport dan menembus kedua tepi — karena itulah satu-satunya cara bilah
+  sepanjang itu muat. Seluruh teks turun jadi callout rambut yang menunjuk titik
+  di badan bilah. Skala ekstrem dan rotasi keduanya dipakai.
+  Tanpa kartu, tanpa sudut membulat, tanpa tiga kolom, tanpa Georgia+system-ui.
+-->
+<style>
+  :root{
+    --kertas:#EDE7DA; --daun:#BFAE7E; --daun-t:#A99871; --tinta:#14100A;
+    --garis:#6C6250; --rusak:#9A5A2A; --redup:#736B59;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--kertas);color:var(--tinta);
+       font:15px/1.65 "DejaVu Serif",Charter,serif;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  .mono{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace}
+
+  .atas{display:flex;align-items:baseline;gap:26px;flex-wrap:wrap;
+        padding:30px clamp(22px,5vw,88px) 0}
+  .nama{font-size:12px;letter-spacing:.4em}
+  .atas nav{margin-left:auto;display:flex;gap:22px;font-size:11.5px;
+            letter-spacing:.1em;color:var(--redup)}
+
+  h1{padding:clamp(34px,5vh,70px) clamp(22px,5vw,88px) 0;
+     font-weight:400;font-size:clamp(30px,5.6vw,74px);line-height:1.04;
+     letter-spacing:-.028em;max-width:15ch}
+  h1 i{font-style:italic;color:var(--rusak)}
+
+  /* --- lembar tunggal, miring, menembus kedua tepi --- */
+  .panggung{position:relative;height:clamp(360px,46vh,520px);
+            margin:clamp(26px,4vh,56px) 0 0;overflow:hidden}
+  .lembar{position:absolute;left:-8vw;width:116vw;height:118px;top:52%;
+          background:linear-gradient(180deg,var(--daun) 0%,var(--daun) 62%,var(--daun-t) 100%);
+          transform:translateY(-50%) rotate(-6.4deg);
+          box-shadow:0 22px 44px rgba(30,24,12,.22)}
+  .lembar::before,.lembar::after{content:"";position:absolute;top:50%;
+          width:15px;height:15px;border-radius:50%;background:#241D12;
+          transform:translateY(-50%);opacity:.8}
+  .lembar::before{left:22vw}
+  .lembar::after{right:22vw}
+  .ukir{position:absolute;left:28vw;right:26vw;top:50%;transform:translateY(-50%);
+        height:52px;display:flex;flex-direction:column;justify-content:space-between}
+  .ukir span{display:block;height:1.6px;background:#5E5238;opacity:.5}
+  .ukir span:nth-child(2){width:88%}
+  .ukir span:nth-child(3){width:94%}
+  .lubang-rayap{position:absolute;width:13px;height:9px;background:#8A5A2B;
+                border-radius:60% 40% 55% 45%;top:38%}
+
+  /* --- callout rambut --- */
+  .callout{position:absolute;font-size:12px;line-height:1.5;color:var(--tinta);
+           max-width:22ch}
+  .callout .mono{display:block;font-size:10.5px;letter-spacing:.13em;
+                 color:var(--redup);margin-bottom:3px}
+  .callout::after{content:"";position:absolute;background:var(--garis);opacity:.62}
+  .c1{left:11vw;top:14%}
+  .c1::after{left:14px;top:100%;width:1px;height:64px}
+  .c2{right:13vw;top:12%;text-align:right}
+  .c2::after{right:18px;top:100%;width:1px;height:78px}
+  .c3{left:31vw;bottom:11%}
+  .c3::after{left:22px;bottom:100%;width:1px;height:58px}
+
+  /* --- pita data, satu baris --- */
+  .pita{display:flex;flex-wrap:wrap;gap:clamp(24px,5vw,86px);
+        padding:clamp(28px,4vh,50px) clamp(22px,5vw,88px) 0;
+        border-top:1px solid rgba(108,98,80,.28);margin-top:clamp(20px,3vh,40px)}
+  .pita div{font-size:12.5px;color:var(--redup);line-height:1.5;max-width:30ch}
+  .pita b{display:block;font-weight:400;font-size:26px;color:var(--tinta);
+          letter-spacing:-.01em;margin-bottom:4px}
+
+  .tutup{padding:clamp(34px,5vh,62px) clamp(22px,5vw,88px) 0;
+         display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(28px,6vw,96px)}
+  .tutup p{font-size:15.5px;line-height:1.8;max-width:56ch}
+  .ajak{display:inline-block;margin-top:24px;font-size:12.5px;letter-spacing:.14em;
+        border-bottom:1px solid var(--tinta);padding-bottom:5px}
+  .kaki{font-size:11px;line-height:1.8;color:#8A8271}
+  footer{padding:0 clamp(22px,5vw,88px) 74px}
+</style>
+</head>
+<body>
+
+<div class="atas">
+  <div class="nama mono">KEROPAK</div>
+  <nav class="mono"><a href="#">PEMERIKSAAN</a><a href="#">PERAWATAN</a><a href="#">PENYIMPANAN</a></nav>
+</div>
+
+<h1>Satu lembar, <i>enam hari</i>, nol tindakan.</h1>
+
+<div class="panggung">
+  <div class="lembar">
+    <div class="ukir"><span></span><span></span><span></span></div>
+    <div class="lubang-rayap" style="left:36vw"></div>
+    <div class="lubang-rayap" style="left:37.6vw;top:56%"></div>
+    <div class="lubang-rayap" style="left:63vw;top:44%"></div>
+  </div>
+
+  <div class="callout c1"><span class="mono">TEPI KIRI</span>
+    rapuh, serat terangkat. Tidak diperkuat sampai Anda menyetujuinya.</div>
+  <div class="callout c2"><span class="mono">LUBANG PENGIKAT</span>
+    utuh, tali asli disimpan terpisah dan ikut pulang.</div>
+  <div class="callout c3"><span class="mono">GEREK RAYAP</span>
+    tembus dua sisi, tiga titik. Selulosa memang disukai rayap.</div>
+</div>
+
+<div class="pita">
+  <div><b>20–24 °C</b>suhu simpan yang dianjurkan literatur preservasi lontar, bukan standar nasional</div>
+  <div><b>40–50 %</b>kelembapan relatif, dicatat pagi dan sore di buku ruang simpan</div>
+  <div><b>keropak</b>wadah yang dipakai; plastik kedap udara memicu penguapan dan bakteri</div>
+</div>
+
+<div class="tutup">
+  <p>Kami menerima lontar dari keluarga, pura, dan perpustakaan daerah. Yang
+  pertama kami kerjakan bukan perbaikan, melainkan catatan kondisi tiap lembar.
+  Pusat Preservasi Perpustakaan Nasional mencatat kesalahan teknik konservasi
+  dan penjilidan ulang di daerah karena tenaga terlatih sangat sedikit — kami
+  memilih tidak mengerjakan yang tekniknya belum kami kuasai, dan menuliskan
+  siapa yang mungkin bisa.
+  <a href="#" class="ajak mono">TITIPKAN NASKAH UNTUK DIPERIKSA</a></p>
+  <div class="kaki mono">Keropak adalah entitas fiktif yang dibuat untuk
+  percobaan desain; kondisi lembar pada halaman ini adalah data demonstrasi.
+  Rentang suhu 20–24 °C, kelembapan relatif 40–50 %, larangan membungkus dengan
+  plastik, dan penyimpanan dalam keropak berasal dari literatur preservasi
+  lontar dan bukan dari standar nasional; catatan kesalahan teknik konservasi
+  dan penjilidan ulang di daerah berasal dari Pusat Preservasi Perpustakaan
+  Nasional RI.</div>
+</div>
+
+<footer></footer>
+
+</body>
+</html>

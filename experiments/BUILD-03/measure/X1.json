@@ -1,0 +1,322 @@
+{
+  "label": "X1",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/BUILD-03/runs/X1/index.html",
+  "capturedAt": null,
+  "rules": {
+    "typeScale": {
+      "sizes": [
+        12,
+        13,
+        14,
+        17,
+        19,
+        26,
+        58
+      ],
+      "ratios": [
+        1.083,
+        1.077,
+        1.214,
+        1.118,
+        1.368,
+        2.231
+      ],
+      "ratioSpread": 1.154,
+      "scaleFit": {
+        "ratio": 1.125,
+        "fit": 0.714,
+        "residual": 0.0267,
+        "identified": null,
+        "alsoFit": []
+      },
+      "areaShareBySize": {
+        "12": 0.0023,
+        "13": 0.0122,
+        "14": 0.0028,
+        "17": 0.0239,
+        "19": 0.0488,
+        "26": 0.0094,
+        "58": 0.133
+      }
+    },
+    "spacing": {
+      "baseUnit": null,
+      "uniqueValues": [
+        2,
+        8,
+        10,
+        14,
+        16,
+        18,
+        24,
+        26,
+        28,
+        30,
+        38,
+        44,
+        48
+      ],
+      "histogram": {
+        "2": 4,
+        "8": 3,
+        "10": 4,
+        "14": 4,
+        "16": 2,
+        "18": 3,
+        "24": 1,
+        "26": 1,
+        "28": 1,
+        "30": 1,
+        "38": 1,
+        "44": 1,
+        "48": 1
+      }
+    },
+    "colour": {
+      "bodyBg": "rgb(251, 243, 231)",
+      "palette": [
+        {
+          "color": "rgb(251, 243, 231)",
+          "areaShare": 0.9698
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "areaShare": 0.0208
+        },
+        {
+          "color": "rgba(193, 98, 47, 0.1)",
+          "areaShare": 0.0072
+        },
+        {
+          "color": "rgba(111, 122, 74, 0.15)",
+          "areaShare": 0.0011
+        },
+        {
+          "color": "rgba(217, 164, 65, 0.22)",
+          "areaShare": 0.0011
+        },
+        {
+          "color": "rgba(107, 74, 47, 0.2)",
+          "areaShare": 0.0001
+        }
+      ],
+      "inkPalette": [
+        {
+          "color": "rgb(43, 36, 29)",
+          "areaShare": 0.5406
+        },
+        {
+          "color": "rgb(107, 74, 47)",
+          "areaShare": 0.2415
+        },
+        {
+          "color": "rgb(156, 74, 31)",
+          "areaShare": 0.1591
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "areaShare": 0.0589
+        }
+      ],
+      "gradientPalette": [
+        {
+          "color": "rgba(217, 164, 65, 0.35)",
+          "areaShare": 0.1963
+        },
+        {
+          "color": "rgba(193, 98, 47, 0.18)",
+          "areaShare": 0.1963
+        },
+        {
+          "color": "rgb(251, 243, 231)",
+          "areaShare": 0.1963
+        },
+        {
+          "color": "rgb(244, 229, 208)",
+          "areaShare": 0.1963
+        },
+        {
+          "color": "rgb(217, 164, 65)",
+          "areaShare": 0.0698
+        },
+        {
+          "color": "rgb(193, 98, 47)",
+          "areaShare": 0.0377
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.9)",
+          "areaShare": 0.0349
+        },
+        {
+          "color": "rgba(255, 255, 255, 0.15)",
+          "areaShare": 0.0349
+        },
+        {
+          "color": "rgb(111, 122, 74)",
+          "areaShare": 0.0349
+        },
+        {
+          "color": "rgb(156, 74, 31)",
+          "areaShare": 0.0028
+        }
+      ],
+      "accentAreaShare": 0.4006,
+      "accentChannel": "teks"
+    },
+    "radius": [
+      12,
+      16,
+      50,
+      999
+    ],
+    "tracking": [
+      {
+        "size": 12,
+        "emTracking": 0
+      },
+      {
+        "size": 13,
+        "emTracking": 0.048
+      },
+      {
+        "size": 14,
+        "emTracking": 0
+      },
+      {
+        "size": 17,
+        "emTracking": 0
+      },
+      {
+        "size": 19,
+        "emTracking": 0
+      },
+      {
+        "size": 26,
+        "emTracking": 0
+      },
+      {
+        "size": 58,
+        "emTracking": -0.01
+      }
+    ],
+    "typeface": {
+      "families": [
+        {
+          "name": "Georgia",
+          "areaShare": 0.6127
+        },
+        {
+          "name": "Trebuchet MS",
+          "areaShare": 0.3873
+        }
+      ],
+      "displayFamily": "Georgia",
+      "displayStack": "Georgia, \"Times New Roman\", serif",
+      "bodyFamily": "Trebuchet MS",
+      "bodyStack": "\"Trebuchet MS\", Helvetica, Arial, sans-serif",
+      "paired": true,
+      "displayBase": "Georgia",
+      "bodyBase": "Trebuchet MS",
+      "systemStackAreaShare": 0,
+      "verdict": "huruf bernama"
+    },
+    "measureCharsPerLine": 43
+  },
+  "validity": {
+    "textElements": 18,
+    "textAreaShare": 0.2396,
+    "distinctSizes": 7,
+    "checks": [
+      {
+        "name": "halaman tidak kosong",
+        "ok": true,
+        "detail": "18 elemen teks (min 5)"
+      },
+      {
+        "name": "cukup area teks",
+        "ok": true,
+        "detail": "23.96% viewport (min 1.50%)"
+      },
+      {
+        "name": "cukup ragam ukuran",
+        "ok": true,
+        "detail": "7 ukuran (min 3)"
+      }
+    ],
+    "valid": true
+  },
+  "axes": {
+    "bespoke": {
+      "score": 5,
+      "max": 5,
+      "signals": [
+        {
+          "name": "font non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "29% ukuran font = default Tailwind"
+        },
+        {
+          "name": "spasi non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "31% nilai spasi unik = default Tailwind"
+        },
+        {
+          "name": "radius non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "radius: 12, 16, 50, 999px"
+        },
+        {
+          "name": "tracking optis",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "teks besar lebih rapat (Δ 0.022 em)"
+        },
+        {
+          "name": "huruf bernama",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "Georgia + Trebuchet MS"
+        }
+      ]
+    },
+    "coherent": {
+      "score": 1,
+      "max": 4,
+      "signals": [
+        {
+          "name": "skala geometrik",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "71% ukuran pada skala rasio 1.125"
+        },
+        {
+          "name": "ritme spasi",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "tidak ada unit dasar konsisten"
+        },
+        {
+          "name": "kehematan aksen",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "aksen (teks) menutupi 40.06% area"
+        },
+        {
+          "name": "measure terkendali",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "median ±43 karakter/baris"
+        }
+      ]
+    },
+    "verdict": "khas tapi kurang berisistem",
+    "stockShares": {
+      "font": 0.286,
+      "spacing": 0.308,
+      "radius": 0.5
+    }
+  }
+}

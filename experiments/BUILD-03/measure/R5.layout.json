@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgb(243, 240, 233)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, akhirnya terukur. Sensor tanah Rimbun membaca kadar karbon k"
+  },
+  "container": {
+    "box": {
+      "x": 120,
+      "y": 184,
+      "width": 660,
+      "height": 532
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, akhirnya terukur. Sensor tanah Rimbun membaca kadar karbon k"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 120,
+      "y": 184,
+      "width": 660,
+      "height": 24
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH"
+  },
+  "heading": {
+    "box": {
+      "x": 120,
+      "y": 232,
+      "width": 620,
+      "height": 112
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "700",
+      "lineHeight": "56.16px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah kebun rakyat, akhirnya terukur."
+  },
+  "description": {
+    "box": {
+      "x": 120,
+      "y": 368,
+      "width": 420,
+      "height": 105
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "Sensor tanah Rimbun membaca kadar karbon kebun sawit dan karet rakyat secara langsung, lalu mengubahnya menjadi laporan "
+  },
+  "button-group": {
+    "box": {
+      "x": 120,
+      "y": 516,
+      "width": 660,
+      "height": 61
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Daftarkan Kebun Anda Lihat Cara Kerja"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 120,
+      "y": 517,
+      "width": 253,
+      "height": 59
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(176, 74, 30)",
+      "borderRadius": "999px",
+      "border": "0px none rgb(243, 240, 233)",
+      "textAlign": "center"
+    },
+    "text": "Daftarkan Kebun Anda"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 391,
+      "y": 516,
+      "width": 197,
+      "height": 61
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "5px",
+      "border": "1px solid rgba(28, 35, 30, 0.3)",
+      "textAlign": "center"
+    },
+    "text": "Lihat Cara Kerja"
+  },
+  "metadata": {
+    "box": {
+      "x": 120,
+      "y": 631,
+      "width": 660,
+      "height": 85
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "18.640 ha LAHAN TERPANTAU 4.980 PETANI TERHUBUNG ±3,2% DEVIASI VS UJI LAB"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

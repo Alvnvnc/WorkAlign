@@ -1,0 +1,99 @@
+{
+  "label": "RE3",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/DETAIL-03/runs/RE3/index.html",
+  "boxes": {
+    "total": 13,
+    "text": 11,
+    "visual": 2
+  },
+  "frame": {
+    "left": 78,
+    "right": 693,
+    "top": 209,
+    "bottom": 691,
+    "widthShare": 0.4271,
+    "heightShare": 0.5361,
+    "marginLeft": 78,
+    "marginRight": 747,
+    "gapAbove": 209,
+    "gapBelow": 209,
+    "verticalBias": 0,
+    "sidedness": 0.4646
+  },
+  "frameCore": {
+    "left": 78,
+    "right": 626,
+    "top": 251,
+    "bottom": 691,
+    "widthShare": 0.3806,
+    "marginLeft": 78,
+    "marginRight": 814
+  },
+  "halves": {
+    "rightAreaShare": 0,
+    "rightBoxShare": 0,
+    "rightAreaShareVisual": 0.7196
+  },
+  "frameInk": {
+    "left": 160,
+    "right": 1330,
+    "widthShare": 0.8125,
+    "heightShare": 0.8,
+    "marginLeft": 160,
+    "marginRight": 110
+  },
+  "frameVisual": {
+    "left": 78,
+    "right": 693,
+    "widthShare": 0.4271,
+    "heightShare": 0.9111,
+    "marginLeft": 78,
+    "marginRight": 747
+  },
+  "rows": {
+    "count": 5,
+    "gaps": [
+      20,
+      20,
+      20,
+      20
+    ]
+  },
+  "columns": {
+    "count": 1,
+    "gutters": [],
+    "list": [
+      {
+        "xStart": 78,
+        "xEnd": 693,
+        "widthShare": 0.4271,
+        "boxes": 13,
+        "textBoxes": 11,
+        "areaShare": 1
+      }
+    ]
+  },
+  "alignment": {
+    "dominantLeft": 78,
+    "sharedLeftEdge": 0.4615
+  },
+  "textBand": {
+    "widestTextBox": 615,
+    "bodyMaxWidth": 420,
+    "headingMaxWidth": 615
+  },
+  "visualMass": {
+    "areaShare": 0.0004,
+    "largest": 0
+  },
+  "excluded": {
+    "backdropBoxes": 2,
+    "fullWidthBands": 0,
+    "contentAtoms": 13
+  },
+  "backdrop": {
+    "count": 2,
+    "largestViewportShare": 1,
+    "fullBleed": true
+  }
+}

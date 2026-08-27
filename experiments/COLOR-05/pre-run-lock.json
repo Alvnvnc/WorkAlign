@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "phase": "pre-training-lock",
+  "locked_at": "2026-08-10T15:26:07.941Z",
+  "command": "node experiments/COLOR-05/freeze-inputs.js",
+  "freezer_sha256": "adaa05730392e3346f2285d4b83f3365e2baeda27d627a2b41ba1ea3c56e03ec",
+  "frozen_files_sha256": {
+    "experiments/COLOR-05/development-order.md": "c519f07543e0b34bee4157d99925b3519977b016d087a48686f191b105dc78ee",
+    "experiments/COLOR-05/role-contract.json": "cc4cb74360073ad48c69ca9b0a994fda2de0047e91329f463a4b7efc4f583057",
+    "experiments/COLOR-05/page-b.html": "0a280b8c692519eb59de919a9618245ebae38a8b5d7d60a3d62e3cd1c0c48845",
+    "experiments/COLOR-05/page-b-author.json": "63177370c28f91cf8dce8641683389367dc460e0f359df76c88ea5bdafc18f5b",
+    "experiments/COLOR-05/check-page-b.js": "617cf92347100ab64504816adb51c90737ba4891f059f2eb12469497955efe14",
+    "experiments/COLOR-05/page-b-check.json": "58eeb7e430f5fb1115714e2331fd8e63f43cf9623e16f8e4ee0899435fe7acf6",
+    "experiments/COLOR-05/fixture.html": "7c9e5fb4cb480d98f415b5639455569f64a31631ffadae5e215f68e81f190854",
+    "experiments/COLOR-05/derive-lib.js": "23d244db8da97c704e081ec3c2949edbf080271d3ca7d825d6d90b7e9f0e6415",
+    "experiments/COLOR-05/conformance-policy.json": "1d4e0e2ea061395a7fd826a7fb9202ffa175f2dab72d5a183a0f233e5d4c759d",
+    "experiments/COLOR-05/run-conformance.js": "a276520651dba12b8c4eee55ffd6e317aa25618676cd79445a7aa8c81ba450e8",
+    "experiments/COLOR-05/conformance-receipt.json": "b9e6c04977ae685ec0c403245ca293d458ad2bdd3937609538dd18322bce06b5",
+    "experiments/COLOR-03/specimen.html": "762225818697ac43f6727739c83e210afadd8a64c56543e495f651b4e858a19e",
+    "experiments/COLOR-03/system.json": "75326bc42870304d5575b8ccc7c4d3a2c45cbc2acf2c5e9ee186ec9e54638ff5",
+    "experiments/COLOR-03/role-spec-v1-resolved.json": "21d180c6b41677203391da5ae043ed923647863edfbc292270a600ac65005eb6",
+    "experiments/COLOR-03/arm-b.css": "976b5fe3dc6df7ee7ddaceade1adf2e94ab8cf72bac439553d8bfc5e7570561c",
+    "experiments/COLOR-03/thresholds.json": "4c3a3991f1d7272768d27e1ada3c759410dd73a820fa532558e12c7cbac995f9",
+    "experiments/COLOR-03/ramp-spec.json": "f0972b60cdd30e8bcee44d7e0f2579448f7a25b581dcd7f59ceb5e369ad00d53",
+    "experiments/COLOR-03/build-system.py": "31d414b47209d6b7e76bfb59a5f77bfbfc27a1e156e39e2ea08df4da8318d96a",
+    "experiments/COLOR-02/build-system.py": "32c9246256a7b76b8b3b3ede231b86ae80a6402d98472cd01cb9fc402678355b",
+    "experiments/COLOR-01/search-palette.py": "a68bccf6f62c407a119074952bfc7f8976dff61d2d07558f8b2b346d75bcd8ed"
+  },
+  "pages": {
+    "training_a": {
+      "file": "experiments/COLOR-03/specimen.html",
+      "graph_seen_by_solver_at_lock": false
+    },
+    "holdout_b": {
+      "file": "experiments/COLOR-05/page-b.html",
+      "independently_authored": true,
+      "visible_to_solver": false,
+      "precheck_passed": true
+    }
+  },
+  "phase_order_proof": {
+    "outputs_required_absent": {
+      "experiments/COLOR-05/graph-a.json": true,
+      "experiments/COLOR-05/graph-b.json": true,
+      "experiments/COLOR-05/arm-g.css": true,
+      "experiments/COLOR-05/train-receipt.json": true,
+      "experiments/COLOR-05/eval-receipt.json": true
+    },
+    "conformance_status": "pass",
+    "conformance_consecutive_pass_runs": 5,
+    "conformance_checks": {
+      "checks_total": 59,
+      "checks_passed": 59,
+      "checks_failed": 0,
+      "required_edges": 23,
+      "required_exclusions": 2,
+      "forbidden_edges": 3,
+      "derived_edges": 34,
+      "derived_binding_edges": 17,
+      "semantic_edges": 6,
+      "dom_witnesses": 30,
+      "pixel_witnesses": 18
+    }
+  },
+  "runtime": {
+    "chrome_executable": "/usr/bin/google-chrome-stable",
+    "chrome_version": "Google Chrome 149.0.7827.102",
+    "chrome_executable_sha256": "04e973a4c359a87ef63871ec8726e08fabe9919c60f972d5ca6f56f80a2939ed"
+  },
+  "solver_input_allowlist": [
+    "experiments/COLOR-05/pre-run-lock.json",
+    "experiments/COLOR-05/graph-a.json (generated after this lock)",
+    "experiments/COLOR-03/system.json",
+    "experiments/COLOR-03/role-spec-v1-resolved.json",
+    "experiments/COLOR-03/arm-b.css",
+    "experiments/COLOR-03/thresholds.json",
+    "experiments/COLOR-03/ramp-spec.json",
+    "experiments/COLOR-03/build-system.py",
+    "experiments/COLOR-02/build-system.py",
+    "experiments/COLOR-01/search-palette.py"
+  ],
+  "solver_forbidden": [
+    "experiments/COLOR-05/page-b.html",
+    "experiments/COLOR-05/page-b-author.json",
+    "experiments/COLOR-05/page-b-check.json",
+    "experiments/COLOR-05/graph-b.json",
+    "experiments/COLOR-05/eval-receipt.json"
+  ],
+  "note": "The solver may receive graph A only after this lock. Page B content and graph B are evaluator-only until arm-g.css is frozen."
+}

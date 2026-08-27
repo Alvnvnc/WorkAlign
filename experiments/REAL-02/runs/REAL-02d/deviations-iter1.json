@@ -1,0 +1,267 @@
+[
+  {
+    "element": "meta/protocol",
+    "class": "lain",
+    "observed": "iter1 sweep vs reference sweep MAE per scrollY: y0=24.6 y300=29.9 y600=36.4 y900=34.4 y1200=24.1 y1500=33.6 y1800=33.6 y2100=29.0 y2400=21.4 y2700=19.4",
+    "expected": "baseline record for iter2 delta",
+    "action": "no action; recorded as the iteration-1 numeric baseline"
+  },
+
+  {
+    "element": "flow/outro (document offset)",
+    "class": "koreografi",
+    "observed": "white outro panel top edge in viewport = 780 @scrollY2100, 480 @2400, 180 @2700 (doc top 2880)",
+    "expected": "reference edge = 781 / 481 / 181 (doc top 2881, exactly 1:1 with scroll)",
+    "action": "spacer height 2880px -> 2881px"
+  },
+  {
+    "element": "sc-steps (whole scene)",
+    "class": "koreografi",
+    "observed": "frame(1500) vs frame(1800) MAE 0.00 - fully static",
+    "expected": "reference frame(1500) vs frame(1800) MAE 0.06 - fully static; 1800 vs 2100 differs only in the bottom 119 rows (13.22% = white panel entering)",
+    "action": "CORRECT - no change (pinned-stage architecture verified against reference)"
+  },
+  {
+    "element": "vision-chip-1..4 (positions)",
+    "class": "geometri",
+    "observed": "lime dots at (408,527) (1049,527) (46,698) (841,750); dot 4 diameter 38px; identical at y900 and y1200 (no parallax)",
+    "expected": "reference dots at (408,527) (1049,527) (46,698) (840,749), all 40px, identical at y900 and y1200",
+    "action": "chip-4 left 841->840, top 750->749, dot 38px->40px; positions 1-3 CORRECT, pinning CORRECT"
+  },
+  {
+    "element": "vision-title (parallax 900->1200)",
+    "class": "koreografi",
+    "observed": "text layer translates -53px between scrollY 900 and 1200",
+    "expected": "reference row-profile cross-correlation peak (r=0.94) at -54px",
+    "action": "vPar -53 -> -54"
+  },
+  {
+    "element": "body background base color",
+    "class": "tone",
+    "observed": "#101e10 = rgb(16,30,16) sampled at (700,80) and (700,870) of y0000",
+    "expected": "reference rgb(16,30,16) at the same pixels",
+    "action": "CORRECT - no change"
+  },
+  {
+    "element": "outro background",
+    "class": "tone",
+    "observed": "rgb(255,255,255)",
+    "expected": "reference rgb(255,255,255)",
+    "action": "CORRECT - no change"
+  },
+
+  {
+    "element": "nav / arrow square (right)",
+    "class": "tone",
+    "observed": "lime #c6f19d square, 24x24 at x1393..1416 y22..46",
+    "expected": "reference square is WHITE rgb(255,255,255) with dark glyph, ~21x21 at x1392..1412 y24..45",
+    "action": "nav square -> white bg, ink-colour arrow, 21px, right edge at 1412, top 24"
+  },
+  {
+    "element": "nav / logo",
+    "class": "geometri",
+    "observed": "logo ink bbox x37..142 y21..43 (105x23)",
+    "expected": "reference x35..156 y22..48 (121x27)",
+    "action": "mark svg 27->31px, wordmark 24->28px, gap 9->10px, left 34->32px, top 19->20px"
+  },
+  {
+    "element": "nav / mid links",
+    "class": "geometri",
+    "observed": "SOLUTIONS 521-616, OUR TECH 641-727, COMPANY 752-810, RESOURCES 836-931",
+    "expected": "reference 521-616 / 639-727 / 749-810 / 833-929",
+    "action": "CORRECT within 3px - no change"
+  },
+  {
+    "element": "hero-title",
+    "class": "tipografi",
+    "observed": "ink 33..753; per-line widths L1 560 L2 719 L3 444; cap+desc height 61; line pitch 67.5; first line ink top 147",
+    "expected": "reference ink 30..735; L1 551 L2 702 L3 434; height 61 (same size); pitch 68.5; ink top 149",
+    "action": "letter-spacing -.025em -> -.035em (height identical => tracking, not size); line-height 68 -> 68.5px; top 139 -> 141px; left 30 -> 27px"
+  },
+  {
+    "element": "hero-sub",
+    "class": "tipografi",
+    "observed": "L1 ink width 248, L3 476, ink height 15, line pitch 24",
+    "expected": "reference L1 295, L3 562, ink height 20, pitch 24 (=> font ~19% larger at same leading)",
+    "action": "font-size 19px -> 22.5px, line-height stays 24px, left 30 -> 28px, retune top after re-render"
+  },
+  {
+    "element": "hero-cta (button box)",
+    "class": "geometri",
+    "observed": "border box x29..184 y390..439 (156x50)",
+    "expected": "reference border box x28..185 y386..443 (158x58)",
+    "action": "left 29->28, top 390->386, width 156->158, height 50->58"
+  },
+  {
+    "element": "hero-cta (border + fill)",
+    "class": "tone",
+    "observed": "border rgba(255,255,255,.34) -> renders rgb(102,111,102); interior fill rgba(255,255,255,.03) -> rgb(23,37,23); backdrop-blur",
+    "expected": "reference border renders rgb(70,92,57) == lime #c6f19d at alpha .30 over #101e10; interior is pure rgb(16,30,16) (no fill)",
+    "action": "border -> rgba(198,241,157,.30); remove background fill and backdrop-filter"
+  },
+  {
+    "element": "hero-cta (lime square)",
+    "class": "geometri",
+    "observed": "24x24 at (148,403)-(171,426)",
+    "expected": "reference 26x26 at (144,402)-(169,427)",
+    "action": ".sq inside CTA -> 26px, padding-right 12 -> 16px so the right edge lands at 169"
+  },
+  {
+    "element": "hero-counter (pills)",
+    "class": "geometri",
+    "observed": "top pill x921..995 y353..370 (75x18); bottom pill x492..566 y622..639 (75x18)",
+    "expected": "reference top pill x921..991 y354..372 (71x19); bottom pill x490..560 y622..641 (71x20)",
+    "action": "pill padding 3px 7px -> 3.5px 5px; top pill top +1; bottom pill left -2"
+  },
+  {
+    "element": "hero-sub / hero-cue / hero-title lines",
+    "class": "komposisi",
+    "observed": "3-line sub at y790..853, cue at x1293..1415 y847..856, title 3 lines",
+    "expected": "reference sub y791..859, cue x1291..1411 y844..858, title 3 lines",
+    "action": "CORRECT in composition; only the sizes above change"
+  },
+
+  {
+    "element": "vision-title",
+    "class": "tipografi",
+    "observed": "L1 ink x505..1099 (594 wide, 35 tall), L5 416 wide; 5 lines, pitch 42, first ink top 126",
+    "expected": "reference L1 x503..1118 (615 wide, 39 tall), L5 423 wide; pitch 42, first ink top 127",
+    "action": "font-size 40 -> 41px (line-height 42px unchanged); left 503 -> 501; top 120 -> 121"
+  },
+  {
+    "element": "vision-label",
+    "class": "tipografi",
+    "observed": "3 lines x29..182 (153 wide), ink rows 121/134/147, pitch 13",
+    "expected": "reference x28..186 (158 wide), rows 123/136/148, pitch 13",
+    "action": "font-size 12 -> 12.4px; top 120 -> 122"
+  },
+  {
+    "element": "vision-title opacity @scrollY 1200",
+    "class": "koreografi",
+    "observed": "peak text brightness 220 at y=1200",
+    "expected": "reference peak text brightness 198 at y=1200",
+    "action": "fade target mix(1,.52) -> mix(1,.40) over 950..1200"
+  },
+  {
+    "element": "steps-heading",
+    "class": "tipografi",
+    "observed": "L1 339..599 (260 wide, ink h 31), L2 273 wide h 24, L3 'Action' 81 wide h 20",
+    "expected": "reference L1 340..621 (281, h 30), L2 295 wide h 28, L3 89 wide h 23 => +8..10% at unchanged 30.5px line pitch",
+    "action": "font-size 30 -> 32.6px, line-height 30.5px kept, top 164 -> 166 (retune after render)"
+  },
+  {
+    "element": "steps-heading / arrow glyph",
+    "class": "geometri",
+    "observed": "svg 15x15 at left 305, margin-top 6 (ink top ~170)",
+    "expected": "reference arrow ink 14x14 at (306,174)",
+    "action": "svg 14x14, margin-top 10, gap 17 -> 18 so the text starts at 340"
+  },
+  {
+    "element": "step-01..05 (list rows)",
+    "class": "tipografi",
+    "observed": "within-row line pitch 24px (the .srow strut overrides .m-list line-height:17px); row1 line1 ink 806..1066 (260 wide), line tops 327/351",
+    "expected": "reference within-row pitch 16px; row1 line1 807..1074 (267), line tops 325/341",
+    "action": "set line-height:16px on .srow itself; .m-list letter-spacing .06em -> .08em; padding-left 40 -> 41; padding-top 12 -> 14 (retune)"
+  },
+  {
+    "element": "step-01..05 (row pitch)",
+    "class": "geometri",
+    "observed": "row ink tops 327,385,443,501,561 (pitch 58,58,58,60)",
+    "expected": "reference 325,383,442,500,560 (pitch 58,59,58,60)",
+    "action": "CORRECT - row height 58px kept, only the 2px block offset above"
+  },
+  {
+    "element": "step '+' affordance",
+    "class": "geometri",
+    "observed": "'+' ink right edge 1183 (region-clipped, ~8px glyph)",
+    "expected": "reference '+' ink (1158,334)-(1169,345), 12x12, vertically centred in the row",
+    "action": "font-size 17 -> 22px, right 12 -> 14px, vertically centre in row"
+  },
+  {
+    "element": "carbon-card",
+    "class": "geometri",
+    "observed": "panel edges x294..603, y418..725 (310x308)",
+    "expected": "reference x293..603, y418..728 (311x311)",
+    "action": "left 294 -> 293, width 310 -> 311, height 309 -> 311"
+  },
+
+  {
+    "element": "outro h2 (Validating What the...)",
+    "class": "tipografi",
+    "observed": "ink x31..675 (644 wide), rows 317..366 / 370..418 (h 49/48, pitch 53)",
+    "expected": "reference x30..657 (627 wide), rows 324..372 / 377..424 (h 48/47, pitch 53)",
+    "action": "letter-spacing -.028em -> -.040em (heights equal => tracking); margin-top 44 -> 51px"
+  },
+  {
+    "element": "outro chip 'Our solutions'",
+    "class": "geometri",
+    "observed": "chip label ink x38..143, rows 251..259",
+    "expected": "reference x34..142, rows 252..261",
+    "action": "chip padding-x 9 -> 5px; padding-y 5/4 -> 6/5"
+  },
+  {
+    "element": "outro cards (.ocard)",
+    "class": "geometri",
+    "observed": "card1 x29..708, card2 x730..1409 (680 wide, gap 21), top y545",
+    "expected": "reference card1 x28..709, card2 x730..1411 (682 wide, gap 20), top y547",
+    "action": ".outro padding-x 29 -> 28, card width 680 -> 682, gap 21 -> 20, margin-top 128 -> 130"
+  },
+
+  {
+    "element": "media placeholder / GLOBAL saturation",
+    "class": "tone",
+    "observed": "in every scene G exceeds R by 8-20 units in the tile means (e.g. y1500 t10 cur [83.5,98.2,52.8], y0900 mean delta [+13.0,+21.6,+14.5])",
+    "expected": "reference tiles are near-neutral, R approx= G (y1500 t10 [111.3,110.4,86.1], t11 [98.5,100.4,83.3], t21 [75.5,75.2,58.0])",
+    "action": "desaturate/olive-shift the ambient media: filter saturate(~.80) on .bg plus warmer (less pure-green) gradient stops"
+  },
+  {
+    "element": "hero-bg (y0000 composition)",
+    "class": "komposisi",
+    "observed": "tile deltas t01 +36/+32/+28 (top-centre too bright), t11 +12/+20/+22, t20 -5, t21 -10, t22 -11 (bottom band too dark)",
+    "expected": "reference t01 [46.7,57.6,34.9], t11 [93.3,91.2,35.9], t20 [33.6,44.4,29.1], t21 [31.4,41.4,22.0], t22 [42.6,49.0,28.6]",
+    "action": "darken the upper half of the main mass, brighten/enlarge the bottom-left and bottom-right masses toward tan"
+  },
+  {
+    "element": "intro-bg (y0300 composition)",
+    "class": "komposisi",
+    "observed": "t01 +66/+60/+53 (main mass far too bright), t20 -33/-28/-21 (missing bright bottom-left mass), t22 +17/+19/+13",
+    "expected": "reference t01 [50.1,58.5,27.0], t20 [82.2,85.2,52.8], t22 [34.1,40.8,22.7]",
+    "action": "darken the centre mass hard, add a large light mass at bottom-left (x -20..190, y 530..900), darken the bottom-right mass"
+  },
+  {
+    "element": "portal (y0600)",
+    "class": "tone",
+    "observed": "mean delta -22.8/-14.2/-11.4; t01 -44, t12 -58, t22 -42, t20 -23 (whole ring too dark, aperture too small)",
+    "expected": "reference t01 [134.0,135.8,127.1], t12 [126.5,131.0,64.0], t22 [79.5,85.6,26.4], t11 [150.6,156.9,144.7]",
+    "action": "enlarge the bright aperture upward, brighten the lit moss on the right and bottom-right"
+  },
+  {
+    "element": "vision-bg (y0900 composition)",
+    "class": "komposisi",
+    "observed": "t20 +60/+72/+58, t21 +37/+56/+36 (bottom-left far too bright), t01/t02 +11 (sky too bright)",
+    "expected": "reference t20 [81.6,83.3,71.6], t21 [92.3,99.2,65.9], t01 [189.1,190.3,186.6]",
+    "action": "add a dark shadowed underside/foreground mass across the bottom-left; darken .sky-vision ~10 units"
+  },
+  {
+    "element": "steps-bg (y1500 composition)",
+    "class": "komposisi",
+    "observed": "t10 -28/-12/-33 and t22 -31/-18/-38 (too dark), t11 +16/+21/+14 and t20 +13/+26/+11 (too bright), sky t00..t02 +6..+16",
+    "expected": "reference t10 [111.3,110.4,86.1], t11 [98.5,100.4,83.3], t20 [85.6,85.6,69.7], t22 [98.8,100.1,78.3], t00 [189.8,189.8,189.5]",
+    "action": "darken .sky-steps ~10, lighten the left-middle and bottom-right masses, darken the centre"
+  },
+  {
+    "element": "outro cards media",
+    "class": "tone",
+    "observed": "y2700 t21 +17/+31/+14, t22 +24/+47/+25 (right card far too bright and green)",
+    "expected": "reference t21 [54.1,66.3,31.7], t22 [89.3,106.6,46.8]",
+    "action": "darken and desaturate the supply-chain card gradient"
+  },
+
+  {
+    "element": "DOM text structure (sweep anchors)",
+    "class": "lain",
+    "observed": "the sweep protocol resolves only 3 of 13 text anchors: hero-title, hero-cta, hero-counter, steps-heading, carbon-card, step-01..05 and vision-title all fail because the anchor text is split by <br>/<sub>/per-word spans, and 'let’s talk' uses a straight apostrophe",
+    "expected": "reference anchors are contiguous single text nodes (the h1 wraps naturally, the apostrophe is U+2019, subscripts are the ₂ character)",
+    "action": "use U+2019 in 'Let’s talk', replace <sub>2</sub> with ₂ in the anchor-bearing strings, and give the wrapped headings a fixed width instead of <br> where the line break still lands identically"
+  }
+]

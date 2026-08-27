@@ -1,0 +1,157 @@
+{
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "docHeight": 1800,
+  "neutralPointer": [
+    720,
+    450
+  ],
+  "elements": {
+    "drift-1": {
+      "kind": "drift",
+      "base": [
+        200,
+        200
+      ],
+      "size": [
+        96,
+        120
+      ],
+      "tone": "#2a2a2a",
+      "x": {
+        "amp": 12,
+        "periodMs": 5200,
+        "phase": 0
+      },
+      "y": {
+        "amp": 8,
+        "periodMs": 4100,
+        "phase": 1.3
+      }
+    },
+    "drift-2": {
+      "kind": "drift",
+      "base": [
+        520,
+        420
+      ],
+      "size": [
+        80,
+        80
+      ],
+      "tone": "#909090",
+      "x": {
+        "amp": 9,
+        "periodMs": 6800,
+        "phase": 2.1
+      },
+      "y": {
+        "amp": 14,
+        "periodMs": 5300,
+        "phase": 0.5
+      }
+    },
+    "drift-3": {
+      "kind": "drift",
+      "base": [
+        1050,
+        250
+      ],
+      "size": [
+        140,
+        90
+      ],
+      "tone": "#d6d6d6",
+      "x": {
+        "amp": 16,
+        "periodMs": 3900,
+        "phase": 4.2
+      },
+      "y": {
+        "amp": 6,
+        "periodMs": 6100,
+        "phase": 2.8
+      }
+    },
+    "pointer-1": {
+      "kind": "pointer",
+      "base": [
+        850,
+        550
+      ],
+      "size": [
+        110,
+        110
+      ],
+      "tone": "#4a4a4a",
+      "gainX": 0.045,
+      "gainY": 0.045
+    },
+    "pointer-2": {
+      "kind": "pointer",
+      "base": [
+        300,
+        600
+      ],
+      "size": [
+        70,
+        100
+      ],
+      "tone": "#bdbdbd",
+      "gainX": -0.03,
+      "gainY": -0.03
+    },
+    "scroll-slow": {
+      "kind": "scroll",
+      "base": [
+        150,
+        800
+      ],
+      "size": [
+        240,
+        90
+      ],
+      "tone": "#333333",
+      "ratioY": 0.15
+    },
+    "scroll-fast": {
+      "kind": "scroll",
+      "base": [
+        1080,
+        1250
+      ],
+      "size": [
+        160,
+        160
+      ],
+      "tone": "#a0a0a0",
+      "ratioY": -0.2
+    },
+    "static-1": {
+      "kind": "static",
+      "base": [
+        1200,
+        650
+      ],
+      "size": [
+        100,
+        100
+      ],
+      "tone": "#767676"
+    },
+    "nav": {
+      "kind": "static-fixed",
+      "base": [
+        0,
+        0
+      ],
+      "size": [
+        1440,
+        48
+      ],
+      "tone": "#ffffff"
+    }
+  }
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GN.D — Creative Space</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  html, body { margin: 0; padding: 0; background: #ffffff; overflow: hidden; }
+
+  /* ---- micro-typography system ----
+     system stack only; scale/weight/case/tracking are the graded properties */
+  .ui {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+                 "Helvetica Neue", Arial, sans-serif;
+    color: #000000;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* wordmark: 14px / 700, cap-height 10px, normal tracking, no space before the period */
+  .logo {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0;
+    line-height: 27px;
+    white-space: nowrap;
+  }
+
+  /* nav pills: 27px tall, 4px radius, #f6f6f6 field, no border */
+  .pill {
+    position: absolute;
+    top: 16px;
+    height: 27px;
+    line-height: 27px;
+    background: #f6f6f6;
+    border-radius: 4px;
+    font-size: 13px;          /* also sets the strut so the index sits identically in every pill */
+    white-space: nowrap;
+  }
+  .pill-label {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0;
+  }
+  /* index numerals: 11px, raised 4px off the label baseline */
+  .pill-idx {
+    font-size: 11px;
+    font-weight: 400;
+    position: relative;
+    top: -4px;
+  }
+</style>
+</head>
+<body>
+<div class="relative w-[1440px] h-[900px] bg-white overflow-hidden ui">
+
+  <!-- ================= nav ================= -->
+  <header data-el="nav" class="absolute left-0 top-0 w-[1440px] h-[58px]">
+
+    <div data-el="logo"
+         class="logo absolute left-[608px] top-[16px] h-[27px]">GN.D</div>
+
+    <div data-el="nav-pill" class="pill left-[658px] w-[125px] pl-[13px]"><span class="pill-label">Creative Space</span><span class="pill-idx">1</span></div>
+    <div data-el="nav-pill" class="pill left-[787px] w-[20px] text-center"><span class="pill-idx">2</span></div>
+    <div data-el="nav-pill" class="pill left-[811px] w-[21px] text-center"><span class="pill-idx">3</span></div>
+
+    <div data-el="nav-dot"
+         class="absolute left-[1417px] top-[28px] w-[4px] h-[4px] rounded-full bg-black"></div>
+  </header>
+
+  <!-- ================= collage =================
+       18 placeholders, numbered top-to-bottom by y.
+       Geometry (x/y/w/h) sampled from the source screenshot; tone is the
+       item's mean luminance, clamped to [16,238] so light items stay
+       readable against the near-white field. DOM order = source z-order. -->
+
+  <div data-el="item-01" class="absolute left-[629px] top-[226px] w-[50px]  h-[67px] bg-[#c6c6c6]"></div>
+  <div data-el="item-02" class="absolute left-[788px] top-[231px] w-[55px]  h-[73px] bg-[#eeeeee]"></div>
+  <div data-el="item-03" class="absolute left-[585px] top-[265px] w-[61px]  h-[80px] bg-[#101010]"></div>
+  <div data-el="item-04" class="absolute left-[679px] top-[297px] w-[43px]  h-[56px] bg-[#101010]"></div>
+  <div data-el="item-05" class="absolute left-[856px] top-[323px] w-[47px]  h-[63px] bg-[#545454]"></div>
+  <div data-el="item-06" class="absolute left-[771px] top-[338px] w-[65px]  h-[86px] bg-[#eeeeee]"></div>
+  <div data-el="item-07" class="absolute left-[551px] top-[349px] w-[45px]  h-[60px] bg-[#e1e1e1]"></div>
+  <div data-el="item-08" class="absolute left-[762px] top-[394px] w-[41px]  h-[54px] bg-[#767676]"></div>
+  <div data-el="item-09" class="absolute left-[489px] top-[402px] w-[55px]  h-[74px] bg-[#c6c6c6]"></div>
+  <div data-el="item-10" class="absolute left-[899px] top-[427px] w-[54px]  h-[72px] bg-[#c6c6c6]"></div>
+  <div data-el="item-11" class="absolute left-[620px] top-[448px] w-[41px]  h-[54px] bg-[#e6e6e6]"></div>
+  <div data-el="item-12" class="absolute left-[630px] top-[483px] w-[65px]  h-[87px] bg-[#d4d4d4]"></div>
+  <div data-el="item-13" class="absolute left-[832px] top-[488px] w-[44px]  h-[58px] bg-[#adadad]"></div>
+  <div data-el="item-14" class="absolute left-[530px] top-[514px] w-[48px]  h-[65px] bg-[#bcbcbc]"></div>
+  <div data-el="item-15" class="absolute left-[705px] top-[543px] w-[42px]  h-[56px] bg-[#e5e5e5]"></div>
+  <div data-el="item-16" class="absolute left-[810px] top-[558px] w-[58px]  h-[78px] bg-[#d5d5d5]"></div>
+  <div data-el="item-17" class="absolute left-[605px] top-[599px] w-[55px]  h-[73px] bg-[#c3c3c3]"></div>
+  <div data-el="item-18" class="absolute left-[761px] top-[608px] w-[49px]  h-[63px] bg-[#eeeeee]"></div>
+
+</div>
+</body>
+</html>

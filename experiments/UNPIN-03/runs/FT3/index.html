@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  :root{
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+  }
+
+  *{ box-sizing: border-box; margin:0; padding:0; }
+  html,body{ height:100%; }
+  body{
+    background: var(--ground);
+    color: var(--ink);
+    font-family: 'Adwaita Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ---- type scale (ratio 1.15, base 13) ---- */
+  .fs-52{ font-size:52px; letter-spacing:-0.035em; }
+  .fs-26{ font-size:26px; letter-spacing:-0.015em; }
+  .fs-17{ font-size:17px; letter-spacing:0em; }
+  .fs-13{ font-size:13px; letter-spacing:0.08em; }
+  .fs-11{ font-size:11px; letter-spacing:0.12em; }
+  .fs-10{ font-size:10px; letter-spacing:0.14em; }
+
+  /* ---- hero: section -> container, vertical centering is COMPUTED via flex ---- */
+  .hero{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height:100vh;
+    padding-inline:78px;
+    background: var(--ground);
+  }
+
+  .container{
+    width:100%;
+    max-width:1284px;
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:54px;
+    align-items:stretch;
+  }
+
+  /* ---- left column: text ---- */
+  .col-text{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    height:100%;
+  }
+
+  .text-top{
+    display:flex;
+    flex-direction:column;
+  }
+
+  .eyebrow{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color: var(--muted);
+    text-transform:uppercase;
+    font-weight:600;
+  }
+  .eyebrow-mark{
+    width:6px;
+    height:6px;
+    background: var(--accent);
+    border-radius:999px;
+    flex-shrink:0;
+  }
+
+  .heading{
+    font-family:'C059', serif;
+    font-weight:700;
+    color: var(--ink);
+    line-height:1.12;
+    max-width:580px;
+    margin-top:18px;
+  }
+
+  .description{
+    font-family:'Adwaita Sans', sans-serif;
+    color: var(--muted);
+    line-height:1.55;
+    max-width:420px;
+    margin-top:24px;
+  }
+
+  .button-group{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin-top:30px;
+  }
+
+  .cta{
+    font-family:'Adwaita Sans', sans-serif;
+    line-height:1;
+    border-radius:999px;
+    cursor:pointer;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .primary-cta{
+    background: var(--accent);
+    color: var(--ground);
+    border:1px solid var(--accent);
+    padding:18px 30px;
+    font-weight:600;
+  }
+  .secondary-cta{
+    background:transparent;
+    color: var(--ink);
+    border:1px solid rgba(28,35,30,0.35);
+    padding:18px 30px;
+    font-weight:600;
+  }
+
+  /* ---- metadata: bordered metric columns (D2) anchored to the bottom of the column ---- */
+  .metadata{
+    border-top:1px solid rgba(28,35,30,0.18);
+    padding-top:24px;
+  }
+  .metadata-kicker{
+    display:block;
+    color: var(--muted);
+    text-transform:uppercase;
+    font-weight:600;
+    margin-bottom:12px;
+  }
+  .metrics{
+    display:flex;
+  }
+  .metric{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    padding:0 24px;
+  }
+  .metric:first-child{ padding-left:0; }
+  .metric + .metric{ border-left:1px solid rgba(28,35,30,0.18); }
+  .metric-value{
+    font-weight:700;
+    color: var(--ink);
+    line-height:1.1;
+    white-space:normal;
+  }
+  .metric-label{
+    color: var(--muted);
+    line-height:1.4;
+    max-width:150px;
+  }
+
+  /* ---- right column: illustrated backdrop ---- */
+  .col-visual{
+    display:flex;
+    align-items:center;
+  }
+
+  .backdrop{
+    position:relative;
+    width:100%;
+    height:828px;
+    border-radius:5px;
+    overflow:hidden;
+    background: linear-gradient(160deg, rgb(23,29,25) 0%, rgb(31,38,33) 55%, rgb(19,24,20) 100%);
+  }
+
+  .backdrop svg{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    display:block;
+  }
+
+  .halftone{
+    position:absolute;
+    right:0;
+    bottom:0;
+    width:60%;
+    height:50%;
+    background-image: radial-gradient(circle, rgba(243,240,233,0.6) 2.2px, transparent 2.3px);
+    background-size:18px 18px;
+    -webkit-mask-image: radial-gradient(circle at 80% 85%, black 0%, black 30%, transparent 72%);
+            mask-image: radial-gradient(circle at 80% 85%, black 0%, black 30%, transparent 72%);
+  }
+
+  .pin{
+    position:absolute;
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:6px;
+  }
+  .pin-mark{
+    width:16px;
+    height:16px;
+    border:1.5px solid rgba(243,240,233,0.85);
+    border-radius:50%;
+    position:relative;
+    flex-shrink:0;
+  }
+  .pin-mark::after{
+    content:"";
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:4px;
+    height:4px;
+    background: var(--accent);
+    border-radius:50%;
+    transform:translate(-50%,-50%);
+  }
+  .pin-plate{
+    background: rgba(243,240,233,0.96);
+    border-radius:5px;
+    padding:6px 12px;
+    display:flex;
+    flex-direction:column;
+    line-height:1.25;
+  }
+  .pin-value{
+    color: var(--ink);
+    font-weight:600;
+  }
+  .pin-unit{
+    color: var(--muted);
+    text-transform:uppercase;
+    white-space:nowrap;
+  }
+
+  .backdrop-caption{
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:0;
+    background: rgba(15,19,16,0.88);
+    border-top:1px solid rgba(243,240,233,0.14);
+    padding:12px 18px;
+  }
+  .backdrop-caption span{
+    color: rgba(243,240,233,0.85);
+    text-transform:uppercase;
+    font-weight:600;
+  }
+</style>
+</head>
+<body>
+
+<section class="hero" data-el="section">
+  <div class="container" data-el="container">
+
+    <div class="col-text">
+      <div class="text-top">
+        <p class="eyebrow fs-13" data-el="eyebrow">
+          <span class="eyebrow-mark"></span>
+          Karbon tanah · perkebunan rakyat
+        </p>
+
+        <h1 class="heading fs-52" data-el="heading">
+          Karbon di bawah akar, kini terhitung dan terverifikasi.
+        </h1>
+
+        <p class="description fs-17" data-el="description">
+          Rimbun memadukan sensor lapangan dan citra satelit untuk mengukur karbon tanah kebun rakyat — bukan menaksirnya.
+        </p>
+
+        <div class="button-group" data-el="button-group">
+          <button class="cta primary-cta fs-17" data-el="primary-cta">Jadwalkan Demo</button>
+          <button class="cta secondary-cta fs-17" data-el="secondary-cta">Lihat Metodologi</button>
+        </div>
+      </div>
+
+      <div class="metadata" data-el="metadata">
+        <span class="metadata-kicker fs-13">Bukti dari lapangan</span>
+        <div class="metrics">
+          <div class="metric">
+            <span class="metric-value fs-26">42.600</span>
+            <span class="metric-label fs-11">hektar kebun rakyat dipantau</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value fs-26">1,8 jt tCO₂e</span>
+            <span class="metric-label fs-11">karbon tanah terverifikasi</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value fs-26">96%</span>
+            <span class="metric-label fs-11">akurasi lintas musim tanam</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-visual">
+      <div class="backdrop" aria-hidden="true">
+        <svg viewBox="0 0 615 828" preserveAspectRatio="none">
+          <path d="M330,10 C470,-10 590,110 585,250 C580,390 460,520 315,530 C180,540 70,430 75,270 C80,120 195,25 330,10 Z" fill="none" stroke="rgba(243,240,233,0.42)" stroke-width="2"/>
+          <path d="M330,70 C440,55 535,150 530,260 C526,375 430,470 315,478 C205,486 115,395 120,265 C124,145 220,82 330,70 Z" fill="none" stroke="rgba(243,240,233,0.42)" stroke-width="2"/>
+          <path d="M330,130 C410,120 480,190 477,265 C474,350 405,420 318,426 C235,432 168,365 171,268 C174,175 250,138 330,130 Z" fill="none" stroke="rgba(243,240,233,0.42)" stroke-width="2"/>
+          <path d="M330,190 C385,183 430,225 428,268 C426,318 380,360 320,364 C262,368 220,325 222,270 C224,205 275,196 330,190 Z" fill="none" stroke="rgb(176,74,30)" stroke-opacity="0.85" stroke-width="2"/>
+
+          <path d="M-20,560 C110,540 190,580 310,560 C430,540 510,580 635,560" fill="none" stroke="rgba(243,240,233,0.24)" stroke-width="1.5"/>
+          <path d="M-20,610 C120,585 200,630 310,608 C420,585 510,630 635,608" fill="none" stroke="rgba(243,240,233,0.24)" stroke-width="1.5"/>
+          <path d="M-20,660 C130,630 210,680 310,656 C410,630 500,680 635,656" fill="none" stroke="rgba(243,240,233,0.24)" stroke-width="1.5"/>
+          <path d="M-20,710 C130,675 210,725 310,702 C400,675 490,725 635,702" fill="none" stroke="rgba(243,240,233,0.24)" stroke-width="1.5"/>
+          <path d="M-20,760 C130,725 210,775 310,752 C400,725 490,775 635,752" fill="none" stroke="rgba(243,240,233,0.24)" stroke-width="1.5"/>
+        </svg>
+
+        <div class="halftone"></div>
+
+        <div class="pin" style="top:10%; left:66%;">
+          <span class="pin-mark"></span>
+          <div class="pin-plate">
+            <span class="pin-value fs-13">-2,4</span>
+            <span class="pin-unit fs-10">tCO₂e / ha / th</span>
+          </div>
+        </div>
+
+        <div class="pin" style="top:34%; left:14%;">
+          <span class="pin-mark"></span>
+          <div class="pin-plate">
+            <span class="pin-value fs-13">+18%</span>
+            <span class="pin-unit fs-10">cadangan karbon</span>
+          </div>
+        </div>
+
+        <div class="pin" style="top:52%; left:70%;">
+          <span class="pin-mark"></span>
+          <div class="pin-plate">
+            <span class="pin-value fs-13">0,6 m</span>
+            <span class="pin-unit fs-10">kedalaman sampel</span>
+          </div>
+        </div>
+
+        <div class="pin" style="top:74%; left:20%;">
+          <span class="pin-mark"></span>
+          <div class="pin-plate">
+            <span class="pin-value fs-13">A-114</span>
+            <span class="pin-unit fs-10">kode petak</span>
+          </div>
+        </div>
+
+        <div class="backdrop-caption">
+          <span class="fs-11">Petak A-114 · Way Kanan, Lampung — dipantau sejak 2022</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

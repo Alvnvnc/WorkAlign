@@ -1,0 +1,21 @@
+{
+ "_apa": "Kontrak isi §4 + kesetiaan koordinat gambar",
+ "butir_wajib": 23,
+ "hasil": {
+  "K": {
+   "isi_kurang": [],
+   "koordinat_tak_cocok": [],
+   "lolos": true
+  },
+  "P": {
+   "isi_kurang": [],
+   "koordinat_tak_cocok": [],
+   "lolos": true
+  },
+  "E": {
+   "isi_kurang": [],
+   "koordinat_tak_cocok": [],
+   "lolos": true
+  }
+ }
+}

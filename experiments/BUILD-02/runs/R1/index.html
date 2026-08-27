@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  :root {
+    --ground: rgb(243, 240, 233);
+    --ink: rgb(28, 35, 30);
+    --muted: rgb(106, 112, 102);
+    --accent: rgb(176, 74, 30);
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+  }
+
+  body {
+    background: var(--ground);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+
+  [data-el="section"] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: var(--ground);
+    padding: 78px 54px;
+  }
+
+  [data-el="container"] {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 760px;
+  }
+
+  [data-el="eyebrow"] {
+    display: inline-flex;
+    align-items: center;
+    margin: 0 0 24px 0;
+    padding: 6px 18px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    line-height: 1.4;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+  }
+
+  [data-el="heading"] {
+    margin: 0 0 24px 0;
+    font-size: 52px;
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    line-height: 1.08;
+    color: var(--ink);
+  }
+
+  [data-el="description"] {
+    margin: 0 0 42px 0;
+    max-width: 420px;
+    font-size: 17px;
+    font-weight: 400;
+    letter-spacing: 0em;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+
+  [data-el="button-group"] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 18px;
+    margin: 0 0 54px 0;
+  }
+
+  [data-el="primary-cta"],
+  [data-el="secondary-cta"] {
+    font-family: inherit;
+    font-size: 17px;
+    letter-spacing: 0em;
+    line-height: 1.4;
+    padding: 18px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  [data-el="primary-cta"] {
+    font-weight: 600;
+    color: var(--ground);
+    background: var(--accent);
+    border: 1px solid var(--accent);
+  }
+
+  [data-el="secondary-cta"] {
+    font-weight: 600;
+    color: var(--ink);
+    background: transparent;
+    border: 1px solid var(--ink);
+  }
+
+  [data-el="metadata"] {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 54px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(28, 35, 30, 0.16);
+    width: 100%;
+  }
+
+  .metric {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .metric-value {
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+    color: var(--ink);
+  }
+
+  .metric-label {
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    line-height: 1.4;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+  <section data-el="section">
+    <div data-el="container">
+      <p data-el="eyebrow">Pemantauan Karbon Tanah</p>
+
+      <h1 data-el="heading">Karbon di bawah tanah kebun rakyat, kini terukur.</h1>
+
+      <p data-el="description">Rimbun memasang sensor dan mengambil sampel tanah kebun rakyat, lalu memverifikasi datanya secara independen untuk pasar karbon.</p>
+
+      <div data-el="button-group">
+        <button type="button" data-el="primary-cta">Jadwalkan Survei Tanah</button>
+        <button type="button" data-el="secondary-cta">Lihat Cara Kerja</button>
+      </div>
+
+      <div data-el="metadata">
+        <div class="metric">
+          <span class="metric-value">12.400 ha</span>
+          <span class="metric-label">Kebun Terpantau</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">1.850</span>
+          <span class="metric-label">Petani Mitra</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">±0,3 tC/ha</span>
+          <span class="metric-label">Presisi Pengukuran</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

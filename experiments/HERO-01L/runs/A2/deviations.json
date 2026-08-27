@@ -1,0 +1,65 @@
+{
+  "_method": "Pixel-differenced reference.png against results/A1.png (both 1440x900). Total differing pixels: 112271, all confined to y=0..299 and all of magnitude exactly 1/255, all one-signed (my render is never brighter than the target). Zero differing pixels anywhere below y=300, i.e. every text, button and layout element is bit-identical. The entire residual is the background radial glow. Glow parameters were recovered by fitting the linear-ramp radial model to the clean band y<162, then validated by forward-simulating candidate CSS and scoring against the target on a held-out band (y=200..340, outside all text). My own render was used as a control to calibrate estimator bias and to establish the simulation noise floor (mean abs error 0.1861); the proposed parameters score 0.1779, i.e. at or below the control floor.",
+
+  "deviations": [
+    {
+      "element": "section",
+      "property": "backgroundImage / radial-gradient horizontal radius",
+      "observedInMyRender": "550px",
+      "observedInTarget": "540px",
+      "estimatedImpactPx": 10,
+      "confidence": "high",
+      "fix": "Change the ellipse x-radius in .hero-glow from 550px to 540px. Measured directly from iso-alpha contours: at every quantization level k the target's half-width is 8-12px narrower than mine (e.g. R<=254 contour spans x 193..1246 in target vs 184..1255 in my render). Forward-simulation scan over rx in [530..550] has a clean minimum at 540."
+    },
+    {
+      "element": "section",
+      "property": "backgroundImage / radial-gradient vertical radius",
+      "observedInMyRender": "310px",
+      "observedInTarget": "300px",
+      "estimatedImpactPx": 10,
+      "confidence": "high",
+      "fix": "Change the ellipse y-radius in .hero-glow from 310px to 300px. The glow's last non-white row on the centre column is y=288 in the target vs y=296 in my render. Forward-simulation scan over ry in [290..310] minimises at 300-302; 300 chosen as the round value."
+    },
+    {
+      "element": "section",
+      "property": "backgroundImage / radial-gradient centre y-position",
+      "observedInMyRender": "50% -2px",
+      "observedInTarget": "50% 0",
+      "estimatedImpactPx": 2,
+      "confidence": "medium",
+      "fix": "Change the gradient origin from 'at 50% -2px' to 'at 50% 0'. Simulation scan over cy in [-6..4] minimises at 0. Confidence is medium because a 2px shift on a 300px radius is near the measurement floor; cx is confirmed at exactly 50% (contour midpoints sit at x=719.5 in both images)."
+    },
+    {
+      "element": "section",
+      "property": "backgroundImage / radial-gradient peak alpha",
+      "observedInMyRender": "0.08",
+      "observedInTarget": "0.09",
+      "estimatedImpactPx": 1,
+      "confidence": "high",
+      "fix": "Raise the inner stop alpha from 0.08 to 0.09. Required jointly with the colour correction: the target's peak channel drops are (14.34, 14.07, 1.29) from white, which over #6366f1 implies alpha 0.09. Simulation scan over alpha in [0.086..0.094] has a clean minimum at 0.090. Note the alpha rises while the radii shrink, so the net per-pixel difference stays within 1/255 - this is a shape correction, not a visible brightness change."
+    },
+    {
+      "element": "section",
+      "property": "backgroundImage / radial-gradient colour",
+      "observedInMyRender": "rgb(73, 77, 232)",
+      "observedInTarget": "rgb(99, 102, 241) (#6366f1, indigo-500)",
+      "estimatedImpactPx": 1,
+      "confidence": "high",
+      "fix": "Change both gradient stops from rgba(73,77,232,...) to rgba(99,102,241,...). This is the single most decisive measurement despite its small pixel impact: solving for alpha independently per channel from the target's amplitudes gives 0.0919/0.0919/0.0919 for #6366f1 (spread 0.0000), versus 0.0788/0.0790/0.0559 for my current rgb(73,77,232) (spread 0.0231) and 0.0815/0.0760/0.0495 for #4f46e5 (spread 0.0320). Only #6366f1 is channel-consistent. Direct simulation agrees: mean abs error 0.1779 for #6366f1 vs 0.5530 for my current colour. The hue was previously masked because the blue channel only swings ~2/255 at peak."
+    }
+  ],
+
+  "noDeviationFound": [
+    "heading - font size, weight, letter-spacing, line-height, colour: text bounding box identical at y 174..555, x 392..1049, zero differing pixels in the glyph area",
+    "heading - lineCount: 2 lines in both, breaking after 'work'; the <br> position matches",
+    "eyebrow - pill width, height, border-radius, border colour, background, padding, gap, 'New' accent colour, text colour and size: zero differing pixels",
+    "description - font size, line-height, colour, max-width and wrap point (2 lines, breaking after 'your'): zero differing pixels",
+    "button-group - gap, alignment, and vertical position: zero differing pixels",
+    "primary-cta - height, padding, border-radius, fill, label colour and size: zero differing pixels",
+    "secondary-cta - height, padding, border-radius, border colour, fill, label colour: zero differing pixels",
+    "metadata - font size, colour, separator glyph, vertical position: zero differing pixels",
+    "container - horizontal centring and all inter-element vertical gaps (eyebrow/heading/description/buttons/metadata): every element's bounding box matches to the pixel",
+    "section - dimensions 1440x720, base background white, and overall vertical centring of the content block",
+    "gradient centre x-position (50%) and the linear (single-stop-to-transparent) falloff shape: model residual against the target matches the control residual against my own render, confirming the ramp profile is correct"
+  ]
+}

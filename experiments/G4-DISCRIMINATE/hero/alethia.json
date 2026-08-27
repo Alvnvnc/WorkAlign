@@ -1,0 +1,304 @@
+{
+  "label": "alethia",
+  "source": "https://www.alethia.earth/",
+  "capturedAt": null,
+  "scopeViewport": 900,
+  "rules": {
+    "typeScale": {
+      "sizes": [
+        14,
+        15,
+        24,
+        32,
+        44,
+        64,
+        72
+      ],
+      "ratios": [
+        1.071,
+        1.6,
+        1.333,
+        1.375,
+        1.455,
+        1.125
+      ],
+      "ratioSpread": 0.529,
+      "scaleFit": {
+        "ratio": 1.125,
+        "fit": 0.714,
+        "residual": 0.0228,
+        "identified": null,
+        "alsoFit": []
+      },
+      "areaShareBySize": {
+        "14": 0.0002,
+        "15": 0.0002,
+        "24": 0.0017,
+        "32": 0.0007,
+        "44": 0.0037,
+        "64": 0.0028,
+        "72": 0.0037
+      }
+    },
+    "spacing": {
+      "baseUnit": null,
+      "uniqueValues": [
+        6,
+        7,
+        8,
+        10,
+        16,
+        18,
+        30,
+        40,
+        141
+      ],
+      "histogram": {
+        "6": 2,
+        "7": 2,
+        "8": 6,
+        "10": 26,
+        "16": 2,
+        "18": 2,
+        "30": 1,
+        "40": 3,
+        "141": 2
+      }
+    },
+    "colour": {
+      "bodyBg": "rgb(15, 31, 16)",
+      "palette": [
+        {
+          "color": "rgb(15, 31, 16)",
+          "areaShare": 0.966
+        },
+        {
+          "color": "rgb(15, 15, 15)",
+          "areaShare": 0.0323
+        },
+        {
+          "color": "rgb(204, 131, 67)",
+          "areaShare": 0.0005
+        },
+        {
+          "color": "rgb(198, 241, 157)",
+          "areaShare": 0.0003
+        },
+        {
+          "color": "rgb(47, 224, 186)",
+          "areaShare": 0.0003
+        },
+        {
+          "color": "rgb(224, 47, 153)",
+          "areaShare": 0.0002
+        },
+        {
+          "color": "rgb(128, 32, 112)",
+          "areaShare": 0.0001
+        },
+        {
+          "color": "rgb(54, 22, 240)",
+          "areaShare": 0.0001
+        },
+        {
+          "color": "rgb(224, 47, 47)",
+          "areaShare": 0.0001
+        },
+        {
+          "color": "rgb(97, 224, 47)",
+          "areaShare": 0.0001
+        }
+      ],
+      "inkPalette": [
+        {
+          "color": "rgb(245, 244, 242)",
+          "areaShare": 0.6586
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "areaShare": 0.3262
+        },
+        {
+          "color": "rgb(243, 243, 243)",
+          "areaShare": 0.0131
+        },
+        {
+          "color": "rgb(15, 31, 16)",
+          "areaShare": 0.002
+        }
+      ],
+      "gradientPalette": [],
+      "accentAreaShare": 0.0017,
+      "accentChannel": "latar"
+    },
+    "radius": [
+      3,
+      4,
+      5,
+      8,
+      16,
+      53
+    ],
+    "tracking": [
+      {
+        "size": 14,
+        "emTracking": -0.01
+      },
+      {
+        "size": 15,
+        "emTracking": 0
+      },
+      {
+        "size": 24,
+        "emTracking": -0.04
+      },
+      {
+        "size": 32,
+        "emTracking": -0.02
+      },
+      {
+        "size": 44,
+        "emTracking": -0.05
+      },
+      {
+        "size": 64,
+        "emTracking": -0.05
+      },
+      {
+        "size": 72,
+        "emTracking": -0.05
+      }
+    ],
+    "typeface": {
+      "families": [
+        {
+          "name": "Geist",
+          "areaShare": 0.3423
+        },
+        {
+          "name": "Geist Medium",
+          "areaShare": 0.2867
+        },
+        {
+          "name": "Geist SemiBold",
+          "areaShare": 0.2165
+        },
+        {
+          "name": "Geist Regular",
+          "areaShare": 0.1271
+        },
+        {
+          "name": "Geist Mono",
+          "areaShare": 0.0275
+        }
+      ],
+      "displayFamily": "Geist Medium",
+      "displayStack": "\"Geist Medium\", \"Geist Medium Placeholder\", sans-serif",
+      "bodyFamily": "Geist Mono",
+      "bodyStack": "\"Geist Mono\", monospace",
+      "paired": true,
+      "displayBase": "Geist",
+      "bodyBase": "Geist Mono",
+      "systemStackAreaShare": 0,
+      "verdict": "huruf bernama"
+    },
+    "measureCharsPerLine": null
+  },
+  "validity": {
+    "textElements": 15,
+    "textAreaShare": 0.4037,
+    "distinctSizes": 7,
+    "checks": [
+      {
+        "name": "halaman tidak kosong",
+        "ok": true,
+        "detail": "15 elemen teks (min 5)"
+      },
+      {
+        "name": "cukup area teks",
+        "ok": true,
+        "detail": "40.37% viewport (min 1.50%)"
+      },
+      {
+        "name": "cukup ragam ukuran",
+        "ok": true,
+        "detail": "7 ukuran (min 3)"
+      }
+    ],
+    "valid": true
+  },
+  "axes": {
+    "bespoke": {
+      "score": 5,
+      "max": 5,
+      "signals": [
+        {
+          "name": "font non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "43% ukuran font = default Tailwind"
+        },
+        {
+          "name": "spasi non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "33% nilai spasi unik = default Tailwind"
+        },
+        {
+          "name": "radius non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "radius: 3, 4, 5, 8, 16, 53px"
+        },
+        {
+          "name": "tracking optis",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "teks besar lebih rapat (Δ 0.0375 em)"
+        },
+        {
+          "name": "huruf bernama",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "Geist Medium + Geist Mono"
+        }
+      ]
+    },
+    "coherent": {
+      "score": 1,
+      "max": 4,
+      "signals": [
+        {
+          "name": "skala geometrik",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "71% ukuran pada skala rasio 1.125"
+        },
+        {
+          "name": "ritme spasi",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "tidak ada unit dasar konsisten"
+        },
+        {
+          "name": "kehematan aksen",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "aksen (latar) menutupi 0.17% area"
+        },
+        {
+          "name": "measure terkendali",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "tak ada body copy panjang"
+        }
+      ]
+    },
+    "verdict": "khas tapi kurang berisistem",
+    "stockShares": {
+      "font": 0.429,
+      "spacing": 0.333,
+      "radius": 0.5
+    }
+  }
+}

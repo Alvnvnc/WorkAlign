@@ -1,0 +1,158 @@
+{
+  "_": "Kelompok BUILD-03. H = tiga situs produksi sedomain, diekstrak ulang 6 Agustus 2026 dengan ekstraktor yang sama seperti seluruh sampel model. H tidak punya markup data-el, jadi saluran tata letak dan komposisi kosong untuk H — dinyatakan sebagai batas di results.md.",
+  "composition": "BUILD-03/composition.json",
+  "groups": {
+    "N(A)": [
+      {
+        "label": "N1",
+        "rules": "BUILD-03/measure/N1.json",
+        "layout": "BUILD-03/measure/N1.layout.json"
+      },
+      {
+        "label": "N2",
+        "rules": "BUILD-03/measure/N2.json",
+        "layout": "BUILD-03/measure/N2.layout.json"
+      },
+      {
+        "label": "N3",
+        "rules": "BUILD-03/measure/N3.json",
+        "layout": "BUILD-03/measure/N3.layout.json"
+      },
+      {
+        "label": "N4",
+        "rules": "BUILD-03/measure/N4.json",
+        "layout": "BUILD-03/measure/N4.layout.json"
+      },
+      {
+        "label": "N5",
+        "rules": "BUILD-03/measure/N5.json",
+        "layout": "BUILD-03/measure/N5.layout.json"
+      }
+    ],
+    "R(A)": [
+      {
+        "label": "R1",
+        "rules": "BUILD-03/measure/R1.json",
+        "layout": "BUILD-03/measure/R1.layout.json"
+      },
+      {
+        "label": "R2",
+        "rules": "BUILD-03/measure/R2.json",
+        "layout": "BUILD-03/measure/R2.layout.json"
+      },
+      {
+        "label": "R3",
+        "rules": "BUILD-03/measure/R3.json",
+        "layout": "BUILD-03/measure/R3.layout.json"
+      },
+      {
+        "label": "R4",
+        "rules": "BUILD-03/measure/R4.json",
+        "layout": "BUILD-03/measure/R4.layout.json"
+      },
+      {
+        "label": "R5",
+        "rules": "BUILD-03/measure/R5.json",
+        "layout": "BUILD-03/measure/R5.layout.json"
+      }
+    ],
+    "X(B)": [
+      {
+        "label": "X1",
+        "rules": "BUILD-03/measure/X1.json",
+        "layout": "BUILD-03/measure/X1.layout.json"
+      },
+      {
+        "label": "X2",
+        "rules": "BUILD-03/measure/X2.json",
+        "layout": "BUILD-03/measure/X2.layout.json"
+      },
+      {
+        "label": "X3",
+        "rules": "BUILD-03/measure/X3.json",
+        "layout": "BUILD-03/measure/X3.layout.json"
+      }
+    ],
+    "H": [
+      {
+        "label": "H-alethia",
+        "rules": "BUILD-03/measure/H-alethia.json"
+      },
+      {
+        "label": "H-pachama",
+        "rules": "BUILD-03/measure/H-pachama.json"
+      },
+      {
+        "label": "H-watershed",
+        "rules": "BUILD-03/measure/H-watershed.json"
+      }
+    ],
+    "lantai": [
+      {
+        "label": "N1",
+        "rules": "BUILD-03/measure/N1.json",
+        "layout": "BUILD-03/measure/N1.layout.json"
+      },
+      {
+        "label": "N1b",
+        "rules": "BUILD-03/measure/N1b.json",
+        "layout": "BUILD-03/measure/N1.layout.json"
+      }
+    ],
+    "N(A)batch1": [
+      {
+        "label": "N1",
+        "rules": "BUILD-03/measure/N1.json",
+        "layout": "BUILD-03/measure/N1.layout.json"
+      },
+      {
+        "label": "N2",
+        "rules": "BUILD-03/measure/N2.json",
+        "layout": "BUILD-03/measure/N2.layout.json"
+      },
+      {
+        "label": "N3",
+        "rules": "BUILD-03/measure/N3.json",
+        "layout": "BUILD-03/measure/N3.layout.json"
+      }
+    ],
+    "N(A)batch2": [
+      {
+        "label": "N4",
+        "rules": "BUILD-03/measure/N4.json",
+        "layout": "BUILD-03/measure/N4.layout.json"
+      },
+      {
+        "label": "N5",
+        "rules": "BUILD-03/measure/N5.json",
+        "layout": "BUILD-03/measure/N5.layout.json"
+      }
+    ]
+  },
+  "compare": [
+    [
+      "X(B)",
+      "N(A)"
+    ],
+    [
+      "N(A)",
+      "H"
+    ],
+    [
+      "N(A)batch1",
+      "N(A)batch2"
+    ],
+    [
+      "R(A)",
+      "N(A)"
+    ],
+    [
+      "R(A)",
+      "H"
+    ],
+    [
+      "X(B)",
+      "H"
+    ]
+  ]
+}

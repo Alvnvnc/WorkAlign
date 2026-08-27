@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "status": "sealed-until-human-verdict",
+  "mapping": {
+    "P01": "control",
+    "P02": "candidate"
+  }
+}

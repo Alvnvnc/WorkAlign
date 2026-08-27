@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galangan Purnama — pemilihan kayu per bagian kapal</title>
+<style>
+  :root{
+    --paper:#F5F1E8; --card:#FCFAF5; --ink:#1A1613; --ink-2:#584E42;
+    --ink-3:#8D8371; --line:#DFD7C6; --laut:#37505C; --laut-deep:#1E2E36;
+    --warn:#98481F; --lulus:#3C6141;
+  }
+  *{box-sizing:border-box;margin:0}
+  html,body{overflow-x:hidden}
+  body{background:var(--paper);color:var(--ink);
+       font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;
+       -webkit-font-smoothing:antialiased}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 40px}
+  .lebar{width:calc(100% + 260px);margin-left:-130px}
+  a{color:inherit;text-decoration:none}
+
+  nav{border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;gap:32px;height:62px}
+  .mark{font:700 19px Georgia,"Times New Roman",serif;letter-spacing:-.02em}
+  .mark span{color:var(--laut)}
+  .nav-links{display:flex;gap:26px;font-size:13.5px;color:var(--ink-2)}
+  .nav-cta{margin-left:auto;font-size:13.5px;border:1px solid var(--line);
+           padding:8px 16px;border-radius:3px}
+
+  .hero{padding:40px 0 26px}
+  h1{font:600 30px/1.28 Georgia,"Times New Roman",serif;letter-spacing:-.01em}
+  h1 .kecil{display:block;max-width:30ch}
+  h1 .raksasa{display:block;font-size:132px;line-height:.92;letter-spacing:-.045em;
+              margin:10px 0 14px -7px;white-space:nowrap;color:var(--laut-deep)}
+  .lede{margin-top:18px;font-size:17px;line-height:1.5;color:var(--ink-2);
+        max-width:62ch}
+
+  .kepala{display:flex;align-items:baseline;gap:14px;margin-top:34px;flex-wrap:wrap}
+  .sheet-title{font-weight:600;font-size:14.5px}
+  .sheet-sub{font-size:12.5px;color:var(--ink-3)}
+  .spec{margin-left:auto;font:600 10.5px/1 system-ui;letter-spacing:.09em;
+        color:var(--warn);border:1px solid var(--warn);padding:5px 8px;
+        border-radius:2px}
+
+  .rangka{margin-top:14px;background:var(--card);padding:26px 130px 30px;
+          display:grid;grid-template-columns:420px 1fr;gap:44px;align-items:start}
+  .gambar{margin-left:-130px;background:#EDE7DA;padding:22px 20px 18px 130px}
+
+  .baris{display:grid;grid-template-columns:150px 92px 1fr 132px;gap:16px;
+         align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line)}
+  .baris:last-child{border-bottom:0}
+  .bagian{font-size:13.5px;font-weight:600}
+  .bagian em{display:block;font-style:normal;font-weight:400;font-size:11.5px;
+             color:var(--ink-3);margin-top:2px}
+  .syarat{font-size:13px;color:var(--ink-2)}
+  .kayu{font-size:13.5px}
+  .kayu em{font-style:italic;color:var(--ink-3);font-size:12px}
+  .kayu b{font-weight:600}
+  .tindak{font:600 10.5px/1.35 system-ui;letter-spacing:.06em;text-align:right;
+          color:var(--lulus)}
+  .tindak.perlu{color:var(--warn)}
+
+  .sheet-foot{margin-top:26px;padding-top:14px;border-top:1px solid var(--line);
+              font-size:11.5px;color:var(--ink-3);line-height:1.6;max-width:96ch}
+
+  .band{display:flex;gap:40px;margin-top:44px}
+  .band>div{flex:1}
+  .band h3{font-size:13px;font-weight:600;margin-bottom:7px}
+  .band p{font-size:13.5px;color:var(--ink-2);line-height:1.5;max-width:38ch}
+
+  .friction{margin-top:52px;background:var(--laut-deep);color:#E7EDF0;
+            padding:44px 130px 48px}
+  .friction h2{font:600 34px/1.2 Georgia,serif;margin-bottom:14px;max-width:24ch;
+               letter-spacing:-.02em}
+  .friction p{font-size:14.5px;line-height:1.6;color:#B4C4CC;max-width:66ch}
+
+  .act{display:flex;align-items:center;gap:18px;margin:40px 0 60px}
+  .btn{background:var(--laut);color:#fff;font-size:14.5px;font-weight:500;
+       padding:12px 22px;border-radius:3px}
+  .act small{font-size:12.5px;color:var(--ink-3)}
+
+  footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:12px;
+         color:var(--ink-3);line-height:1.6}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap nav-in">
+  <div class="mark">Galangan <span>Purnama</span></div>
+  <div class="nav-links"><a href="#">Daftar kayu</a><a href="#">Pengawetan</a><a href="#">Pesanan</a></div>
+  <a href="#" class="nav-cta">Minta rencana bahan</a>
+</div></nav>
+
+<div class="wrap hero">
+  <h1><span class="raksasa">Satu lambung,</span>
+    <span class="kecil">empat syarat kerapatan yang berbeda.</span></h1>
+  <p class="lede">Lunas tidak boleh dibuat dari kayu yang cukup untuk geladak, dan
+  gading tidak boleh dibuat dari kayu yang cukup untuk galar bilga. Kami memetakan
+  tiap bagian rangka ke jenis kayu yang benar-benar ada di stok, lalu menuliskan
+  bagian mana yang menuntut pengawetan dan bagian mana yang harus diperbesar
+  ukurannya karena kayunya lebih ringan.</p>
+
+  <div class="kepala">
+    <div>
+      <div class="sheet-title">Rencana bahan — perahu kayu 14 m, gading-gading tunggal lengkung</div>
+      <div class="sheet-sub">Syarat kerapatan pada kadar air 15 % menurut SNI 7210:2017 subpasal 3.1</div>
+    </div>
+    <div class="spec">SPECIMEN · NILAI DEMONSTRASI</div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="rangka lebar">
+    <div class="gambar">
+      <svg viewBox="0 0 360 300" width="100%" height="300" role="img"
+           aria-label="Penampang rangka kapal dengan nama bagian">
+        <path d="M60 40 L60 150 Q60 214 118 236 L300 236" fill="none"
+              stroke="#37505C" stroke-width="9" stroke-linecap="round"></path>
+        <line x1="60" y1="62" x2="300" y2="62" stroke="#8D8371" stroke-width="7"></line>
+        <line x1="86" y1="86" x2="300" y2="86" stroke="#C6BCA6" stroke-width="4"></line>
+        <rect x="240" y="236" width="34" height="26" fill="#1E2E36"></rect>
+        <rect x="246" y="262" width="22" height="18" fill="#37505C"></rect>
+        <circle cx="102" cy="196" r="5" fill="#98481F"></circle>
+        <text x="112" y="200" font-size="11" fill="#584E42">galar bilga</text>
+        <text x="70" y="34" font-size="11" fill="#584E42">gading-gading</text>
+        <text x="306" y="66" font-size="11" fill="#584E42">geladak</text>
+        <text x="306" y="90" font-size="11" fill="#584E42">balok geladak</text>
+        <text x="236" y="292" font-size="11" fill="#584E42">lunas luar</text>
+        <text x="150" y="256" font-size="11" fill="#584E42">kulit luar</text>
+        <text x="284" y="232" font-size="11" fill="#584E42">lunas dalam</text>
+      </svg>
+    </div>
+
+    <div class="peta">
+      <div class="baris">
+        <div class="bagian">Lunas<em>lajur lunas, linggi haluan, linggi buritan</em></div>
+        <div class="syarat">ρ min 700</div>
+        <div class="kayu"><b>Bangkirai</b> — ρ 910 · kuat I · awet I–II<br>
+          <em>Shorea laevis</em>, MOE 18 700 MPa, MOR 124,3 MPa</div>
+        <div class="tindak">PAKAI APA ADANYA</div>
+      </div>
+      <div class="baris">
+        <div class="bagian">Gading-gading<em>rusuk melintang lambung</em></div>
+        <div class="syarat">ρ min 700</div>
+        <div class="kayu"><b>Bitti</b> — ρ 740 · kuat II · awet II<br>
+          <em>Vitex cofassus</em>, MOE 9 600 MPa, MOR 85,1 MPa</div>
+        <div class="tindak">PAKAI APA ADANYA</div>
+      </div>
+      <div class="baris">
+        <div class="bagian">Kulit luar<em>papan lambung, dudukan mesin</em></div>
+        <div class="syarat">ρ min 560</div>
+        <div class="kayu"><b>Balau</b> — ρ 1 010 · kuat I · awet I–II<br>
+          <em>Shorea maxwelliana</em>, MOE 22 600 MPa, MOR 127,1 MPa</div>
+        <div class="tindak">PAKAI APA ADANYA</div>
+      </div>
+      <div class="baris">
+        <div class="bagian">Geladak<em>galar bilga</em></div>
+        <div class="syarat">ρ min 450</div>
+        <div class="kayu"><b>Agathis</b> — ρ 480 · kuat III · awet V<br>
+          <em>Agathis alba</em>, MOE 11 200 MPa, MOR 50,3 MPa</div>
+        <div class="tindak perlu">WAJIB DIAWETKAN</div>
+      </div>
+      <div class="baris">
+        <div class="bagian">Lapisan tengah gading berlapis<em>lamina bagian dalam</em></div>
+        <div class="syarat">ρ min 450</div>
+        <div class="kayu"><b>Gmelina</b> — ρ 420 · kuat III–IV · awet IV<br>
+          <em>Gmelina moluccana</em>, MOE 6 990 MPa, MOR 34,769 MPa</div>
+        <div class="tindak perlu">DI BAWAH SYARAT</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sheet-foot">
+    Syarat kerapatan dibaca dari SNI 7210:2017 subpasal 3.1: lunas, linggi haluan,
+    linggi buritan, gading, balok buritan, dan tutup sisi geladak ρ minimum 700 kg/m³;
+    kulit luar, balok geladak, galar balok, lutut balok, penumpu geladak, dudukan mesin,
+    dan kayu mati ρ minimum 560 kg/m³; geladak dan galar bilga ρ minimum 450 kg/m³;
+    lapisan tengah gading berlapis ρ minimum 450 kg/m³ dengan tebal seluruh lapisan
+    tengah tidak melebihi 30 % tebal gading. Nilai kerapatan, MOE, MOR, kelas kuat, dan
+    kelas awet tiap jenis dibaca dari Tabel A Lampiran A normatif. Panjang perahu, isi
+    stok, dan nama galangan adalah nilai demonstrasi pada entitas fiktif.
+  </div>
+
+  <div class="band">
+    <div>
+      <h3>Apa yang kami periksa</h3>
+      <p>Kerapatan tiap batang pada kadar air 15 %, kelas kuat dan kelas awetnya, lalu
+      kecocokannya dengan bagian yang hendak dibuat.</p>
+    </div>
+    <div>
+      <h3>Apa yang belum diperiksa</h3>
+      <p>Cacat mata kayu, pecah ujung, dan arah serat dinilai batang per batang di
+      halaman kerja, bukan dari daftar jenis.</p>
+    </div>
+    <div>
+      <h3>Yang Anda terima</h3>
+      <p>Rencana bahan per bagian, daftar batang yang wajib diawetkan, dan hitungan
+      pembesaran ukuran bila kayunya lebih ringan dari syarat.</p>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="friction lebar">
+    <h2>Standarnya sendiri menyebut kayu ringan untuk bagian berat, dan kami tidak menutupinya.</h2>
+    <p>Tabel A menuliskan Gmelina, ρ 420 kg/m³, sebagai kayu yang berguna untuk gading,
+    sementara subpasal 3.1 a menuntut gading ρ minimum 700 kg/m³. Yang menjembatani
+    keduanya hanya subpasal 3.1 f: kayu yang lebih ringan boleh dipakai asal ukuran
+    konstruksinya diperbesar menurut perbandingan kerapatan — tebal untuk papan, modulus
+    penampang untuk gading dan balok geladak, luas penampang untuk lunas — dan tabel itu
+    tidak menyebutnya. Dua hal lagi kami catat apa adanya dari dokumen yang sama: baris
+    Bayur tercetak ρ 53 000 kg/m³, yang mustahil untuk kayu dan hampir pasti 530, dan
+    subpasal 3.1 e merujuk ke butir 4.1 a sampai 4.1 d padahal butir-butir itu bernomor
+    3.1. Kami memakai standarnya, dan kami menyebut di mana ia tidak rapi.</p>
+  </div>
+
+  <div class="act">
+    <a href="#" class="btn">Minta rencana bahan untuk lambung Anda</a>
+    <small>Kayu kelas awet III, IV, dan V wajib melewati bak pengawetan lebih dulu.</small>
+  </div>
+</div>
+
+<footer><div class="wrap">
+  Galangan Purnama adalah entitas demonstrasi; ia tidak mewakili galangan mana pun.
+  Angka acuan diambil dari SNI 7210:2017, subpasal 3.1, 3.2, Gambar 1, Gambar 2, dan
+  Tabel A Lampiran A. Seluruh nama pesanan, ukuran perahu, dan isi stok adalah nilai
+  demonstrasi.
+</div></footer>
+
+</body>
+</html>
+<!-- penyama ukuran                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             -->

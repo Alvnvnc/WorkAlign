@@ -1,0 +1,187 @@
+{
+  "RE1": {
+    "belowFold": [],
+    "occluded": [
+      {
+        "tag": "span",
+        "dataEl": null,
+        "text": "−3,8 tCO₂e/ha",
+        "coveredShare": 0.981,
+        "blockers": [
+          "rect",
+          "circle"
+        ]
+      },
+      {
+        "tag": "span",
+        "dataEl": null,
+        "text": "Terverifikasi",
+        "coveredShare": 1,
+        "blockers": [
+          "rect",
+          "circle",
+          "path"
+        ]
+      },
+      {
+        "tag": "span",
+        "dataEl": null,
+        "text": "0–30 cm",
+        "coveredShare": 1,
+        "blockers": [
+          "circle",
+          "rect"
+        ]
+      }
+    ],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 3
+  },
+  "RE2": {
+    "belowFold": [
+      {
+        "tag": "text",
+        "dataEl": null,
+        "top": 1045,
+        "bottom": 1061,
+        "kind": "seluruhnya",
+        "text": "100 cm"
+      },
+      {
+        "tag": "text",
+        "dataEl": null,
+        "top": 905,
+        "bottom": 921,
+        "kind": "seluruhnya",
+        "text": "70–100 cm · dasar"
+      }
+    ],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 2
+  },
+  "RE3": {
+    "belowFold": [],
+    "occluded": [
+      {
+        "tag": "text",
+        "dataEl": null,
+        "text": "STOK KARBON · PLOT 01",
+        "coveredShare": 0.137,
+        "blockers": [
+          "rect",
+          "text"
+        ]
+      },
+      {
+        "tag": "text",
+        "dataEl": null,
+        "text": "STOK KARBON · PLOT 02",
+        "coveredShare": 0.137,
+        "blockers": [
+          "rect",
+          "text"
+        ]
+      },
+      {
+        "tag": "text",
+        "dataEl": null,
+        "text": "LAJU SERAPAN · PLOT 03",
+        "coveredShare": 0.17,
+        "blockers": [
+          "rect",
+          "text"
+        ]
+      }
+    ],
+    "clipped": [],
+    "raggedRow": [
+      {
+        "kind": "wrap",
+        "parent": "metadata",
+        "rows": [
+          3,
+          2
+        ],
+        "items": [
+          "div",
+          "div",
+          "div",
+          "span",
+          "span"
+        ],
+        "text": "12.400\n          Hektar Kebun Dipantau\n        \n"
+      }
+    ],
+    "belowFoldScope": "hero",
+    "total": 4
+  },
+  "RE4": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [
+      {
+        "kind": "wrap",
+        "parent": "metadata",
+        "rows": [
+          2,
+          1
+        ],
+        "items": [
+          "div",
+          "div",
+          "div"
+        ],
+        "text": "18.400\n          Hektare terpantau\n        \n    "
+      }
+    ],
+    "belowFoldScope": "hero",
+    "total": 1
+  },
+  "RE5": {
+    "belowFold": [
+      {
+        "tag": "text",
+        "dataEl": null,
+        "top": 892,
+        "bottom": 904,
+        "kind": "terpotong lipatan",
+        "text": "SAWIT"
+      },
+      {
+        "tag": "text",
+        "dataEl": null,
+        "top": 892,
+        "bottom": 904,
+        "kind": "terpotong lipatan",
+        "text": "KOPI"
+      },
+      {
+        "tag": "text",
+        "dataEl": null,
+        "top": 892,
+        "bottom": 904,
+        "kind": "terpotong lipatan",
+        "text": "NAUNGAN"
+      },
+      {
+        "tag": "text",
+        "dataEl": null,
+        "top": 924,
+        "bottom": 936,
+        "kind": "seluruhnya",
+        "text": "500 M"
+      }
+    ],
+    "occluded": [],
+    "clipped": [],
+    "raggedRow": [],
+    "belowFoldScope": "hero",
+    "total": 4
+  }
+}

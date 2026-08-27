@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keropak — studio konservasi naskah lontar</title>
+<!--
+  IDIOM 5 — KATALOG.
+  Diturunkan dari mekanisme exemplar F231 yang paling saya langgar: "bukti/karya
+  BERNAMA mendahului klaim layanan", dan "grid berubah menurut tugas editorial,
+  bukan semua konten dipaksa masuk kartu identik". Maka halaman ini membuka
+  dengan naskah bernama, bukan dengan janji jasa — dan tiap entri memakai grid
+  serta bidangnya SENDIRI: satu entri lebar penuh, satu entri dua kolom terbelah,
+  satu entri hanya sebaris data. House UI mundur; yang membawa variasi adalah
+  naskahnya.
+  Tanpa kartu, tanpa sudut membulat, tanpa tiga kolom seragam, tanpa
+  Georgia+system-ui.
+-->
+<style>
+  :root{
+    --kertas:#FAF8F3; --tinta:#12100C; --tinta-2:#585245; --garis:#1A1712;
+    --halus:#D8D2C4; --rusak:#94571F; --daun:#B9A97A;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--kertas);color:var(--tinta);
+       font:16px/1.65 "Adwaita Sans","DejaVu Sans",sans-serif}
+  a{color:inherit;text-decoration:none}
+  .mono{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace}
+  .srf{font-family:"C059","URW Bookman",Charter,serif}
+  .lbr{max-width:1220px;margin:0 auto;padding:0 clamp(20px,4vw,64px)}
+
+  .atas{display:flex;align-items:baseline;gap:24px;flex-wrap:wrap;
+        padding:26px 0 22px}
+  .nama{font-size:12px;letter-spacing:.4em}
+  .atas nav{margin-left:auto;display:flex;gap:22px;font-size:11.5px;
+            letter-spacing:.1em;color:var(--tinta-2)}
+
+  .entri{border-top:1px solid var(--garis);padding:34px 0}
+  .kepala-entri{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;
+                margin-bottom:20px}
+  .kepala-entri h2{font-weight:400;font-size:clamp(26px,3.6vw,46px);
+                   line-height:1.06;letter-spacing:-.022em}
+  .taks{margin-left:auto;display:flex;gap:20px;font-size:11px;
+        letter-spacing:.13em;color:var(--tinta-2);flex-wrap:wrap}
+
+  /* --- tiap entri punya grid sendiri --- */
+  .e1 .badan{display:block}
+  .e1 .strip{width:100%;height:74px;background:var(--daun);position:relative;
+             margin-bottom:20px}
+  .e1 .strip span{position:absolute;top:50%;transform:translateY(-50%);
+                  width:12px;height:12px;border-radius:50%;background:#241D12;opacity:.8}
+  .e1 .strip span:first-child{left:15%} .e1 .strip span:last-child{right:15%}
+  .e1 .strip i{position:absolute;top:44%;width:11px;height:8px;background:#8A5A2B;
+               border-radius:60% 40% 55% 45%}
+  .e1 p{font-size:17px;line-height:1.7;max-width:62ch}
+
+  .e2 .badan{display:grid;grid-template-columns:1fr 1.6fr;gap:clamp(24px,5vw,72px);
+             align-items:start}
+  .e2 .kiri{font-size:13.5px;line-height:1.8;color:var(--tinta-2)}
+  .e2 .kiri b{display:block;font-weight:400;font-size:30px;color:var(--tinta);
+              letter-spacing:-.015em;margin-bottom:4px}
+  .e2 .kiri div+div{margin-top:22px}
+  .e2 .kanan p{font-size:16px;line-height:1.75;max-width:56ch}
+
+  .e3 .badan{display:flex;gap:clamp(20px,4vw,60px);flex-wrap:wrap;
+             align-items:baseline;font-size:13.5px;color:var(--tinta-2)}
+  .e3 .badan b{font-weight:400;color:var(--tinta);font-size:15px}
+
+  .e4 .badan{display:grid;grid-template-columns:1.7fr 1fr;
+             gap:clamp(24px,5vw,72px);align-items:end}
+  .e4 p{font-size:17px;line-height:1.72;max-width:58ch}
+  .e4 .catat{font-size:12.5px;line-height:1.75;color:var(--tinta-2);
+             border-left:2px solid var(--rusak);padding-left:16px}
+
+  .ajak{display:inline-block;margin:8px 0 0;font-size:12.5px;letter-spacing:.15em;
+        border-bottom:1px solid var(--tinta);padding-bottom:5px}
+  footer{border-top:1px solid var(--garis);margin-top:8px;padding:22px 0 76px;
+         font-size:11px;line-height:1.85;color:#7F7869;max-width:92ch}
+</style>
+</head>
+<body>
+<div class="lbr">
+
+  <div class="atas">
+    <div class="nama mono">KEROPAK</div>
+    <nav class="mono"><a href="#">NASKAH</a><a href="#">PEMERIKSAAN</a><a href="#">PENYIMPANAN</a></nav>
+  </div>
+
+  <div class="entri e1">
+    <div class="kepala-entri">
+      <h2 class="srf">Kidung Sri Tanjung</h2>
+      <div class="taks mono"><span>40 LEMBAR</span><span>MASUK 2 AGU</span><span>KELUARGA · KARANGASEM</span></div>
+    </div>
+    <div class="badan">
+      <div class="strip"><span></span><i style="left:33%"></i><i style="left:34.5%;top:58%"></i><i style="left:61%"></i><span></span></div>
+      <p>Datang dibungkus kain, dua lembar sudah menempel satu sama lain, satu
+      lembar tidak ada sejak sebelum diterima. Enam hari pertama tidak dipakai
+      memperbaiki apa pun — hanya mencatat kondisi tiap lembar.</p>
+    </div>
+  </div>
+
+  <div class="entri e2">
+    <div class="kepala-entri">
+      <h2 class="srf">Ruang simpan, bukan lemari biasa</h2>
+      <div class="taks mono"><span>ANJURAN LITERATUR</span><span>BUKAN STANDAR NASIONAL</span></div>
+    </div>
+    <div class="badan">
+      <div class="kiri">
+        <div><b>20–24 °C</b>suhu simpan yang dianjurkan</div>
+        <div><b>40–50 %</b>kelembapan relatif, dicatat pagi dan sore</div>
+      </div>
+      <div class="kanan">
+        <p>Lontar benda organik dan selulosanya disukai rayap, jadi ruangnya
+        diukur, bukan diperkirakan. Naskah pulang dalam keropak lalu lemari kayu
+        — plastik tidak pernah kami pakai, karena kedap udara dan justru memicu
+        penguapan serta pertumbuhan bakteri.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="entri e3">
+    <div class="kepala-entri">
+      <h2 class="srf">Lembar yang ditandai</h2>
+      <div class="taks mono"><span>DATA DEMONSTRASI</span></div>
+    </div>
+    <div class="badan mono">
+      <span><b>L 16</b> gerek rayap, tembus dua sisi</span>
+      <span><b>L 26 &amp; 27</b> menempel, tidak dipisah</span>
+      <span><b>L 37</b> tidak ada saat diterima, tidak diganti</span>
+    </div>
+  </div>
+
+  <div class="entri e4">
+    <div class="kepala-entri">
+      <h2 class="srf">Yang tidak kami kerjakan</h2>
+    </div>
+    <div class="badan">
+      <div>
+        <p>Kami tidak punya keahlian melepas lembar menempel tanpa risiko sobek,
+        jadi kami tidak melakukannya. Naskah pulang dengan dua lembar itu
+        utuh-tapi-lengket, catatan kondisinya, dan nama orang yang mungkin bisa
+        mengerjakannya.</p>
+        <a href="#" class="ajak mono">TITIPKAN NASKAH UNTUK DIPERIKSA</a>
+      </div>
+      <div class="catat">Pusat Preservasi Perpustakaan Nasional mencatat
+      kesalahan teknik konservasi dan penjilidan ulang di daerah karena tenaga
+      terlatih sangat sedikit.</div>
+    </div>
+  </div>
+
+  <footer class="mono">Keropak adalah entitas fiktif yang dibuat untuk percobaan
+  desain; nama naskah, asal, tanggal, jumlah lembar, dan sebaran kondisi adalah
+  data demonstrasi. Rentang suhu 20–24 °C dan kelembapan relatif 40–50 %,
+  larangan membungkus dengan plastik, serta penyimpanan dalam keropak lalu
+  lemari kayu atau kaca berasal dari literatur preservasi lontar dan bukan dari
+  standar nasional; catatan kesalahan teknik konservasi dan penjilidan ulang di
+  daerah berasal dari Pusat Preservasi Perpustakaan Nasional RI.</footer>
+
+</div>
+</body>
+</html>

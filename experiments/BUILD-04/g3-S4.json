@@ -1,0 +1,11 @@
+{
+  "S4": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": []
+    }
+  }
+}

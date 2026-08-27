@@ -1,0 +1,26 @@
+{
+  "BUILD-02/N1": {
+    "failures": [],
+    "states": 69
+  },
+  "BUILD-02/N2": {
+    "failures": [],
+    "states": 69
+  },
+  "BUILD-02/N3": {
+    "failures": [],
+    "states": 69
+  },
+  "BUILD-02/R1": {
+    "failures": [],
+    "states": 69
+  },
+  "BUILD-02/R2": {
+    "failures": [],
+    "states": 69
+  },
+  "BUILD-02/R3": {
+    "failures": [],
+    "states": 69
+  }
+}

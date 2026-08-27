@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah untuk Perkebunan Rakyat</title>
+<style>
+  :root{
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+  }
+
+  *{ box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body{
+    width: 100%;
+    background: var(--ground);
+  }
+
+  body{
+    font-family: 'Adwaita Sans', sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a{ text-decoration: none; color: inherit; }
+
+  section.hero{
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    padding-left: 78px;
+    background: var(--ground);
+    overflow: hidden;
+  }
+
+  /* ---- backdrop (decorative illustration panel) ---- */
+
+  .backdrop{
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: 560px;
+    z-index: 1;
+    overflow: hidden;
+    border-radius: 5px 0 0 5px;
+    background: linear-gradient(160deg, rgb(18,24,20) 0%, rgb(34,43,36) 52%, rgb(49,59,46) 100%);
+  }
+
+  .backdrop__art{
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .illu-tag{
+    position: absolute;
+    background: var(--ground);
+    color: var(--ink);
+    padding: 12px 18px;
+    border-radius: 5px;
+    max-width: 220px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.28);
+  }
+
+  .illu-tag--a{
+    top: 210px;
+    left: 40px;
+  }
+
+  .illu-tag--b{
+    top: 520px;
+    left: 300px;
+  }
+
+  .illu-tag__text{
+    font-size: 10px;
+    line-height: 1.5;
+    letter-spacing: 0.14em;
+  }
+
+  .illu-tag--a .illu-tag__text{ text-transform: uppercase; font-weight: 600; }
+
+  /* ---- container (primary content) ---- */
+
+  .container{
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 680px;
+  }
+
+  .eyebrow{
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    max-width: 480px;
+    margin-bottom: 18px;
+  }
+
+  .heading{
+    font-family: 'C059', serif;
+    font-weight: 400;
+    font-size: 52px;
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+    color: var(--ink);
+    max-width: 760px;
+    margin-bottom: 24px;
+  }
+
+  .description{
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.55;
+    letter-spacing: 0em;
+    color: var(--ink);
+    max-width: 420px;
+    margin-bottom: 42px;
+  }
+
+  .button-group{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 54px;
+  }
+
+  .btn{
+    display: inline-block;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0em;
+    padding: 18px 30px;
+    line-height: 1;
+    transition: opacity 0.15s ease;
+  }
+
+  .btn:hover{ opacity: 0.85; }
+
+  .btn--primary{
+    background: var(--accent);
+    color: var(--ground);
+    border-radius: 5px;
+  }
+
+  .btn--secondary{
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid var(--ink);
+    border-radius: 999px;
+  }
+
+  .metadata{
+    width: 100%;
+    max-width: 640px;
+  }
+
+  .metadata__label{
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    max-width: 400px;
+    margin-bottom: 18px;
+  }
+
+  .metadata__row{
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .metric{
+    padding-left: 24px;
+  }
+
+  .metric:first-child{
+    padding-left: 0;
+  }
+
+  .metric + .metric{
+    border-left: 1px solid rgba(28,35,30,0.16);
+  }
+
+  .metric__value{
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+
+  .metric__caption{
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    max-width: 160px;
+  }
+</style>
+</head>
+<body>
+  <section class="hero" data-el="section">
+
+    <div class="backdrop" aria-hidden="true">
+      <svg class="backdrop__art" viewBox="0 0 560 900" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <pattern id="soilDots" width="56" height="72" patternUnits="userSpaceOnUse">
+            <circle cx="28" cy="36" r="1.8" fill="rgba(243,240,233,0.32)" />
+          </pattern>
+          <g id="monitorMark">
+            <circle r="15" fill="none" stroke="rgb(176,74,30)" stroke-width="1.6" />
+            <line x1="-22" y1="0" x2="-8" y2="0" stroke="rgb(176,74,30)" stroke-width="1.2" />
+            <line x1="8" y1="0" x2="22" y2="0" stroke="rgb(176,74,30)" stroke-width="1.2" />
+            <line x1="0" y1="-22" x2="0" y2="-8" stroke="rgb(176,74,30)" stroke-width="1.2" />
+            <line x1="0" y1="8" x2="0" y2="22" stroke="rgb(176,74,30)" stroke-width="1.2" />
+            <circle r="2.6" fill="rgb(176,74,30)" />
+          </g>
+        </defs>
+
+        <rect x="0" y="0" width="560" height="900" fill="url(#soilDots)" />
+
+        <path d="M-20,140 C120,95 260,175 400,120 S560,150 600,110" fill="none" stroke="rgba(243,240,233,0.26)" stroke-width="1.4" />
+        <path d="M-20,260 C130,220 250,300 410,250 S560,270 600,235" fill="none" stroke="rgba(243,240,233,0.22)" stroke-width="1.4" />
+        <path d="M-20,400 C140,355 270,430 420,385 S560,410 600,375" fill="none" stroke="rgba(243,240,233,0.24)" stroke-width="1.4" />
+        <path d="M-20,540 C130,505 260,570 410,530 S560,545 600,515" fill="none" stroke="rgba(243,240,233,0.2)" stroke-width="1.4" />
+        <path d="M-20,680 C140,640 270,710 420,665 S560,685 600,650" fill="none" stroke="rgba(243,240,233,0.22)" stroke-width="1.4" />
+        <path d="M-20,810 C130,775 260,835 410,800 S560,815 600,785" fill="none" stroke="rgba(243,240,233,0.18)" stroke-width="1.4" />
+
+        <polygon points="60,190 220,150 260,300 90,330" fill="rgba(243,240,233,0.03)" stroke="rgba(243,240,233,0.3)" stroke-width="1.2" />
+        <polygon points="300,460 470,410 520,560 340,600" fill="rgba(243,240,233,0.03)" stroke="rgba(243,240,233,0.3)" stroke-width="1.2" />
+        <polygon points="80,620 250,600 270,760 100,780" fill="rgba(243,240,233,0.03)" stroke="rgba(243,240,233,0.3)" stroke-width="1.2" />
+
+        <use href="#monitorMark" x="180" y="255" />
+        <use href="#monitorMark" x="410" y="480" />
+        <use href="#monitorMark" x="230" y="700" />
+      </svg>
+
+      <div class="illu-tag illu-tag--a">
+        <span class="illu-tag__text">Titik pantau · plot 214</span>
+      </div>
+      <div class="illu-tag illu-tag--b">
+        <span class="illu-tag__text">−2,4 tCO₂e/ha/th terverifikasi</span>
+      </div>
+    </div>
+
+    <div class="container" data-el="container">
+      <p class="eyebrow" data-el="eyebrow">Rimbun · Pemantauan karbon tanah perkebunan rakyat</p>
+
+      <h1 class="heading" data-el="heading">Karbon tanah yang bisa dipercaya, dari kebun rakyat ke pasar dunia.</h1>
+
+      <p class="description" data-el="description">Rimbun mengukur, memverifikasi, dan melaporkan stok karbon tanah kebun rakyat — dari sensor lapangan sampai kredit yang bisa diaudit.</p>
+
+      <div class="button-group" data-el="button-group">
+        <a class="btn btn--primary" data-el="primary-cta" href="#mulai">Mulai pemantauan</a>
+        <a class="btn btn--secondary" data-el="secondary-cta" href="#metodologi">Baca metodologi</a>
+      </div>
+
+      <div class="metadata" data-el="metadata">
+        <p class="metadata__label">Data lapangan — diperbarui harian</p>
+        <div class="metadata__row">
+          <div class="metric">
+            <p class="metric__value">48.200</p>
+            <p class="metric__caption">Ha kebun terpantau</p>
+          </div>
+          <div class="metric">
+            <p class="metric__value">1.860</p>
+            <p class="metric__caption">Kebun rakyat terdaftar</p>
+          </div>
+          <div class="metric">
+            <p class="metric__value">±4%</p>
+            <p class="metric__caption">Margin ketidakpastian</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+</body>
+</html>

@@ -1,0 +1,2 @@
+disembunyikan: fixed+teks-cookie: div.ConsentBanner-module__KHPzaG__banner
+hero3: chrome 108px -> 108px, potong y=108 | div 0-40 w1440 ; div 0-40 w1200 ; nav 40-108 w1440 ; div 41-107 w1200 ; div 54-94 w744 ; ul 54-94 w744

@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keropak — studio konservasi naskah lontar</title>
+<!--
+  S1 — SATU BAHASA DESAIN. Sintesis menurut urutan Alvn 3 > 5b > 4 > 5 > 2.
+
+  Yang diambil, dan dari mana:
+   · I3 (#1) — skala ekstrem, rotasi mengikuti sumbu benda, ground kertas
+     terang, anotasi rambut, rentang tipe lebar.
+   · I5b (#2) — entri BERNAMA mendahului klaim layanan, tiap entri punya grid
+     dan bidangnya sendiri, materi menembus tepi.
+   · I4 (#3) — metadata monospasi, register bergaris, nol sudut membulat,
+     tinta-di-atas-kertas.
+
+  Yang DIBUANG, karena I2 mendarat terakhir: ground gelap dan bidang gelap
+  dominan. Bobot materi dipertahankan; kegelapan tidak.
+
+  Yang BARU, supaya "lebih segar" tidak dijawab dengan gabungan yang aman:
+   1. tipe display MENEMBUS badan materi, bukan berdiri di atasnya — baris
+      terakhir judul duduk di dalam bilah dan terpotong olehnya;
+   2. register vertikal di margin kiri, berputar 90 derajat, setinggi halaman;
+   3. rentang tipe melampaui I3 (7,05) — display 96 px lawan metadata 10,5 px;
+   4. anotasi memakai leader miring yang mengikuti sudut bilah, bukan tegak.
+
+  Tanpa kartu, tanpa sudut membulat, tanpa tiga kolom, tanpa Georgia+system-ui.
+-->
+<style>
+  :root{
+    --kertas:#F2EDE1; --kertas-2:#E8E1D0; --tinta:#16120B; --tinta-2:#5A5142;
+    --tinta-3:#8B8271; --bilah:#C3B183; --bilah-2:#B4A173; --karat:#8E4E1E;
+    --garis:#1C1810;
+  }
+  *{box-sizing:border-box;margin:0;border-radius:0}
+  body{background:var(--kertas);color:var(--tinta);
+       font:16px/1.68 "Adwaita Sans","DejaVu Sans",sans-serif;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  .mono{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace}
+  .srf{font-family:"C059","URW Bookman",Charter,serif}
+
+  /* ---- register vertikal di margin kiri, setinggi halaman ---- */
+  .register{position:fixed;left:0;top:0;bottom:0;width:56px;
+            border-right:1px solid var(--garis);background:var(--kertas);
+            display:flex;align-items:center;justify-content:center;z-index:3}
+  .register span{writing-mode:vertical-rl;transform:rotate(180deg);
+                 font-size:10.5px;letter-spacing:.42em;color:var(--tinta-2);
+                 white-space:nowrap}
+  .isi{margin-left:56px}
+
+  .atas{display:flex;align-items:baseline;gap:22px;flex-wrap:wrap;
+        padding:24px clamp(20px,3.4vw,54px) 0}
+  .nama{font-size:11.5px;letter-spacing:.42em}
+  .atas nav{margin-left:auto;display:flex;gap:20px;font-size:11px;
+            letter-spacing:.12em;color:var(--tinta-3)}
+
+  /* ---- hero: judul menembus bilah ---- */
+  .hero{position:relative;padding:clamp(30px,5vh,64px) 0 0;overflow:hidden}
+  h1{position:relative;z-index:2;font-weight:400;
+     font-size:clamp(38px,6.7vw,96px);line-height:.98;letter-spacing:-.035em;
+     padding:0 clamp(20px,3.4vw,54px);max-width:16ch}
+  h1 .tembus{color:var(--tinta);mix-blend-mode:multiply}
+  .bilah{position:absolute;left:-10vw;width:124vw;height:132px;
+         top:calc(100% - 108px);
+         background:linear-gradient(180deg,var(--bilah) 0%,var(--bilah) 58%,var(--bilah-2) 100%);
+         transform:rotate(-4.1deg);z-index:1}
+  .bilah i{position:absolute;top:50%;transform:translateY(-50%);
+           width:14px;height:14px;border-radius:50%;background:#2A2114;opacity:.78}
+  .bilah i.kiri{left:19vw} .bilah i.kanan{right:19vw}
+  .bilah u{position:absolute;top:40%;width:12px;height:8px;background:#7E4A1C;
+           border-radius:58% 42% 52% 48%;text-decoration:none}
+  .gores{position:absolute;left:26vw;right:24vw;top:50%;transform:translateY(-50%);
+         height:44px;display:flex;flex-direction:column;justify-content:space-between}
+  .gores span{display:block;height:1.5px;background:#6B5C3C;opacity:.42}
+  .gores span:nth-child(2){width:91%} .gores span:nth-child(3){width:96%}
+  .ruang{height:clamp(150px,20vh,215px)}
+
+  /* ---- anotasi rambut, leader miring mengikuti sudut bilah ---- */
+  .anot{position:absolute;z-index:2;font-size:11.5px;line-height:1.5;
+        max-width:21ch;color:var(--tinta)}
+  .anot b{display:block;font:400 10px/1 "JetBrains Mono",monospace;
+          letter-spacing:.15em;color:var(--tinta-3);margin-bottom:4px}
+  .anot::after{content:"";position:absolute;width:1px;height:52px;
+               background:var(--tinta-2);opacity:.55;
+               transform:rotate(-4.1deg);transform-origin:top}
+  .a1{left:clamp(20px,3.4vw,54px);bottom:26px}
+  .a1::after{left:16px;bottom:-56px}
+  .a2{right:clamp(20px,3.4vw,54px);bottom:38px;text-align:right}
+  .a2::after{right:20px;bottom:-56px}
+
+  /* ---- entri bernama, tiap satu grid sendiri ---- */
+  .entri{border-top:1px solid var(--garis)}
+  .kepala{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;
+          padding:24px clamp(20px,3.4vw,54px) 16px}
+  .kepala h2{font-weight:400;font-size:clamp(22px,2.9vw,38px);line-height:1.08;
+             letter-spacing:-.022em}
+  .taks{margin-left:auto;display:flex;gap:18px;font-size:10.5px;
+        letter-spacing:.14em;color:var(--tinta-3);flex-wrap:wrap}
+
+  .e-a .badan{display:grid;grid-template-columns:1.15fr 1fr;
+              gap:clamp(20px,3vw,48px);align-items:end;
+              padding:0 0 30px clamp(20px,3.4vw,54px)}
+  .e-a p{font-size:16.5px;line-height:1.74;max-width:46ch}
+  .e-a .pita{background:var(--kertas-2);margin-right:calc(56px - 50vw + 50%);
+             padding:22px clamp(20px,3.4vw,54px) 22px 26px;
+             display:flex;gap:clamp(20px,3vw,50px);flex-wrap:wrap}
+  .e-a .pita div{font-size:11.5px;line-height:1.5;color:var(--tinta-2);max-width:20ch}
+  .e-a .pita b{display:block;font-weight:400;font-size:27px;color:var(--tinta);
+               letter-spacing:-.018em;margin-bottom:3px}
+
+  /* register kondisi: bergaris, monospasi, dari I4 */
+  .e-b table{width:100%;border-collapse:collapse;
+             margin:0 clamp(20px,3.4vw,54px) 28px;width:auto;min-width:60%}
+  .e-b th,.e-b td{text-align:left;padding:7px 26px 7px 0;font-size:12.5px;
+                  border-bottom:1px solid rgba(28,24,16,.14);vertical-align:top}
+  .e-b th{font-size:10px;letter-spacing:.16em;color:var(--tinta-3);
+          border-bottom:1px solid var(--garis)}
+  .e-b tr.tandai td{color:var(--karat)}
+  .e-b td:first-child{width:96px;color:var(--tinta-3)}
+
+  .e-c .badan{display:grid;grid-template-columns:.72fr 1.55fr;
+              gap:clamp(20px,3vw,48px);align-items:end;
+              padding:0 clamp(20px,3.4vw,54px) 34px 0}
+  .e-c .catat{border-left:2px solid var(--karat);padding:2px 0 2px 18px;
+              margin-left:clamp(20px,3.4vw,54px);
+              font-size:11.5px;line-height:1.7;color:var(--tinta-2)}
+  .e-c p{font-size:16.5px;line-height:1.74;max-width:52ch}
+  .ajak{display:inline-block;margin-top:16px;font-size:11.5px;letter-spacing:.18em;
+        border-bottom:1px solid var(--tinta);padding-bottom:5px}
+
+  footer{border-top:1px solid var(--garis);padding:20px clamp(20px,3.4vw,54px) 72px;
+         font-size:10.5px;line-height:1.9;color:#8B8271;max-width:98ch}
+</style>
+</head>
+<body>
+
+<div class="register"><span class="mono">REGISTER KONDISI · KIDUNG SRI TANJUNG · 40 LEMBAR · MASUK 2 AGUSTUS</span></div>
+
+<div class="isi">
+
+  <div class="atas">
+    <div class="nama mono">KEROPAK</div>
+    <nav class="mono"><a href="#">NASKAH</a><a href="#">PEMERIKSAAN</a><a href="#">PENYIMPANAN</a></nav>
+  </div>
+
+  <div class="hero">
+    <h1 class="srf">Enam hari memeriksa,<br>nol hari <span class="tembus">memperbaiki.</span></h1>
+
+    <div class="bilah">
+      <i class="kiri"></i><i class="kanan"></i>
+      <u style="left:33vw"></u><u style="left:34.4vw;top:57%"></u><u style="left:59vw"></u>
+      <div class="gores"><span></span><span></span><span></span></div>
+    </div>
+
+    <div class="anot a1"><b>TEPI KIRI</b>rapuh, serat terangkat. Tidak diperkuat
+      sampai pemiliknya menyetujui.</div>
+    <div class="anot a2"><b>GEREK RAYAP</b>tembus dua sisi, tiga titik.
+      Selulosa memang disukai rayap.</div>
+
+    <div class="ruang"></div>
+  </div>
+
+  <div class="entri e-a">
+    <div class="kepala">
+      <h2 class="srf">Ruang simpan, bukan lemari biasa</h2>
+      <div class="taks mono"><span>ANJURAN LITERATUR</span><span>BUKAN STANDAR NASIONAL</span></div>
+    </div>
+    <div class="badan">
+      <p>Lontar benda organik dan selulosanya disukai rayap, jadi ruangnya
+      diukur, bukan diperkirakan. Naskah pulang dalam keropak lalu lemari kayu —
+      plastik tidak pernah kami pakai, karena kedap udara dan justru memicu
+      penguapan serta pertumbuhan bakteri.</p>
+      <div class="pita">
+        <div><b>20–24 °C</b>suhu simpan yang dianjurkan</div>
+        <div><b>40–50 %</b>kelembapan relatif, dicatat pagi dan sore</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="entri e-b">
+    <div class="kepala">
+      <h2 class="srf">Register kondisi</h2>
+      <div class="taks mono"><span>40 LEMBAR</span><span>DATA DEMONSTRASI</span></div>
+    </div>
+    <table class="mono">
+      <thead><tr><th>LEMBAR</th><th>KONDISI TERCATAT</th><th>TINDAKAN</th></tr></thead>
+      <tbody>
+        <tr><td>01–15</td><td>utuh, tinta terbaca penuh</td><td>tidak ada</td></tr>
+        <tr class="tandai"><td>16</td><td>gerek rayap, tembus dua sisi</td><td>stabilisasi tepi</td></tr>
+        <tr><td>17–25</td><td>rapuh di tepi, serat terangkat</td><td>penopang, tanpa perekat</td></tr>
+        <tr class="tandai"><td>26 &amp; 27</td><td>menempel satu sama lain</td><td>TIDAK dipisah</td></tr>
+        <tr><td>28–36</td><td>tinta pudar, teks masih terbaca</td><td>tidak ada</td></tr>
+        <tr class="tandai"><td>37</td><td>tidak ada saat naskah diterima</td><td>tidak diganti</td></tr>
+        <tr><td>38–40</td><td>utuh, tepi berdebu</td><td>pembersihan kering</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="entri e-c">
+    <div class="kepala">
+      <h2 class="srf">Yang tidak kami kerjakan</h2>
+    </div>
+    <div class="badan">
+      <div class="catat mono">Pusat Preservasi Perpustakaan Nasional mencatat
+      kesalahan teknik konservasi dan penjilidan ulang di daerah karena tenaga
+      terlatih sangat sedikit.</div>
+      <div>
+        <p>Kami tidak punya keahlian melepas lembar menempel tanpa risiko sobek,
+        jadi kami tidak melakukannya. Naskah pulang dengan dua lembar itu
+        utuh-tapi-lengket, catatan kondisinya, dan nama orang yang mungkin bisa
+        mengerjakannya.</p>
+        <a href="#" class="ajak mono">TITIPKAN NASKAH UNTUK DIPERIKSA</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="mono">Keropak adalah entitas fiktif yang dibuat untuk percobaan
+  desain; nama naskah, asal, tanggal, jumlah lembar, dan sebaran kondisi adalah
+  data demonstrasi. Rentang suhu 20–24 °C dan kelembapan relatif 40–50 %,
+  larangan membungkus dengan plastik, serta penyimpanan dalam keropak lalu
+  lemari kayu atau kaca berasal dari literatur preservasi lontar dan bukan dari
+  standar nasional; catatan kesalahan teknik konservasi dan penjilidan ulang di
+  daerah berasal dari Pusat Preservasi Perpustakaan Nasional RI.</footer>
+
+</div>
+</body>
+</html>

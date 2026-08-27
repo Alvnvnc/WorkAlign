@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  :root{
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+    --accent-tint: rgb(216,174,152);
+    --soil-mid: rgb(58,44,32);
+    --soil-deep: rgb(87,51,30);
+    --ink-08: rgba(28,35,30,0.08);
+    --ink-15: rgba(28,35,30,0.15);
+    --ink-35: rgba(28,35,30,0.35);
+  }
+
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html,body{ height:100%; }
+  body{
+    background:var(--ground);
+    color:var(--ink);
+    font-family:'Adwaita Sans',sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  h1,p,span,a{ font-family:inherit; }
+
+  /* type scale — ratio 1.15, base 13 */
+  .fs-10{ font-size:10px; letter-spacing:0.14em; }
+  .fs-11{ font-size:11px; letter-spacing:0.12em; }
+  .fs-13{ font-size:13px; letter-spacing:0.08em; }
+  .fs-17{ font-size:17px; letter-spacing:0em; }
+  .fs-26{ font-size:26px; letter-spacing:-0.015em; }
+  .fs-52{ font-size:52px; letter-spacing:-0.035em; }
+
+  .hero{
+    min-height:100vh;
+    display:flex;
+    padding:30px 78px;
+  }
+
+  .container{
+    flex:1;
+    display:grid;
+    grid-template-columns:740px 1fr;
+    gap:42px;
+    align-items:stretch;
+  }
+
+  .col-left{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    min-width:0;
+  }
+
+  .eyebrow{
+    display:flex;
+    align-items:center;
+    text-transform:uppercase;
+    color:var(--muted);
+    font-weight:600;
+    margin-bottom:18px;
+  }
+  .eyebrow-dot{
+    width:6px;
+    height:6px;
+    border-radius:999px;
+    background:var(--accent);
+    margin-right:12px;
+    display:inline-block;
+  }
+
+  .heading{
+    font-family:'C059',serif;
+    font-weight:700;
+    line-height:1.08;
+    color:var(--ink);
+    max-width:740px;
+    margin-bottom:24px;
+  }
+
+  .description{
+    color:var(--muted);
+    line-height:1.55;
+    max-width:420px;
+    margin-bottom:30px;
+  }
+
+  .button-group{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin-bottom:42px;
+  }
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    line-height:1.2;
+    border-radius:5px;
+    transition:background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  }
+  .btn-primary{
+    background:var(--ink);
+    color:var(--ground);
+    padding:18px 30px;
+    font-weight:600;
+  }
+  .btn-primary:hover{ background:var(--soil-deep); }
+  .btn-secondary{
+    background:transparent;
+    color:var(--ink);
+    border:1px solid var(--ink-35);
+    padding:18px 24px;
+    font-weight:600;
+  }
+  .btn-secondary:hover{ border-color:var(--ink); background:var(--ink-08); }
+
+  .metadata{
+    display:flex;
+  }
+  .metric{
+    padding:12px 24px 0 24px;
+    border-top:2px solid var(--accent);
+    border-left:1px solid var(--ink-15);
+  }
+  .metric:first-child{
+    padding-left:0;
+    border-left:none;
+  }
+  .metric-value{
+    display:block;
+    font-weight:700;
+    color:var(--ink);
+    margin-bottom:6px;
+  }
+  .metric-label{
+    display:block;
+    color:var(--muted);
+    text-transform:uppercase;
+    line-height:1.4;
+    max-width:140px;
+  }
+
+  .col-right{
+    position:relative;
+    min-width:0;
+  }
+
+  .visual-panel{
+    position:relative;
+    width:100%;
+    height:100%;
+    border-radius:5px;
+    overflow:hidden;
+    background:linear-gradient(155deg, var(--ink) 0%, var(--soil-mid) 55%, var(--soil-deep) 100%);
+  }
+  .visual-panel svg{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    display:block;
+  }
+
+  .illustration-label{
+    position:absolute;
+    left:24px;
+    bottom:24px;
+    background:var(--ink);
+    color:var(--ground);
+    padding:12px 18px;
+    border-radius:999px;
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+  }
+  .illustration-label span{ text-transform:uppercase; }
+  .illustration-label span:first-child{ color:var(--ground); }
+  .illustration-label span:last-child{ color:var(--accent-tint); }
+</style>
+</head>
+<body>
+  <section class="hero" data-el="section">
+    <div class="container" data-el="container">
+
+      <div class="col-left">
+        <p class="eyebrow fs-13" data-el="eyebrow"><span class="eyebrow-dot"></span>Pemantauan Karbon Tanah</p>
+
+        <h1 class="heading fs-52" data-el="heading">Karbon yang tersimpan di tanah kebun rakyat, terukur dan bisa dipercaya.</h1>
+
+        <p class="description fs-17" data-el="description">Rimbun memetakan simpanan karbon tanah di kebun rakyat lewat sensor lapangan dan citra satelit, lalu memverifikasinya hingga siap dijual ke pasar karbon.</p>
+
+        <div class="button-group" data-el="button-group">
+          <a href="#mulai" class="btn btn-primary fs-17" data-el="primary-cta">Mulai Pemantauan</a>
+          <a href="#metodologi" class="btn btn-secondary fs-17" data-el="secondary-cta">Lihat Metodologi →</a>
+        </div>
+
+        <div class="metadata" data-el="metadata">
+          <div class="metric">
+            <span class="metric-value fs-26">12.400</span>
+            <span class="metric-label fs-11">Hektare kebun terpantau</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value fs-26">3.150</span>
+            <span class="metric-label fs-11">Petani mitra terdaftar</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value fs-26">98%</span>
+            <span class="metric-label fs-11">Akurasi tervalidasi pihak ketiga</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-right">
+        <div class="visual-panel">
+          <svg viewBox="0 0 502 840" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+                <circle cx="2" cy="2" r="1.4" fill="rgb(243,240,233)" opacity="0.5"></circle>
+              </pattern>
+              <radialGradient id="nodule" cx="35%" cy="30%" r="75%">
+                <stop offset="0%" stop-color="rgb(106,112,102)"></stop>
+                <stop offset="100%" stop-color="rgb(28,35,30)"></stop>
+              </radialGradient>
+            </defs>
+
+            <rect x="0" y="0" width="502" height="840" fill="url(#dotgrid)" opacity="0.3"></rect>
+
+            <path d="M-10,54 C 110,24 190,84 251,54 C 312,24 392,84 512,54" stroke="rgb(176,74,30)" stroke-width="3" fill="none" opacity="0.8"></path>
+            <path d="M-10,144 C 90,180 190,108 251,144 C 312,180 412,108 512,144" stroke="rgb(216,174,152)" stroke-width="3" fill="none" opacity="0.55"></path>
+            <path d="M-10,234 C 120,204 200,264 251,234 C 302,204 382,264 512,234" stroke="rgb(106,112,102)" stroke-width="3" fill="none" opacity="0.5"></path>
+            <path d="M-10,324 C 100,360 210,288 251,324 C 292,360 402,288 512,324" stroke="rgb(176,74,30)" stroke-width="3" fill="none" opacity="0.65"></path>
+            <path d="M-10,414 C 130,384 190,444 251,414 C 312,384 372,444 512,414" stroke="rgb(216,174,152)" stroke-width="3" fill="none" opacity="0.45"></path>
+            <path d="M-10,504 C 90,540 220,468 251,504 C 282,540 412,468 512,504" stroke="rgb(106,112,102)" stroke-width="3" fill="none" opacity="0.5"></path>
+            <path d="M-10,594 C 120,564 190,624 251,594 C 312,564 382,624 512,594" stroke="rgb(176,74,30)" stroke-width="3" fill="none" opacity="0.6"></path>
+            <path d="M-10,684 C 100,720 210,648 251,684 C 292,720 402,648 512,684" stroke="rgb(216,174,152)" stroke-width="3" fill="none" opacity="0.45"></path>
+            <path d="M-10,774 C 130,744 190,804 251,774 C 312,744 372,804 512,774" stroke="rgb(106,112,102)" stroke-width="3" fill="none" opacity="0.45"></path>
+
+            <circle cx="96" cy="192" r="24" fill="url(#nodule)" stroke="rgb(176,74,30)" stroke-width="1.5" opacity="0.9"></circle>
+            <circle cx="392" cy="132" r="16" fill="url(#nodule)" stroke="rgb(176,74,30)" stroke-width="1.5" opacity="0.85"></circle>
+            <circle cx="216" cy="468" r="30" fill="url(#nodule)" stroke="rgb(176,74,30)" stroke-width="1.5" opacity="0.9"></circle>
+            <circle cx="420" cy="612" r="19" fill="url(#nodule)" stroke="rgb(176,74,30)" stroke-width="1.5" opacity="0.85"></circle>
+            <circle cx="126" cy="708" r="15" fill="url(#nodule)" stroke="rgb(176,74,30)" stroke-width="1.5" opacity="0.8"></circle>
+          </svg>
+
+          <div class="illustration-label">
+            <span class="fs-10">Plot #0472</span>
+            <span class="fs-10">Musi Banyuasin, Sumsel</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</body>
+</html>

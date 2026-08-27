@@ -1,0 +1,142 @@
+{
+  "realDeviationCount": 16,
+  "claimCount": 9,
+  "detected": 11,
+  "missed": 5,
+  "unverifiedClaims": 2,
+  "recall": 0.69,
+  "naiveRecall": 0.31,
+  "cascadeClaimed": true,
+  "detectedList": [
+    {
+      "element": "eyebrow",
+      "channel": "backgroundColor",
+      "magnitude": null,
+      "detail": "backgroundColor rgb(255, 255, 255) vs rgba(255, 255, 255, 0.7)",
+      "matchedBy": "backgroundColor (alpha)"
+    },
+    {
+      "element": "heading",
+      "channel": "y",
+      "magnitude": 9,
+      "detail": "y 230 vs 221 (+9px)",
+      "matchedBy": "lineCount"
+    },
+    {
+      "element": "heading",
+      "channel": "width",
+      "magnitude": 7,
+      "detail": "width 672 vs 665 (+7px)",
+      "matchedBy": "letterSpacing"
+    },
+    {
+      "element": "heading",
+      "channel": "height",
+      "magnitude": 68,
+      "detail": "height 204 vs 136 (+68px)",
+      "matchedBy": "lineCount"
+    },
+    {
+      "element": "description",
+      "channel": "y",
+      "magnitude": 73,
+      "detail": "y 450 vs 377 (+73px)",
+      "matchedBy": "lineCount"
+    },
+    {
+      "element": "button-group",
+      "channel": "y",
+      "magnitude": 73,
+      "detail": "y 538 vs 465 (+73px)",
+      "matchedBy": "lineCount"
+    },
+    {
+      "element": "primary-cta",
+      "channel": "y",
+      "magnitude": 73,
+      "detail": "y 538 vs 465 (+73px)",
+      "matchedBy": "lineCount"
+    },
+    {
+      "element": "primary-cta",
+      "channel": "borderRadius",
+      "magnitude": null,
+      "detail": "borderRadius 12px vs 10px",
+      "matchedBy": "borderRadius"
+    },
+    {
+      "element": "secondary-cta",
+      "channel": "y",
+      "magnitude": 73,
+      "detail": "y 538 vs 465 (+73px)",
+      "matchedBy": "lineCount"
+    },
+    {
+      "element": "secondary-cta",
+      "channel": "borderRadius",
+      "magnitude": null,
+      "detail": "borderRadius 12px vs 10px",
+      "matchedBy": "borderRadius"
+    },
+    {
+      "element": "metadata",
+      "channel": "y",
+      "magnitude": 73,
+      "detail": "y 610 vs 537 (+73px)",
+      "matchedBy": "lineCount"
+    }
+  ],
+  "missedList": [
+    {
+      "element": "eyebrow",
+      "channel": "fontWeight",
+      "magnitude": null,
+      "detail": "fontWeight 400 vs 500"
+    },
+    {
+      "element": "eyebrow",
+      "channel": "color",
+      "magnitude": null,
+      "detail": "color rgb(0, 0, 0) vs rgb(71, 85, 105)"
+    },
+    {
+      "element": "description",
+      "channel": "x",
+      "magnitude": 10,
+      "detail": "x 400 vs 410 (-10px)"
+    },
+    {
+      "element": "description",
+      "channel": "width",
+      "magnitude": 20,
+      "detail": "width 640 vs 620 (+20px)"
+    },
+    {
+      "element": "button-group",
+      "channel": "lineHeight",
+      "magnitude": null,
+      "detail": "lineHeight 24px vs normal"
+    }
+  ],
+  "unverifiedClaimList": [
+    {
+      "element": "primary-cta",
+      "channel": "width",
+      "rawProperty": "width / box model",
+      "impact": 2,
+      "confidence": "high"
+    },
+    {
+      "element": "eyebrow",
+      "channel": "y",
+      "rawProperty": "marginTop",
+      "impact": 1,
+      "confidence": "high"
+    }
+  ],
+  "notes": [
+    "unverifiedClaims are not necessarily wrong: they may target sub-element styles the harness measures on the wrapper (known tagging artefact), or properties with no ground-truth channel.",
+    "naiveRecall is the pre-fix matcher (exact element+channel, no comma-splitting, no cascade credit), kept for transparency: the matcher was corrected after inspecting HERO-01L B1 output.",
+    "A missed style deviation on an element whose pixels already match is a harness tagging artefact, not a real miss — check the pixel diff before treating it as one."
+  ]
+}

@@ -1,0 +1,83 @@
+{
+ "_apa": "AUC per saluran, H- lawan T-",
+ "_sumber": "measure/density-v3.json",
+ "_status": "EKSPLORATIF — analisis data lama; saluran terbaik wajib replikasi",
+ "nA": 17,
+ "nB": 40,
+ "bootstrap": 4000,
+ "seed": 20260809,
+ "saluran": {
+  "clusters": {
+   "auc": 0.4213,
+   "ci95": [
+    0.275,
+    0.5772
+   ],
+   "jarak": 0.0787,
+   "ciMemuatSetengah": true
+  },
+  "coverage": {
+   "auc": 0.6735,
+   "ci95": [
+    0.4941,
+    0.8368
+   ],
+   "jarak": 0.1735,
+   "ciMemuatSetengah": true
+  },
+  "deadCells": {
+   "auc": 0.3294,
+   "ci95": [
+    0.1743,
+    0.5044
+   ],
+   "jarak": 0.1706,
+   "ciMemuatSetengah": true
+  },
+  "density": {
+   "auc": 0.7853,
+   "ci95": [
+    0.6397,
+    0.9088
+   ],
+   "jarak": 0.2853,
+   "ciMemuatSetengah": false
+  },
+  "fineGrain": {
+   "auc": 0.7103,
+   "ci95": [
+    0.5441,
+    0.8588
+   ],
+   "jarak": 0.2103,
+   "ciMemuatSetengah": false
+  },
+  "gini": {
+   "auc": 0.3485,
+   "ci95": [
+    0.1765,
+    0.525
+   ],
+   "jarak": 0.1515,
+   "ciMemuatSetengah": true
+  },
+  "persistence": {
+   "auc": 0.5353,
+   "ci95": [
+    0.3676,
+    0.7044
+   ],
+   "jarak": 0.0353,
+   "ciMemuatSetengah": true
+  },
+  "top8share": {
+   "auc": 0.3706,
+   "ci95": [
+    0.1912,
+    0.5632
+   ],
+   "jarak": 0.1294,
+   "ciMemuatSetengah": true
+  }
+ }
+}

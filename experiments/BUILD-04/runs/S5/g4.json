@@ -1,0 +1,242 @@
+{
+  "label": "S5",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/BUILD-04/runs/S5/index.html",
+  "capturedAt": null,
+  "rules": {
+    "typeScale": {
+      "sizes": [
+        13,
+        17,
+        26,
+        52
+      ],
+      "ratios": [
+        1.308,
+        1.529,
+        2
+      ],
+      "ratioSpread": 0.692,
+      "scaleFit": {
+        "ratio": 1.15,
+        "fit": 1,
+        "residual": 0.0071,
+        "identified": false,
+        "alsoFit": [
+          1.125
+        ]
+      },
+      "areaShareBySize": {
+        "13": 0.0223,
+        "17": 0.0219,
+        "26": 0.0126,
+        "52": 0.023
+      }
+    },
+    "spacing": {
+      "baseUnit": 6,
+      "uniqueValues": [
+        6,
+        12,
+        18,
+        24,
+        30,
+        42,
+        54,
+        78
+      ],
+      "histogram": {
+        "6": 11,
+        "12": 4,
+        "18": 6,
+        "24": 3,
+        "30": 3,
+        "42": 3,
+        "54": 1,
+        "78": 1
+      }
+    },
+    "colour": {
+      "bodyBg": "rgb(243, 240, 233)",
+      "palette": [
+        {
+          "color": "rgb(243, 240, 233)",
+          "areaShare": 0.9146
+        },
+        {
+          "color": "rgba(250, 248, 242, 0.92)",
+          "areaShare": 0.0776
+        },
+        {
+          "color": "rgb(176, 74, 30)",
+          "areaShare": 0.0054
+        },
+        {
+          "color": "rgba(28, 35, 30, 0.94)",
+          "areaShare": 0.0024
+        }
+      ],
+      "inkPalette": [
+        {
+          "color": "rgb(28, 35, 30)",
+          "areaShare": 0.5457
+        },
+        {
+          "color": "rgb(106, 112, 102)",
+          "areaShare": 0.3135
+        },
+        {
+          "color": "rgb(243, 240, 233)",
+          "areaShare": 0.0973
+        },
+        {
+          "color": "rgb(176, 74, 30)",
+          "areaShare": 0.0435
+        }
+      ],
+      "gradientPalette": [],
+      "accentAreaShare": 0.0435,
+      "accentChannel": "teks"
+    },
+    "radius": [
+      5,
+      999
+    ],
+    "tracking": [
+      {
+        "size": 13,
+        "emTracking": 0.0461
+      },
+      {
+        "size": 17,
+        "emTracking": 0
+      },
+      {
+        "size": 26,
+        "emTracking": -0.015
+      },
+      {
+        "size": 52,
+        "emTracking": -0.035
+      }
+    ],
+    "typeface": {
+      "families": [
+        {
+          "name": "Helvetica Neue",
+          "areaShare": 0.5419
+        },
+        {
+          "name": "Georgia",
+          "areaShare": 0.4581
+        }
+      ],
+      "displayFamily": "Georgia",
+      "displayStack": "Georgia, \"Times New Roman\", serif",
+      "bodyFamily": "Helvetica Neue",
+      "bodyStack": "\"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "paired": true,
+      "displayBase": "Georgia",
+      "bodyBase": "Helvetica Neue",
+      "systemStackAreaShare": 0,
+      "verdict": "huruf bernama"
+    },
+    "measureCharsPerLine": 48
+  },
+  "validity": {
+    "textElements": 31,
+    "textAreaShare": 0.1744,
+    "distinctSizes": 4,
+    "checks": [
+      {
+        "name": "halaman tidak kosong",
+        "ok": true,
+        "detail": "31 elemen teks (min 5)"
+      },
+      {
+        "name": "cukup area teks",
+        "ok": true,
+        "detail": "17.44% viewport (min 1.50%)"
+      },
+      {
+        "name": "cukup ragam ukuran",
+        "ok": true,
+        "detail": "4 ukuran (min 3)"
+      }
+    ],
+    "valid": true
+  },
+  "axes": {
+    "bespoke": {
+      "score": 5,
+      "max": 5,
+      "signals": [
+        {
+          "name": "font non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "0% ukuran font = default Tailwind"
+        },
+        {
+          "name": "spasi non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "25% nilai spasi unik = default Tailwind"
+        },
+        {
+          "name": "radius non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "radius: 5, 999px"
+        },
+        {
+          "name": "tracking optis",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "teks besar lebih rapat (Δ 0.0581 em)"
+        },
+        {
+          "name": "huruf bernama",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "Georgia + Helvetica Neue"
+        }
+      ]
+    },
+    "coherent": {
+      "score": 4,
+      "max": 4,
+      "signals": [
+        {
+          "name": "skala geometrik",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "100% ukuran pada skala rasio 1.15"
+        },
+        {
+          "name": "ritme spasi",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "≥72% spasi kelipatan 6px"
+        },
+        {
+          "name": "kehematan aksen",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "aksen (teks) menutupi 4.35% area"
+        },
+        {
+          "name": "measure terkendali",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "median ±48 karakter/baris"
+        }
+      ]
+    },
+    "verdict": "khas + berisistem (expert)",
+    "stockShares": {
+      "font": 0,
+      "spacing": 0.25,
+      "radius": 0
+    }
+  }
+}

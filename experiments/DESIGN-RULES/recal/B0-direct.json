@@ -1,0 +1,211 @@
+{
+  "label": "B0-direct",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/HERO-01L/runs/B0/index.html",
+  "capturedAt": null,
+  "rules": {
+    "typeScale": {
+      "sizes": [
+        14,
+        16,
+        18,
+        64
+      ],
+      "ratios": [
+        1.143,
+        1.125,
+        3.556
+      ],
+      "ratioSpread": 2.431,
+      "scaleFit": {
+        "ratio": 1.125,
+        "fit": 1,
+        "residual": 0.0107,
+        "identified": false,
+        "alsoFit": [
+          1.15
+        ]
+      },
+      "areaShareBySize": {
+        "14": 0.0043,
+        "16": 0.0058,
+        "18": 0.0171,
+        "64": 0.0655
+      }
+    },
+    "spacing": {
+      "baseUnit": null,
+      "uniqueValues": [
+        6,
+        8,
+        11,
+        12,
+        16,
+        24,
+        32,
+        164
+      ],
+      "histogram": {
+        "6": 2,
+        "8": 1,
+        "11": 2,
+        "12": 3,
+        "16": 1,
+        "24": 1,
+        "32": 2,
+        "164": 1
+      }
+    },
+    "colour": {
+      "bodyBg": "rgb(255, 255, 255)",
+      "palette": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "areaShare": 0.9973
+        },
+        {
+          "color": "rgb(15, 23, 42)",
+          "areaShare": 0.0027
+        }
+      ],
+      "accentAreaShare": 0.0032,
+      "accentChannel": "teks"
+    },
+    "radius": [
+      12,
+      9999
+    ],
+    "tracking": [
+      {
+        "size": 14,
+        "emTracking": 0
+      },
+      {
+        "size": 16,
+        "emTracking": 0
+      },
+      {
+        "size": 18,
+        "emTracking": 0
+      },
+      {
+        "size": 64,
+        "emTracking": 0
+      }
+    ],
+    "typeface": {
+      "families": [
+        {
+          "name": "ui-sans-serif",
+          "areaShare": 1
+        }
+      ],
+      "displayFamily": "ui-sans-serif",
+      "displayStack": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "bodyFamily": "ui-sans-serif",
+      "bodyStack": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "paired": false,
+      "displayBase": "ui-sans-serif",
+      "bodyBase": "ui-sans-serif",
+      "systemStackAreaShare": 1,
+      "verdict": "stack sistem — tidak ada keputusan huruf"
+    },
+    "measureCharsPerLine": 59
+  },
+  "validity": {
+    "textElements": 7,
+    "textAreaShare": 0.1497,
+    "distinctSizes": 4,
+    "checks": [
+      {
+        "name": "halaman tidak kosong",
+        "ok": true,
+        "detail": "7 elemen teks (min 5)"
+      },
+      {
+        "name": "cukup area teks",
+        "ok": true,
+        "detail": "14.97% viewport (min 1.50%)"
+      },
+      {
+        "name": "cukup ragam ukuran",
+        "ok": true,
+        "detail": "4 ukuran (min 3)"
+      }
+    ],
+    "valid": true
+  },
+  "axes": {
+    "bespoke": {
+      "score": 2,
+      "max": 5,
+      "signals": [
+        {
+          "name": "font non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "75% ukuran font = default Tailwind"
+        },
+        {
+          "name": "spasi non-stok",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "63% nilai spasi unik = default Tailwind"
+        },
+        {
+          "name": "radius non-stok",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "radius: 12, 9999px"
+        },
+        {
+          "name": "tracking optis",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "teks besar TIDAK lebih rapat (Δ 0 em)"
+        },
+        {
+          "name": "huruf bernama",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "stack UI sistem 100% area"
+        }
+      ]
+    },
+    "coherent": {
+      "score": 3,
+      "max": 4,
+      "signals": [
+        {
+          "name": "skala geometrik",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "100% ukuran pada skala rasio 1.125"
+        },
+        {
+          "name": "ritme spasi",
+          "verdict": "lemah",
+          "points": 0,
+          "detail": "tidak ada unit dasar konsisten"
+        },
+        {
+          "name": "kehematan aksen",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "aksen (teks) menutupi 0.32% area"
+        },
+        {
+          "name": "measure terkendali",
+          "verdict": "baik",
+          "points": 1,
+          "detail": "median ±59 karakter/baris"
+        }
+      ]
+    },
+    "verdict": "berisistem tapi memakai nilai stok (generik rapi)",
+    "stockShares": {
+      "font": 0.75,
+      "spacing": 0.625,
+      "radius": 1
+    }
+  }
+}

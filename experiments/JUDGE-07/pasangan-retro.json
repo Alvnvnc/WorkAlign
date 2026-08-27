@@ -1,0 +1,275 @@
+{
+ "_apa": "manifes pasangan JUDGE-07 (retro) — TANPA pemetaan ke lengan/jawaban",
+ "_ukuran": "2880x900 (dua kartu 1440x900 berdampingan, KIRI=A KANAN=B)",
+ "_protocol_sha256": "f217cc26b69eb925685ba800aa9fe685260a0305a8a64e8081120d55a20473c3",
+ "_analyzer_sha256_sebelum_vonis": "1ae0d65476a20549457aada7dd2e4638630c30464df3cc4bba09823315cdec0c",
+ "jumlah": 38,
+ "pasangan": [
+  {
+   "id": "L1-01",
+   "png": "pasangan-png/L1-01.png",
+   "sha256": "3a196b9b318fcd97d1dd5db669a907bb37e89d5f50415d869f03fdc128f5630b",
+   "sha256_A": "5777fb955fe869b11d2c898e40dbe94cbcf199ee3c4ecc1c035a9a931fb1afe4",
+   "sha256_B": "96dbf6516643020fc09dd70fd5a18ff27343d7243db4c4c21c2d0cf32bccfdcf"
+  },
+  {
+   "id": "L1-02",
+   "png": "pasangan-png/L1-02.png",
+   "sha256": "7cdacda5713195981e88bc348f371659f3450f55a73bb2dd07cffd6b1566f3f4",
+   "sha256_A": "83ea0b779157492838c8822ce68fca96f9357b3240cc18b1d6cbe94ba62a5334",
+   "sha256_B": "809414c894364610f6b5f7fb542d2cef85884bf1582250919419446edbecaae2"
+  },
+  {
+   "id": "L1-03",
+   "png": "pasangan-png/L1-03.png",
+   "sha256": "78b1f3a3798bf15993564c4cdf59597a5ce09f5514232a1b4042502549f62f85",
+   "sha256_A": "96dbf6516643020fc09dd70fd5a18ff27343d7243db4c4c21c2d0cf32bccfdcf",
+   "sha256_B": "5777fb955fe869b11d2c898e40dbe94cbcf199ee3c4ecc1c035a9a931fb1afe4"
+  },
+  {
+   "id": "L1-04",
+   "png": "pasangan-png/L1-04.png",
+   "sha256": "f2bc19999eed16ea0f5ec8d201befa59bfbcae18e1f2969971508d14757dcc78",
+   "sha256_A": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c",
+   "sha256_B": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c"
+  },
+  {
+   "id": "L1-05",
+   "png": "pasangan-png/L1-05.png",
+   "sha256": "b7c8fad289105eb37562aff471cd6401bf2b6857f021517929c2d080d9cd8f10",
+   "sha256_A": "809414c894364610f6b5f7fb542d2cef85884bf1582250919419446edbecaae2",
+   "sha256_B": "83ea0b779157492838c8822ce68fca96f9357b3240cc18b1d6cbe94ba62a5334"
+  },
+  {
+   "id": "L1-06",
+   "png": "pasangan-png/L1-06.png",
+   "sha256": "f2bc19999eed16ea0f5ec8d201befa59bfbcae18e1f2969971508d14757dcc78",
+   "sha256_A": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c",
+   "sha256_B": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c"
+  },
+  {
+   "id": "L1-07",
+   "png": "pasangan-png/L1-07.png",
+   "sha256": "78b1f3a3798bf15993564c4cdf59597a5ce09f5514232a1b4042502549f62f85",
+   "sha256_A": "96dbf6516643020fc09dd70fd5a18ff27343d7243db4c4c21c2d0cf32bccfdcf",
+   "sha256_B": "5777fb955fe869b11d2c898e40dbe94cbcf199ee3c4ecc1c035a9a931fb1afe4"
+  },
+  {
+   "id": "L1-08",
+   "png": "pasangan-png/L1-08.png",
+   "sha256": "f2bc19999eed16ea0f5ec8d201befa59bfbcae18e1f2969971508d14757dcc78",
+   "sha256_A": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c",
+   "sha256_B": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c"
+  },
+  {
+   "id": "L1-09",
+   "png": "pasangan-png/L1-09.png",
+   "sha256": "b7c8fad289105eb37562aff471cd6401bf2b6857f021517929c2d080d9cd8f10",
+   "sha256_A": "809414c894364610f6b5f7fb542d2cef85884bf1582250919419446edbecaae2",
+   "sha256_B": "83ea0b779157492838c8822ce68fca96f9357b3240cc18b1d6cbe94ba62a5334"
+  },
+  {
+   "id": "L1-10",
+   "png": "pasangan-png/L1-10.png",
+   "sha256": "f2bc19999eed16ea0f5ec8d201befa59bfbcae18e1f2969971508d14757dcc78",
+   "sha256_A": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c",
+   "sha256_B": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c"
+  },
+  {
+   "id": "L2-01",
+   "png": "pasangan-png/L2-01.png",
+   "sha256": "78b1f3a3798bf15993564c4cdf59597a5ce09f5514232a1b4042502549f62f85",
+   "sha256_A": "96dbf6516643020fc09dd70fd5a18ff27343d7243db4c4c21c2d0cf32bccfdcf",
+   "sha256_B": "5777fb955fe869b11d2c898e40dbe94cbcf199ee3c4ecc1c035a9a931fb1afe4"
+  },
+  {
+   "id": "L2-02",
+   "png": "pasangan-png/L2-02.png",
+   "sha256": "b7c8fad289105eb37562aff471cd6401bf2b6857f021517929c2d080d9cd8f10",
+   "sha256_A": "809414c894364610f6b5f7fb542d2cef85884bf1582250919419446edbecaae2",
+   "sha256_B": "83ea0b779157492838c8822ce68fca96f9357b3240cc18b1d6cbe94ba62a5334"
+  },
+  {
+   "id": "L2-03",
+   "png": "pasangan-png/L2-03.png",
+   "sha256": "78b1f3a3798bf15993564c4cdf59597a5ce09f5514232a1b4042502549f62f85",
+   "sha256_A": "96dbf6516643020fc09dd70fd5a18ff27343d7243db4c4c21c2d0cf32bccfdcf",
+   "sha256_B": "5777fb955fe869b11d2c898e40dbe94cbcf199ee3c4ecc1c035a9a931fb1afe4"
+  },
+  {
+   "id": "L2-04",
+   "png": "pasangan-png/L2-04.png",
+   "sha256": "f2bc19999eed16ea0f5ec8d201befa59bfbcae18e1f2969971508d14757dcc78",
+   "sha256_A": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c",
+   "sha256_B": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c"
+  },
+  {
+   "id": "L2-05",
+   "png": "pasangan-png/L2-05.png",
+   "sha256": "3a196b9b318fcd97d1dd5db669a907bb37e89d5f50415d869f03fdc128f5630b",
+   "sha256_A": "5777fb955fe869b11d2c898e40dbe94cbcf199ee3c4ecc1c035a9a931fb1afe4",
+   "sha256_B": "96dbf6516643020fc09dd70fd5a18ff27343d7243db4c4c21c2d0cf32bccfdcf"
+  },
+  {
+   "id": "L2-06",
+   "png": "pasangan-png/L2-06.png",
+   "sha256": "f2bc19999eed16ea0f5ec8d201befa59bfbcae18e1f2969971508d14757dcc78",
+   "sha256_A": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c",
+   "sha256_B": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c"
+  },
+  {
+   "id": "L2-07",
+   "png": "pasangan-png/L2-07.png",
+   "sha256": "7cdacda5713195981e88bc348f371659f3450f55a73bb2dd07cffd6b1566f3f4",
+   "sha256_A": "83ea0b779157492838c8822ce68fca96f9357b3240cc18b1d6cbe94ba62a5334",
+   "sha256_B": "809414c894364610f6b5f7fb542d2cef85884bf1582250919419446edbecaae2"
+  },
+  {
+   "id": "L2-08",
+   "png": "pasangan-png/L2-08.png",
+   "sha256": "f2bc19999eed16ea0f5ec8d201befa59bfbcae18e1f2969971508d14757dcc78",
+   "sha256_A": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c",
+   "sha256_B": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c"
+  },
+  {
+   "id": "L2-09",
+   "png": "pasangan-png/L2-09.png",
+   "sha256": "b7c8fad289105eb37562aff471cd6401bf2b6857f021517929c2d080d9cd8f10",
+   "sha256_A": "809414c894364610f6b5f7fb542d2cef85884bf1582250919419446edbecaae2",
+   "sha256_B": "83ea0b779157492838c8822ce68fca96f9357b3240cc18b1d6cbe94ba62a5334"
+  },
+  {
+   "id": "L2-10",
+   "png": "pasangan-png/L2-10.png",
+   "sha256": "f2bc19999eed16ea0f5ec8d201befa59bfbcae18e1f2969971508d14757dcc78",
+   "sha256_A": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c",
+   "sha256_B": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c"
+  },
+  {
+   "id": "L3-01",
+   "png": "pasangan-png/L3-01.png",
+   "sha256": "b7c8fad289105eb37562aff471cd6401bf2b6857f021517929c2d080d9cd8f10",
+   "sha256_A": "809414c894364610f6b5f7fb542d2cef85884bf1582250919419446edbecaae2",
+   "sha256_B": "83ea0b779157492838c8822ce68fca96f9357b3240cc18b1d6cbe94ba62a5334"
+  },
+  {
+   "id": "L3-02",
+   "png": "pasangan-png/L3-02.png",
+   "sha256": "f2bc19999eed16ea0f5ec8d201befa59bfbcae18e1f2969971508d14757dcc78",
+   "sha256_A": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c",
+   "sha256_B": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c"
+  },
+  {
+   "id": "L3-03",
+   "png": "pasangan-png/L3-03.png",
+   "sha256": "78b1f3a3798bf15993564c4cdf59597a5ce09f5514232a1b4042502549f62f85",
+   "sha256_A": "96dbf6516643020fc09dd70fd5a18ff27343d7243db4c4c21c2d0cf32bccfdcf",
+   "sha256_B": "5777fb955fe869b11d2c898e40dbe94cbcf199ee3c4ecc1c035a9a931fb1afe4"
+  },
+  {
+   "id": "L3-04",
+   "png": "pasangan-png/L3-04.png",
+   "sha256": "f2bc19999eed16ea0f5ec8d201befa59bfbcae18e1f2969971508d14757dcc78",
+   "sha256_A": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c",
+   "sha256_B": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c"
+  },
+  {
+   "id": "L3-05",
+   "png": "pasangan-png/L3-05.png",
+   "sha256": "78b1f3a3798bf15993564c4cdf59597a5ce09f5514232a1b4042502549f62f85",
+   "sha256_A": "96dbf6516643020fc09dd70fd5a18ff27343d7243db4c4c21c2d0cf32bccfdcf",
+   "sha256_B": "5777fb955fe869b11d2c898e40dbe94cbcf199ee3c4ecc1c035a9a931fb1afe4"
+  },
+  {
+   "id": "L3-06",
+   "png": "pasangan-png/L3-06.png",
+   "sha256": "f2bc19999eed16ea0f5ec8d201befa59bfbcae18e1f2969971508d14757dcc78",
+   "sha256_A": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c",
+   "sha256_B": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c"
+  },
+  {
+   "id": "L3-07",
+   "png": "pasangan-png/L3-07.png",
+   "sha256": "3a196b9b318fcd97d1dd5db669a907bb37e89d5f50415d869f03fdc128f5630b",
+   "sha256_A": "5777fb955fe869b11d2c898e40dbe94cbcf199ee3c4ecc1c035a9a931fb1afe4",
+   "sha256_B": "96dbf6516643020fc09dd70fd5a18ff27343d7243db4c4c21c2d0cf32bccfdcf"
+  },
+  {
+   "id": "L3-08",
+   "png": "pasangan-png/L3-08.png",
+   "sha256": "7cdacda5713195981e88bc348f371659f3450f55a73bb2dd07cffd6b1566f3f4",
+   "sha256_A": "83ea0b779157492838c8822ce68fca96f9357b3240cc18b1d6cbe94ba62a5334",
+   "sha256_B": "809414c894364610f6b5f7fb542d2cef85884bf1582250919419446edbecaae2"
+  },
+  {
+   "id": "L3-09",
+   "png": "pasangan-png/L3-09.png",
+   "sha256": "f2bc19999eed16ea0f5ec8d201befa59bfbcae18e1f2969971508d14757dcc78",
+   "sha256_A": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c",
+   "sha256_B": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c"
+  },
+  {
+   "id": "L3-10",
+   "png": "pasangan-png/L3-10.png",
+   "sha256": "b7c8fad289105eb37562aff471cd6401bf2b6857f021517929c2d080d9cd8f10",
+   "sha256_A": "809414c894364610f6b5f7fb542d2cef85884bf1582250919419446edbecaae2",
+   "sha256_B": "83ea0b779157492838c8822ce68fca96f9357b3240cc18b1d6cbe94ba62a5334"
+  },
+  {
+   "id": "BA-01",
+   "png": "pasangan-png/BA-01.png",
+   "sha256": "0d74a4c75ebe384ddbee19908736d52cbe9dbe565db37599a4b8367a7e2bd62b",
+   "sha256_A": "b6afa597f451d55e65a95660befa256176e565dd45ac59ebc2485e016ca3bae2",
+   "sha256_B": "2564e454fccb24a043a4a8587f0fcf7cf7b3f1d091f23e2b40da75ddd7486325"
+  },
+  {
+   "id": "BA-02",
+   "png": "pasangan-png/BA-02.png",
+   "sha256": "62a1b0b7fc588c280fc02eba012dafab8c6cf680b5db711108b3241dd0c398d0",
+   "sha256_A": "69b0831ffe39bdd2595a49fb5229f69bdb8525df84364032f36dcdc8cd15a0cb",
+   "sha256_B": "011e68046c734660096d37231400136c7f1589d6a3592ed987b4e323ec59d04a"
+  },
+  {
+   "id": "BA-03",
+   "png": "pasangan-png/BA-03.png",
+   "sha256": "d355bd20759d16749bd91eb513446cf8bd327536c6f789df6aab990c17baf011",
+   "sha256_A": "2ee13c058bb461a732f4ee160d9b38abb2e7a13a84b26055b552f287e5fba16c",
+   "sha256_B": "1c81aea8266604fa46f3e97ff68f885e6d0f91a4d3a448c30ac92ffda2510994"
+  },
+  {
+   "id": "BA-04",
+   "png": "pasangan-png/BA-04.png",
+   "sha256": "28725cade5c1431073471c694d5b07a24fc8a1c9d2109eed261f9ae06080e8d0",
+   "sha256_A": "2564e454fccb24a043a4a8587f0fcf7cf7b3f1d091f23e2b40da75ddd7486325",
+   "sha256_B": "b6afa597f451d55e65a95660befa256176e565dd45ac59ebc2485e016ca3bae2"
+  },
+  {
+   "id": "EP-01",
+   "png": "pasangan-png/EP-01.png",
+   "sha256": "3a196b9b318fcd97d1dd5db669a907bb37e89d5f50415d869f03fdc128f5630b",
+   "sha256_A": "5777fb955fe869b11d2c898e40dbe94cbcf199ee3c4ecc1c035a9a931fb1afe4",
+   "sha256_B": "96dbf6516643020fc09dd70fd5a18ff27343d7243db4c4c21c2d0cf32bccfdcf"
+  },
+  {
+   "id": "EP-02",
+   "png": "pasangan-png/EP-02.png",
+   "sha256": "10a3dc55ef5a5f87fc632b325f8a4a695ce92cd0fe8e08a53eed377adb75616d",
+   "sha256_A": "ca65713121803507471a532971ba1dc3ff1cd68a26c38031dc62c91dd0f4200f",
+   "sha256_B": "5810055a210ae2d7098d5aec7a8719bc2ae6778fa59ea6618fa3e414c20c040f"
+  },
+  {
+   "id": "EP-03",
+   "png": "pasangan-png/EP-03.png",
+   "sha256": "78b1f3a3798bf15993564c4cdf59597a5ce09f5514232a1b4042502549f62f85",
+   "sha256_A": "96dbf6516643020fc09dd70fd5a18ff27343d7243db4c4c21c2d0cf32bccfdcf",
+   "sha256_B": "5777fb955fe869b11d2c898e40dbe94cbcf199ee3c4ecc1c035a9a931fb1afe4"
+  },
+  {
+   "id": "EP-04",
+   "png": "pasangan-png/EP-04.png",
+   "sha256": "738732a9abc96fc1868ff1722140188f6b30977a7ccb082aa22b79a5a3bf8694",
+   "sha256_A": "d6860686fea91930d7c6bead02ad8708fa98f4e44ccd8e762d38fae953d45f74",
+   "sha256_B": "9f9cfbabf389d7fd1a77074c67dbecdb6489ce3760e25bfaf31e9d8da82ba349"
+  }
+ ]
+}

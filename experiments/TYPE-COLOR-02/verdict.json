@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-08-11",
+  "recorded_before_key_open": true,
+  "judge": "Alvn",
+  "coherence_ranking": ["K01", "K04", "K03", "K02"],
+  "readability_ranking": ["K04", "K01", "K02", "K03"],
+  "raw_answers": {
+    "coherence_best": "K01",
+    "coherence_remaining": "K04>K03>K02",
+    "readability_best": "K04",
+    "readability_remaining": "K01>K02>K03"
+  },
+  "key_opened": true,
+  "key_opened_after_recorded_verdict": true,
+  "mapping": {
+    "K01": "t1c0",
+    "K02": "t0c1",
+    "K03": "t1c1",
+    "K04": "t0c0"
+  },
+  "decoded": {
+    "coherence_ranking": ["t1c0", "t0c0", "t1c1", "t0c1"],
+    "readability_ranking": ["t0c0", "t1c0", "t0c1", "t1c1"]
+  }
+}

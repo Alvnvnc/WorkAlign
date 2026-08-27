@@ -1,0 +1,137 @@
+{
+  "N1": {
+    "innerWidth": 1312,
+    "contentHeight": 589,
+    "bands": 119,
+    "declaredSpan": 0.8963,
+    "fill": 0.704,
+    "sidedness": 0.3495,
+    "occupancy": 0.4388
+  },
+  "N2": {
+    "innerWidth": 1296,
+    "contentHeight": 715,
+    "bands": 160,
+    "declaredSpan": 0.8958,
+    "fill": 0.6318,
+    "sidedness": 0.3732,
+    "occupancy": 0.3634
+  },
+  "N3": {
+    "innerWidth": 1184,
+    "contentHeight": 616,
+    "bands": 147,
+    "declaredSpan": 0.9747,
+    "fill": 0.7156,
+    "sidedness": 0.2785,
+    "occupancy": 0.5785
+  },
+  "N4": {
+    "innerWidth": 1248,
+    "contentHeight": 692,
+    "bands": 128,
+    "declaredSpan": 0.6571,
+    "fill": 0.8486,
+    "sidedness": 0.4386,
+    "occupancy": 0.5757
+  },
+  "N5": {
+    "innerWidth": 1200,
+    "contentHeight": 749,
+    "bands": 142,
+    "declaredSpan": 0.6833,
+    "fill": 0.8606,
+    "sidedness": 0.4119,
+    "occupancy": 0.613
+  },
+  "RT1": {
+    "innerWidth": 1282,
+    "contentHeight": 816,
+    "bands": 137,
+    "declaredSpan": 1,
+    "fill": 0.6002,
+    "sidedness": 0.3998,
+    "occupancy": 0.3368
+  },
+  "RT2": {
+    "innerWidth": 1284,
+    "contentHeight": 814,
+    "bands": 204,
+    "declaredSpan": 0.9992,
+    "fill": 0.7148,
+    "sidedness": 0.2849,
+    "occupancy": 0.6408
+  },
+  "RT3": {
+    "innerWidth": 1284,
+    "contentHeight": 820,
+    "bands": 205,
+    "declaredSpan": 1,
+    "fill": 0.6806,
+    "sidedness": 0.3194,
+    "occupancy": 0.5944
+  },
+  "RT4": {
+    "innerWidth": 1248,
+    "contentHeight": 840,
+    "bands": 210,
+    "declaredSpan": 1,
+    "fill": 0.6495,
+    "sidedness": 0.3505,
+    "occupancy": 0.5614
+  },
+  "RT5": {
+    "innerWidth": 1200,
+    "contentHeight": 821,
+    "bands": 198,
+    "declaredSpan": 1,
+    "fill": 0.6868,
+    "sidedness": 0.3033,
+    "occupancy": 0.5957
+  },
+  "RO1": {
+    "innerWidth": 1284,
+    "contentHeight": 703,
+    "bands": 106,
+    "declaredSpan": 0.9673,
+    "fill": 0.5669,
+    "sidedness": 0.4237,
+    "occupancy": 0.2938
+  },
+  "RO2": {
+    "innerWidth": 1152,
+    "contentHeight": 816,
+    "bands": 204,
+    "declaredSpan": 1,
+    "fill": 0.6898,
+    "sidedness": 0.3102,
+    "occupancy": 0.6174
+  },
+  "RO3": {
+    "innerWidth": 1224,
+    "contentHeight": 816,
+    "bands": 204,
+    "declaredSpan": 1,
+    "fill": 0.6319,
+    "sidedness": 0.3681,
+    "occupancy": 0.5671
+  },
+  "RO4": {
+    "innerWidth": 1152,
+    "contentHeight": 792,
+    "bands": 198,
+    "declaredSpan": 1,
+    "fill": 0.718,
+    "sidedness": 0.282,
+    "occupancy": 0.6201
+  },
+  "RO5": {
+    "innerWidth": 1284,
+    "contentHeight": 598,
+    "bands": 107,
+    "declaredSpan": 0.514,
+    "fill": 0.7485,
+    "sidedness": 0.5506,
+    "occupancy": 0.2808
+  }
+}

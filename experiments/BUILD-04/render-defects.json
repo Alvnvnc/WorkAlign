@@ -1,0 +1,239 @@
+{
+  "S1 (baik)": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "S2 (rusak)": {
+    "belowFold": [
+      {
+        "tag": "span",
+        "dataEl": null,
+        "top": 968,
+        "bottom": 998,
+        "kind": "seluruhnya",
+        "text": "12.400 ha"
+      },
+      {
+        "tag": "span",
+        "dataEl": null,
+        "top": 1004,
+        "bottom": 1019,
+        "kind": "seluruhnya",
+        "text": "luas petak dipantau"
+      },
+      {
+        "tag": "span",
+        "dataEl": null,
+        "top": 968,
+        "bottom": 998,
+        "kind": "seluruhnya",
+        "text": "1.860"
+      },
+      {
+        "tag": "span",
+        "dataEl": null,
+        "top": 1004,
+        "bottom": 1019,
+        "kind": "seluruhnya",
+        "text": "petani mitra terdaftar"
+      },
+      {
+        "tag": "span",
+        "dataEl": null,
+        "top": 968,
+        "bottom": 998,
+        "kind": "seluruhnya",
+        "text": "±0,4 tC/ha"
+      },
+      {
+        "tag": "span",
+        "dataEl": null,
+        "top": 1004,
+        "bottom": 1019,
+        "kind": "seluruhnya",
+        "text": "presisi pengukuran inti"
+      },
+      {
+        "tag": "span",
+        "dataEl": null,
+        "top": 968,
+        "bottom": 998,
+        "kind": "seluruhnya",
+        "text": "97%"
+      },
+      {
+        "tag": "span",
+        "dataEl": null,
+        "top": 1004,
+        "bottom": 1019,
+        "kind": "seluruhnya",
+        "text": "sampel diverifikasi lab"
+      }
+    ],
+    "occluded": [],
+    "clipped": [
+      {
+        "tag": "text",
+        "text": "karbon organik menurut kedalaman",
+        "byTag": "svg",
+        "overflowPx": 126
+      }
+    ],
+    "total": 9
+  },
+  "S3 (oklusi)": {
+    "belowFold": [],
+    "occluded": [
+      {
+        "tag": "text",
+        "dataEl": null,
+        "text": "8,2 tC/ha",
+        "coveredShare": 0.6,
+        "blockers": [
+          "div.hanging-card"
+        ]
+      }
+    ],
+    "clipped": [],
+    "total": 1
+  },
+  "N1 (mata: chip menutupi)": {
+    "belowFold": [],
+    "occluded": [
+      {
+        "tag": "div",
+        "dataEl": null,
+        "text": "Kebun Sawit Mandiri — Blok C4\n          ",
+        "coveredShare": 0.687,
+        "blockers": [
+          "span.chip-text",
+          "div.floating-chip",
+          "span"
+        ]
+      },
+      {
+        "tag": "span",
+        "dataEl": null,
+        "text": "Kec. Air Molek, Riau",
+        "coveredShare": 1,
+        "blockers": [
+          "span",
+          "div.floating-chip"
+        ]
+      },
+      {
+        "tag": "span",
+        "dataEl": null,
+        "text": "18,7 tCO₂e/ha",
+        "coveredShare": 0.4,
+        "blockers": [
+          "div.floating-chip"
+        ]
+      },
+      {
+        "tag": "span",
+        "dataEl": null,
+        "text": "31%",
+        "coveredShare": 1,
+        "blockers": [
+          "span.chip-text",
+          "span"
+        ]
+      }
+    ],
+    "clipped": [],
+    "total": 4
+  },
+  "N2 (mata: bersih)": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "N3": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "N4": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "N5": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "X1": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "X2": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "X3": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "v1": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "v2": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "referensi": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "R1": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "R2": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "R3": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "D2": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  },
+  "generik": {
+    "belowFold": [],
+    "occluded": [],
+    "clipped": [],
+    "total": 0
+  }
+}

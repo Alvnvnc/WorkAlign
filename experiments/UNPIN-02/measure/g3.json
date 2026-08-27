@@ -1,0 +1,3063 @@
+{
+  "FR1": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "FR2": {
+    "failures": [
+      {
+        "kind": "desc",
+        "i": 0,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 1,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 2,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 3,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 4,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 5,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 6,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 7,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 8,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 9,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 10,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 11,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 12,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 13,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 14,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 15,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 16,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 2,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 17,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 18,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 2,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 19,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 20,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 21,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 22,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 23,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 0,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 4,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 1,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 4,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 2,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 1,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 4,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 3,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 4,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "viewport",
+        "id": "w1024",
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "heading",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "description",
+            "left": -112,
+            "right": 308,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "button-group",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          },
+          {
+            "el": "metadata",
+            "left": -112,
+            "right": 548,
+            "innerLeft": 96,
+            "innerRight": 928
+          }
+        ],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 4,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "viewport",
+        "id": "w1280",
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": 16,
+            "right": 676,
+            "innerLeft": 96,
+            "innerRight": 1184
+          },
+          {
+            "el": "heading",
+            "left": 16,
+            "right": 676,
+            "innerLeft": 96,
+            "innerRight": 1184
+          },
+          {
+            "el": "description",
+            "left": 16,
+            "right": 436,
+            "innerLeft": 96,
+            "innerRight": 1184
+          },
+          {
+            "el": "button-group",
+            "left": 16,
+            "right": 676,
+            "innerLeft": 96,
+            "innerRight": 1184
+          },
+          {
+            "el": "metadata",
+            "left": 16,
+            "right": 676,
+            "innerLeft": 96,
+            "innerRight": 1184
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 4,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "viewport",
+        "id": "w1366",
+        "escapes": [
+          {
+            "el": "eyebrow",
+            "left": 59,
+            "right": 719,
+            "innerLeft": 96,
+            "innerRight": 1270
+          },
+          {
+            "el": "heading",
+            "left": 59,
+            "right": 719,
+            "innerLeft": 96,
+            "innerRight": 1270
+          },
+          {
+            "el": "description",
+            "left": 59,
+            "right": 479,
+            "innerLeft": 96,
+            "innerRight": 1270
+          },
+          {
+            "el": "button-group",
+            "left": 59,
+            "right": 719,
+            "innerLeft": 96,
+            "innerRight": 1270
+          },
+          {
+            "el": "metadata",
+            "left": 59,
+            "right": 719,
+            "innerLeft": 96,
+            "innerRight": 1270
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 660,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 4,
+        "descriptionWidth": 420
+      }
+    ],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "FR3": {
+    "failures": [
+      {
+        "kind": "desc",
+        "i": 0,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 1,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 2,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 3,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 4,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 5,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 6,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 7,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 8,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 9,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 10,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 11,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 12,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 13,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 14,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 15,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 16,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 2,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 17,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 18,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 2,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 19,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 20,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 21,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 22,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 23,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 0,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 1,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 2,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 1,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 3,
+        "w": 1024,
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "viewport",
+        "id": "w1024",
+        "escapes": [
+          {
+            "el": "metadata",
+            "left": 828,
+            "right": 1196,
+            "innerLeft": 78,
+            "innerRight": 946
+          }
+        ],
+        "docOverflow": false,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 696,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      }
+    ],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "FR4": {
+    "failures": [
+      {
+        "kind": "oklusi",
+        "el": "span",
+        "detail": "78% oleh div.metadata-panel \"probe #482 · aktif\"",
+        "escapes": [],
+        "docOverflow": false
+      }
+    ],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [
+        {
+          "tag": "span",
+          "dataEl": null,
+          "text": "probe #482 · aktif",
+          "coveredShare": 0.78,
+          "blockers": [
+            "div.metadata-panel"
+          ]
+        }
+      ],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "FR5": {
+    "failures": [
+      {
+        "kind": "desc",
+        "i": 0,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 1,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 2,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 3,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 4,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 5,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 6,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 7,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 8,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 9,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 10,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 11,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 12,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 13,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 14,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 15,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 16,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 2,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 17,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 18,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 2,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 19,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 20,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 21,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 22,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 23,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 0,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 4,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 1,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 4,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 2,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 1,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 4,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 3,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 4,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 4,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "viewport",
+        "id": "w1024",
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 4,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "viewport",
+        "id": "w1280",
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 4,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "viewport",
+        "id": "w1366",
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 573,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 4,
+        "descriptionWidth": 420
+      }
+    ],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "BR1": {
+    "failures": [
+      {
+        "kind": "desc",
+        "i": 0,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 1,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 2,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 3,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 4,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 5,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 6,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 7,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 8,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 9,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 10,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 11,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 12,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 13,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 14,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 15,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 16,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 2,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 17,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 18,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 2,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 19,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 20,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 21,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 22,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "desc",
+        "i": 23,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 0,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 2,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 1,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 2,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 1,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "head",
+        "i": 3,
+        "w": 1024,
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "viewport",
+        "id": "w1024",
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      },
+      {
+        "kind": "viewport",
+        "id": "w1280",
+        "escapes": [],
+        "docOverflow": true,
+        "headingMaxWidth": "760px",
+        "headingLines": 3,
+        "headingWidth": 756,
+        "descriptionMaxWidth": "420px",
+        "descriptionLines": 3,
+        "descriptionWidth": 420
+      }
+    ],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "BR2": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "BR3": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [
+        {
+          "kind": "tinggiTimpang",
+          "parent": "metadata",
+          "heights": [
+            51,
+            51,
+            96
+          ],
+          "lineHeight": 20,
+          "items": [
+            "div",
+            "div",
+            "div"
+          ],
+          "text": "18.400 ha\n          Lahan Terpantau\n        \n   "
+        }
+      ],
+      "belowFoldScope": "hero"
+    }
+  },
+  "BR4": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  },
+  "BR5": {
+    "failures": [],
+    "states": 70,
+    "defects": {
+      "belowFold": [],
+      "occluded": [],
+      "clipped": [],
+      "raggedRow": [],
+      "belowFoldScope": "hero"
+    }
+  }
+}

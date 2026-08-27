@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH Karbon yang tersimpan di tanah kebun rakyat, terukur dan bisa dipercaya. Rimbun memetakan simpan"
+  },
+  "container": {
+    "box": {
+      "x": 78,
+      "y": 30,
+      "width": 1284,
+      "height": 840
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH Karbon yang tersimpan di tanah kebun rakyat, terukur dan bisa dipercaya. Rimbun memetakan simpan"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 78,
+      "y": 170,
+      "width": 740,
+      "height": 16
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 204,
+      "width": 740,
+      "height": 168
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "700",
+      "lineHeight": "56.16px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Karbon yang tersimpan di tanah kebun rakyat, terukur dan bisa dipercaya."
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 397,
+      "width": 420,
+      "height": 105
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun memetakan simpanan karbon tanah di kebun rakyat lewat sensor lapangan dan citra satelit, lalu memverifikasinya hi"
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 532,
+      "width": 740,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Mulai Pemantauan Lihat Metodologi →"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 533,
+      "width": 212,
+      "height": 56
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "20.4px",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(28, 35, 30)",
+      "borderRadius": "5px",
+      "border": "0px none rgb(243, 240, 233)",
+      "textAlign": "start"
+    },
+    "text": "Mulai Pemantauan"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 308,
+      "y": 532,
+      "width": 208,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "20.4px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "5px",
+      "border": "1px solid rgba(28, 35, 30, 0.35)",
+      "textAlign": "start"
+    },
+    "text": "Lihat Metodologi →"
+  },
+  "metadata": {
+    "box": {
+      "x": 78,
+      "y": 633,
+      "width": 740,
+      "height": 97
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "12.400 HEKTARE KEBUN TERPANTAU 3.150 PETANI MITRA TERDAFTAR 98% AKURASI TERVALIDASI PIHAK KETIGA"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

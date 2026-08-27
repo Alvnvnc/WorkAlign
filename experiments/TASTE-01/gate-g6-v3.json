@@ -1,0 +1,123 @@
+{
+ "gerbang": "G6 — kepadatan detail",
+ "versi": 3,
+ "_bentuk": "TIGA ATURAN DENGAN STATUS BERBEDA. Dua ditaruh di celah kosong terukur dan stabil menurut konstruksi. Yang ketiga TIDAK punya celah dan tidak berpura-pura punya — ia titik kerja yang nilainya keputusan biaya, bukan keluaran statistik.",
+ "menggantikan": {
+  "versi": 2,
+  "lantai": 0.0759,
+  "penjaga": "persistence >= min(H) = 0,1484",
+  "sebabnya": "penjaga v2 meloloskan 4 dari 9 kasus degenerat, termasuk derau seragam murni (persistence 0,9771) — salah saluran, bukan salah ambang (F209). Lantai v2 dipatok ke kuantil ekor, dan CI-nya MELEBAR ketika korpus diperbesar 13->17 (F211)."
+ },
+ "kelayakan": {
+  "aturan": "density >= tengah celah(degenerat-kosong, halaman-nyata-terendah)",
+  "nilai": 0.00859,
+  "celah": [
+   7e-05,
+   0.0171
+  ],
+  "menggagalkan": true,
+  "menolakDiKorpus": {
+   "H": 0,
+   "T": 0
+  }
+ },
+ "penjagaDerau": {
+  "aturan": "gini >= tengah celah(degenerat-lolos-kelayakan, halaman-nyata-terendah)",
+  "nilai": 0.1887,
+  "celah": [
+   0.0408,
+   0.3365
+  ],
+  "menggagalkan": true,
+  "menolakDiKorpus": {
+   "H": 0,
+   "T": 0
+  }
+ },
+ "titikKerjaKegenerikan": {
+  "aturan": "density >= titik kerja — DIBERIKAN DARI LUAR, bukan dihitung",
+  "nilai": 0.06,
+  "sumberNilaiIni": "DIPILIH ALVN, 8 Agustus 2026, dari kurva operating-point.json. Bukan keluaran perhitungan — keputusan biaya, dan itu memang statusnya.",
+  "menggagalkan": true,
+  "peringatan": "Kedua kutub bertindih 44% rentang. Tidak ada ambang yang memisahkan mereka. Memilih nilai yang memaksimalkan pemisahan pada kurva berarti menyetel ambang ke data uji. Pilih menurut biaya relatif menolak-halaman-ahli lawan meloloskan-halaman-generik.",
+  "biayaNilaiIni": {
+   "HTertolak": 1,
+   "nH": 17,
+   "TTertolak": 15,
+   "nT": 40
+  },
+  "kurva": "TASTE-01/operating-point.json"
+ },
+ "ujiDegenerat": {
+  "kasus": 9,
+  "ditolakV3": 9,
+  "ditolakV2": 5,
+  "catatan": "aturan kelayakan + penjaga derau saja, tanpa titik kerja"
+ },
+ "korpus": {
+  "H": [
+   "agreena",
+   "alethia",
+   "boomitra",
+   "charm",
+   "cur8",
+   "greenly",
+   "isometric",
+   "pachama",
+   "patch",
+   "perennial",
+   "persefoni",
+   "regrow",
+   "sweep",
+   "sylvera",
+   "terraformation",
+   "varaha",
+   "watershed"
+  ],
+  "nH": 17,
+  "T": [
+   "agen-ai",
+   "agenio",
+   "antaris",
+   "appminimal",
+   "astracon",
+   "calories",
+   "corekits",
+   "dreelio",
+   "drospecta",
+   "finsaro",
+   "fintechx-wbs",
+   "hypersonic",
+   "jet",
+   "kero-ai",
+   "lateral",
+   "lynai",
+   "makro",
+   "mobiapp",
+   "monoshift",
+   "openlist",
+   "orchestrix",
+   "payer",
+   "payflowio",
+   "perpetualx",
+   "planar-saas-software-template",
+   "qarin",
+   "qorvia",
+   "reson",
+   "saazai",
+   "salix",
+   "scaleflow",
+   "slate-template",
+   "spenth",
+   "strand",
+   "sunbeam",
+   "swiper-fintech",
+   "verseo",
+   "vslelevate",
+   "waitlistkit",
+   "zenvix"
+  ],
+  "nT": 40,
+  "sumber": "TASTE-01/measure/density-v3.json"
+ }
+}

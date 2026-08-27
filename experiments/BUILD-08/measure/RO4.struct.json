@@ -1,0 +1,64 @@
+{
+  "label": "RO4",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/BUILD-08/runs/RO4/index.html",
+  "structure": {
+    "containerDisplay": "flex",
+    "gridTemplateColumns": null,
+    "topLevelBlocks": 2,
+    "sideBySidePairs": 1,
+    "columnSplit": true,
+    "textBBox": {
+      "l": 144,
+      "r": 1032,
+      "widthShare": 0.6164
+    },
+    "textSide": "tengah",
+    "visualBlocks": 2,
+    "visualBBox": {
+      "l": 0,
+      "r": 1440,
+      "areaShare": 1.275
+    },
+    "visualSide": "tengah",
+    "docHeightViewports": 1
+  },
+  "depth": {
+    "partialOverlapPairs": 3,
+    "maxOverlapFraction": 0.374,
+    "explicitZLevels": [],
+    "absolutePositioned": 0,
+    "transformed": 0,
+    "is3D": 0,
+    "maxNesting": 8
+  },
+  "decoration": {
+    "gradients": {
+      "count": 1,
+      "types": [
+        "linear-gradient"
+      ],
+      "areaShare": 1
+    },
+    "textures": {
+      "count": 0
+    },
+    "shadows": {
+      "count": 1,
+      "medianBlurPx": 2
+    },
+    "textShadows": 0,
+    "filters": 0,
+    "backdropFilters": 0,
+    "mixBlend": 0,
+    "svg": {
+      "count": 5,
+      "areaShare": 0.2754
+    },
+    "translucent": 0,
+    "radiusVariety": 1,
+    "radii": [
+      999
+    ],
+    "borders": 3
+  }
+}

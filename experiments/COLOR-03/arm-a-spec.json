@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "locked_on": "2026-08-10",
+  "inherit": "../COLOR-02/arm-a-spec.json",
+  "note": "Resep dua lengan pembanding COLOR-03. Entri COLOR-02 diwarisi, tidak disalin; di bawah hanya TAMBAHAN untuk peran yang dituntut komponen baru.",
+
+  "fairness_limits_added": [
+    "Seluruh persentase campur di bawah adalah PILIHAN yang lazim, sama statusnya dengan yang di COLOR-02: tidak satu pun diturunkan dari data.",
+    "A0 tidak punya hue ketiga, jadi tiga stripe status hanya bisa dibentuk dari accent dan support. Konsekuensi ini DEFINISIONAL, sudah dihitung sekali di COLOR-02, dan tidak boleh dihitung dua kali di sini.",
+    "A0 dan A1 memakai token 'ground' sebagai text-on-action, termasuk di atas chip avatar. Itu bukan kelalaian yang sengaja dipasang: enam token memang tidak menyediakan warna teks kedua, dan itulah batas kapasitas yang sedang diukur."
+  ],
+
+  "a0_mapping_additions": {
+    "success-solid": "support",
+    "warning-solid": "accent",
+    "danger-solid": "accent",
+    "table-header": "surface",
+    "row-zebra": "surface",
+    "row-selected": "surface",
+    "tab-active-indicator": "accent",
+    "link": "accent",
+    "control-track": "surface",
+    "code-surface": "surface",
+    "avatar-chip": "support"
+  },
+
+  "a1_recipe_additions": {
+    "success-solid": ["mix", "support", "black", 0.15],
+    "warning-solid": ["mix", "accent", "black", 0.1],
+    "danger-solid": ["mix", "accent", "black", 0.3],
+    "table-header": ["mix", "surface", "black", 0.05],
+    "row-zebra": ["mix", "surface", "black", 0.03],
+    "row-selected": ["mix", "accent", "surface", 0.9],
+    "tab-active-indicator": "accent",
+    "link": ["mix", "accent", "black", 0.15],
+    "control-track": ["mix", "surface", "black", 0.1],
+    "code-surface": ["mix", "surface", "black", 0.06],
+    "avatar-chip": "support"
+  }
+}

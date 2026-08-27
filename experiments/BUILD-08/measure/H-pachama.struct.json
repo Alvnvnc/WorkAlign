@@ -1,0 +1,73 @@
+{
+  "label": "H-pachama",
+  "source": "https://pachama.com",
+  "structure": {
+    "containerDisplay": "block",
+    "gridTemplateColumns": null,
+    "topLevelBlocks": 1,
+    "sideBySidePairs": 0,
+    "columnSplit": false,
+    "textBBox": {
+      "l": 40,
+      "r": 1400,
+      "widthShare": 0.9444
+    },
+    "textSide": "tengah",
+    "visualBlocks": 2,
+    "visualBBox": {
+      "l": 732,
+      "r": 1420,
+      "areaShare": 0.3937
+    },
+    "visualSide": "kanan",
+    "docHeightViewports": 10.93
+  },
+  "depth": {
+    "partialOverlapPairs": 67,
+    "maxOverlapFraction": 0.95,
+    "explicitZLevels": [
+      -1,
+      1,
+      2,
+      3,
+      10,
+      100
+    ],
+    "absolutePositioned": 18,
+    "transformed": 9,
+    "is3D": 2,
+    "maxNesting": 21
+  },
+  "decoration": {
+    "gradients": {
+      "count": 0,
+      "types": [],
+      "areaShare": 0
+    },
+    "textures": {
+      "count": 0
+    },
+    "shadows": {
+      "count": 1,
+      "medianBlurPx": 0
+    },
+    "textShadows": 0,
+    "filters": 0,
+    "backdropFilters": 0,
+    "mixBlend": 0,
+    "svg": {
+      "count": 9,
+      "areaShare": 0.0074
+    },
+    "translucent": 0,
+    "radiusVariety": 5,
+    "radii": [
+      8,
+      10,
+      29,
+      80,
+      800
+    ],
+    "borders": 0
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "_note": "Bukti provenans MENTAH. Alat ini tidak memvonis; aturan pelabelan dipraregistrasi terpisah.",
+  "nama": "boomitra",
+  "url": "https://boomitra.com/",
+  "finalUrl": "https://boomitra.com/",
+  "galat": null,
+  "ringkasBukti": "TEMA-BESPOKE",
+  "bukti": [
+    {
+      "kelas": "tema-bespoke",
+      "builder": "wordpress-tema",
+      "nilai": "Boomitra",
+      "temaRakDikenal": false,
+      "temaMilikSendiri": true
+    },
+    {
+      "kelas": "alat-bangun",
+      "builder": "wordpress-tanpa-tema",
+      "nilai": "wordpress"
+    },
+    {
+      "kelas": "meta",
+      "builder": "meta-generator",
+      "nilai": "WordPress 7.0.3"
+    }
+  ],
+  "meta": {
+    "generator": "WordPress 7.0.3",
+    "title": "Boomitra",
+    "htmlAttrs": [
+      "lang",
+      "en-us\"\""
+    ],
+    "bodyClass": "   home-body"
+  },
+  "respHeaders": {
+    "server": "Apache",
+    "x-powered-by": null,
+    "status": "200"
+  },
+  "htmlBytes": 115687,
+  "htmlPath": "boomitra.html",
+  "dilabeliUlang": true
+}

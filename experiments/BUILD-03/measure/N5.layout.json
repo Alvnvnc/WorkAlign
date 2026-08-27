@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(244, 239, 227)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(244, 239, 227)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH Ukur karbon di bawah tanah, bukan sekadar tebakan perkebunan rakyat. Rimbun memadukan s"
+  },
+  "container": {
+    "box": {
+      "x": 0,
+      "y": 75,
+      "width": 1440,
+      "height": 749
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(244, 239, 227)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(244, 239, 227)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH Ukur karbon di bawah tanah, bukan sekadar tebakan perkebunan rakyat. Rimbun memadukan s"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 120,
+      "y": 75,
+      "width": 381,
+      "height": 33
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(207, 230, 184)",
+      "backgroundColor": "rgba(134, 171, 111, 0.12)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(169, 207, 143, 0.35)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH"
+  },
+  "heading": {
+    "box": {
+      "x": 120,
+      "y": 136,
+      "width": 820,
+      "height": 280
+    },
+    "styles": {
+      "fontSize": "66px",
+      "fontWeight": "600",
+      "lineHeight": "69.96px",
+      "color": "rgb(250, 247, 239)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(250, 247, 239)",
+      "textAlign": "start"
+    },
+    "text": "Ukur karbon di bawah tanah, bukan sekadar tebakan perkebunan rakyat."
+  },
+  "description": {
+    "box": {
+      "x": 120,
+      "y": 444,
+      "width": 620,
+      "height": 122
+    },
+    "styles": {
+      "fontSize": "19px",
+      "fontWeight": "400",
+      "lineHeight": "30.4px",
+      "color": "rgba(244, 239, 227, 0.68)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgba(244, 239, 227, 0.68)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun memadukan sensor tanah murah, citra satelit, dan model kalibrasi laboratorium untuk memberi petani dan koperasi b"
+  },
+  "button-group": {
+    "box": {
+      "x": 120,
+      "y": 606,
+      "width": 1200,
+      "height": 50
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(244, 239, 227)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(244, 239, 227)",
+      "textAlign": "start"
+    },
+    "text": "Mulai pemantauan lahan Lihat metodologi"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 120,
+      "y": 606,
+      "width": 270,
+      "height": 50
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "lineHeight": "normal",
+      "color": "rgb(20, 32, 15)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "12px",
+      "border": "0px none rgb(20, 32, 15)",
+      "textAlign": "center"
+    },
+    "text": "Mulai pemantauan lahan"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 410,
+      "y": 606,
+      "width": 207,
+      "height": 50
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(244, 239, 227)",
+      "backgroundColor": "rgba(244, 239, 227, 0.04)",
+      "borderRadius": "12px",
+      "border": "1px solid rgba(244, 239, 227, 0.14)",
+      "textAlign": "center"
+    },
+    "text": "Lihat metodologi"
+  },
+  "metadata": {
+    "box": {
+      "x": 120,
+      "y": 728,
+      "width": 760,
+      "height": 97
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(244, 239, 227)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "18.400ha Lahan perkebunan rakyat terpantau 3.150+ Petani & koperasi mitra aktif ±4,2% MAE Akurasi model vs. sampel labor"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

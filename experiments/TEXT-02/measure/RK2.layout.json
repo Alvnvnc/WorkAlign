@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgb(243, 240, 233)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH PERKEBUNAN RAKYAT Karbon tanah kebun rakyat, kini terukur. Rimbun mengambil sampel inti"
+  },
+  "container": {
+    "box": {
+      "x": 120,
+      "y": 45,
+      "width": 1200,
+      "height": 810
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH PERKEBUNAN RAKYAT Karbon tanah kebun rakyat, kini terukur. Rimbun mengambil sampel inti"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 120,
+      "y": 263,
+      "width": 630,
+      "height": 21
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "700",
+      "lineHeight": "18.2px",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN · PEMANTAUAN KARBON TANAH PERKEBUNAN RAKYAT"
+  },
+  "heading": {
+    "box": {
+      "x": 120,
+      "y": 302,
+      "width": 630,
+      "height": 112
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "700",
+      "lineHeight": "56.16px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah kebun rakyat, kini terukur."
+  },
+  "description": {
+    "box": {
+      "x": 120,
+      "y": 433,
+      "width": 420,
+      "height": 105
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun mengambil sampel inti tanah di titik acak berstrata, menguji tiap sampel di laboratorium terakreditasi, dan mengu"
+  },
+  "button-group": {
+    "box": {
+      "x": 120,
+      "y": 580,
+      "width": 630,
+      "height": 57
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan audit lahan Lihat metodologinya"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 120,
+      "y": 580,
+      "width": 275,
+      "height": 56
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "700",
+      "lineHeight": "normal",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(176, 74, 30)",
+      "borderRadius": "999px",
+      "border": "0px none rgb(243, 240, 233)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan audit lahan"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 413,
+      "y": 580,
+      "width": 203,
+      "height": 57
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "700",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "Lihat metodologinya"
+  },
+  "metadata": {
+    "box": {
+      "x": 804,
+      "y": 217,
+      "width": 516,
+      "height": 465
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(28, 35, 30, 0.035)",
+      "borderRadius": "5px",
+      "border": "1px solid rgba(28, 35, 30, 0.08)",
+      "textAlign": "start"
+    },
+    "text": "RIMBUN DALAM ANGKA LAHAN KEBUN RAKYAT TERPANTAU 9.320 ha KEBUN TERDAFTAR 1.106 MARGIN GALAT PENGUKURAN ±3,1% TAHUN MULAI"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

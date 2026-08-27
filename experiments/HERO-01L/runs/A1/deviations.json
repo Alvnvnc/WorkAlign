@@ -1,0 +1,41 @@
+{
+  "deviations": [
+    {
+      "element": "heading",
+      "property": "letterSpacing",
+      "observedInMyRender": "-0.03em (-1.92px at 64px); ink bbox widths: line1 609px (x 417-1025), line2 652px (x 395-1046)",
+      "observedInTarget": "approx -0.025em (-1.60px at 64px); ink bbox widths: line1 615px (x 414-1028), line2 658px (x 392-1049)",
+      "estimatedImpactPx": 6,
+      "confidence": "high",
+      "fix": "Change tracking-[-0.03em] to tracking-[-0.025em] on the h1. Evidence: per-glyph left-edge offsets between the two renders drift linearly from -3px at the start of each line to +3px at the end (measured on both lines), while individual glyph ink widths are pixel-identical (e.g. the 'T' of 'Turn' is 68px wide in both) and total ink coverage is unchanged (line1 12282 vs 12344, line2 13311 vs 13293). Linear drift with unchanged glyph size = letter-spacing, not font-size. Delta is 6px over 18 inter-character advances = 0.333px/char = 0.0052em at 64px, so target = -0.03 + 0.0052 = -0.0248em, i.e. -0.025em (Tailwind tracking-tight). Predicted widths at -0.025em: 614.8 and 657.8 -> matches target 615 and 658."
+    },
+    {
+      "element": "heading",
+      "property": "verticalOffset (block position, via surrounding margins)",
+      "observedInMyRender": "heading ink rows 229-278 (line1) and 297-346 (line2); ink centroids y=257.772 and y=326.660",
+      "observedInTarget": "heading ink rows 230-279 and 298-347; ink centroids y=258.776 and y=327.669",
+      "estimatedImpactPx": 1,
+      "confidence": "high",
+      "fix": "Whole heading block sits exactly 1px too high (subpixel centroid delta +1.004 and +1.009 on the two lines). Line-to-line spacing is 68px in both, so line-height is correct; the block itself is displaced. Eyebrow, description, button group and metadata centroids are identical to within 0.01px, so the container top and total height must be unchanged -- therefore the 1px has to be moved from below the heading to above it. Change eyebrow mb-[23px] -> mb-6 (24px) and heading mb-[21px] -> mb-5 (20px). Sum is unchanged (44px), so vertical centering and every element below the heading stay exactly where they are. The resulting values are also clean Tailwind steps, which corroborates them."
+    }
+  ],
+  "noDeviationFound": [
+    "section: 1440x720 hero box, white page background (255,255,255 sampled at 20,700 in both)",
+    "background glow: horizontal and vertical falloff profiles match within +/-1 of 255 per channel everywhere (e.g. y=60 row sampled every 50px: max channel delta 1). Edge-of-visibility extent differs by ~9px per side, but that is the alpha rounding to zero, not a perceptible shape difference -- deliberately left alone",
+    "eyebrow: pill ink bbox x 631-808, rows 174-187 identical in both; centroid delta 0.009px vertical, 0.010px horizontal",
+    "eyebrow 'New' color: rgb(99,102,241) in both",
+    "eyebrow body text color: rgb(71,85,105) in both",
+    "heading font-size: identical -- glyph ink heights are 50px in both lines in both renders and individual glyph ink widths are pixel-identical",
+    "heading line-height: 68px in both (line1 top to line2 top = 68 in target and in render)",
+    "heading line count: 2 lines, same break after 'work', in both",
+    "heading color: rgb(15,23,42) in both",
+    "heading horizontal centering: ink centroid x within 0.19px",
+    "description: both lines wrap identically, ink bboxes x 417-1022 (line1) and x 525-913 (line2), rows 384-401 and 412-429 -- identical in both; centroid delta 0.001px",
+    "description color: rgb(71,85,105) in both; font-size and line-height (28px spacing) match",
+    "button-group: ink bbox x 586-827, rows 465-512 identical; centroid delta 0.001px",
+    "primary-cta: fill rgb(15,23,42), height and corner radius indistinguishable",
+    "secondary-cta: border rgb(226,232,240), white fill, label color rgb(15,23,42) -- all identical",
+    "metadata: ink bbox x 584-855, rows 541-555, color rgb(148,163,184) -- centroid delta 0.000px in both axes",
+    "residual sub-pixel antialiasing jitter on a handful of glyphs in the eyebrow, description and 'Start free' label (max 1-2 pixels per glyph, <60/255 per channel) -- inspected at 6x magnification and confirmed to be rasterizer noise at identical glyph positions, not a layout or weight difference"
+  ]
+}

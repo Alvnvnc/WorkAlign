@@ -1,0 +1,102 @@
+{
+ "baselineDensity": {
+  "auc": 0.7853,
+  "ciAtas": 0.9088,
+  "ciBawah": 0.6397
+ },
+ "nH": 17,
+ "nT": 40,
+ "seed": 20260809,
+ "bootstrap": 4000,
+ "perHakim": {
+  "A": 0.9801,
+  "B": 0.9838,
+  "C": 0.9816
+ },
+ "primer": {
+  "auc": 0.9831,
+  "ci95": [
+   0.9529,
+   1.0
+  ],
+  "sel": "MENANG — penilaian mengalahkan piksel"
+ },
+ "antarHakim": {
+  "A-B": {
+   "r": 0.947,
+   "vonisSama": 0.947
+  },
+  "A-C": {
+   "r": 0.981,
+   "vonisSama": 0.982
+  },
+  "B-C": {
+   "r": 0.96,
+   "vonisSama": 0.965
+  }
+ },
+ "efekPosisi": {
+  "A": -0.077,
+  "B": 0.082,
+  "C": 0.163
+ },
+ "lantaiRetest": {
+  "vonisSama": 0.912,
+  "rataDeltaSkor": 12.7,
+  "aucA2": 0.9699
+ },
+ "galatMayoritas": {
+  "_pola": "SATU ARAH: nol H salah vonis; 5/40 T dikira PRODUKSI. Untuk gerbang ini arah aman — penolakan palsu nol.",
+  "salah": [
+   {
+    "kode": "G29",
+    "nama": "calories",
+    "skorRata": 75.0
+   },
+   {
+    "kode": "G10",
+    "nama": "sunbeam",
+    "skorRata": 55.0
+   },
+   {
+    "kode": "G12",
+    "nama": "reson",
+    "skorRata": 55.0
+   },
+   {
+    "kode": "G20",
+    "nama": "perpetualx",
+    "skorRata": 55.0
+   },
+   {
+    "kode": "G51",
+    "nama": "vslelevate",
+    "skorRata": 18.3
+   }
+  ]
+ },
+ "ancamanFramerH": {
+  "pachama": 92.0,
+  "alethia": 45.0,
+  "HLainnyaRata": 83.3,
+  "_vonis": "tidak terjadi — kedua H-Framer divonis PRODUKSI; hakim tidak sekadar mengenali rasa-Framer"
+ },
+ "perbandinganVonisBiner": {
+  "hakimMayoritas": {
+   "HLolos": "17/17",
+   "TTertangkap": "35/40 = 87,5%"
+  },
+  "densityTitikKerja006": {
+   "HLolos": "16/17",
+   "TTertangkap": "15/40 = 38%"
+  },
+  "_catatan": "hakim unggul di KEDUA sumbu sekaligus"
+ },
+ "kontaminasiPengetahuanDunia": {
+  "_peringatan": "Sebagian sinyal hakim mungkin PENGENALAN MEREK — nama/logo perusahaan nyata ada di piksel dan mungkin dikenal model dari pelatihan. Sah untuk menilai situs nyata; TIDAK tersedia pada artefak agent berperusahaan fiktif. Maka angka 0,98 belum boleh dianggap pindah ke kasus pakai gerbang. Fase 2 (30 PNG buta JUDGE-02) menguji transfer ini."
+ },
+ "biaya": {
+  "invokasiAgent": 4,
+  "tokenSubagentTotal": 575692
+ }
+}

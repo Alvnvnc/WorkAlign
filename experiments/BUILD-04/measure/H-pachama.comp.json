@@ -1,0 +1,83 @@
+{
+  "label": "H-pachama",
+  "source": "https://pachama.com",
+  "boxes": {
+    "total": 33,
+    "text": 17,
+    "visual": 16
+  },
+  "frame": {
+    "left": 39,
+    "right": 1420,
+    "top": 8,
+    "bottom": 880,
+    "widthShare": 0.9587,
+    "heightShare": 0.9689,
+    "marginLeft": 39,
+    "marginRight": 20,
+    "gapAbove": 8,
+    "gapBelow": 20,
+    "verticalBias": -0.0133,
+    "sidedness": 0.0135
+  },
+  "frameCore": {
+    "left": 40,
+    "right": 1400,
+    "top": 11,
+    "bottom": 860,
+    "widthShare": 0.9444,
+    "marginLeft": 40,
+    "marginRight": 40
+  },
+  "halves": {
+    "rightAreaShare": 0.3073,
+    "rightBoxShare": 0.4242
+  },
+  "rows": {
+    "count": 6,
+    "gaps": [
+      32,
+      176,
+      20,
+      20,
+      32
+    ]
+  },
+  "columns": {
+    "count": 1,
+    "gutters": [],
+    "list": [
+      {
+        "xStart": 39,
+        "xEnd": 1420,
+        "widthShare": 0.9587,
+        "boxes": 33,
+        "textBoxes": 17,
+        "areaShare": 1
+      }
+    ]
+  },
+  "alignment": {
+    "dominantLeft": 40,
+    "sharedLeftEdge": 0.1818
+  },
+  "textBand": {
+    "widestTextBox": 668,
+    "bodyMaxWidth": 668,
+    "headingMaxWidth": 668
+  },
+  "visualMass": {
+    "areaShare": 0.2949,
+    "largest": 0.0494
+  },
+  "excluded": {
+    "backdropBoxes": 1,
+    "fullWidthBands": 3,
+    "contentAtoms": 33
+  },
+  "backdrop": {
+    "count": 1,
+    "largestViewportShare": 0.3443,
+    "fullBleed": false
+  }
+}

@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en" data-active-css="default">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Relay Incident Control</title>
+  <style>
+    :root {
+      --color-canvas: #0b1118;
+      --color-surface: #131c26;
+      --color-surface-low: #0e161f;
+      --color-surface-high: #1c2935;
+      --color-plot-bg: #091018;
+      --color-text-primary: #edf4f7;
+      --color-text-secondary: #9fb0bd;
+      --color-border-subtle: #2b3a46;
+      --color-border-strong: #526776;
+      --color-action-rest: #236c86;
+      --color-action-hover: #318aa6;
+      --color-action-pressed: #174d63;
+      --color-text-on-action: #f7fcff;
+      --color-action-disabled: #2a343d;
+      --color-text-disabled: #6f7b84;
+      --color-focus: #f0c65a;
+      --color-success-surface: #15362d;
+      --color-success-text: #bcebd5;
+      --color-warning-surface: #3b3117;
+      --color-warning-text: #f5dda0;
+      --color-danger-surface: #421f25;
+      --color-danger-text: #ffc7c9;
+      --color-series-1: #55d6be;
+      --color-series-2: #f1bf62;
+      --color-series-3: #f27e8b;
+      --color-scrim: rgba(3, 7, 11, 0.78);
+      --color-success-solid: #2eb47f;
+      --color-warning-solid: #e6a82d;
+      --color-danger-solid: #e65361;
+      --color-table-header: #20303d;
+      --color-row-zebra: #17232e;
+      --color-row-selected: #253f4f;
+      --color-tab-active-indicator: #5bd8e7;
+      --color-link: #79d7ed;
+      --color-control-track: #344651;
+      --color-code-surface: #080d12;
+      --color-avatar-chip: #6d55a0;
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; background: var(--color-canvas); color: var(--color-text-primary); }
+    body { min-width: 320px; }
+    button, input { font: inherit; }
+    button { border-radius: 3px; }
+
+    .console { min-height: 100vh; display: grid; grid-template-columns: 228px minmax(0, 1fr); grid-template-rows: 66px minmax(0, 1fr); }
+    .topbar { grid-column: 1 / -1; background: var(--color-surface-high); border-bottom: 1px solid var(--color-border-strong); display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 0 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 205px; }
+    .brand-mark { width: 30px; height: 30px; display: grid; place-items: center; background: var(--color-action-rest); color: var(--color-text-on-action); border: 1px solid var(--color-border-strong); font: 800 12px/1 ui-monospace, monospace; }
+    .brand strong { display: block; font-size: 14px; letter-spacing: .08em; }
+    .brand small, .muted { color: var(--color-text-secondary); }
+    .top-context { display: flex; align-items: center; gap: 14px; }
+    .env { color: var(--color-warning-text); background: var(--color-warning-surface); border: 1px solid var(--color-warning-solid); padding: 5px 9px; font: 700 11px/1 ui-monospace, monospace; letter-spacing: .08em; }
+    .avatar { background: var(--color-avatar-chip); color: var(--color-text-primary); border: 1px solid var(--color-border-strong); padding: 7px 10px; font-size: 12px; font-weight: 750; }
+
+    .rail { grid-row: 2; background: var(--color-surface-low); border-right: 1px solid var(--color-border-subtle); padding: 22px 14px; }
+    .rail-label { margin: 0 10px 10px; color: var(--color-text-secondary); font: 700 10px/1 ui-monospace, monospace; letter-spacing: .13em; text-transform: uppercase; }
+    .rail nav { display: grid; gap: 4px; }
+    .nav-item { color: var(--color-text-secondary); text-decoration: none; border: 1px solid transparent; padding: 10px 11px; font-size: 13px; }
+    .nav-item[aria-current="page"] { color: var(--color-text-primary); background: var(--color-surface-high); border-color: var(--color-border-strong); }
+    .rail-summary { margin-top: 28px; padding: 14px 10px; border-top: 1px solid var(--color-border-subtle); border-bottom: 1px solid var(--color-border-subtle); }
+    .rail-summary strong { display: block; margin: 5px 0; font: 700 24px/1 ui-monospace, monospace; }
+    .rail-summary span { color: var(--color-text-secondary); font-size: 11px; }
+
+    main { grid-column: 2; grid-row: 2; min-width: 0; padding: 22px; }
+    .page-head { display: flex; justify-content: space-between; align-items: start; gap: 24px; margin-bottom: 16px; }
+    .page-head h1 { margin: 0 0 7px; font-size: 23px; line-height: 1.15; letter-spacing: -.02em; }
+    .page-head p { max-width: 710px; margin: 0; color: var(--color-text-primary); font-size: 13px; line-height: 1.55; }
+    .inline-link { color: var(--color-link); text-decoration: underline; text-underline-offset: 3px; }
+    .incident-id { border: 1px solid var(--color-border-strong); background: var(--color-surface); padding: 9px 12px; color: var(--color-text-secondary); white-space: nowrap; font: 12px/1.2 ui-monospace, monospace; }
+
+    .tabs { height: 38px; display: flex; gap: 3px; border-bottom: 1px solid var(--color-border-strong); margin-bottom: 16px; }
+    .tab { position: relative; border: 0; border-bottom: 4px solid transparent; background: transparent; color: var(--color-text-secondary); padding: 0 15px 7px; cursor: pointer; }
+    .tab.active { color: var(--color-text-primary); border-bottom-color: var(--color-tab-active-indicator); }
+
+    .workspace { display: grid; grid-template-columns: minmax(0, 1.52fr) minmax(310px, .78fr); gap: 16px; align-items: start; }
+    .stack { display: grid; gap: 16px; min-width: 0; }
+    .panel { background: var(--color-surface); border: 1px solid var(--color-border-subtle); min-width: 0; }
+    .panel.emphasis { border-color: var(--color-border-strong); }
+    .panel-head { min-height: 45px; padding: 12px 15px; border-bottom: 1px solid var(--color-border-subtle); display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .panel-head h2 { margin: 0; font-size: 13px; letter-spacing: .02em; }
+    .panel-head span { color: var(--color-text-secondary); font: 11px/1 ui-monospace, monospace; }
+
+    .chart-wrap { background: var(--color-plot-bg); padding: 10px 12px 7px; }
+    .chart { display: block; width: 100%; height: 206px; }
+    .gridline { stroke: var(--color-border-subtle); stroke-width: 1; }
+    .axis-label { fill: var(--color-text-secondary); font: 10px ui-monospace, monospace; }
+    .series-line { fill: none; stroke-width: 3; }
+    .series-one { stroke: var(--color-series-1); }
+    .series-two { stroke: var(--color-series-2); stroke-dasharray: 9 6; }
+    .series-three { stroke: var(--color-series-3); stroke-dasharray: 2 6; stroke-linecap: round; }
+    .direct-one { fill: var(--color-series-1); }
+    .direct-two { fill: var(--color-series-2); }
+    .direct-three { fill: var(--color-series-3); }
+    .direct-label { font: 700 11px ui-monospace, monospace; }
+
+    .status-list { display: grid; gap: 8px; padding: 12px; }
+    .status-row { position: relative; min-height: 54px; overflow: hidden; border: 1px solid var(--color-border-subtle); }
+    .status-row.success { background: var(--color-success-surface); color: var(--color-success-text); }
+    .status-row.warning { background: var(--color-warning-surface); color: var(--color-warning-text); }
+    .status-row.danger { background: var(--color-danger-surface); color: var(--color-danger-text); }
+    .status-shell { position: relative; min-height: 52px; display: grid; grid-template-columns: 6px minmax(0, 1fr) auto; align-items: center; gap: 12px; background: transparent; }
+    .status-stripe { align-self: stretch; width: 6px; }
+    .success .status-stripe { background: var(--color-success-solid); }
+    .warning .status-stripe { background: var(--color-warning-solid); }
+    .danger .status-stripe { background: var(--color-danger-solid); }
+    .status-copy strong { display: block; color: inherit; font-size: 12px; }
+    .status-copy small { color: inherit; opacity: .82; font-size: 10px; }
+    .status-time { padding-right: 13px; color: inherit; font: 10px ui-monospace, monospace; }
+
+    .table-scroller { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; min-width: 620px; font-size: 11px; }
+    th { padding: 9px 11px; background: var(--color-table-header); color: var(--color-text-primary); border-bottom: 1px solid var(--color-border-strong); text-align: left; font: 700 10px ui-monospace, monospace; letter-spacing: .05em; text-transform: uppercase; }
+    td { padding: 9px 11px; border-bottom: 1px solid var(--color-border-subtle); color: var(--color-text-secondary); }
+    tbody tr:nth-child(even) { background: var(--color-row-zebra); }
+    tbody tr.selected { background: var(--color-row-selected); }
+    td strong { color: var(--color-text-primary); }
+
+    .runbook { padding: 13px; display: grid; gap: 12px; }
+    .progress-meta { display: flex; justify-content: space-between; color: var(--color-text-secondary); font-size: 11px; }
+    .progress-track { height: 8px; background: var(--color-control-track); border: 1px solid var(--color-border-strong); }
+    .progress-fill { width: 64%; height: 100%; background: var(--color-action-rest); }
+    pre { margin: 0; padding: 12px; overflow-x: auto; background: var(--color-code-surface); border: 1px solid var(--color-border-subtle); color: var(--color-text-primary); font: 10px/1.55 ui-monospace, SFMono-Regular, Consolas, monospace; }
+
+    .control-grid { padding: 12px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    .control { min-height: 34px; border: 1px solid var(--color-border-strong); padding: 7px 8px; font-size: 11px; font-weight: 700; cursor: pointer; }
+    .control.rest { color: var(--color-text-on-action); background: var(--color-action-rest); }
+    .control.hover, .control.rest:hover { color: var(--color-text-on-action); background: var(--color-action-hover); }
+    .control.pressed, .control.rest:active { color: var(--color-text-on-action); background: var(--color-action-pressed); }
+    .control.focused, .control:focus-visible { color: var(--color-text-primary); background: var(--color-surface-high); outline: 3px solid var(--color-focus); outline-offset: 1px; }
+    .control:disabled { color: var(--color-text-disabled); background: var(--color-action-disabled); border-color: var(--color-border-subtle); cursor: not-allowed; }
+
+    .interlock { position: relative; min-height: 198px; background: var(--color-surface-low); overflow: hidden; }
+    .inert-layer { padding: 15px; display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+    .inert-layer label { grid-column: 1 / -1; color: var(--color-text-secondary); font-size: 11px; }
+    .inert-layer input { width: 100%; background: var(--color-surface); color: var(--color-text-primary); border: 1px solid var(--color-border-strong); padding: 8px; }
+    .scrim { position: absolute; inset: 0; display: grid; place-items: center; background: var(--color-scrim); padding: 14px; }
+    .modal { width: min(330px, 100%); background: var(--color-surface-high); border: 2px solid var(--color-danger-solid); padding: 14px; }
+    .modal h3 { margin: 0 0 6px; font-size: 14px; color: var(--color-danger-text); }
+    .modal p { margin: 0 0 12px; color: var(--color-text-secondary); font-size: 11px; line-height: 1.45; }
+    .modal-actions { display: flex; justify-content: end; gap: 8px; }
+
+    @media (max-width: 1040px) {
+      .console { grid-template-columns: 72px minmax(0, 1fr); }
+      .rail { padding-inline: 8px; }
+      .rail-label, .rail-summary, .nav-item span { display: none; }
+      .nav-item { text-align: center; padding-inline: 5px; }
+      .workspace { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 680px) {
+      .console { display: block; }
+      .topbar { height: auto; min-height: 62px; padding: 10px 14px; }
+      .brand small, .env { display: none; }
+      .rail { border-right: 0; border-bottom: 1px solid var(--color-border-subtle); padding: 7px; }
+      .rail nav { display: flex; overflow-x: auto; }
+      .nav-item { min-width: 55px; }
+      main { padding: 14px; }
+      .page-head { display: block; }
+      .incident-id { display: inline-block; margin-top: 12px; }
+      .tabs { overflow-x: auto; }
+      .control-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+  <script>
+    (() => {
+      const value = new URLSearchParams(location.search).get("css");
+      if (!value) return;
+      const protocol = (() => {
+        try { return new URL(value, location.href).protocol; }
+        catch (_) { return "invalid:"; }
+      })();
+      if (protocol !== "file:" && protocol !== "invalid:") {
+        document.documentElement.dataset.activeCss = "rejected:" + value;
+        return;
+      }
+      const link = document.createElement("link");
+      link.rel = "stylesheet";
+      link.href = value;
+      link.addEventListener("load", () => {
+        document.documentElement.dataset.activeCss = value;
+      });
+      link.addEventListener("error", () => {
+        document.documentElement.dataset.activeCss = "error:" + value;
+      });
+      document.head.append(link);
+    })();
+  </script>
+</head>
+<body>
+  <div class="console">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">RC</div>
+        <div><strong>RELAY CONTROL</strong><small>Northstar operations mesh</small></div>
+      </div>
+      <div class="top-context">
+        <span class="env">PRODUCTION / US-EAST</span>
+        <span class="avatar">MK · COMMANDER</span>
+      </div>
+    </header>
+
+    <aside class="rail">
+      <p class="rail-label">Operations</p>
+      <nav aria-label="Primary navigation">
+        <a class="nav-item" href="#overview" aria-current="page">01 <span>Incident room</span></a>
+        <a class="nav-item" href="#telemetry">02 <span>Telemetry</span></a>
+        <a class="nav-item" href="#services">03 <span>Service map</span></a>
+        <a class="nav-item" href="#runbook">04 <span>Runbooks</span></a>
+      </nav>
+      <div class="rail-summary"><span>Open incidents</span><strong>03</strong><span>1 requires command</span></div>
+    </aside>
+
+    <main id="overview">
+      <div class="page-head">
+        <div>
+          <h1>Checkout latency containment</h1>
+          <p>Elevated write contention is isolated to the payment edge. Follow the <a class="inline-link" href="#runbook">regional failover runbook</a> before changing traffic weights.</p>
+        </div>
+        <div class="incident-id">INC-2741 · SEV-1 · 00:38</div>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Incident views">
+        <button class="tab active" role="tab" aria-selected="true">Command</button>
+        <button class="tab" role="tab" aria-selected="false">Timeline</button>
+        <button class="tab" role="tab" aria-selected="false">Evidence</button>
+      </div>
+
+      <div class="workspace">
+        <div class="stack">
+          <section class="panel emphasis" id="telemetry">
+            <div class="panel-head"><h2>Edge response time</h2><span>p95 · rolling 20 min</span></div>
+            <div class="chart-wrap">
+              <svg class="chart" viewBox="0 0 760 206" role="img" aria-labelledby="chart-title chart-desc">
+                <title id="chart-title">Response time by region</title>
+                <desc id="chart-desc">Three directly labeled series. Virginia is solid, Oregon is dashed, and Frankfurt is dotted.</desc>
+                <g aria-hidden="true">
+                  <line class="gridline" x1="45" y1="26" x2="715" y2="26"/>
+                  <line class="gridline" x1="45" y1="73" x2="715" y2="73"/>
+                  <line class="gridline" x1="45" y1="120" x2="715" y2="120"/>
+                  <line class="gridline" x1="45" y1="167" x2="715" y2="167"/>
+                  <text class="axis-label" x="4" y="30">900ms</text>
+                  <text class="axis-label" x="10" y="77">600</text>
+                  <text class="axis-label" x="10" y="124">300</text>
+                  <text class="axis-label" x="16" y="171">0</text>
+                  <text class="axis-label" x="45" y="194">14:20</text>
+                  <text class="axis-label" x="349" y="194">14:30</text>
+                  <text class="axis-label" x="680" y="194">14:40</text>
+                </g>
+                <g data-color-series-group="virginia" aria-label="Virginia, solid line">
+                  <polyline class="series-line series-one" data-color-series="regional-latency" points="45,142 112,139 179,143 246,126 313,96 380,56 447,69 514,89 581,108 648,119 715,126"/>
+                  <text class="direct-label direct-one" x="604" y="106">Virginia — solid</text>
+                </g>
+                <g data-color-series-group="oregon" aria-label="Oregon, dashed line">
+                  <polyline class="series-line series-two" data-color-series="regional-latency" points="45,151 112,147 179,145 246,136 313,121 380,103 447,111 514,117 581,126 648,132 715,136"/>
+                  <text class="direct-label direct-two" x="575" y="151">Oregon -- dashed</text>
+                </g>
+                <g data-color-series-group="frankfurt" aria-label="Frankfurt, dotted line">
+                  <polyline class="series-line series-three" data-color-series="regional-latency" points="45,157 112,155 179,153 246,155 313,149 380,142 447,139 514,143 581,140 648,144 715,142"/>
+                  <text class="direct-label direct-three" x="510" y="134">Frankfurt · dotted</text>
+                </g>
+              </svg>
+            </div>
+          </section>
+
+          <section class="panel" id="services">
+            <div class="panel-head"><h2>Service condition</h2><span>3 active signals</span></div>
+            <div class="status-list">
+              <article class="status-row success">
+                <div class="status-shell"><span class="status-stripe" aria-hidden="true"></span><div class="status-copy"><strong>Ledger replicas recovered</strong><small>Quorum stable across three zones</small></div><time class="status-time">14:39:12</time></div>
+              </article>
+              <article class="status-row warning">
+                <div class="status-shell"><span class="status-stripe" aria-hidden="true"></span><div class="status-copy"><strong>Queue drain remains elevated</strong><small>18.4k writes pending at payment-router</small></div><time class="status-time">14:39:26</time></div>
+              </article>
+              <article class="status-row danger">
+                <div class="status-shell"><span class="status-stripe" aria-hidden="true"></span><div class="status-copy"><strong>Virginia error budget exhausted</strong><small>Checkout availability below incident objective</small></div><time class="status-time">14:39:31</time></div>
+              </article>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head"><h2>Regional traffic ledger</h2><span>weights update every 30s</span></div>
+            <div class="table-scroller">
+              <table>
+                <thead><tr><th>Region</th><th>Route</th><th>Weight</th><th>p95</th><th>State</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Oregon</strong></td><td>pay-or-02</td><td>34%</td><td>212 ms</td><td>Nominal</td></tr>
+                  <tr class="selected" aria-selected="true"><td><strong>Virginia</strong></td><td>pay-va-04</td><td>12%</td><td>488 ms</td><td>Draining</td></tr>
+                  <tr><td><strong>Frankfurt</strong></td><td>pay-eu-01</td><td>34%</td><td>176 ms</td><td>Nominal</td></tr>
+                  <tr><td><strong>Singapore</strong></td><td>pay-ap-03</td><td>20%</td><td>241 ms</td><td>Nominal</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+
+        <div class="stack">
+          <section class="panel" id="runbook">
+            <div class="panel-head"><h2>Containment runbook</h2><span>step 4 / 6</span></div>
+            <div class="runbook">
+              <div class="progress-meta"><strong>Shift write traffic</strong><span>64% complete</span></div>
+              <div class="progress-track" role="progressbar" aria-label="Runbook completion" aria-valuenow="64" aria-valuemin="0" aria-valuemax="100"><div class="progress-fill"></div></div>
+              <pre><code>$ relay weight set pay-va-04 --to 12
+VERIFY  quorum=3  lag=18ms
+PENDING commander confirmation</code></pre>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head"><h2>Control states</h2><span>command actions</span></div>
+            <div class="control-grid">
+              <button class="control rest">Rest</button>
+              <button class="control hover">Hover</button>
+              <button class="control pressed" aria-pressed="true">Pressed</button>
+              <button class="control focused">Focused</button>
+              <button class="control" disabled>Disabled</button>
+              <button class="control rest">Acknowledge</button>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head"><h2>Protected command</h2><span>approval required</span></div>
+            <div class="interlock">
+              <section class="inert-layer" inert aria-label="Controls unavailable while confirmation is open">
+                <label for="weight">Target traffic weight</label>
+                <input id="weight" value="12%">
+                <button class="control rest">Apply weight</button>
+                <button class="control">Cancel</button>
+              </section>
+              <div class="scrim">
+                <div class="modal" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+                  <h3 id="confirm-title">Confirm production shift</h3>
+                  <p>This command moves 22% of payment writes away from Virginia.</p>
+                  <div class="modal-actions"><button class="control">Review</button><button class="control rest">Confirm</button></div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

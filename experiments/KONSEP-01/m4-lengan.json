@@ -1,0 +1,45 @@
+{
+ "_apa": "M4 dan besaran F261 pada ketiga lengan — dilaporkan, tidak dikejar (protocol.md §6, F266)",
+ "_fungsi": "dipotong saat jalan dari EXPERT-REF-02/uji-mekanisme.js",
+ "_acuan": {
+  "house UI lama (F260)": 3.81,
+  "exemplar lisa.locomotive.ca": 1,
+  "referensi EXPERT-REF-02": [
+   10,
+   26.64,
+   40.8
+  ]
+ },
+ "lengan": [
+  {
+   "lengan": "K",
+   "perananTeks": 9,
+   "blokTeks": 41,
+   "materiDominan": 3,
+   "teksBeririsanMateri": 32,
+   "tembusTepi": 0,
+   "fontTeratas": "Adwaita Sans",
+   "rentangTipe": 4.2
+  },
+  {
+   "lengan": "P",
+   "perananTeks": 5,
+   "blokTeks": 24,
+   "materiDominan": 4,
+   "teksBeririsanMateri": 20,
+   "tembusTepi": 0,
+   "fontTeratas": "system-ui",
+   "rentangTipe": 4.19
+  },
+  {
+   "lengan": "E",
+   "perananTeks": 1,
+   "blokTeks": 22,
+   "materiDominan": 2,
+   "teksBeririsanMateri": 22,
+   "tembusTepi": 0,
+   "fontTeratas": "Adwaita Sans",
+   "rentangTipe": 1
+  }
+ ]
+}

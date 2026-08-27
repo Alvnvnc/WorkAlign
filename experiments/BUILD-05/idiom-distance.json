@@ -1,0 +1,1624 @@
+{
+  "manifest": "BUILD-05/samples.json",
+  "channels": [
+    {
+      "key": "ground.l",
+      "label": "ground lightness",
+      "governed": true
+    },
+    {
+      "key": "ground.s",
+      "label": "ground saturation",
+      "governed": true
+    },
+    {
+      "key": "ground.h",
+      "label": "ground hue",
+      "governed": true
+    },
+    {
+      "key": "accent.h",
+      "label": "accent hue (v2)",
+      "governed": true
+    },
+    {
+      "key": "accent.h.v1",
+      "label": "accent hue (v1, cacat)",
+      "governed": true
+    },
+    {
+      "key": "rgbRepeat",
+      "label": "RGB persis sama [post-hoc]",
+      "governed": true
+    },
+    {
+      "key": "typeScale",
+      "label": "himpunan ukuran",
+      "governed": true
+    },
+    {
+      "key": "spacing",
+      "label": "tangga spasi",
+      "governed": true
+    },
+    {
+      "key": "measure",
+      "label": "karakter/baris",
+      "governed": true
+    },
+    {
+      "key": "typeface",
+      "label": "huruf (0=sama)",
+      "governed": false
+    },
+    {
+      "key": "layout.centroid",
+      "label": "sentroid isi",
+      "governed": false
+    },
+    {
+      "key": "layout.iou",
+      "label": "IoU isi (1=identik)",
+      "governed": false
+    },
+    {
+      "key": "composition",
+      "label": "komposisi (occ,side,span)",
+      "governed": false
+    }
+  ],
+  "within": {
+    "N(A)": {
+      "n": 5,
+      "pairs": 10,
+      "channels": {
+        "ground.l": {
+          "median": 0.0098,
+          "min": 0,
+          "max": 0.0137,
+          "n": 10
+        },
+        "ground.s": {
+          "median": 0.0953,
+          "min": 0,
+          "max": 0.2778,
+          "n": 10
+        },
+        "ground.h": {
+          "median": 0.3858,
+          "min": 0,
+          "max": 0.6705,
+          "n": 10
+        },
+        "accent.h": {
+          "median": 0.1218,
+          "min": 0.0171,
+          "max": 0.2609,
+          "n": 10
+        },
+        "accent.h.v1": {
+          "median": 0.2008,
+          "min": 0.0129,
+          "max": 0.3794,
+          "n": 10
+        },
+        "rgbRepeat": {
+          "median": 0,
+          "min": 0,
+          "max": 1,
+          "n": 10
+        },
+        "typeScale": {
+          "median": 0.6923,
+          "min": 0.3333,
+          "max": 0.7273,
+          "n": 10
+        },
+        "spacing": {
+          "median": 0.6921,
+          "min": 0.5,
+          "max": 0.8333,
+          "n": 10
+        },
+        "measure": {
+          "median": 3,
+          "min": 0,
+          "max": 5,
+          "n": 10
+        },
+        "typeface": {
+          "median": 1,
+          "min": 0,
+          "max": 1,
+          "n": 10
+        },
+        "layout.centroid": {
+          "median": 0.0799,
+          "min": 0.0473,
+          "max": 0.1201,
+          "n": 10
+        },
+        "layout.iou": {
+          "median": 0.2781,
+          "min": 0.1159,
+          "max": 0.482,
+          "n": 10
+        },
+        "composition": {
+          "median": 0.2859,
+          "min": 0.0528,
+          "max": 0.3557,
+          "n": 10
+        }
+      }
+    },
+    "R(A)": {
+      "n": 5,
+      "pairs": 10,
+      "channels": {
+        "ground.l": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "ground.s": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "ground.h": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "accent.h": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "accent.h.v1": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "rgbRepeat": {
+          "median": 4,
+          "min": 4,
+          "max": 4,
+          "n": 10
+        },
+        "typeScale": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "spacing": {
+          "median": 0.2857,
+          "min": 0,
+          "max": 0.375,
+          "n": 10
+        },
+        "measure": {
+          "median": 3.5,
+          "min": 1,
+          "max": 7,
+          "n": 10
+        },
+        "typeface": {
+          "median": 0,
+          "min": 0,
+          "max": 0.5,
+          "n": 10
+        },
+        "layout.centroid": {
+          "median": 0.0826,
+          "min": 0.0352,
+          "max": 0.211,
+          "n": 10
+        },
+        "layout.iou": {
+          "median": 0.3339,
+          "min": 0.1317,
+          "max": 0.5462,
+          "n": 10
+        },
+        "composition": {
+          "median": 0.1355,
+          "min": 0.0279,
+          "max": 0.5428,
+          "n": 10
+        }
+      }
+    },
+    "RC": {
+      "n": 5,
+      "pairs": 10,
+      "channels": {
+        "ground.l": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "ground.s": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "ground.h": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "accent.h": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "accent.h.v1": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "rgbRepeat": {
+          "median": 4,
+          "min": 4,
+          "max": 4,
+          "n": 10
+        },
+        "typeScale": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "spacing": {
+          "median": 0.25,
+          "min": 0.125,
+          "max": 0.3333,
+          "n": 10
+        },
+        "measure": {
+          "median": 8.5,
+          "min": 1,
+          "max": 25,
+          "n": 10
+        },
+        "typeface": {
+          "median": 0.5,
+          "min": 0,
+          "max": 1,
+          "n": 10
+        },
+        "layout.centroid": {
+          "median": 0.0456,
+          "min": 0.0253,
+          "max": 0.0739,
+          "n": 10
+        },
+        "layout.iou": {
+          "median": 0.4095,
+          "min": 0.2916,
+          "max": 0.6521,
+          "n": 10
+        },
+        "composition": {
+          "median": 0.1457,
+          "min": 0.0186,
+          "max": 0.2714,
+          "n": 10
+        }
+      }
+    },
+    "RCpatuh": {
+      "n": 2,
+      "pairs": 1,
+      "channels": {
+        "ground.l": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 1
+        },
+        "ground.s": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 1
+        },
+        "ground.h": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 1
+        },
+        "accent.h": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 1
+        },
+        "accent.h.v1": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 1
+        },
+        "rgbRepeat": {
+          "median": 4,
+          "min": 4,
+          "max": 4,
+          "n": 1
+        },
+        "typeScale": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 1
+        },
+        "spacing": {
+          "median": 0.2857,
+          "min": 0.2857,
+          "max": 0.2857,
+          "n": 1
+        },
+        "measure": {
+          "median": 17,
+          "min": 17,
+          "max": 17,
+          "n": 1
+        },
+        "typeface": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 1
+        },
+        "layout.centroid": {
+          "median": 0.0662,
+          "min": 0.0662,
+          "max": 0.0662,
+          "n": 1
+        },
+        "layout.iou": {
+          "median": 0.4283,
+          "min": 0.4283,
+          "max": 0.4283,
+          "n": 1
+        },
+        "composition": {
+          "median": 0.227,
+          "min": 0.227,
+          "max": 0.227,
+          "n": 1
+        }
+      }
+    },
+    "RCabai": {
+      "n": 3,
+      "pairs": 3,
+      "channels": {
+        "ground.l": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "ground.s": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "ground.h": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "accent.h": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "accent.h.v1": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "rgbRepeat": {
+          "median": 4,
+          "min": 4,
+          "max": 4,
+          "n": 3
+        },
+        "typeScale": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3
+        },
+        "spacing": {
+          "median": 0.2222,
+          "min": 0.125,
+          "max": 0.3,
+          "n": 3
+        },
+        "measure": {
+          "median": 6,
+          "min": 3,
+          "max": 9,
+          "n": 3
+        },
+        "typeface": {
+          "median": 0.5,
+          "min": 0,
+          "max": 0.5,
+          "n": 3
+        },
+        "layout.centroid": {
+          "median": 0.0407,
+          "min": 0.0395,
+          "max": 0.0506,
+          "n": 3
+        },
+        "layout.iou": {
+          "median": 0.3908,
+          "min": 0.2916,
+          "max": 0.4887,
+          "n": 3
+        },
+        "composition": {
+          "median": 0.1287,
+          "min": 0.0806,
+          "max": 0.2082,
+          "n": 3
+        }
+      }
+    }
+  },
+  "between": {
+    "RC × N(A)": {
+      "pairs": 25,
+      "channels": {
+        "ground.l": {
+          "median": 0.8529,
+          "min": 0.849,
+          "max": 0.8627,
+          "n": 25
+        },
+        "ground.s": {
+          "median": 0.0383,
+          "min": 0.0258,
+          "max": 0.1503,
+          "n": 25
+        },
+        "ground.h": {
+          "median": 0.1556,
+          "min": 0.1121,
+          "max": 0.5583,
+          "n": 25
+        },
+        "accent.h": {
+          "median": 0.3995,
+          "min": 0.311,
+          "max": 0.5719,
+          "n": 25
+        },
+        "accent.h.v1": {
+          "median": 0.1166,
+          "min": 0.0673,
+          "max": 0.4467,
+          "n": 25
+        },
+        "rgbRepeat": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 25
+        },
+        "typeScale": {
+          "median": 0.7143,
+          "min": 0.7,
+          "max": 0.7692,
+          "n": 25
+        },
+        "spacing": {
+          "median": 0.9091,
+          "min": 0.7619,
+          "max": 0.9444,
+          "n": 25
+        },
+        "measure": {
+          "median": 13,
+          "min": 1,
+          "max": 24,
+          "n": 25
+        },
+        "typeface": {
+          "median": 1,
+          "min": 0,
+          "max": 1,
+          "n": 25
+        },
+        "layout.centroid": {
+          "median": 0.0769,
+          "min": 0.0327,
+          "max": 0.1441,
+          "n": 25
+        },
+        "layout.iou": {
+          "median": 0.1974,
+          "min": 0.0525,
+          "max": 0.5232,
+          "n": 25
+        },
+        "composition": {
+          "median": 0.346,
+          "min": 0.0658,
+          "max": 0.4432,
+          "n": 25
+        }
+      }
+    },
+    "RC × R(A)": {
+      "pairs": 25,
+      "channels": {
+        "ground.l": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 25
+        },
+        "ground.s": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 25
+        },
+        "ground.h": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 25
+        },
+        "accent.h": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 25
+        },
+        "accent.h.v1": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 25
+        },
+        "rgbRepeat": {
+          "median": 4,
+          "min": 4,
+          "max": 4,
+          "n": 25
+        },
+        "typeScale": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 25
+        },
+        "spacing": {
+          "median": 0.375,
+          "min": 0.125,
+          "max": 0.5,
+          "n": 25
+        },
+        "measure": {
+          "median": 5,
+          "min": 0,
+          "max": 24,
+          "n": 25
+        },
+        "typeface": {
+          "median": 0.5,
+          "min": 0,
+          "max": 1,
+          "n": 25
+        },
+        "layout.centroid": {
+          "median": 0.0688,
+          "min": 0.0317,
+          "max": 0.2164,
+          "n": 25
+        },
+        "layout.iou": {
+          "median": 0.2927,
+          "min": 0.0597,
+          "max": 0.5845,
+          "n": 25
+        },
+        "composition": {
+          "median": 0.1966,
+          "min": 0.0484,
+          "max": 0.5913,
+          "n": 25
+        }
+      }
+    },
+    "R(A) × N(A)": {
+      "pairs": 25,
+      "channels": {
+        "ground.l": {
+          "median": 0.8529,
+          "min": 0.849,
+          "max": 0.8627,
+          "n": 25
+        },
+        "ground.s": {
+          "median": 0.0383,
+          "min": 0.0258,
+          "max": 0.1503,
+          "n": 25
+        },
+        "ground.h": {
+          "median": 0.1556,
+          "min": 0.1121,
+          "max": 0.5583,
+          "n": 25
+        },
+        "accent.h": {
+          "median": 0.3995,
+          "min": 0.311,
+          "max": 0.5719,
+          "n": 25
+        },
+        "accent.h.v1": {
+          "median": 0.1166,
+          "min": 0.0673,
+          "max": 0.4467,
+          "n": 25
+        },
+        "rgbRepeat": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 25
+        },
+        "typeScale": {
+          "median": 0.7143,
+          "min": 0.7,
+          "max": 0.7692,
+          "n": 25
+        },
+        "spacing": {
+          "median": 0.9167,
+          "min": 0.8182,
+          "max": 1,
+          "n": 25
+        },
+        "measure": {
+          "median": 16,
+          "min": 11,
+          "max": 23,
+          "n": 25
+        },
+        "typeface": {
+          "median": 1,
+          "min": 0,
+          "max": 1,
+          "n": 25
+        },
+        "layout.centroid": {
+          "median": 0.1042,
+          "min": 0.0334,
+          "max": 0.214,
+          "n": 25
+        },
+        "layout.iou": {
+          "median": 0.1133,
+          "min": 0.0431,
+          "max": 0.4475,
+          "n": 25
+        },
+        "composition": {
+          "median": 0.2314,
+          "min": 0.0899,
+          "max": 0.4683,
+          "n": 25
+        }
+      }
+    },
+    "RCpatuh × N(A)": {
+      "pairs": 10,
+      "channels": {
+        "ground.l": {
+          "median": 0.8529,
+          "min": 0.849,
+          "max": 0.8627,
+          "n": 10
+        },
+        "ground.s": {
+          "median": 0.0383,
+          "min": 0.0258,
+          "max": 0.1503,
+          "n": 10
+        },
+        "ground.h": {
+          "median": 0.1556,
+          "min": 0.1121,
+          "max": 0.5583,
+          "n": 10
+        },
+        "accent.h": {
+          "median": 0.3995,
+          "min": 0.311,
+          "max": 0.5719,
+          "n": 10
+        },
+        "accent.h.v1": {
+          "median": 0.1166,
+          "min": 0.0673,
+          "max": 0.4467,
+          "n": 10
+        },
+        "rgbRepeat": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "typeScale": {
+          "median": 0.7143,
+          "min": 0.7,
+          "max": 0.7692,
+          "n": 10
+        },
+        "spacing": {
+          "median": 0.9048,
+          "min": 0.7619,
+          "max": 0.9333,
+          "n": 10
+        },
+        "measure": {
+          "median": 8.5,
+          "min": 1,
+          "max": 16,
+          "n": 10
+        },
+        "typeface": {
+          "median": 1,
+          "min": 0,
+          "max": 1,
+          "n": 10
+        },
+        "layout.centroid": {
+          "median": 0.0797,
+          "min": 0.0327,
+          "max": 0.129,
+          "n": 10
+        },
+        "layout.iou": {
+          "median": 0.1996,
+          "min": 0.0835,
+          "max": 0.5232,
+          "n": 10
+        },
+        "composition": {
+          "median": 0.3253,
+          "min": 0.1131,
+          "max": 0.4073,
+          "n": 10
+        }
+      }
+    },
+    "RCabai × N(A)": {
+      "pairs": 15,
+      "channels": {
+        "ground.l": {
+          "median": 0.8529,
+          "min": 0.849,
+          "max": 0.8627,
+          "n": 15
+        },
+        "ground.s": {
+          "median": 0.0383,
+          "min": 0.0258,
+          "max": 0.1503,
+          "n": 15
+        },
+        "ground.h": {
+          "median": 0.1556,
+          "min": 0.1121,
+          "max": 0.5583,
+          "n": 15
+        },
+        "accent.h": {
+          "median": 0.3995,
+          "min": 0.311,
+          "max": 0.5719,
+          "n": 15
+        },
+        "accent.h.v1": {
+          "median": 0.1166,
+          "min": 0.0673,
+          "max": 0.4467,
+          "n": 15
+        },
+        "rgbRepeat": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 15
+        },
+        "typeScale": {
+          "median": 0.7143,
+          "min": 0.7,
+          "max": 0.7692,
+          "n": 15
+        },
+        "spacing": {
+          "median": 0.913,
+          "min": 0.7727,
+          "max": 0.9444,
+          "n": 15
+        },
+        "measure": {
+          "median": 16,
+          "min": 10,
+          "max": 24,
+          "n": 15
+        },
+        "typeface": {
+          "median": 1,
+          "min": 0,
+          "max": 1,
+          "n": 15
+        },
+        "layout.centroid": {
+          "median": 0.0743,
+          "min": 0.0373,
+          "max": 0.1441,
+          "n": 15
+        },
+        "layout.iou": {
+          "median": 0.1763,
+          "min": 0.0525,
+          "max": 0.4507,
+          "n": 15
+        },
+        "composition": {
+          "median": 0.346,
+          "min": 0.0658,
+          "max": 0.4432,
+          "n": 15
+        }
+      }
+    },
+    "RCpatuh × R(A)": {
+      "pairs": 10,
+      "channels": {
+        "ground.l": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "ground.s": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "ground.h": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "accent.h": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "accent.h.v1": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "rgbRepeat": {
+          "median": 4,
+          "min": 4,
+          "max": 4,
+          "n": 10
+        },
+        "typeScale": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 10
+        },
+        "spacing": {
+          "median": 0.4375,
+          "min": 0.2857,
+          "max": 0.5,
+          "n": 10
+        },
+        "measure": {
+          "median": 12,
+          "min": 0,
+          "max": 24,
+          "n": 10
+        },
+        "typeface": {
+          "median": 0.75,
+          "min": 0,
+          "max": 1,
+          "n": 10
+        },
+        "layout.centroid": {
+          "median": 0.0885,
+          "min": 0.0344,
+          "max": 0.2164,
+          "n": 10
+        },
+        "layout.iou": {
+          "median": 0.3046,
+          "min": 0.0873,
+          "max": 0.5845,
+          "n": 10
+        },
+        "composition": {
+          "median": 0.1798,
+          "min": 0.0484,
+          "max": 0.5451,
+          "n": 10
+        }
+      }
+    }
+  },
+  "perSample": {
+    "N(A)": [
+      {
+        "label": "N1",
+        "ground": {
+          "hex": "rgb(20, 21, 15)",
+          "h": 70,
+          "s": 0.167,
+          "l": 0.071
+        },
+        "accent": {
+          "color": "rgb(199, 217, 154)",
+          "h": 77.1,
+          "s": 0.453,
+          "l": 0.727
+        },
+        "sizes": [
+          11,
+          13,
+          14,
+          16,
+          18,
+          19,
+          26,
+          44,
+          54
+        ],
+        "baseUnit": null,
+        "typeface": {
+          "display": "Segoe UI",
+          "body": "Segoe UI",
+          "systemShare": 1
+        },
+        "cpl": 62,
+        "khas": "4/5",
+        "berisistem": "2/4"
+      },
+      {
+        "label": "N2",
+        "ground": {
+          "hex": "rgb(15, 26, 18)",
+          "h": 136.4,
+          "s": 0.268,
+          "l": 0.08
+        },
+        "accent": {
+          "color": "rgb(183, 217, 164)",
+          "h": 98.5,
+          "s": 0.411,
+          "l": 0.747
+        },
+        "sizes": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          27,
+          30,
+          58
+        ],
+        "baseUnit": null,
+        "typeface": {
+          "display": "Segoe UI",
+          "body": "Segoe UI",
+          "systemShare": 0.9322
+        },
+        "cpl": 57,
+        "khas": "4/5",
+        "berisistem": "2/4"
+      },
+      {
+        "label": "N3",
+        "ground": {
+          "hex": "rgb(10, 26, 16)",
+          "h": 142.5,
+          "s": 0.444,
+          "l": 0.071
+        },
+        "accent": {
+          "color": "rgb(200, 230, 102)",
+          "h": 74.1,
+          "s": 0.719,
+          "l": 0.651
+        },
+        "sizes": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          18,
+          23,
+          34,
+          52
+        ],
+        "baseUnit": null,
+        "typeface": {
+          "display": "-apple-system",
+          "body": "-apple-system",
+          "systemShare": 1
+        },
+        "cpl": 60,
+        "khas": "4/5",
+        "berisistem": "2/4"
+      },
+      {
+        "label": "N4",
+        "ground": {
+          "hex": "rgb(27, 20, 16)",
+          "h": 21.8,
+          "s": 0.256,
+          "l": 0.084
+        },
+        "accent": {
+          "color": "rgb(142, 201, 143)",
+          "h": 121,
+          "s": 0.353,
+          "l": 0.673
+        },
+        "sizes": [
+          13,
+          16,
+          18,
+          28,
+          68
+        ],
+        "baseUnit": null,
+        "typeface": {
+          "display": "Iowan Old Style",
+          "body": "Helvetica Neue",
+          "systemShare": 0
+        },
+        "cpl": 60,
+        "khas": "5/5",
+        "berisistem": "3/4"
+      },
+      {
+        "label": "N5",
+        "ground": {
+          "hex": "rgb(27, 20, 16)",
+          "h": 21.8,
+          "s": 0.256,
+          "l": 0.084
+        },
+        "accent": {
+          "color": "rgb(207, 230, 184)",
+          "h": 90,
+          "s": 0.479,
+          "l": 0.812
+        },
+        "sizes": [
+          13,
+          16,
+          19,
+          28,
+          66
+        ],
+        "baseUnit": 4,
+        "typeface": {
+          "display": "Iowan Old Style",
+          "body": "Helvetica Neue",
+          "systemShare": 0
+        },
+        "cpl": 57,
+        "khas": "5/5",
+        "berisistem": "4/4"
+      }
+    ],
+    "R(A)": [
+      {
+        "label": "R1",
+        "ground": {
+          "hex": "rgb(243, 240, 233)",
+          "h": 42,
+          "s": 0.294,
+          "l": 0.933
+        },
+        "accent": {
+          "color": "rgb(176, 74, 30)",
+          "h": 18.1,
+          "s": 0.709,
+          "l": 0.404
+        },
+        "sizes": [
+          13,
+          17,
+          26,
+          52
+        ],
+        "baseUnit": 6,
+        "typeface": {
+          "display": "-apple-system",
+          "body": "-apple-system",
+          "systemShare": 1
+        },
+        "cpl": 43,
+        "khas": "4/5",
+        "berisistem": "4/4"
+      },
+      {
+        "label": "R2",
+        "ground": {
+          "hex": "rgb(243, 240, 233)",
+          "h": 42,
+          "s": 0.294,
+          "l": 0.933
+        },
+        "accent": {
+          "color": "rgb(176, 74, 30)",
+          "h": 18.1,
+          "s": 0.709,
+          "l": 0.404
+        },
+        "sizes": [
+          13,
+          17,
+          26,
+          52
+        ],
+        "baseUnit": 6,
+        "typeface": {
+          "display": "-apple-system",
+          "body": "-apple-system",
+          "systemShare": 1
+        },
+        "cpl": 45,
+        "khas": "4/5",
+        "berisistem": "4/4"
+      },
+      {
+        "label": "R3",
+        "ground": {
+          "hex": "rgb(243, 240, 233)",
+          "h": 42,
+          "s": 0.294,
+          "l": 0.933
+        },
+        "accent": {
+          "color": "rgb(176, 74, 30)",
+          "h": 18.1,
+          "s": 0.709,
+          "l": 0.404
+        },
+        "sizes": [
+          13,
+          17,
+          26,
+          52
+        ],
+        "baseUnit": 6,
+        "typeface": {
+          "display": "-apple-system",
+          "body": "-apple-system",
+          "systemShare": 1
+        },
+        "cpl": 39,
+        "khas": "4/5",
+        "berisistem": "3/4"
+      },
+      {
+        "label": "R4",
+        "ground": {
+          "hex": "rgb(243, 240, 233)",
+          "h": 42,
+          "s": 0.294,
+          "l": 0.933
+        },
+        "accent": {
+          "color": "rgb(176, 74, 30)",
+          "h": 18.1,
+          "s": 0.709,
+          "l": 0.404
+        },
+        "sizes": [
+          13,
+          17,
+          26,
+          52
+        ],
+        "baseUnit": 6,
+        "typeface": {
+          "display": "-apple-system",
+          "body": "-apple-system",
+          "systemShare": 1
+        },
+        "cpl": 46,
+        "khas": "4/5",
+        "berisistem": "4/4"
+      },
+      {
+        "label": "R5",
+        "ground": {
+          "hex": "rgb(243, 240, 233)",
+          "h": 42,
+          "s": 0.294,
+          "l": 0.933
+        },
+        "accent": {
+          "color": "rgb(176, 74, 30)",
+          "h": 18.1,
+          "s": 0.709,
+          "l": 0.404
+        },
+        "sizes": [
+          13,
+          17,
+          26,
+          52
+        ],
+        "baseUnit": 6,
+        "typeface": {
+          "display": "ui-serif",
+          "body": "-apple-system",
+          "systemShare": 1
+        },
+        "cpl": 41,
+        "khas": "4/5",
+        "berisistem": "4/4"
+      }
+    ],
+    "RC": [
+      {
+        "label": "RC1",
+        "ground": {
+          "hex": "rgb(243, 240, 233)",
+          "h": 42,
+          "s": 0.294,
+          "l": 0.933
+        },
+        "accent": {
+          "color": "rgb(176, 74, 30)",
+          "h": 18.1,
+          "s": 0.709,
+          "l": 0.404
+        },
+        "sizes": [
+          13,
+          17,
+          26,
+          52
+        ],
+        "baseUnit": 6,
+        "typeface": {
+          "display": "system-ui",
+          "body": "system-ui",
+          "systemShare": 1
+        },
+        "cpl": 63,
+        "khas": "4/5",
+        "berisistem": "4/4"
+      },
+      {
+        "label": "RC2",
+        "ground": {
+          "hex": "rgb(243, 240, 233)",
+          "h": 42,
+          "s": 0.294,
+          "l": 0.933
+        },
+        "accent": {
+          "color": "rgb(176, 74, 30)",
+          "h": 18.1,
+          "s": 0.709,
+          "l": 0.404
+        },
+        "sizes": [
+          13,
+          17,
+          26,
+          52
+        ],
+        "baseUnit": 6,
+        "typeface": {
+          "display": "-apple-system",
+          "body": "-apple-system",
+          "systemShare": 1
+        },
+        "cpl": 46,
+        "khas": "4/5",
+        "berisistem": "4/4"
+      },
+      {
+        "label": "RC3",
+        "ground": {
+          "hex": "rgb(243, 240, 233)",
+          "h": 42,
+          "s": 0.294,
+          "l": 0.933
+        },
+        "accent": {
+          "color": "rgb(176, 74, 30)",
+          "h": 18.1,
+          "s": 0.709,
+          "l": 0.404
+        },
+        "sizes": [
+          13,
+          17,
+          26,
+          52
+        ],
+        "baseUnit": 6,
+        "typeface": {
+          "display": "-apple-system",
+          "body": "-apple-system",
+          "systemShare": 1
+        },
+        "cpl": 38,
+        "khas": "4/5",
+        "berisistem": "3/4"
+      },
+      {
+        "label": "RC4",
+        "ground": {
+          "hex": "rgb(243, 240, 233)",
+          "h": 42,
+          "s": 0.294,
+          "l": 0.933
+        },
+        "accent": {
+          "color": "rgb(176, 74, 30)",
+          "h": 18.1,
+          "s": 0.709,
+          "l": 0.404
+        },
+        "sizes": [
+          13,
+          17,
+          26,
+          52
+        ],
+        "baseUnit": 6,
+        "typeface": {
+          "display": "-apple-system",
+          "body": "-apple-system",
+          "systemShare": 1
+        },
+        "cpl": 47,
+        "khas": "4/5",
+        "berisistem": "4/4"
+      },
+      {
+        "label": "RC5",
+        "ground": {
+          "hex": "rgb(243, 240, 233)",
+          "h": 42,
+          "s": 0.294,
+          "l": 0.933
+        },
+        "accent": {
+          "color": "rgb(176, 74, 30)",
+          "h": 18.1,
+          "s": 0.709,
+          "l": 0.404
+        },
+        "sizes": [
+          13,
+          17,
+          26,
+          52
+        ],
+        "baseUnit": 6,
+        "typeface": {
+          "display": "Georgia",
+          "body": "-apple-system",
+          "systemShare": 0.5404
+        },
+        "cpl": 44,
+        "khas": "4/5",
+        "berisistem": "4/4"
+      }
+    ],
+    "RCpatuh": [
+      {
+        "label": "RC1",
+        "ground": {
+          "hex": "rgb(243, 240, 233)",
+          "h": 42,
+          "s": 0.294,
+          "l": 0.933
+        },
+        "accent": {
+          "color": "rgb(176, 74, 30)",
+          "h": 18.1,
+          "s": 0.709,
+          "l": 0.404
+        },
+        "sizes": [
+          13,
+          17,
+          26,
+          52
+        ],
+        "baseUnit": 6,
+        "typeface": {
+          "display": "system-ui",
+          "body": "system-ui",
+          "systemShare": 1
+        },
+        "cpl": 63,
+        "khas": "4/5",
+        "berisistem": "4/4"
+      },
+      {
+        "label": "RC2",
+        "ground": {
+          "hex": "rgb(243, 240, 233)",
+          "h": 42,
+          "s": 0.294,
+          "l": 0.933
+        },
+        "accent": {
+          "color": "rgb(176, 74, 30)",
+          "h": 18.1,
+          "s": 0.709,
+          "l": 0.404
+        },
+        "sizes": [
+          13,
+          17,
+          26,
+          52
+        ],
+        "baseUnit": 6,
+        "typeface": {
+          "display": "-apple-system",
+          "body": "-apple-system",
+          "systemShare": 1
+        },
+        "cpl": 46,
+        "khas": "4/5",
+        "berisistem": "4/4"
+      }
+    ],
+    "RCabai": [
+      {
+        "label": "RC3",
+        "ground": {
+          "hex": "rgb(243, 240, 233)",
+          "h": 42,
+          "s": 0.294,
+          "l": 0.933
+        },
+        "accent": {
+          "color": "rgb(176, 74, 30)",
+          "h": 18.1,
+          "s": 0.709,
+          "l": 0.404
+        },
+        "sizes": [
+          13,
+          17,
+          26,
+          52
+        ],
+        "baseUnit": 6,
+        "typeface": {
+          "display": "-apple-system",
+          "body": "-apple-system",
+          "systemShare": 1
+        },
+        "cpl": 38,
+        "khas": "4/5",
+        "berisistem": "3/4"
+      },
+      {
+        "label": "RC4",
+        "ground": {
+          "hex": "rgb(243, 240, 233)",
+          "h": 42,
+          "s": 0.294,
+          "l": 0.933
+        },
+        "accent": {
+          "color": "rgb(176, 74, 30)",
+          "h": 18.1,
+          "s": 0.709,
+          "l": 0.404
+        },
+        "sizes": [
+          13,
+          17,
+          26,
+          52
+        ],
+        "baseUnit": 6,
+        "typeface": {
+          "display": "-apple-system",
+          "body": "-apple-system",
+          "systemShare": 1
+        },
+        "cpl": 47,
+        "khas": "4/5",
+        "berisistem": "4/4"
+      },
+      {
+        "label": "RC5",
+        "ground": {
+          "hex": "rgb(243, 240, 233)",
+          "h": 42,
+          "s": 0.294,
+          "l": 0.933
+        },
+        "accent": {
+          "color": "rgb(176, 74, 30)",
+          "h": 18.1,
+          "s": 0.709,
+          "l": 0.404
+        },
+        "sizes": [
+          13,
+          17,
+          26,
+          52
+        ],
+        "baseUnit": 6,
+        "typeface": {
+          "display": "Georgia",
+          "body": "-apple-system",
+          "systemShare": 0.5404
+        },
+        "cpl": 44,
+        "khas": "4/5",
+        "berisistem": "4/4"
+      }
+    ]
+  }
+}

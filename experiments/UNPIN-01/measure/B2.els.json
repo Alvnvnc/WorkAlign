@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(31, 29, 25)",
+      "backgroundColor": "rgb(237, 231, 219)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(31, 29, 25)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · MRV LAPANGAN SEJAK 2019 Karbon di bawah kaki petani, akhirnya bisa dihitung satu petak sekalig"
+  },
+  "container": {
+    "box": {
+      "x": 78,
+      "y": 30,
+      "width": 1284,
+      "height": 840
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(31, 29, 25)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(31, 29, 25)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · MRV LAPANGAN SEJAK 2019 Karbon di bawah kaki petani, akhirnya bisa dihitung satu petak sekalig"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 78,
+      "y": 133,
+      "width": 660,
+      "height": 16
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "15.6px",
+      "color": "rgb(107, 100, 89)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(107, 100, 89)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · MRV LAPANGAN SEJAK 2019"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 179,
+      "width": 636,
+      "height": 216
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "400",
+      "lineHeight": "54.08px",
+      "color": "rgb(31, 29, 25)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(31, 29, 25)",
+      "textAlign": "start"
+    },
+    "text": "Karbon di bawah kaki petani, akhirnya bisa dihitung satu petak sekaligus."
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 425,
+      "width": 420,
+      "height": 102
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "25.5px",
+      "color": "rgb(107, 100, 89)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(107, 100, 89)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun menyatukan contoh tanah, citra multispektral, dan catatan panen koperasi menjadi angka stok karbon yang lolos aud"
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 557,
+      "width": 660,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(31, 29, 25)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(31, 29, 25)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan survei kebun → Baca metodologi V3.1 · 24 HLM"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 557,
+      "width": 287,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "20.4px",
+      "color": "rgb(237, 231, 219)",
+      "backgroundColor": "rgb(180, 83, 31)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(180, 83, 31)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan survei kebun →"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 383,
+      "y": 557,
+      "width": 294,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "500",
+      "lineHeight": "20.4px",
+      "color": "rgb(31, 29, 25)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(31, 29, 25, 0.28)",
+      "textAlign": "start"
+    },
+    "text": "Baca metodologi V3.1 · 24 HLM"
+  },
+  "metadata": {
+    "box": {
+      "x": 78,
+      "y": 645,
+      "width": 636,
+      "height": 121
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(31, 29, 25)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "12.480 HA LAHAN RAKYAT TERPANTAU 41.900 TITIK CONTOH TANAH DIANALISIS ±6,2 % GALAT BAKU STOK KARBON ISO 14064-2 · VERRA "
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

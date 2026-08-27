@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 907
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(244, 241, 230)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(244, 241, 230)",
+      "textAlign": "start"
+    },
+    "text": "KARBON TANAH TERVERIFIKASI Pantau karbon tanah kebun rakyat, dari akar sampai kredit. Rimbun memadukan sampel tanah lapa"
+  },
+  "container": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 907
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(244, 241, 230)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(244, 241, 230)",
+      "textAlign": "start"
+    },
+    "text": "KARBON TANAH TERVERIFIKASI Pantau karbon tanah kebun rakyat, dari akar sampai kredit. Rimbun memadukan sampel tanah lapa"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 72,
+      "y": 128,
+      "width": 275,
+      "height": 33
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(183, 217, 164)",
+      "backgroundColor": "rgba(111, 155, 94, 0.14)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(143, 187, 120, 0.35)",
+      "textAlign": "start"
+    },
+    "text": "KARBON TANAH TERVERIFIKASI"
+  },
+  "heading": {
+    "box": {
+      "x": 72,
+      "y": 187,
+      "width": 620,
+      "height": 188
+    },
+    "styles": {
+      "fontSize": "58px",
+      "fontWeight": "700",
+      "lineHeight": "62.64px",
+      "color": "rgb(244, 241, 230)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(244, 241, 230)",
+      "textAlign": "start"
+    },
+    "text": "Pantau karbon tanah kebun rakyat, dari akar sampai kredit."
+  },
+  "description": {
+    "box": {
+      "x": 72,
+      "y": 401,
+      "width": 540,
+      "height": 148
+    },
+    "styles": {
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "29.7px",
+      "color": "rgba(244, 241, 230, 0.78)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgba(244, 241, 230, 0.78)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun memadukan sampel tanah lapangan dengan model satelit untuk mengukur stok karbon organik di kebun sawit dan kopi r"
+  },
+  "button-group": {
+    "box": {
+      "x": 72,
+      "y": 583,
+      "width": 567,
+      "height": 52
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(244, 241, 230)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(244, 241, 230)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan Demo Lapangan Lihat Metodologi Pengukuran"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 72,
+      "y": 584,
+      "width": 270,
+      "height": 50
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "lineHeight": "normal",
+      "color": "rgb(18, 32, 15)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "10px",
+      "border": "0px none rgb(18, 32, 15)",
+      "textAlign": "center"
+    },
+    "text": "Jadwalkan Demo Lapangan"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 360,
+      "y": 583,
+      "width": 279,
+      "height": 52
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(244, 241, 230)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "10px",
+      "border": "1px solid rgba(244, 241, 230, 0.28)",
+      "textAlign": "center"
+    },
+    "text": "Lihat Metodologi Pengukuran"
+  },
+  "metadata": {
+    "box": {
+      "x": 72,
+      "y": 691,
+      "width": 600,
+      "height": 152
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(244, 241, 230)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "18.420 ha Lahan perkebunan rakyat terpantau aktif 4.960 Petani mitra di 6 provinsi Sumatra & Kalimantan ±7,5% Margin gal"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

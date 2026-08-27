@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  *{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+  }
+  html,body{
+    width:100%;
+    height:100%;
+    background:rgb(243,240,233);
+  }
+  body{
+    font-family:'Adwaita Sans',sans-serif;
+    color:rgb(28,35,30);
+  }
+  button{
+    font:inherit;
+    color:inherit;
+    background:none;
+    appearance:none;
+    -webkit-appearance:none;
+  }
+
+  [data-el="section"]{
+    position:relative;
+    width:100vw;
+    height:100vh;
+    overflow:hidden;
+    background:rgb(243,240,233);
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    justify-content:center;
+    padding:0 78px;
+  }
+
+  .backdrop{
+    position:absolute;
+    top:0;
+    left:828px;
+    right:0;
+    height:100%;
+    background:linear-gradient(155deg, rgb(28,35,30) 0%, rgb(60,66,55) 62%, rgb(106,112,102) 100%);
+    z-index:0;
+  }
+  .backdrop svg{
+    width:100%;
+    height:100%;
+    display:block;
+  }
+
+  [data-el="container"]{
+    position:relative;
+    z-index:1;
+    width:100%;
+    height:816px;
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    gap:54px;
+  }
+
+  .text-col{
+    flex:0 0 696px;
+    display:flex;
+    flex-direction:column;
+  }
+
+  [data-el="eyebrow"]{
+    font-size:13px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    font-weight:600;
+    color:rgb(176,74,30);
+    max-width:480px;
+    margin-bottom:18px;
+  }
+
+  [data-el="heading"]{
+    font-family:'C059',serif;
+    font-weight:700;
+    font-size:52px;
+    line-height:1.1;
+    letter-spacing:-0.035em;
+    color:rgb(28,35,30);
+    max-width:760px;
+    margin-bottom:24px;
+  }
+
+  [data-el="description"]{
+    font-family:'Adwaita Sans',sans-serif;
+    font-size:17px;
+    line-height:1.55;
+    letter-spacing:0em;
+    color:rgb(106,112,102);
+    max-width:420px;
+    margin-bottom:36px;
+  }
+
+  [data-el="button-group"]{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    gap:18px;
+  }
+
+  [data-el="primary-cta"]{
+    font-size:17px;
+    font-weight:600;
+    letter-spacing:0em;
+    padding:18px 30px;
+    background:rgb(176,74,30);
+    color:rgb(243,240,233);
+    border:none;
+    border-radius:999px;
+    cursor:pointer;
+  }
+
+  [data-el="secondary-cta"]{
+    font-size:17px;
+    font-weight:600;
+    letter-spacing:0em;
+    padding:18px 30px;
+    background:transparent;
+    color:rgb(28,35,30);
+    border:1px solid rgba(28,35,30,0.32);
+    border-radius:999px;
+    cursor:pointer;
+  }
+
+  .visual-col{
+    flex:1 1 auto;
+    align-self:stretch;
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    justify-content:space-between;
+    padding:42px 0;
+  }
+
+  /* on-illustration annotation — smallest micro label, own plate, sits on the textured backdrop */
+  .annotation{
+    background:rgb(28,35,30);
+    border-radius:5px;
+    padding:12px 18px;
+  }
+  .annotation-text{
+    font-size:10px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:rgb(243,240,233);
+  }
+
+  /* capsule row — repeated small units, D2 */
+  .capsule-row{
+    display:flex;
+    flex-direction:row;
+    gap:12px;
+  }
+  .capsule{
+    background:rgb(28,35,30);
+    border-radius:999px;
+    padding:6px 18px;
+  }
+  .capsule-text{
+    font-size:11px;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:rgba(243,240,233,0.85);
+  }
+
+  [data-el="metadata"]{
+    width:100%;
+    display:flex;
+    flex-direction:row;
+    background:rgb(28,35,30);
+    border-radius:5px;
+    padding:24px;
+  }
+
+  .metric{
+    flex:1 1 0;
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    padding:0 18px;
+  }
+  .metric:first-child{
+    padding-left:0;
+  }
+  .metric:last-child{
+    padding-right:0;
+  }
+  .metric + .metric{
+    border-left:1px solid rgba(243,240,233,0.2);
+  }
+
+  .metric-label{
+    font-size:13px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    font-weight:600;
+    color:rgba(243,240,233,0.7);
+  }
+
+  .metric-value{
+    font-family:'Adwaita Sans',sans-serif;
+    font-size:26px;
+    letter-spacing:-0.015em;
+    font-weight:700;
+    color:rgb(243,240,233);
+  }
+
+  .metric-unit{
+    font-size:10px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:rgba(243,240,233,0.5);
+  }
+</style>
+</head>
+<body>
+<section data-el="section">
+
+  <div class="backdrop">
+    <svg viewBox="0 0 612 900" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="contour" width="90" height="90" patternUnits="userSpaceOnUse" patternTransform="rotate(8)">
+          <path d="M-10 15 Q 22 0, 45 15 T 100 15" fill="none" stroke="rgba(243,240,233,0.16)" stroke-width="2"/>
+          <path d="M-10 40 Q 22 25, 45 40 T 100 40" fill="none" stroke="rgba(243,240,233,0.10)" stroke-width="2"/>
+          <path d="M-10 65 Q 22 50, 45 65 T 100 65" fill="none" stroke="rgba(243,240,233,0.16)" stroke-width="2"/>
+          <path d="M-10 90 Q 22 75, 45 90 T 100 90" fill="none" stroke="rgba(176,74,30,0.6)" stroke-width="2"/>
+        </pattern>
+      </defs>
+      <rect x="0" y="0" width="612" height="900" fill="url(#contour)"/>
+      <circle cx="150" cy="210" r="4" fill="rgb(176,74,30)"/>
+      <circle cx="150" cy="210" r="10" fill="none" stroke="rgb(176,74,30)" stroke-width="1.5" opacity="0.7"/>
+      <circle cx="430" cy="540" r="4" fill="rgb(243,240,233)"/>
+      <circle cx="430" cy="540" r="10" fill="none" stroke="rgb(243,240,233)" stroke-width="1.5" opacity="0.5"/>
+      <circle cx="300" cy="760" r="3" fill="rgb(243,240,233)" opacity="0.6"/>
+    </svg>
+  </div>
+
+  <div data-el="container">
+
+    <div class="text-col">
+      <p data-el="eyebrow">Verifikasi Karbon Tanah</p>
+      <h1 data-el="heading">Karbon tanah kebun rakyat, terukur dan tervalidasi.</h1>
+      <p data-el="description">Rimbun memantau stok karbon tanah kebun rakyat lewat sensor lapangan dan citra satelit — data siap audit untuk pasar karbon dan lembaga sertifikasi.</p>
+      <div data-el="button-group">
+        <button data-el="primary-cta">Ajukan Verifikasi Lahan</button>
+        <button data-el="secondary-cta">Baca Metodologi</button>
+      </div>
+    </div>
+
+    <div class="visual-col">
+
+      <div class="annotation">
+        <span class="annotation-text">Sensor-04 · &minus;1,8 tCO&#8322;e / ha</span>
+      </div>
+
+      <div class="capsule-row">
+        <div class="capsule"><span class="capsule-text">Metodologi VM0042</span></div>
+        <div class="capsule"><span class="capsule-text">Audit Pihak Ketiga</span></div>
+        <div class="capsule"><span class="capsule-text">Data Siap Registri</span></div>
+      </div>
+
+      <div data-el="metadata">
+        <div class="metric">
+          <span class="metric-label">Lahan Terpantau</span>
+          <span class="metric-value">12.400</span>
+          <span class="metric-unit">Hektare</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Akurasi Validasi</span>
+          <span class="metric-value">94%</span>
+          <span class="metric-unit">Sampel Tanah</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Petani Terhubung</span>
+          <span class="metric-value">1.850</span>
+          <span class="metric-unit">Kebun Rakyat</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+</body>
+</html>

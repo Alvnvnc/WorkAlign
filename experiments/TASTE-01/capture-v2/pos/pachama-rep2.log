@@ -1,0 +1,2 @@
+disembunyikan: cmp-dikenal: div.--framer-cookie-banner-container
+hero2: chrome 152px -> 152px, potong y=152 | div 0-152 w1440 ; div 0-152 w1440 ; header#main-nav 0-152 w1440 ; div 40-152 w1440 ; div 40-152 w1440

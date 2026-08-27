@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — pemantauan karbon tanah untuk perkebunan rakyat</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+
+  html, body { background: rgb(243,240,233); }
+
+  body {
+    font-family: 'Adwaita Sans', sans-serif;
+    color: rgb(28,35,30);
+  }
+
+  [data-el="section"] {
+    position: relative;
+    min-height: 900px;
+    background: rgb(243,240,233);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .backdrop {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 58%;
+    height: 100%;
+    background: linear-gradient(155deg, rgba(176,74,30,0.10) 0%, rgba(28,35,30,0.05) 46%, rgba(243,240,233,0) 78%);
+    z-index: 0;
+  }
+
+  .backdrop svg { width:100%; height:100%; display:block; }
+
+  [data-el="container"] {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 78px;
+    padding: 0 78px;
+    min-height: 816px;
+  }
+
+  .col-left {
+    flex: 0 0 460px;
+    max-width: 460px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .col-right {
+    flex: 1 1 auto;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  [data-el="eyebrow"] {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: rgb(176,74,30);
+    margin-bottom: 18px;
+  }
+
+  [data-el="eyebrow"] svg { flex: none; }
+
+  [data-el="heading"] {
+    font-family: 'C059', serif;
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 1.06;
+    letter-spacing: -0.035em;
+    color: rgb(28,35,30);
+    max-width: 760px;
+    margin-bottom: 24px;
+  }
+
+  [data-el="description"] {
+    font-size: 17px;
+    line-height: 1.55;
+    letter-spacing: 0em;
+    color: rgb(28,35,30);
+    max-width: 420px;
+    margin-bottom: 30px;
+  }
+
+  [data-el="button-group"] {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  [data-el="primary-cta"],
+  [data-el="secondary-cta"] {
+    font-size: 17px;
+    letter-spacing: 0em;
+    font-family: 'Adwaita Sans', sans-serif;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 30px;
+    line-height: 1;
+    white-space: normal;
+  }
+
+  [data-el="primary-cta"] {
+    background: rgb(176,74,30);
+    color: rgb(243,240,233);
+    border-radius: 999px;
+    font-weight: 700;
+    box-shadow: 0 2px 2px rgba(28,35,30,0.22);
+  }
+
+  [data-el="secondary-cta"] {
+    background: transparent;
+    color: rgb(28,35,30);
+    border: 1px solid rgba(28,35,30,0.3);
+    border-radius: 5px;
+    font-weight: 500;
+  }
+
+  [data-el="metadata"] {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: rgb(248,246,240);
+    border: 1px solid rgba(28,35,30,0.1);
+    border-radius: 5px;
+    padding: 54px;
+    box-shadow: 0 2px 2px rgba(28,35,30,0.10);
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 24px;
+  }
+
+  .stat {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .stat-value {
+    font-size: 26px;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+    color: rgb(176,74,30);
+  }
+
+  .stat-label {
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgb(106,112,102);
+    max-width: 44ch;
+  }
+
+  .divider {
+    border: none;
+    border-top: 1px solid rgba(28,35,30,0.12);
+    margin: 42px 0;
+  }
+
+  .mechanism-label {
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: rgb(28,35,30);
+    margin-bottom: 18px;
+  }
+
+  .mechanism-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .mechanism-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    color: rgb(106,112,102);
+  }
+
+  .mechanism-list li svg { flex: none; }
+
+  .coverage {
+    margin-top: 30px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    color: rgb(106,112,102);
+  }
+
+  .coverage strong {
+    color: rgb(28,35,30);
+    font-weight: 700;
+  }
+
+  @media (max-width: 980px) {
+    [data-el="container"] {
+      flex-direction: column;
+      min-height: 0;
+      padding: 42px 24px;
+      gap: 42px;
+    }
+    .col-left, .col-right { flex: none; max-width: 100%; width: 100%; }
+    .backdrop { width: 100%; }
+  }
+</style>
+</head>
+<body>
+<section data-el="section">
+  <div class="backdrop" aria-hidden="true">
+    <svg viewBox="0 0 840 900" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,760 C180,700 320,820 520,690 C650,610 720,700 840,640" fill="none" stroke="rgba(28,35,30,0.08)" stroke-width="1"/>
+      <path d="M0,560 C160,520 300,610 480,520 C620,450 740,520 840,470" fill="none" stroke="rgba(28,35,30,0.06)" stroke-width="1"/>
+      <path d="M0,340 C150,300 300,380 460,320 C600,270 720,330 840,290" fill="none" stroke="rgba(28,35,30,0.05)" stroke-width="1"/>
+    </svg>
+  </div>
+
+  <div data-el="container">
+    <div class="col-left">
+      <p data-el="eyebrow">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="7" cy="7" r="5.5" stroke="rgb(176,74,30)" stroke-width="1.4"/>
+          <circle cx="7" cy="7" r="1.6" fill="rgb(176,74,30)"/>
+        </svg>
+        Pemantauan karbon tanah
+      </p>
+
+      <h1 data-el="heading">Karbon tanah kebun rakyat, terukur bukan ditebak.</h1>
+
+      <p data-el="description">Rimbun memantau karbon di tanah perkebunan rakyat, dari sampel lapangan sampai laporan yang bisa diverifikasi.</p>
+
+      <div data-el="button-group">
+        <a data-el="primary-cta" href="#daftar">
+          Ajukan pemantauan kebun
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M2 7H12" stroke="rgb(243,240,233)" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M8 3L12 7L8 11" stroke="rgb(243,240,233)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a data-el="secondary-cta" href="#metodologi">Lihat cara kerja</a>
+      </div>
+    </div>
+
+    <div class="col-right">
+      <div data-el="metadata">
+        <div class="stats-grid">
+          <div class="stat">
+            <span class="stat-value">9.320 ha</span>
+            <span class="stat-label">lahan kebun rakyat terpantau</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">1.106</span>
+            <span class="stat-label">kebun terdaftar</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">±3,1%</span>
+            <span class="stat-label">margin galat pengukuran</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">2019</span>
+            <span class="stat-label">tahun mulai beroperasi</span>
+          </div>
+        </div>
+
+        <hr class="divider">
+
+        <div>
+          <p class="mechanism-label">Cara kerja</p>
+          <ol class="mechanism-list">
+            <li>
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="1" y="1" width="10" height="10" rx="2" stroke="rgb(176,74,30)" stroke-width="1.3"/></svg>
+              Sampel inti tanah
+            </li>
+            <li>
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="1" y="1" width="10" height="10" rx="2" stroke="rgb(176,74,30)" stroke-width="1.3"/></svg>
+              Titik acak berstrata
+            </li>
+            <li>
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="1" y="1" width="10" height="10" rx="2" stroke="rgb(176,74,30)" stroke-width="1.3"/></svg>
+              Laboratorium terakreditasi
+            </li>
+            <li>
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="1" y="1" width="10" height="10" rx="2" stroke="rgb(176,74,30)" stroke-width="1.3"/></svg>
+              Kunjungan lapangan kuartalan
+            </li>
+          </ol>
+          <p class="coverage">Wilayah operasi: <strong>Jambi dan Sumatra Selatan</strong></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>

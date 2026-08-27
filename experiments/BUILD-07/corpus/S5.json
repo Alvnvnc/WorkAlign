@@ -1,0 +1,100 @@
+{
+  "label": "S5",
+  "source": "file:///home/alvn/Documents/Riset/Workalign/experiments/BUILD-04/runs/S5/index.html",
+  "page": {
+    "docHeightViewports": 1,
+    "sceneCount": 1,
+    "wrapperTag": null
+  },
+  "scenes": [
+    {
+      "index": 0,
+      "tag": "section",
+      "top": 0,
+      "height": 900,
+      "heightViewports": 1,
+      "sceneBg": "rgba(0, 0, 0, 0)",
+      "dominantBg": "rgba(250, 248, 242, 0.92)",
+      "sizes": [
+        13,
+        17,
+        26,
+        52
+      ],
+      "spacingUnique": [
+        6,
+        12,
+        18,
+        24,
+        30,
+        42,
+        54,
+        78
+      ],
+      "textCount": 31,
+      "mediaBlocks": 2,
+      "textSide": "tengah",
+      "textWidthShare": 0.89
+    }
+  ],
+  "crossScene": {
+    "allSizes": [
+      13,
+      17,
+      26,
+      52
+    ],
+    "consecutiveTypeJaccard": [],
+    "medianConsecutiveJaccard": null,
+    "distinctBackgrounds": 1,
+    "backgrounds": [
+      "rgba(250, 248, 242, 0.92)"
+    ],
+    "sideSequence": [
+      "tengah"
+    ],
+    "alternations": 0,
+    "sceneHeights": [
+      1
+    ],
+    "heightSpread": 0
+  },
+  "components": {
+    "candidates": 17,
+    "distinctSignatures": 12,
+    "repeatedComponents": 4,
+    "repeatedInstances": 9,
+    "reuseRate": 0.529,
+    "spanningMultipleScenes": 0,
+    "top": [
+      {
+        "signature": "div|span>span|16|0|30|0|nobg|nb|ns|flex",
+        "instances": 3,
+        "scenes": [
+          0
+        ]
+      },
+      {
+        "signature": "div|div>div|16|0|0|0|nobg|nb|ns|flex",
+        "instances": 2,
+        "scenes": [
+          0
+        ]
+      },
+      {
+        "signature": "div|span>span|16|0|0|0|nobg|nb|ns|flex",
+        "instances": 2,
+        "scenes": [
+          0
+        ]
+      },
+      {
+        "signature": "div|p>svg|16|0|0|0|nobg|nb|ns|block",
+        "instances": 2,
+        "scenes": [
+          0
+        ]
+      }
+    ]
+  }
+}

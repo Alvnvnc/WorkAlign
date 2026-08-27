@@ -1,0 +1,14 @@
+{
+ "url": "https://www.21hrs.space/",
+ "nWheel": 12,
+ "deltaY": 600,
+ "scrollY": {
+  "pra": 0,
+  "pasca": 0
+ },
+ "aePx": {
+  "lantaiDalamTahap": 6624.44,
+  "praVsPasca": 132886
+ },
+ "vonis": "DIGERAKKAN-RODA: piksel berubah jauh di atas lantai sementara scrollY diam"
+}

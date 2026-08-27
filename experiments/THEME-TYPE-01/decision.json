@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "phase": "A",
+  "status": "two_themes_selected_for_phase_b",
+  "scope": "one judge, one specimen, project decision only",
+  "verdict_recorded_before_key_open": true,
+  "decoded_rankings": {
+    "coherence": [
+      "grove",
+      "nocturne",
+      "orchid",
+      "tide"
+    ],
+    "readability_hierarchy": [
+      "grove",
+      "nocturne",
+      "orchid",
+      "tide"
+    ]
+  },
+  "selection_rule": {
+    "method": "advance the first two themes in the human rankings; technical guards do not rank arms",
+    "passed": true,
+    "selected_themes": [
+      "grove",
+      "nocturne"
+    ]
+  },
+  "not_selected": [
+    "orchid",
+    "tide"
+  ],
+  "project_guidance": "Cross grove and nocturne with the two frozen display-font treatments in phase B; do not generalize this one-specimen ranking."
+}

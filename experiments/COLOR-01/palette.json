@@ -1,0 +1,210 @@
+{
+  "algorithm_version": "color-01-theme-search-v3-guard",
+  "default_palette": "mineral-1",
+  "default_theme": "mineral",
+  "provenance": {
+    "generator_sha256": "a68bccf6f62c407a119074952bfc7f8976dff61d2d07558f8b2b346d75bcd8ed",
+    "guard_protocol_sha256": "a62f91a60371f7bc8729fd62d20baa192c4d366176611378f3cd4147529376ee",
+    "theme_protocol_sha256": "60e0cfdc3f99961b8cbd7c5c6fb0814e7412b748f76915e552bdcfd2df53b4a2"
+  },
+  "schema_version": 3,
+  "selected": {
+    "accent": {
+      "hex": "#e45937",
+      "linear_srgb_after_rgb_quantization": [
+        0.775822218317,
+        0.099898728247,
+        0.038204371595
+      ],
+      "realized_oklab_after_rgb_quantization": [
+        0.640583352307,
+        0.147653191142,
+        0.103095340266
+      ],
+      "realized_oklch_after_rgb_quantization": [
+        0.640583352307,
+        0.18008363068,
+        34.923758020879
+      ],
+      "relative_luminance": 0.239145729686,
+      "rgb": [
+        228,
+        89,
+        55
+      ],
+      "seed_distance_oklab": 0.020584916404,
+      "source_grid_oklch": [
+        0.64,
+        0.18,
+        35.0
+      ]
+    },
+    "ground": {
+      "hex": "#fbf1dc",
+      "linear_srgb_after_rgb_quantization": [
+        0.964686247894,
+        0.879622396888,
+        0.715693500506
+      ],
+      "realized_oklab_after_rgb_quantization": [
+        0.960429733449,
+        0.002294007524,
+        0.029571638262
+      ],
+      "realized_oklch_after_rgb_quantization": [
+        0.960429733449,
+        0.029660483139,
+        85.56418749758
+      ],
+      "relative_luminance": 0.885871305293,
+      "rgb": [
+        251,
+        241,
+        220
+      ],
+      "seed_distance_oklab": 0.009673010061,
+      "source_grid_oklch": [
+        0.96,
+        0.03,
+        85.0
+      ]
+    },
+    "ink": {
+      "hex": "#050e1a",
+      "linear_srgb_after_rgb_quantization": [
+        0.001517634918,
+        0.004391442037,
+        0.01032982303
+      ],
+      "realized_oklab_after_rgb_quantization": [
+        0.161424924586,
+        -0.008237651046,
+        -0.028511511825
+      ],
+      "realized_oklch_after_rgb_quantization": [
+        0.161424924586,
+        0.029677688612,
+        253.884741710829
+      ],
+      "relative_luminance": 0.004209221751,
+      "rgb": [
+        5,
+        14,
+        26
+      ],
+      "seed_distance_oklab": 0.038629414348,
+      "source_grid_oklch": [
+        0.16,
+        0.03,
+        255.0
+      ]
+    },
+    "muted": {
+      "hex": "#515f6e",
+      "linear_srgb_after_rgb_quantization": [
+        0.08228270713,
+        0.114435373827,
+        0.155926463708
+      ],
+      "realized_oklab_after_rgb_quantization": [
+        0.479284540181,
+        -0.01007769614,
+        -0.028066299127
+      ],
+      "realized_oklch_after_rgb_quantization": [
+        0.479284540181,
+        0.029820749591,
+        250.248435628498
+      ],
+      "relative_luminance": 0.110595373577,
+      "rgb": [
+        81,
+        95,
+        110
+      ],
+      "seed_distance_oklab": 0.019285809305,
+      "source_grid_oklch": [
+        0.48,
+        0.03,
+        250.0
+      ]
+    },
+    "support": {
+      "hex": "#8d73f0",
+      "linear_srgb_after_rgb_quantization": [
+        0.266355604803,
+        0.171441100733,
+        0.871367119199
+      ],
+      "realized_oklab_after_rgb_quantization": [
+        0.639352175792,
+        0.061425944445,
+        -0.169723126755
+      ],
+      "realized_oklch_after_rgb_quantization": [
+        0.639352175792,
+        0.180496776721,
+        289.896128801428
+      ],
+      "relative_luminance": 0.242154582831,
+      "rgb": [
+        141,
+        115,
+        240
+      ],
+      "seed_distance_oklab": 0.105736625733,
+      "source_grid_oklch": [
+        0.64,
+        0.18,
+        290.0
+      ]
+    },
+    "surface": {
+      "hex": "#e3d5c2",
+      "linear_srgb_after_rgb_quantization": [
+        0.768151147248,
+        0.665387298282,
+        0.539479489012
+      ],
+      "realized_oklab_after_rgb_quantization": [
+        0.879249323119,
+        0.007408868431,
+        0.028986822189
+      ],
+      "realized_oklch_after_rgb_quantization": [
+        0.879249323119,
+        0.029918676308,
+        75.662477263718
+      ],
+      "relative_luminance": 0.678144348743,
+      "rgb": [
+        227,
+        213,
+        194
+      ],
+      "seed_distance_oklab": 0.000830735941,
+      "source_grid_oklch": [
+        0.88,
+        0.03,
+        75.0
+      ]
+    }
+  },
+  "tokens": {
+    "accent": "#e45937",
+    "ground": "#fbf1dc",
+    "ink": "#050e1a",
+    "muted": "#515f6e",
+    "support": "#8d73f0",
+    "surface": "#e3d5c2"
+  },
+  "usage": {
+    "accent": "Action and data series A; use with a label and solid stroke.",
+    "color_redundancy": "Series must retain labels and solid/dashed cues; color alone is insufficient.",
+    "ground": "Primary light field.",
+    "ink": "Body text, labels, and primary lines.",
+    "muted": "Secondary normal-size text on ground or surface.",
+    "support": "Action and data series B; use with a label and dashed stroke.",
+    "surface": "Secondary field; not a text color."
+  }
+}

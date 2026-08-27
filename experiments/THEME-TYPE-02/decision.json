@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "phase": "B",
+  "status": "single_cell_selected",
+  "scope": "one judge, one specimen, project decision only",
+  "verdict_recorded_before_key_open": true,
+  "decoded_rankings": {
+    "coherence": [
+      "t1g",
+      "t0n",
+      "t0g",
+      "t1n"
+    ],
+    "readability_hierarchy": [
+      "t1g",
+      "t0n",
+      "t0g",
+      "t1n"
+    ]
+  },
+  "decoded_cells": {
+    "t1g": "grove + C059 display + Adwaita Sans body/UI + JetBrains Mono data/code",
+    "t0n": "nocturne + Adwaita Sans display/body/UI + JetBrains Mono data/code",
+    "t0g": "grove + Adwaita Sans display/body/UI + JetBrains Mono data/code",
+    "t1n": "nocturne + C059 display + Adwaita Sans body/UI + JetBrains Mono data/code"
+  },
+  "factor_patterns": {
+    "font_within_theme": {
+      "grove": "C059 display ranked above Adwaita Sans display on both questions",
+      "nocturne": "Adwaita Sans display ranked above C059 display on both questions"
+    },
+    "theme_within_font": {
+      "C059": "grove ranked above nocturne on both questions",
+      "Adwaita Sans": "nocturne ranked above grove on both questions"
+    },
+    "interaction_candidate": true,
+    "reason": "the preferred font direction flips between themes, and the preferred theme direction flips between font treatments"
+  },
+  "selection_rule": {
+    "required": "one cell wins coherence and does not lose readability/hierarchy",
+    "passed": true,
+    "selected_cell": "t1g",
+    "reason": "t1g ranked first on both questions"
+  },
+  "project_choice": {
+    "theme": "grove",
+    "display": "C059",
+    "body_ui": "Adwaita Sans",
+    "data_code": "JetBrains Mono"
+  },
+  "generalization": "not supported; crossover is a one-judge, one-specimen interaction candidate"
+}

@@ -1,0 +1,32 @@
+{
+ "_aturan": "selisih density antar-replikat >= ambang => tangkapan satu bingkai TIDAK SAH untuk situs itu (ukur lewat jalur gerak, atau keluarkan). Ambang di tengah celah kosong terukur; hitung ulang bila korpus berubah, jangan salin (F169).",
+ "ambang": 0.04523,
+ "celah": [
+  0.00386,
+  0.08661
+ ],
+ "margin": 0.04137,
+ "nPasangan": 61,
+ "populasiTakStabil": {
+  "H-alethia": {
+   "delta": 0.08661,
+   "mekanisme": "ornamen gerak-waktu 86px saat diam (F137) + preseden termuat-separuh (F213)"
+  },
+  "REF-2xa": {
+   "delta": 0.25098,
+   "mekanisme": "layar muat berteks terlihat mata (F219) + 1 elemen gerak-waktu (hold.json REF-01)"
+  }
+ },
+ "stabilTerbesar": {
+  "REF-wembi": 0.00386,
+  "T-orchestrix": 0.00301,
+  "T-drospecta": 0.00149,
+  "H-varaha": 0.00141,
+  "T-zenvix": 0.00101
+ },
+ "pelengkap": "error-screen.py menangkap preloader polos (delta 0); penjaga ini menangkap preloader bertekstur & gerak-waktu.",
+ "sumber": [
+  "../TASTE-01/measure/density-v3.json",
+  "measure-density.json"
+ ]
+}

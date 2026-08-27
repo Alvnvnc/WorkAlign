@@ -1,0 +1,1923 @@
+{
+  "source": "https://www.alethia.earth/",
+  "stepPx": 25,
+  "maxY": 2700,
+  "tolerance": {
+    "scrollY": 60,
+    "opacity": 0.08,
+    "posPx": 14,
+    "scale": 0.04
+  },
+  "elements": {
+    "h1:Where Ecosystem Science and Enterprise Strategy Meet": {
+      "role": null,
+      "mountY": 0,
+      "unmountY": 2700,
+      "channels": {
+        "opacity": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 1
+            },
+            {
+              "name": "onset1",
+              "y": 0,
+              "v": 1
+            },
+            {
+              "name": "settle1",
+              "y": 175,
+              "v": 0.022
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 0,
+              "offsetY": 175,
+              "widthY": 175,
+              "from": 1,
+              "to": 0.022,
+              "easingFingerprint": [
+                0.401,
+                0.88,
+                0.944
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:Scroll to discover": {
+      "role": null,
+      "mountY": 0,
+      "unmountY": 2700,
+      "channels": {
+        "opacity": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 1
+            },
+            {
+              "name": "onset1",
+              "y": 0,
+              "v": 1
+            },
+            {
+              "name": "settle1",
+              "y": 175,
+              "v": 0.022
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 0,
+              "offsetY": 175,
+              "widthY": 175,
+              "from": 1,
+              "to": 0.022,
+              "easingFingerprint": [
+                0.401,
+                0.88,
+                0.944
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "video:scan.webm": {
+      "role": null,
+      "mountY": 0,
+      "unmountY": 2700,
+      "channels": {
+        "opacity": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 1
+            },
+            {
+              "name": "onset1",
+              "y": 0,
+              "v": 1
+            },
+            {
+              "name": "settle1",
+              "y": 175,
+              "v": 0.022
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 0,
+              "offsetY": 175,
+              "widthY": 175,
+              "from": 1,
+              "to": 0.022,
+              "easingFingerprint": [
+                0.401,
+                0.88,
+                0.944
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        },
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 78
+            },
+            {
+              "name": "onset1",
+              "y": 25,
+              "v": 76.6
+            },
+            {
+              "name": "settle1",
+              "y": 150,
+              "v": 42.4
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 25,
+              "offsetY": 150,
+              "widthY": 125,
+              "from": 76.6,
+              "to": 42.4,
+              "easingFingerprint": [
+                0.386,
+                0.655,
+                0.962
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "img:EZVHOS2TSmjnZTlR4QTIEcbgrag.png": {
+      "role": null,
+      "mountY": 0,
+      "unmountY": 2700,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 107.7
+            },
+            {
+              "name": "onset1",
+              "y": 25,
+              "v": 107.4
+            },
+            {
+              "name": "settle1",
+              "y": 750,
+              "v": -355.2
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 25,
+              "offsetY": 750,
+              "widthY": 725,
+              "from": 107.4,
+              "to": -355.2,
+              "easingFingerprint": [
+                0.109,
+                0.319,
+                0.833
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "img:s8QQXBOakBHqtTR895qR17ZlJ10.png": {
+      "role": null,
+      "mountY": 0,
+      "unmountY": 2700,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 457.8
+            },
+            {
+              "name": "onset1",
+              "y": 25,
+              "v": 457.5
+            },
+            {
+              "name": "settle1",
+              "y": 725,
+              "v": 541.3
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 25,
+              "offsetY": 725,
+              "widthY": 700,
+              "from": 457.5,
+              "to": 541.3,
+              "easingFingerprint": [
+                -0.613,
+                -1.372,
+                0.132
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "img:SdGIx7vY0Jdod0Rxccv40AXoqM.png": {
+      "role": null,
+      "mountY": 0,
+      "unmountY": 2700,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 514.1
+            },
+            {
+              "name": "onset1",
+              "y": 50,
+              "v": 514.8
+            },
+            {
+              "name": "settle1",
+              "y": 775,
+              "v": 868.2
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 50,
+              "offsetY": 775,
+              "widthY": 725,
+              "from": 514.8,
+              "to": 868.2,
+              "easingFingerprint": [
+                -0.136,
+                -0.023,
+                0.866
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "h3:OUR VISION": {
+      "role": null,
+      "mountY": 0,
+      "unmountY": 2700,
+      "channels": {
+        "opacity": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 0
+            },
+            {
+              "name": "onset1",
+              "y": 125,
+              "v": 0.007
+            },
+            {
+              "name": "settle1",
+              "y": 325,
+              "v": 0.972
+            },
+            {
+              "name": "onset2",
+              "y": 475,
+              "v": 0.982
+            },
+            {
+              "name": "settle2",
+              "y": 625,
+              "v": 0.003
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 125,
+              "offsetY": 325,
+              "widthY": 200,
+              "from": 0.007,
+              "to": 0.972,
+              "easingFingerprint": [
+                0.203,
+                0.644,
+                0.93
+              ],
+              "slopeRegime": 0.0
+            },
+            {
+              "onsetY": 475,
+              "offsetY": 625,
+              "widthY": 150,
+              "from": 0.982,
+              "to": 0.003,
+              "easingFingerprint": [
+                0.47,
+                0.701,
+                0.874
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        },
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 358.5
+            },
+            {
+              "name": "onset1",
+              "y": 125,
+              "v": 358.1
+            },
+            {
+              "name": "settle1",
+              "y": 325,
+              "v": 300.2
+            },
+            {
+              "name": "onset2",
+              "y": 475,
+              "v": 297.6
+            },
+            {
+              "name": "settle2",
+              "y": 625,
+              "v": 238.7
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 125,
+              "offsetY": 325,
+              "widthY": 200,
+              "from": 358.1,
+              "to": 300.2,
+              "easingFingerprint": [
+                0.204,
+                0.644,
+                0.931
+              ],
+              "slopeRegime": 0.0
+            },
+            {
+              "onsetY": 475,
+              "offsetY": 625,
+              "widthY": 150,
+              "from": 297.6,
+              "to": 238.7,
+              "easingFingerprint": [
+                0.472,
+                0.703,
+                0.876
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "h2:From Data Chaos to Science-Backed, Actionable Insights": {
+      "role": null,
+      "mountY": 0,
+      "unmountY": 2700,
+      "channels": {
+        "opacity": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 0
+            },
+            {
+              "name": "onset1",
+              "y": 150,
+              "v": 0.016
+            },
+            {
+              "name": "settle1",
+              "y": 350,
+              "v": 0.974
+            },
+            {
+              "name": "onset2",
+              "y": 475,
+              "v": 0.994
+            },
+            {
+              "name": "settle2",
+              "y": 650,
+              "v": 0.004
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 150,
+              "offsetY": 350,
+              "widthY": 200,
+              "from": 0.016,
+              "to": 0.974,
+              "easingFingerprint": [
+                0.267,
+                0.711,
+                0.946
+              ],
+              "slopeRegime": 0.0
+            },
+            {
+              "onsetY": 475,
+              "offsetY": 650,
+              "widthY": 175,
+              "from": 0.994,
+              "to": 0.004,
+              "easingFingerprint": [
+                0.342,
+                0.752,
+                0.913
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        },
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 407.1
+            },
+            {
+              "name": "onset1",
+              "y": 150,
+              "v": 406.1
+            },
+            {
+              "name": "settle1",
+              "y": 350,
+              "v": 348.6
+            },
+            {
+              "name": "onset2",
+              "y": 475,
+              "v": 347
+            },
+            {
+              "name": "settle2",
+              "y": 650,
+              "v": 287.3
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 150,
+              "offsetY": 350,
+              "widthY": 200,
+              "from": 406.1,
+              "to": 348.6,
+              "easingFingerprint": [
+                0.266,
+                0.71,
+                0.944
+              ],
+              "slopeRegime": 0.0
+            },
+            {
+              "onsetY": 475,
+              "offsetY": 650,
+              "widthY": 175,
+              "from": 347,
+              "to": 287.3,
+              "easingFingerprint": [
+                0.345,
+                0.752,
+                0.913
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:A Breakthrough In Environmental Measurement. Built for Comme": {
+      "role": null,
+      "mountY": 0,
+      "unmountY": 2700,
+      "channels": {
+        "opacity": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 0
+            },
+            {
+              "name": "onset1",
+              "y": 175,
+              "v": 0.03
+            },
+            {
+              "name": "settle1",
+              "y": 350,
+              "v": 0.961
+            },
+            {
+              "name": "onset2",
+              "y": 500,
+              "v": 0.99
+            },
+            {
+              "name": "settle2",
+              "y": 675,
+              "v": 0.002
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 175,
+              "offsetY": 350,
+              "widthY": 175,
+              "from": 0.03,
+              "to": 0.961,
+              "easingFingerprint": [
+                0.336,
+                0.807,
+                0.916
+              ],
+              "slopeRegime": 0.0
+            },
+            {
+              "onsetY": 500,
+              "offsetY": 675,
+              "widthY": 175,
+              "from": 0.99,
+              "to": 0.002,
+              "easingFingerprint": [
+                0.43,
+                0.817,
+                0.956
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        },
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 619.5
+            },
+            {
+              "name": "onset1",
+              "y": 150,
+              "v": 619.5
+            },
+            {
+              "name": "settle1",
+              "y": 375,
+              "v": 560.8
+            },
+            {
+              "name": "onset2",
+              "y": 500,
+              "v": 559.1
+            },
+            {
+              "name": "settle2",
+              "y": 675,
+              "v": 499.6
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 150,
+              "offsetY": 375,
+              "widthY": 225,
+              "from": 619.5,
+              "to": 560.8,
+              "easingFingerprint": [
+                0.157,
+                0.576,
+                0.954
+              ],
+              "slopeRegime": 0.0
+            },
+            {
+              "onsetY": 500,
+              "offsetY": 675,
+              "widthY": 175,
+              "from": 559.1,
+              "to": 499.6,
+              "easingFingerprint": [
+                0.432,
+                0.817,
+                0.956
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "video:loop1.webm": {
+      "role": null,
+      "mountY": 0,
+      "unmountY": 2700,
+      "channels": {
+        "opacity": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 0
+            },
+            {
+              "name": "onset1",
+              "y": 500,
+              "v": 0.005
+            },
+            {
+              "name": "settle1",
+              "y": 700,
+              "v": 0.995
+            },
+            {
+              "name": "onset2",
+              "y": 1175,
+              "v": 0.993
+            },
+            {
+              "name": "settle2",
+              "y": 1500,
+              "v": 0.026
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 500,
+              "offsetY": 700,
+              "widthY": 200,
+              "from": 0.005,
+              "to": 0.995,
+              "easingFingerprint": [
+                0.36,
+                0.733,
+                0.953
+              ],
+              "slopeRegime": 0.0
+            },
+            {
+              "onsetY": 1175,
+              "offsetY": 1500,
+              "widthY": 325,
+              "from": 0.993,
+              "to": 0.026,
+              "easingFingerprint": [
+                0.185,
+                0.465,
+                0.858
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        },
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": -145
+            },
+            {
+              "name": "onset1",
+              "y": 625,
+              "v": -145
+            },
+            {
+              "name": "settle1",
+              "y": 875,
+              "v": -45.9
+            },
+            {
+              "name": "onset2",
+              "y": 1175,
+              "v": -46
+            },
+            {
+              "name": "settle2",
+              "y": 1550,
+              "v": -179.1
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 625,
+              "offsetY": 875,
+              "widthY": 250,
+              "from": -145,
+              "to": -45.9,
+              "easingFingerprint": [
+                0.118,
+                0.583,
+                0.952
+              ],
+              "slopeRegime": 0.0
+            },
+            {
+              "onsetY": 1175,
+              "offsetY": 1550,
+              "widthY": 375,
+              "from": -46,
+              "to": -179.1,
+              "easingFingerprint": [
+                0.267,
+                0.647,
+                0.914
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "video:loop2.webm": {
+      "role": null,
+      "mountY": 0,
+      "unmountY": 2700,
+      "channels": {
+        "opacity": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 0
+            },
+            {
+              "name": "onset1",
+              "y": 1175,
+              "v": 0.007
+            },
+            {
+              "name": "settle1",
+              "y": 1500,
+              "v": 0.974
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1175,
+              "offsetY": 1500,
+              "widthY": 325,
+              "from": 0.007,
+              "to": 0.974,
+              "easingFingerprint": [
+                0.185,
+                0.465,
+                0.858
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        },
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": -145
+            },
+            {
+              "name": "onset1",
+              "y": 1175,
+              "v": -143.9
+            },
+            {
+              "name": "settle1",
+              "y": 1550,
+              "v": -1
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1175,
+              "offsetY": 1550,
+              "widthY": 375,
+              "from": -143.9,
+              "to": -1,
+              "easingFingerprint": [
+                0.267,
+                0.647,
+                0.913
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "img:DhZqqFUEIwULVhbYzxuOJJtc.png": {
+      "role": null,
+      "mountY": 0,
+      "unmountY": 2700,
+      "channels": {
+        "opacity": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 0
+            },
+            {
+              "name": "onset1",
+              "y": 1375,
+              "v": 0.003
+            },
+            {
+              "name": "settle1",
+              "y": 1575,
+              "v": 0.983
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1375,
+              "offsetY": 1575,
+              "widthY": 200,
+              "from": 0.003,
+              "to": 0.983,
+              "easingFingerprint": [
+                0.159,
+                0.566,
+                0.911
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        },
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 208.5
+            },
+            {
+              "name": "onset1",
+              "y": 1375,
+              "v": 208.3
+            },
+            {
+              "name": "settle1",
+              "y": 1600,
+              "v": 122.6
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1375,
+              "offsetY": 1600,
+              "widthY": 225,
+              "from": 208.3,
+              "to": 122.6,
+              "easingFingerprint": [
+                0.158,
+                0.56,
+                0.965
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:REAL-TIME, BLOCKCHAIN-BACKED CARBON INTELLIGENCE": {
+      "role": null,
+      "mountY": 0,
+      "unmountY": 2700,
+      "channels": {
+        "opacity": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 0
+            },
+            {
+              "name": "onset1",
+              "y": 625,
+              "v": 0.007
+            },
+            {
+              "name": "settle1",
+              "y": 800,
+              "v": 0.986
+            },
+            {
+              "name": "onset2",
+              "y": 1100,
+              "v": 0.997
+            },
+            {
+              "name": "settle2",
+              "y": 1325,
+              "v": 0.007
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 625,
+              "offsetY": 800,
+              "widthY": 175,
+              "from": 0.007,
+              "to": 0.986,
+              "easingFingerprint": [
+                0.231,
+                0.687,
+                0.875
+              ],
+              "slopeRegime": 0.0
+            },
+            {
+              "onsetY": 1100,
+              "offsetY": 1325,
+              "widthY": 225,
+              "from": 0.997,
+              "to": 0.007,
+              "easingFingerprint": [
+                0.186,
+                0.441,
+                0.928
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        },
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 172
+            },
+            {
+              "name": "onset1",
+              "y": 625,
+              "v": 171.6
+            },
+            {
+              "name": "settle1",
+              "y": 800,
+              "v": 122.7
+            },
+            {
+              "name": "onset2",
+              "y": 1100,
+              "v": 121.8
+            },
+            {
+              "name": "settle2",
+              "y": 1325,
+              "v": 40.6
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 625,
+              "offsetY": 800,
+              "widthY": 175,
+              "from": 171.6,
+              "to": 122.7,
+              "easingFingerprint": [
+                0.235,
+                0.689,
+                0.875
+              ],
+              "slopeRegime": 0.0
+            },
+            {
+              "onsetY": 1100,
+              "offsetY": 1325,
+              "widthY": 225,
+              "from": 121.8,
+              "to": 40.6,
+              "easingFingerprint": [
+                0.186,
+                0.442,
+                0.929
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:Our Ecosystem-Level Accounting Solutions translate complex s": {
+      "role": null,
+      "mountY": 0,
+      "unmountY": 2700,
+      "channels": {
+        "opacity": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 0
+            },
+            {
+              "name": "onset1",
+              "y": 625,
+              "v": 0
+            },
+            {
+              "name": "settle1",
+              "y": 825,
+              "v": 0.986
+            },
+            {
+              "name": "onset2",
+              "y": 1100,
+              "v": 0.997
+            },
+            {
+              "name": "settle2",
+              "y": 1325,
+              "v": 0.007
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 625,
+              "offsetY": 825,
+              "widthY": 200,
+              "from": 0,
+              "to": 0.986,
+              "easingFingerprint": [
+                0.174,
+                0.601,
+                0.933
+              ],
+              "slopeRegime": 0.0
+            },
+            {
+              "onsetY": 1100,
+              "offsetY": 1325,
+              "widthY": 225,
+              "from": 0.997,
+              "to": 0.007,
+              "easingFingerprint": [
+                0.186,
+                0.441,
+                0.928
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        },
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 222
+            },
+            {
+              "name": "onset1",
+              "y": 625,
+              "v": 222
+            },
+            {
+              "name": "settle1",
+              "y": 850,
+              "v": 122.5
+            },
+            {
+              "name": "onset2",
+              "y": 1100,
+              "v": 121.8
+            },
+            {
+              "name": "settle2",
+              "y": 1325,
+              "v": 40.6
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 625,
+              "offsetY": 850,
+              "widthY": 225,
+              "from": 222,
+              "to": 122.5,
+              "easingFingerprint": [
+                0.176,
+                0.597,
+                0.973
+              ],
+              "slopeRegime": 0.0
+            },
+            {
+              "onsetY": 1100,
+              "offsetY": 1325,
+              "widthY": 225,
+              "from": 121.8,
+              "to": 40.6,
+              "easingFingerprint": [
+                0.186,
+                0.441,
+                0.929
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "video:CLOUDS_no%20fade.webm": {
+      "role": null,
+      "mountY": 0,
+      "unmountY": 2700,
+      "channels": {
+        "opacity": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": 0
+            },
+            {
+              "name": "onset1",
+              "y": 650,
+              "v": 0.013
+            },
+            {
+              "name": "settle1",
+              "y": 875,
+              "v": 0.68
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 650,
+              "offsetY": 875,
+              "widthY": 225,
+              "from": 0.013,
+              "to": 0.68,
+              "easingFingerprint": [
+                0.214,
+                0.522,
+                0.918
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        },
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 0,
+              "v": -270
+            },
+            {
+              "name": "onset1",
+              "y": 625,
+              "v": -270
+            },
+            {
+              "name": "settle1",
+              "y": 925,
+              "v": -92.3
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 625,
+              "offsetY": 925,
+              "widthY": 300,
+              "from": -270,
+              "to": -92.3,
+              "easingFingerprint": [
+                0.227,
+                0.675,
+                0.957
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:CO₂ EMISSIONS REACH RECORD HIGH IN 2024": {
+      "role": null,
+      "mountY": 750,
+      "unmountY": 1475,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 750,
+              "v": 714.7
+            },
+            {
+              "name": "onset1",
+              "y": 750,
+              "v": 714.7
+            },
+            {
+              "name": "settle1",
+              "y": 875,
+              "v": 750.7
+            },
+            {
+              "name": "onset2",
+              "y": 1300,
+              "v": 751.5
+            },
+            {
+              "name": "settle2",
+              "y": 1400,
+              "v": 768.7
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 750,
+              "offsetY": 875,
+              "widthY": 125,
+              "from": 714.7,
+              "to": 750.7,
+              "easingFingerprint": [
+                -4.664,
+                1.422,
+                1.006
+              ],
+              "slopeRegime": 0.0
+            },
+            {
+              "onsetY": 1300,
+              "offsetY": 1400,
+              "widthY": 100,
+              "from": 751.5,
+              "to": 768.7,
+              "easingFingerprint": [
+                0.291,
+                0.674,
+                0.93
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:GOLD-STANDARD OBSERVATION SYSTEMS": {
+      "role": null,
+      "mountY": 1350,
+      "unmountY": 2700,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 1350,
+              "v": 648.6
+            },
+            {
+              "name": "onset1",
+              "y": 1350,
+              "v": 648.6
+            },
+            {
+              "name": "settle1",
+              "y": 1475,
+              "v": 323.7
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1350,
+              "offsetY": 1475,
+              "widthY": 125,
+              "from": 648.6,
+              "to": 323.7,
+              "easingFingerprint": [
+                0.094,
+                0.491,
+                1.0
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:Sensor towers, flux methods, & satellites track full carbon ": {
+      "role": null,
+      "mountY": 1350,
+      "unmountY": 2700,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 1350,
+              "v": 648.7
+            },
+            {
+              "name": "onset1",
+              "y": 1350,
+              "v": 648.7
+            },
+            {
+              "name": "settle1",
+              "y": 1475,
+              "v": 351.3
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1350,
+              "offsetY": 1475,
+              "widthY": 125,
+              "from": 648.7,
+              "to": 351.3,
+              "easingFingerprint": [
+                0.093,
+                0.491,
+                1.0
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:WORLD-CLASS ATMOSPHERIC MONITORING (AMRV)": {
+      "role": null,
+      "mountY": 1350,
+      "unmountY": 2700,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 1350,
+              "v": 648.9
+            },
+            {
+              "name": "onset1",
+              "y": 1350,
+              "v": 648.9
+            },
+            {
+              "name": "settle1",
+              "y": 1475,
+              "v": 382.1
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1350,
+              "offsetY": 1475,
+              "widthY": 125,
+              "from": 648.9,
+              "to": 382.1,
+              "easingFingerprint": [
+                0.094,
+                0.491,
+                1.0
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:Our system combines ground-truth data with real-time atmosph": {
+      "role": null,
+      "mountY": 1350,
+      "unmountY": 2700,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 1350,
+              "v": 649
+            },
+            {
+              "name": "onset1",
+              "y": 1350,
+              "v": 649
+            },
+            {
+              "name": "settle1",
+              "y": 1475,
+              "v": 401.3
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1350,
+              "offsetY": 1475,
+              "widthY": 125,
+              "from": 649,
+              "to": 401.3,
+              "easingFingerprint": [
+                0.094,
+                0.491,
+                1.0
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:INTEGRATED ALGORITHMIC PROCESSING": {
+      "role": null,
+      "mountY": 1350,
+      "unmountY": 2700,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 1350,
+              "v": 649.1
+            },
+            {
+              "name": "onset1",
+              "y": 1350,
+              "v": 649.1
+            },
+            {
+              "name": "settle1",
+              "y": 1475,
+              "v": 440.5
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1350,
+              "offsetY": 1475,
+              "widthY": 125,
+              "from": 649.1,
+              "to": 440.5,
+              "easingFingerprint": [
+                0.093,
+                0.491,
+                1.0
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:High-frequency data is analyzed at every stage—ensuring accu": {
+      "role": null,
+      "mountY": 1350,
+      "unmountY": 2700,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 1350,
+              "v": 649.2
+            },
+            {
+              "name": "onset1",
+              "y": 1350,
+              "v": 649.2
+            },
+            {
+              "name": "settle1",
+              "y": 1475,
+              "v": 459.7
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1350,
+              "offsetY": 1475,
+              "widthY": 125,
+              "from": 649.2,
+              "to": 459.7,
+              "easingFingerprint": [
+                0.093,
+                0.491,
+                1.0
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:BLOCKCHAIN-SECURED TRACEABILITY": {
+      "role": null,
+      "mountY": 1350,
+      "unmountY": 2700,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 1350,
+              "v": 649.4
+            },
+            {
+              "name": "onset1",
+              "y": 1350,
+              "v": 649.4
+            },
+            {
+              "name": "settle1",
+              "y": 1475,
+              "v": 498.9
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1350,
+              "offsetY": 1475,
+              "widthY": 125,
+              "from": 649.4,
+              "to": 498.9,
+              "easingFingerprint": [
+                0.094,
+                0.491,
+                1.0
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:Every metric is verifiable, audit-ready, and tamper-proof—so": {
+      "role": null,
+      "mountY": 1350,
+      "unmountY": 2700,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 1350,
+              "v": 649.5
+            },
+            {
+              "name": "onset1",
+              "y": 1350,
+              "v": 649.5
+            },
+            {
+              "name": "settle1",
+              "y": 1475,
+              "v": 526.5
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1350,
+              "offsetY": 1475,
+              "widthY": 125,
+              "from": 649.5,
+              "to": 526.5,
+              "easingFingerprint": [
+                0.093,
+                0.491,
+                1.0
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:BUILT FOR SCALE AND COMPLEXITY": {
+      "role": null,
+      "mountY": 1350,
+      "unmountY": 2700,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 1350,
+              "v": 649.6
+            },
+            {
+              "name": "onset1",
+              "y": 1350,
+              "v": 649.6
+            },
+            {
+              "name": "settle1",
+              "y": 1475,
+              "v": 558.7
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1350,
+              "offsetY": 1475,
+              "widthY": 125,
+              "from": 649.6,
+              "to": 558.7,
+              "easingFingerprint": [
+                0.094,
+                0.491,
+                1.0
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:From a single farm to global operations, Alethia adapts to y": {
+      "role": null,
+      "mountY": 1350,
+      "unmountY": 2700,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 1350,
+              "v": 649.7
+            },
+            {
+              "name": "onset1",
+              "y": 1350,
+              "v": 649.7
+            },
+            {
+              "name": "settle1",
+              "y": 1475,
+              "v": 571.5
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1350,
+              "offsetY": 1475,
+              "widthY": 125,
+              "from": 649.7,
+              "to": 571.5,
+              "easingFingerprint": [
+                0.095,
+                0.491,
+                1.0
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:01.": {
+      "role": null,
+      "mountY": 1375,
+      "unmountY": 2700,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 1375,
+              "v": 618.2
+            },
+            {
+              "name": "onset1",
+              "y": 1375,
+              "v": 618.2
+            },
+            {
+              "name": "settle1",
+              "y": 1475,
+              "v": 323.7
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1375,
+              "offsetY": 1475,
+              "widthY": 100,
+              "from": 618.2,
+              "to": 323.7,
+              "easingFingerprint": [
+                0.438,
+                0.898,
+                1.0
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:02.": {
+      "role": null,
+      "mountY": 1375,
+      "unmountY": 2700,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 1375,
+              "v": 623.9
+            },
+            {
+              "name": "onset1",
+              "y": 1375,
+              "v": 623.9
+            },
+            {
+              "name": "settle1",
+              "y": 1475,
+              "v": 382.1
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1375,
+              "offsetY": 1475,
+              "widthY": 100,
+              "from": 623.9,
+              "to": 382.1,
+              "easingFingerprint": [
+                0.438,
+                0.899,
+                1.0
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:03.": {
+      "role": null,
+      "mountY": 1375,
+      "unmountY": 2700,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 1375,
+              "v": 629.6
+            },
+            {
+              "name": "onset1",
+              "y": 1375,
+              "v": 629.6
+            },
+            {
+              "name": "settle1",
+              "y": 1475,
+              "v": 440.5
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1375,
+              "offsetY": 1475,
+              "widthY": 100,
+              "from": 629.6,
+              "to": 440.5,
+              "easingFingerprint": [
+                0.438,
+                0.898,
+                1.0
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:04.": {
+      "role": null,
+      "mountY": 1375,
+      "unmountY": 2700,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 1375,
+              "v": 635.3
+            },
+            {
+              "name": "onset1",
+              "y": 1375,
+              "v": 635.3
+            },
+            {
+              "name": "settle1",
+              "y": 1475,
+              "v": 498.9
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1375,
+              "offsetY": 1475,
+              "widthY": 100,
+              "from": 635.3,
+              "to": 498.9,
+              "easingFingerprint": [
+                0.438,
+                0.899,
+                1.0
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "p:05.": {
+      "role": null,
+      "mountY": 1375,
+      "unmountY": 2700,
+      "channels": {
+        "yViewport": {
+          "pivots": [
+            {
+              "name": "mount",
+              "y": 1375,
+              "v": 641.1
+            },
+            {
+              "name": "onset1",
+              "y": 1375,
+              "v": 641.1
+            },
+            {
+              "name": "settle1",
+              "y": 1475,
+              "v": 558.7
+            }
+          ],
+          "segments": [
+            {
+              "onsetY": 1375,
+              "offsetY": 1475,
+              "widthY": 100,
+              "from": 641.1,
+              "to": 558.7,
+              "easingFingerprint": [
+                0.438,
+                0.898,
+                1.0
+              ],
+              "slopeRegime": 0.0
+            }
+          ]
+        }
+      }
+    }
+  }
+}

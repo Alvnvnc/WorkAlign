@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EXPERT-PAIR-01 — Penilaian A/B</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #121212; color: #e8e8e8; font: 15px/1.5 system-ui, sans-serif; padding: 24px 24px 130px; }
+  header { max-width: 1440px; margin: 0 auto 28px; }
+  h1 { font-size: 22px; margin-bottom: 8px; }
+  header p { color: #aaa; max-width: 80ch; }
+  .pair { max-width: 1440px; margin: 0 auto 48px; border-top: 1px solid #3a3a3a; padding-top: 18px; }
+  .pair-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+  h2 { font-size: 17px; }
+  .status { color: #888; font-size: 13px; }
+  .images { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  figure { background: #1d1d1d; border: 1px solid #333; }
+  figcaption { padding: 9px 12px; font-weight: 700; }
+  figure img { display: block; width: 100%; height: auto; cursor: zoom-in; }
+  .questions { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+  .q { border: 1px solid #333; padding: 13px; }
+  .q p { margin-bottom: 9px; }
+  button { background: #242424; border: 1px solid #444; color: #ddd; font: inherit; padding: 7px 14px; cursor: pointer; }
+  button:hover { border-color: #777; }
+  button.active { background: #e8e8e8; color: #111; border-color: #e8e8e8; }
+  footer { position: fixed; z-index: 5; left: 0; right: 0; bottom: 0; display: flex; gap: 16px; align-items: center; padding: 13px 24px; border-top: 1px solid #333; background: rgba(18,18,18,.96); }
+  textarea { flex: 1; min-height: 55px; resize: none; background: #080808; color: #b9e8b9; border: 1px solid #333; padding: 8px; font: 12px/1.35 monospace; }
+  #modal { display: none; position: fixed; z-index: 10; inset: 0; padding: 20px; background: rgba(0,0,0,.94); overflow: auto; cursor: zoom-out; }
+  #modal.open { display: block; }
+  #modal img { display: block; width: min(1440px, 100%); height: auto; margin: 0 auto; }
+  @media (max-width: 850px) {
+    body { padding: 16px 16px 150px; }
+    .images, .questions { grid-template-columns: 1fr; }
+    footer { align-items: stretch; flex-direction: column; padding: 10px 16px; }
+    textarea { width: 100%; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Penilaian pasangan A/B</h1>
+  <p>Dua pertanyaan per pasangan. Primer: mana yang lebih authored dan lebih sedikit terasa “generic AI”? Sekunder: mana yang lebih layak dikirim? Pilih naluriah; SETARA boleh. Mapping pernah bocor, jadi ini penilaian berpasangan non-buta, bukan eksperimen buta.</p>
+</header>
+
+<section class="pair" data-pair="P1">
+  <div class="pair-head"><h2>Pair 1</h2><span class="status">belum lengkap</span></div>
+  <div class="images">
+    <figure><figcaption>A</figcaption><img src="../B5-redesign/vet/rep1.png" alt="Pair 1 versi A"></figure>
+    <figure><figcaption>B</figcaption><img src="../../JUDGE-02/buta/L16.png" alt="Pair 1 versi B"></figure>
+  </div>
+  <div class="questions">
+    <div class="q"><p>Lebih authored / lebih sedikit generic AI</p><div data-q="authored"><button>A</button><button>B</button><button>SETARA</button></div></div>
+    <div class="q"><p>Lebih layak dikirim</p><div data-q="kirim"><button>A</button><button>B</button><button>SETARA</button></div></div>
+  </div>
+</section>
+
+<section class="pair" data-pair="P2">
+  <div class="pair-head"><h2>Pair 2</h2><span class="status">belum lengkap</span></div>
+  <div class="images">
+    <figure><figcaption>A</figcaption><img src="../../JUDGE-02/buta/L18.png" alt="Pair 2 versi A"></figure>
+    <figure><figcaption>B</figcaption><img src="../X1-redesign/vet/rep1.png" alt="Pair 2 versi B"></figure>
+  </div>
+  <div class="questions">
+    <div class="q"><p>Lebih authored / lebih sedikit generic AI</p><div data-q="authored"><button>A</button><button>B</button><button>SETARA</button></div></div>
+    <div class="q"><p>Lebih layak dikirim</p><div data-q="kirim"><button>A</button><button>B</button><button>SETARA</button></div></div>
+  </div>
+</section>
+
+<footer><span id="progress">0/4</span><button id="copy" type="button">Salin hasil</button><textarea id="result" readonly placeholder="hasil muncul setelah memilih"></textarea></footer>
+<div id="modal" aria-hidden="true"><img alt="Tampilan ukuran penuh"></div>
+<script>
+  const choices = {};
+  document.body.addEventListener('click', (event) => {
+    const button = event.target.closest('button');
+    if (button) {
+      if (button.id === 'copy') {
+        const result = document.getElementById('result');
+        result.select();
+        document.execCommand('copy');
+        return;
+      }
+      const pair = button.closest('.pair').dataset.pair;
+      const question = button.parentElement.dataset.q;
+      choices[`${pair}_${question}`] = button.textContent;
+      button.parentElement.querySelectorAll('button').forEach((item) => item.classList.toggle('active', item === button));
+      const section = button.closest('.pair');
+      const complete = [...section.querySelectorAll('[data-q]')].every((q) => choices[`${pair}_${q.dataset.q}`]);
+      section.querySelector('.status').textContent = complete ? 'lengkap' : 'belum lengkap';
+      refresh();
+      return;
+    }
+    const image = event.target.closest('figure img');
+    if (image) {
+      const modal = document.getElementById('modal');
+      modal.querySelector('img').src = image.src;
+      modal.classList.add('open');
+    }
+  });
+  document.getElementById('modal').onclick = (event) => {
+    event.currentTarget.classList.remove('open');
+    event.currentTarget.querySelector('img').removeAttribute('src');
+  };
+  function refresh() {
+    const keys = ['P1_authored','P1_kirim','P2_authored','P2_kirim'];
+    const n = keys.filter((key) => choices[key]).length;
+    document.getElementById('progress').textContent = `${n}/4`;
+    document.getElementById('result').value = keys.filter((key) => choices[key]).map((key) => `${key}=${choices[key]}`).join('\n');
+  }
+</script>
+</body>
+</html>

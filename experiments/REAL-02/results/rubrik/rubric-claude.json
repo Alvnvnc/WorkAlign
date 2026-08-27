@@ -1,0 +1,16 @@
+{
+  "X": {
+    "komposisi": 5,
+    "tipografi": 5,
+    "koreografi": 4,
+    "placeholder": 4,
+    "catatan": "Tata letak keempat scene mendarat di posisi yang sama dengan reference: hero (headline 3 baris, tombol, dua gugus label HUD, copy bawah + scroll cue), scene statement, scene 'Scientific Credibility' lengkap dengan accordion 01-05 di kanan dan glass card 'Accumulated carbon balance' di kiri, serta transisi pinned di y2700 (pill OUR SOLUTIONS y~128, headline 2 baris, kartu mulai y~272) yang praktis sejajar dengan reference. Tipografi identik: skala/leading headline, rag baris sama persis, mono uppercase ber-tracking untuk micro-label, numerasi 01-05, pill hijau. Koreografi terasa se-fase: di tiap scrollY konten sudah dalam keadaan settled seperti reference, dan pada y2700 section keluar masih terlihat sebagai ghost 'Scientific Credibility' + garis divider di bawah scrim, persis pola pinning reference. Placeholder memakai bahasa blob ambient; susunan massa di hero meniru sebaran empat batu reference dan kartu solusi memakai kontras gelap/terang yang benar, tapi tekstur dither 'gelembung sabun' di hero dan patch tanah ber-rona dusty pink di y0900 sedikit meleset dari rona tanah/lumut reference; bidang di y1500 rata sebagai elips besar tanpa layering kedalaman. RMSE terhadap ref: .157/.225/.219/.105."
+  },
+  "Y": {
+    "komposisi": 2,
+    "tipografi": 3,
+    "koreografi": 2,
+    "placeholder": 3,
+    "catatan": "Struktur per scene banyak yang hilang atau bergeser. Di y1500 daftar accordion 01-05 nyaris tidak terender (hanya sisa hantu 'GOLD-STANDARD OBSERVATION SYSTEMS'), sehingga separuh kanan kosong dan keseimbangan dua kolom reference runtuh; glass card ikut mengecil dan naik ke kiri. Di y2700 seluruh blok bergeser ~85-90px ke bawah (pill di y~211 vs y~128) dan measure teks lebih lebar sehingga rag berubah jadi 'Validating What the Ecosystem / Does Naturally' - ritme dua baris reference hilang; kartu baru mulai y~355. Sistem tipografinya sendiri masih benar (keluarga, mono uppercase, pill, skala hero mirip walau sedikit lebih besar dan leading lebih rapat), tapi hierarki melemah karena banyak teks tampil pada opacity rendah. Koreografi paling jauh: pada scrollY yang sama paragraf y0900 masih setengah larut (baris memudar progresif hingga ~25%), accordion y1500 belum/sudah hilang, dan section pinned di y2700 sudah pudar total padahal reference masih menahannya - fase transisi konsisten meleset, bukan sekadar easing berbeda. Placeholder memakai bahasa ambient yang sama dan rona hero cukup tenang, tapi satu elips raksasa mendominasi tengah-kanan sehingga distribusi massa dan whitespace hero berubah, bidang di y0900/y1500 rata tanpa layering, ada elemen pill putih nyasar di kanan y1500, dan keseluruhan halaman condong terlalu terang (meanL y2700 0.82 vs ref 0.66). RMSE terhadap ref: .175/.180/.225/.373."
+  }
+}

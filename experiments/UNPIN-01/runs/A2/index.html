@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah untuk Perkebunan Rakyat</title>
+<style>
+:root{
+  --ink:#0A130E;
+  --cream:#F2EEE4;
+  --dim:#B9C4AE;
+  --lime:#A8D14A;
+  --clay:#C8763A;
+  --plate:#132218;
+  --plate-2:#1A2B1F;
+  --line:rgba(168,209,74,.24);
+  --line-soft:rgba(242,238,228,.16);
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%}
+
+body{
+  background:var(--ink);
+  color:var(--cream);
+  font-family:'Adwaita Sans',sans-serif;
+  font-size:17px;
+  line-height:1.6;
+  letter-spacing:0;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ---------- frame ---------- */
+
+[data-el="section"]{
+  position:relative;
+  min-height:100vh;
+  display:grid;
+  align-content:center;
+  padding-inline:78px;
+  overflow:hidden;
+  isolation:isolate;
+}
+
+.backdrop{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  z-index:0;
+  pointer-events:none;
+}
+
+[data-el="container"]{
+  position:relative;
+  z-index:1;
+  width:100%;
+  max-width:1284px;
+  margin-inline:auto;
+  min-height:calc(100vh - 72px);
+  display:grid;
+  grid-template-rows:auto minmax(0,1fr) auto;
+  gap:42px;
+}
+
+/* ---------- rail ---------- */
+
+.rail{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  flex-wrap:wrap;
+  padding-block-end:18px;
+  border-bottom:1px solid var(--line);
+}
+
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{width:24px;height:24px;flex:none;display:block}
+.brand-name{
+  font-size:13px;
+  letter-spacing:.08em;
+  line-height:1.2;
+  text-transform:uppercase;
+  font-weight:600;
+}
+.brand-sub{
+  font-size:11px;
+  letter-spacing:.12em;
+  line-height:1.2;
+  text-transform:uppercase;
+  color:var(--dim);
+  max-width:210px;
+}
+
+.caps{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.cap{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:6px 12px;
+  border:1px solid var(--line);
+  border-radius:999px;
+  background:var(--plate);
+  font-size:11px;
+  line-height:1.2;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--dim);
+}
+.dot{width:6px;height:6px;border-radius:999px;background:var(--lime);flex:none}
+.dot.clay{background:var(--clay)}
+.dot.cream{background:var(--cream)}
+
+/* ---------- main split ---------- */
+
+.main{
+  display:grid;
+  grid-template-columns:minmax(0,690px) minmax(0,1fr);
+  gap:54px;
+  align-items:stretch;
+}
+
+.lede{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:flex-start;
+  gap:24px;
+  min-width:0;
+}
+
+[data-el="eyebrow"]{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:6px 12px;
+  border:1px solid var(--line);
+  border-radius:999px;
+  background:var(--plate);
+  color:var(--lime);
+  font-size:13px;
+  line-height:1.2;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  font-weight:500;
+}
+
+[data-el="heading"]{
+  font-family:'C059',serif;
+  font-weight:400;
+  font-size:52px;
+  line-height:1.08;
+  letter-spacing:-.035em;
+  max-width:760px;
+  color:var(--cream);
+}
+[data-el="heading"] em{font-style:normal;color:var(--lime)}
+
+[data-el="description"]{
+  font-size:17px;
+  line-height:1.6;
+  letter-spacing:0;
+  max-width:420px;
+  color:var(--dim);
+}
+
+[data-el="button-group"]{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+[data-el="primary-cta"],
+[data-el="secondary-cta"]{
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  padding:12px 24px;
+  border-radius:999px;
+  font-family:'Adwaita Sans',sans-serif;
+  font-size:17px;
+  line-height:1.4;
+  letter-spacing:0;
+  font-weight:500;
+  text-decoration:none;
+}
+[data-el="primary-cta"]{background:var(--lime);color:#0A130E;border:1px solid var(--lime)}
+[data-el="secondary-cta"]{background:transparent;color:var(--cream);border:1px solid var(--line-soft)}
+[data-el="primary-cta"] svg,[data-el="secondary-cta"] svg{width:12px;height:12px;flex:none;display:block}
+
+.assure{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:6px 12px;
+  border-radius:5px;
+  background:var(--plate);
+  border:1px solid var(--line-soft);
+  font-size:11px;
+  line-height:1.3;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--dim);
+  max-width:390px;
+}
+
+/* ---------- panel ---------- */
+
+.panel{
+  background:var(--plate);
+  border:1px solid var(--line);
+  border-radius:5px;
+  padding:24px;
+  display:grid;
+  grid-template-rows:auto minmax(0,1fr) auto auto;
+  gap:18px;
+  min-width:0;
+}
+
+.panel-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+  padding-block-end:12px;
+  border-bottom:1px solid var(--line-soft);
+}
+.panel-title{
+  font-size:11px;
+  line-height:1.2;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--dim);
+  max-width:270px;
+}
+.stamp{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:6px 12px;
+  border-radius:999px;
+  background:var(--plate-2);
+  font-size:10px;
+  line-height:1.2;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--lime);
+}
+
+.strata{
+  display:grid;
+  grid-template-rows:repeat(5,minmax(0,1fr));
+  gap:6px;
+  min-height:0;
+}
+.stratum{
+  display:grid;
+  grid-template-columns:54px minmax(0,1fr) 54px;
+  align-items:center;
+  gap:12px;
+  min-width:0;
+}
+.depth{
+  font-size:10px;
+  line-height:1.2;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--dim);
+}
+.track{
+  height:100%;
+  border-radius:5px;
+  background:rgba(242,238,228,.05);
+  border:1px solid var(--line-soft);
+  overflow:hidden;
+  min-width:0;
+}
+.bar{
+  height:100%;
+  border-radius:5px;
+  background-image:repeating-linear-gradient(
+    118deg,
+    rgba(10,19,14,.34) 0 6px,
+    rgba(10,19,14,0) 6px 12px
+  );
+}
+.b1{background-color:#A8D14A}
+.b2{background-color:#89B33F}
+.b3{background-color:#688C36}
+.b4{background-color:#C8763A}
+.b5{background-color:#8A5730}
+.val{
+  font-size:11px;
+  line-height:1.2;
+  letter-spacing:.12em;
+  color:var(--cream);
+  text-align:right;
+  font-weight:600;
+}
+
+.rule{height:1px;background:var(--line-soft)}
+
+.panel-foot{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.total{display:flex;align-items:baseline;gap:6px}
+.total b{
+  font-size:26px;
+  line-height:1.1;
+  letter-spacing:-.015em;
+  font-weight:600;
+}
+.total span{
+  font-size:10px;
+  line-height:1.2;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--lime);
+}
+.foot-note{
+  font-size:11px;
+  line-height:1.5;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--dim);
+  max-width:186px;
+  text-align:right;
+}
+
+/* ---------- metadata ---------- */
+
+[data-el="metadata"]{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr)) auto;
+  align-items:center;
+  background:var(--plate);
+  border:1px solid var(--line);
+  border-radius:5px;
+  padding:24px;
+}
+.stat{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  padding-inline:24px;
+  border-left:1px solid var(--line-soft);
+  min-width:0;
+}
+.stat:first-child{border-left:0;padding-inline-start:0}
+.stat-k{
+  font-size:11px;
+  line-height:1.2;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--dim);
+}
+.stat-v{
+  font-size:26px;
+  line-height:1;
+  letter-spacing:-.015em;
+  font-weight:600;
+  color:var(--cream);
+}
+.stat-u{
+  font-size:10px;
+  line-height:1.2;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--lime);
+}
+.seal{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding-inline-start:24px;
+  border-left:1px solid var(--line-soft);
+}
+.seal svg{width:24px;height:24px;flex:none;display:block}
+.seal p{
+  font-size:11px;
+  line-height:1.5;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--dim);
+  max-width:168px;
+}
+
+/* ---------- narrow fallback ---------- */
+
+@media (max-width:1140px){
+  [data-el="section"]{padding-inline:24px}
+  .main{grid-template-columns:minmax(0,1fr);gap:42px}
+  [data-el="metadata"]{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+  .stat,.seal{border-left:0;padding-inline:0}
+  .strata{grid-template-rows:repeat(5,54px)}
+}
+</style>
+</head>
+<body>
+
+<section data-el="section">
+
+  <svg class="backdrop" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="rb-base" x1="0" y1="0" x2="0.4" y2="1">
+        <stop offset="0" stop-color="#0D1B13"/>
+        <stop offset="0.55" stop-color="#0A1610"/>
+        <stop offset="1" stop-color="#070F0B"/>
+      </linearGradient>
+
+      <pattern id="rb-canopy" width="42" height="42" patternUnits="userSpaceOnUse">
+        <circle cx="21" cy="21" r="3.4" fill="#A8D14A" opacity="0.22"/>
+        <circle cx="0"  cy="0"  r="1.7" fill="#F2EEE4" opacity="0.13"/>
+        <circle cx="42" cy="0"  r="1.7" fill="#F2EEE4" opacity="0.13"/>
+      </pattern>
+
+      <pattern id="rb-silt" width="24" height="24" patternUnits="userSpaceOnUse">
+        <circle cx="12" cy="12" r="2.7" fill="#F2EEE4" opacity="0.16"/>
+        <circle cx="0"  cy="18" r="1.3" fill="#A8D14A" opacity="0.20"/>
+      </pattern>
+
+      <pattern id="rb-grit" width="18" height="18" patternUnits="userSpaceOnUse">
+        <circle cx="4"  cy="5"  r="1.5" fill="#C8763A" opacity="0.38"/>
+        <circle cx="13" cy="12" r="2.0" fill="#A8D14A" opacity="0.24"/>
+      </pattern>
+
+      <pattern id="rb-ticks" width="48" height="24" patternUnits="userSpaceOnUse">
+        <path d="M0.5,24 L0.5,13" stroke="#A8D14A" stroke-opacity="0.42" stroke-width="1"/>
+        <path d="M24.5,24 L24.5,19" stroke="#F2EEE4" stroke-opacity="0.24" stroke-width="1"/>
+      </pattern>
+
+      <clipPath id="rb-c1"><path d="M0,0 L1440,0 L1440,120 L0,200 Z"/></clipPath>
+      <clipPath id="rb-c2"><path d="M0,200 L1440,120 L1440,340 L0,430 Z"/></clipPath>
+      <clipPath id="rb-c3"><path d="M0,430 L1440,340 L1440,540 L0,640 Z"/></clipPath>
+      <clipPath id="rb-c4"><path d="M0,640 L1440,540 L1440,720 L0,800 Z"/></clipPath>
+      <clipPath id="rb-c5"><path d="M0,800 L1440,720 L1440,900 L0,900 Z"/></clipPath>
+    </defs>
+
+    <rect width="1440" height="900" fill="url(#rb-base)"/>
+
+    <!-- lapisan / strata besar -->
+    <path d="M0,0 L1440,0 L1440,120 L0,200 Z"        fill="#0F2016"/>
+    <path d="M0,200 L1440,120 L1440,340 L0,430 Z"    fill="#16291B"/>
+    <path d="M0,430 L1440,340 L1440,540 L0,640 Z"    fill="#1C3520"/>
+    <path d="M0,640 L1440,540 L1440,720 L0,800 Z"    fill="#27381B"/>
+    <path d="M0,800 L1440,720 L1440,900 L0,900 Z"    fill="#141C11"/>
+
+    <!-- tajuk: lingkaran besar tumpang tindih -->
+    <g clip-path="url(#rb-c1)">
+      <circle cx="1010" cy="34"  r="128" fill="#A8D14A" opacity="0.07"/>
+      <circle cx="1010" cy="34"  r="128" fill="none" stroke="#A8D14A" stroke-opacity="0.26" stroke-width="1.5"/>
+      <circle cx="1178" cy="-14" r="96"  fill="#A8D14A" opacity="0.05"/>
+      <circle cx="1178" cy="-14" r="96"  fill="none" stroke="#A8D14A" stroke-opacity="0.22" stroke-width="1.5"/>
+      <circle cx="1320" cy="60"  r="140" fill="none" stroke="#F2EEE4" stroke-opacity="0.14" stroke-width="1.5"/>
+      <circle cx="150"  cy="-30" r="150" fill="none" stroke="#A8D14A" stroke-opacity="0.18" stroke-width="1.5"/>
+    </g>
+
+    <!-- butiran per lapisan -->
+    <g clip-path="url(#rb-c1)"><rect width="1440" height="900" fill="url(#rb-canopy)" opacity="0.7"/></g>
+    <g clip-path="url(#rb-c2)"><rect width="1440" height="900" fill="url(#rb-canopy)"/></g>
+    <g clip-path="url(#rb-c3)"><rect width="1440" height="900" fill="url(#rb-silt)"/></g>
+    <g clip-path="url(#rb-c4)"><rect width="1440" height="900" fill="url(#rb-grit)"/></g>
+    <g clip-path="url(#rb-c5)"><rect width="1440" height="900" fill="url(#rb-grit)" opacity="0.6"/></g>
+
+    <!-- batas antar lapisan -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M0,200 L1440,120" stroke="#A8D14A" stroke-opacity="0.40" stroke-width="1.5"/>
+      <path d="M0,430 L1440,340" stroke="#A8D14A" stroke-opacity="0.34" stroke-width="1.5" stroke-dasharray="12 6"/>
+      <path d="M0,640 L1440,540" stroke="#C8763A" stroke-opacity="0.46" stroke-width="1.5"/>
+      <path d="M0,800 L1440,720" stroke="#C8763A" stroke-opacity="0.34" stroke-width="1.5" stroke-dasharray="6 6"/>
+    </g>
+
+    <!-- jaringan akar -->
+    <g fill="none" stroke="#A8D14A" stroke-opacity="0.30" stroke-width="1.5" stroke-linecap="round">
+      <path d="M1150,120 C1150,182 1096,206 1050,248 C1004,290 992,338 998,392"/>
+      <path d="M1150,132 C1214,170 1268,188 1316,236"/>
+      <path d="M1050,248 C1092,268 1120,300 1132,340"/>
+      <path d="M998,392 C956,404 926,428 908,462"/>
+      <path d="M872,120 C880,178 918,208 962,232"/>
+      <path d="M60,640 C74,700 118,724 168,742 C216,760 244,792 252,832"/>
+      <path d="M168,742 C142,772 132,806 136,846"/>
+      <path d="M60,646 C30,690 20,730 24,776"/>
+    </g>
+
+    <!-- petak contoh: unit kecil berulang -->
+    <g stroke="#A8D14A" stroke-opacity="0.44" stroke-width="1">
+      <rect x="540" y="424" width="24" height="24" rx="5" fill="#A8D14A" fill-opacity="0.22"/>
+      <rect x="576" y="424" width="24" height="24" rx="5" fill="#A8D14A" fill-opacity="0.08"/>
+      <rect x="612" y="424" width="24" height="24" rx="5" fill="#A8D14A" fill-opacity="0.16"/>
+      <rect x="648" y="424" width="24" height="24" rx="5" fill="#A8D14A" fill-opacity="0.04"/>
+      <rect x="540" y="460" width="24" height="24" rx="5" fill="#A8D14A" fill-opacity="0.10"/>
+      <rect x="576" y="460" width="24" height="24" rx="5" fill="#C8763A" fill-opacity="0.26"/>
+      <rect x="612" y="460" width="24" height="24" rx="5" fill="#A8D14A" fill-opacity="0.20"/>
+      <rect x="648" y="460" width="24" height="24" rx="5" fill="#A8D14A" fill-opacity="0.12"/>
+      <rect x="540" y="496" width="24" height="24" rx="5" fill="#A8D14A" fill-opacity="0.06"/>
+      <rect x="576" y="496" width="24" height="24" rx="5" fill="#A8D14A" fill-opacity="0.18"/>
+      <rect x="612" y="496" width="24" height="24" rx="5" fill="#C8763A" fill-opacity="0.18"/>
+      <rect x="648" y="496" width="24" height="24" rx="5" fill="#A8D14A" fill-opacity="0.10"/>
+    </g>
+    <g fill="none" stroke="#A8D14A" stroke-opacity="0.60" stroke-width="1.5">
+      <circle cx="588" cy="472" r="15"/>
+      <path d="M588,448 L588,458 M588,486 L588,496 M564,472 L574,472 M602,472 L612,472"/>
+    </g>
+
+    <!-- mistar antara isi utama dan pita metrik -->
+    <rect x="0" y="714" width="1440" height="24" fill="url(#rb-ticks)"/>
+    <path d="M0,738.5 L1440,738.5" stroke="#A8D14A" stroke-opacity="0.24" stroke-width="1"/>
+
+    <!-- inti tanah kecil di tepi -->
+    <g stroke="#F2EEE4" stroke-opacity="0.22" stroke-width="1" fill="none">
+      <rect x="18" y="248" width="30" height="132" rx="5"/>
+      <path d="M18,284 H48 M18,320 H48 M18,352 H48"/>
+      <rect x="1392" y="426" width="30" height="132" rx="5"/>
+      <path d="M1392,462 H1422 M1392,498 H1422 M1392,530 H1422"/>
+    </g>
+  </svg>
+
+  <div data-el="container">
+
+    <div class="rail">
+      <div class="brand">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M12 2.4 C6.6 5.1 4.2 9.3 5.4 14.4 C6.3 18.3 8.9 20.7 12 21.6 C15.1 20.7 17.7 18.3 18.6 14.4 C19.8 9.3 17.4 5.1 12 2.4 Z" fill="none" stroke="#A8D14A" stroke-width="1.4"/>
+          <path d="M12 21.6 L12 7.2" stroke="#A8D14A" stroke-width="1.4"/>
+          <path d="M12 12 L16.2 8.4 M12 15.6 L7.8 12" stroke="#A8D14A" stroke-width="1.4"/>
+          <circle cx="12" cy="7.2" r="1.6" fill="#C8763A"/>
+        </svg>
+        <div>
+          <div class="brand-name">Rimbun</div>
+          <div class="brand-sub">Pemantauan karbon tanah</div>
+        </div>
+      </div>
+
+      <div class="caps">
+        <span class="cap"><span class="dot"></span>SOC · 0–100 cm</span>
+        <span class="cap"><span class="dot cream"></span>ISO 14064-2</span>
+        <span class="cap"><span class="dot clay"></span>6 provinsi</span>
+      </div>
+    </div>
+
+    <div class="main">
+
+      <div class="lede">
+        <span data-el="eyebrow"><span class="dot"></span>MRV karbon tanah · sejak 2019</span>
+
+        <h1 data-el="heading">Karbon di bawah kebun rakyat, terukur sampai <em>kedalaman satu meter</em>.</h1>
+
+        <p data-el="description">Rimbun menyatukan sampel inti tanah, sensor lengas, dan citra multispektral menjadi satu angka stok karbon yang bisa diaudit — untuk 1.240 kebun di enam provinsi.</p>
+
+        <div data-el="button-group">
+          <a data-el="primary-cta" href="#demo">
+            Minta demo lapangan
+            <svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M1 6h9M6.5 2l4 4-4 4" fill="none" stroke="#0A130E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a data-el="secondary-cta" href="#metodologi">
+            Baca metodologi
+            <svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 2h6.5v8H2z M3.6 4.4h3.3 M3.6 6.4h3.3" fill="none" stroke="#F2EEE4" stroke-width="1.1" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+
+        <span class="assure"><span class="dot"></span>Gratis untuk koperasi tani terdaftar</span>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <span class="panel-title">Profil karbon · blok 07 · Jambi</span>
+          <span class="stamp"><span class="dot"></span>Q2 2026</span>
+        </div>
+
+        <div class="strata">
+          <div class="stratum">
+            <span class="depth">0–15 cm</span>
+            <span class="track"><span class="bar b1" style="width:92%"></span></span>
+            <span class="val">12,4</span>
+          </div>
+          <div class="stratum">
+            <span class="depth">15–30 cm</span>
+            <span class="track"><span class="bar b2" style="width:78%"></span></span>
+            <span class="val">10,1</span>
+          </div>
+          <div class="stratum">
+            <span class="depth">30–60 cm</span>
+            <span class="track"><span class="bar b3" style="width:62%"></span></span>
+            <span class="val">8,6</span>
+          </div>
+          <div class="stratum">
+            <span class="depth">60–100 cm</span>
+            <span class="track"><span class="bar b4" style="width:46%"></span></span>
+            <span class="val">6,3</span>
+          </div>
+          <div class="stratum">
+            <span class="depth">100+ cm</span>
+            <span class="track"><span class="bar b5" style="width:32%"></span></span>
+            <span class="val">4,4</span>
+          </div>
+        </div>
+
+        <div class="rule"></div>
+
+        <div class="panel-foot">
+          <span class="total"><b>41,8</b><span>tC / ha</span></span>
+          <span class="foot-note">Rata-rata 1.240 kebun · galat ±0,9</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div data-el="metadata">
+      <div class="stat">
+        <span class="stat-k">Kebun terpantau</span>
+        <span class="stat-v">1.240</span>
+        <span class="stat-u">unit usaha rakyat</span>
+      </div>
+      <div class="stat">
+        <span class="stat-k">Luas terpetakan</span>
+        <span class="stat-v">18.400</span>
+        <span class="stat-u">hektare</span>
+      </div>
+      <div class="stat">
+        <span class="stat-k">Galat pengukuran</span>
+        <span class="stat-v">±0,9</span>
+        <span class="stat-u">tC per hektare</span>
+      </div>
+      <div class="stat">
+        <span class="stat-k">Siklus audit</span>
+        <span class="stat-v">6</span>
+        <span class="stat-u">bulan</span>
+      </div>
+      <div class="seal">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="10.2" fill="none" stroke="#A8D14A" stroke-width="1.3"/>
+          <circle cx="12" cy="12" r="6.6" fill="none" stroke="#A8D14A" stroke-opacity="0.4" stroke-width="1"/>
+          <path d="M8 12.2 L11 15 L16.2 8.8" fill="none" stroke="#A8D14A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <p>Diverifikasi pihak ketiga menurut ISO 14064-2</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

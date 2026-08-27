@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "27.2px",
+      "color": "rgb(20, 32, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(20, 32, 26)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · MRV LAPANGAN Karbon tanah kebun rakyat, terukur petak demi petak. Rimbun menggabungkan inti ta"
+  },
+  "container": {
+    "box": {
+      "x": 132,
+      "y": 36,
+      "width": 1176,
+      "height": 828
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "27.2px",
+      "color": "rgb(20, 32, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(20, 32, 26)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · MRV LAPANGAN Karbon tanah kebun rakyat, terukur petak demi petak. Rimbun menggabungkan inti ta"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 132,
+      "y": 144,
+      "width": 420,
+      "height": 17
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "16.9px",
+      "color": "rgb(47, 107, 69)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(47, 107, 69)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · MRV LAPANGAN"
+  },
+  "heading": {
+    "box": {
+      "x": 132,
+      "y": 179,
+      "width": 528,
+      "height": 165
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "400",
+      "lineHeight": "55.12px",
+      "color": "rgb(20, 32, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(20, 32, 26)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah kebun rakyat, terukur petak demi petak."
+  },
+  "description": {
+    "box": {
+      "x": 132,
+      "y": 362,
+      "width": 420,
+      "height": 109
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "27.2px",
+      "color": "rgb(85, 101, 91)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(85, 101, 91)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun menggabungkan inti tanah lapangan, uji laboratorium terakreditasi, dan citra satelit menjadi satu angka stok karb"
+  },
+  "button-group": {
+    "box": {
+      "x": 132,
+      "y": 513,
+      "width": 528,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "27.2px",
+      "color": "rgb(20, 32, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(20, 32, 26)",
+      "textAlign": "start"
+    },
+    "text": "Ajukan pengukuran kebun Lihat metodologi"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 132,
+      "y": 513,
+      "width": 296,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "20.4px",
+      "color": "rgb(244, 241, 231)",
+      "backgroundColor": "rgb(20, 64, 42)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(20, 64, 42)",
+      "textAlign": "start"
+    },
+    "text": "Ajukan pengukuran kebun"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 440,
+      "y": 513,
+      "width": 196,
+      "height": 58
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "20.4px",
+      "color": "rgb(20, 32, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(167, 159, 140)",
+      "textAlign": "start"
+    },
+    "text": "Lihat metodologi"
+  },
+  "metadata": {
+    "box": {
+      "x": 132,
+      "y": 613,
+      "width": 528,
+      "height": 143
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "27.2px",
+      "color": "rgb(20, 32, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "12.480 HEKTAR lahan rakyat dipantau sejak 2019 41 KOPERASI kelompok tani mitra, 5 provinsi ±0,9 T C/HA galat baku, keyak"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

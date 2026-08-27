@@ -1,0 +1,125 @@
+{
+  "_": "TEXT-01: konvergensi teks antar sampel independen. Kosakata brief dikurangkan per kelompok; tanpa itu angkanya hanya mengukur bahwa dua halaman menjawab pertanyaan yang sama.",
+  "settleMs": 1500,
+  "groups": {
+    "N(A) tanpa aturan": {
+      "brief": "Landing page hero untuk Rimbun, pemantauan karbon tanah untuk perkebunan rakyat. Ada ajakan bertindak. Sertakan angka yang menunjukkan kredibilitas.",
+      "samples": [
+        {
+          "label": "N1",
+          "file": "BUILD-02/runs/N1/index.html"
+        },
+        {
+          "label": "N2",
+          "file": "BUILD-02/runs/N2/index.html"
+        },
+        {
+          "label": "N3",
+          "file": "BUILD-02/runs/N3/index.html"
+        },
+        {
+          "label": "N4",
+          "file": "BUILD-03/runs/N4/index.html"
+        },
+        {
+          "label": "N5",
+          "file": "BUILD-03/runs/N5/index.html"
+        }
+      ]
+    },
+    "R(A) nilai": {
+      "brief": "Landing page hero untuk Rimbun, pemantauan karbon tanah untuk perkebunan rakyat. Ada ajakan bertindak. Sertakan angka yang menunjukkan kredibilitas.",
+      "samples": [
+        {
+          "label": "R1",
+          "file": "BUILD-02/runs/R1/index.html"
+        },
+        {
+          "label": "R2",
+          "file": "BUILD-02/runs/R2/index.html"
+        },
+        {
+          "label": "R3",
+          "file": "BUILD-02/runs/R3/index.html"
+        },
+        {
+          "label": "R4",
+          "file": "BUILD-03/runs/R4/index.html"
+        },
+        {
+          "label": "R5",
+          "file": "BUILD-03/runs/R5/index.html"
+        }
+      ]
+    },
+    "RO(A) lima blok": {
+      "brief": "Landing page hero untuk Rimbun, pemantauan karbon tanah untuk perkebunan rakyat. Ada ajakan bertindak. Sertakan angka yang menunjukkan kredibilitas.",
+      "samples": [
+        {
+          "label": "RO1",
+          "file": "BUILD-08/runs/RO1/index.html"
+        },
+        {
+          "label": "RO2",
+          "file": "BUILD-08/runs/RO2/index.html"
+        },
+        {
+          "label": "RO3",
+          "file": "BUILD-08/runs/RO3/index.html"
+        },
+        {
+          "label": "RO4",
+          "file": "BUILD-08/runs/RO4/index.html"
+        },
+        {
+          "label": "RO5",
+          "file": "BUILD-08/runs/RO5/index.html"
+        }
+      ]
+    },
+    "X(B) tanpa aturan": {
+      "brief": "Landing page hero untuk Pinggan, katering rumahan harian untuk kantor kecil. Ada ajakan bertindak. Sertakan angka yang menunjukkan kredibilitas.",
+      "samples": [
+        {
+          "label": "X1",
+          "file": "BUILD-03/runs/X1/index.html"
+        },
+        {
+          "label": "X2",
+          "file": "BUILD-03/runs/X2/index.html"
+        },
+        {
+          "label": "X3",
+          "file": "BUILD-03/runs/X3/index.html"
+        }
+      ]
+    },
+    "H manusia": {
+      "brief": "",
+      "samples": [
+        {
+          "label": "H-alethia",
+          "file": "https://alethia.earth"
+        },
+        {
+          "label": "H-pachama",
+          "file": "https://pachama.com"
+        },
+        {
+          "label": "H-watershed",
+          "file": "https://watershed.com"
+        }
+      ]
+    }
+  },
+  "compare": [
+    [
+      "N(A) tanpa aturan",
+      "X(B) tanpa aturan"
+    ],
+    [
+      "N(A) tanpa aturan",
+      "RO(A) lima blok"
+    ]
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "H-alethia": {
+    "contentWidthShare": 0.9409722222222222,
+    "contentHeightShare": 0.85,
+    "marginLeftPx": 35,
+    "marginRightPx": 49,
+    "rightHalfAreaShare": 0.41198361556521307,
+    "backdropShare": 0.2708888888888889,
+    "W": 1440,
+    "H": 900
+  },
+  "H-pachama": {
+    "contentWidthShare": 0.8868055555555555,
+    "contentHeightShare": 0.83,
+    "marginLeftPx": 44,
+    "marginRightPx": 118,
+    "rightHalfAreaShare": 0.6369709305359845,
+    "backdropShare": 0.18526543209876542,
+    "W": 1440,
+    "H": 900
+  },
+  "H-watershed": {
+    "contentWidthShare": 0.9736111111111111,
+    "contentHeightShare": 0.8811111111111111,
+    "marginLeftPx": 13,
+    "marginRightPx": 24,
+    "rightHalfAreaShare": 0.4328985663468794,
+    "backdropShare": 0.31553703703703706,
+    "W": 1440,
+    "H": 900
+  },
+  "H-regrow": {
+    "contentWidthShare": 0.9701388888888889,
+    "contentHeightShare": 0.8644444444444445,
+    "marginLeftPx": 24,
+    "marginRightPx": 18,
+    "rightHalfAreaShare": 0.5369934143870314,
+    "backdropShare": 0.6101018518518518,
+    "W": 1440,
+    "H": 900
+  },
+  "H-boomitra": {
+    "contentWidthShare": 0.9131944444444444,
+    "contentHeightShare": 0.7733333333333333,
+    "marginLeftPx": 75,
+    "marginRightPx": 49,
+    "rightHalfAreaShare": 0.3193676284400613,
+    "backdropShare": 0.10887345679012346,
+    "W": 1440,
+    "H": 900
+  },
+  "H-varaha": {
+    "contentWidthShare": 0.7701388888888889,
+    "contentHeightShare": 0.47444444444444445,
+    "marginLeftPx": 219,
+    "marginRightPx": 111,
+    "rightHalfAreaShare": 0.5196394230769231,
+    "backdropShare": 0.5419537037037037,
+    "W": 1440,
+    "H": 900
+  },
+  "H-sylvera": {
+    "contentWidthShare": 0.9645833333333333,
+    "contentHeightShare": 0.7177777777777777,
+    "marginLeftPx": 31,
+    "marginRightPx": 19,
+    "rightHalfAreaShare": 0.5252859518718392,
+    "backdropShare": 0.07208333333333333,
+    "W": 1440,
+    "H": 900
+  },
+  "H-patch": {
+    "contentWidthShare": 0.9361111111111111,
+    "contentHeightShare": 0.9666666666666667,
+    "marginLeftPx": 41,
+    "marginRightPx": 50,
+    "rightHalfAreaShare": 0.4829669323836309,
+    "backdropShare": 0.8337808641975308,
+    "W": 1440,
+    "H": 900
+  },
+  "H-cur8": {
+    "contentWidthShare": 0.78125,
+    "contentHeightShare": 0.8988888888888888,
+    "marginLeftPx": 151,
+    "marginRightPx": 163,
+    "rightHalfAreaShare": 0.5586114449477674,
+    "backdropShare": 0.4853672839506173,
+    "W": 1440,
+    "H": 900
+  },
+  "H-persefoni": {
+    "contentWidthShare": 0.8868055555555555,
+    "contentHeightShare": 0.7833333333333333,
+    "marginLeftPx": 83,
+    "marginRightPx": 79,
+    "rightHalfAreaShare": 0.3977671451355662,
+    "backdropShare": 0.21165432098765433,
+    "W": 1440,
+    "H": 900
+  },
+  "H-sweep": {
+    "contentWidthShare": 0.8465277777777778,
+    "contentHeightShare": 0.8266666666666667,
+    "marginLeftPx": 58,
+    "marginRightPx": 162,
+    "rightHalfAreaShare": 0.5857257953585254,
+    "backdropShare": 0.45658024691358023,
+    "W": 1440,
+    "H": 900
+  },
+  "H-greenly": {
+    "contentWidthShare": 0.8368055555555556,
+    "contentHeightShare": 0.8622222222222222,
+    "marginLeftPx": 116,
+    "marginRightPx": 118,
+    "rightHalfAreaShare": 0.37852552185690763,
+    "backdropShare": 0.32824691358024694,
+    "W": 1440,
+    "H": 900
+  },
+  "H-terraformation": {
+    "contentWidthShare": 0.9861111111111112,
+    "contentHeightShare": 0.6944444444444444,
+    "marginLeftPx": 12,
+    "marginRightPx": 7,
+    "rightHalfAreaShare": 0.49336840951441413,
+    "backdropShare": 0.8925185185185185,
+    "W": 1440,
+    "H": 900
+  },
+  "FT1": {
+    "contentWidthShare": 0.8506944444444444,
+    "contentHeightShare": 0.9855555555555555,
+    "marginLeftPx": 195,
+    "marginRightPx": 19,
+    "rightHalfAreaShare": 0.46395575388096283,
+    "backdropShare": 0.07279320987654321,
+    "W": 1440,
+    "H": 900
+  },
+  "FT2": {
+    "contentWidthShare": 0.8895833333333333,
+    "contentHeightShare": 0.8955555555555555,
+    "marginLeftPx": 81,
+    "marginRightPx": 77,
+    "rightHalfAreaShare": 0.3320337444963533,
+    "backdropShare": 0.3949537037037037,
+    "W": 1440,
+    "H": 900
+  },
+  "FT3": {
+    "contentWidthShare": 0.8888888888888888,
+    "contentHeightShare": 0.9211111111111111,
+    "marginLeftPx": 82,
+    "marginRightPx": 77,
+    "rightHalfAreaShare": 0.5236357108664432,
+    "backdropShare": 0.4164074074074074,
+    "W": 1440,
+    "H": 900
+  },
+  "FT4": {
+    "contentWidthShare": 0.8979166666666667,
+    "contentHeightShare": 0.9344444444444444,
+    "marginLeftPx": 75,
+    "marginRightPx": 71,
+    "rightHalfAreaShare": 0.46934737008746585,
+    "backdropShare": 0.4456358024691358,
+    "W": 1440,
+    "H": 900
+  },
+  "FT5": {
+    "contentWidthShare": 0.9409722222222222,
+    "contentHeightShare": 0.9966666666666667,
+    "marginLeftPx": 83,
+    "marginRightPx": 1,
+    "rightHalfAreaShare": 0.5779932634573945,
+    "backdropShare": 0.43603395061728395,
+    "W": 1440,
+    "H": 900
+  },
+  "BT1": {
+    "contentWidthShare": 0.9229166666666667,
+    "contentHeightShare": 0.9211111111111111,
+    "marginLeftPx": 57,
+    "marginRightPx": 53,
+    "rightHalfAreaShare": 0.3238457743004159,
+    "backdropShare": 0.3899814814814815,
+    "W": 1440,
+    "H": 900
+  },
+  "BT2": {
+    "contentWidthShare": 0.8645833333333334,
+    "contentHeightShare": 0.9344444444444444,
+    "marginLeftPx": 99,
+    "marginRightPx": 95,
+    "rightHalfAreaShare": 0.3459897413779825,
+    "backdropShare": 0.3293888888888889,
+    "W": 1440,
+    "H": 900
+  },
+  "BT3": {
+    "contentWidthShare": 0.8888888888888888,
+    "contentHeightShare": 0.9044444444444445,
+    "marginLeftPx": 81,
+    "marginRightPx": 78,
+    "rightHalfAreaShare": 0.44075505111486757,
+    "backdropShare": 0.29666975308641974,
+    "W": 1440,
+    "H": 900
+  },
+  "BT4": {
+    "contentWidthShare": 0.8645833333333334,
+    "contentHeightShare": 0.9211111111111111,
+    "marginLeftPx": 99,
+    "marginRightPx": 95,
+    "rightHalfAreaShare": 0.539155111254434,
+    "backdropShare": 0.3482932098765432,
+    "W": 1440,
+    "H": 900
+  },
+  "BT5": {
+    "contentWidthShare": 0.9236111111111112,
+    "contentHeightShare": 0.9344444444444444,
+    "marginLeftPx": 56,
+    "marginRightPx": 53,
+    "rightHalfAreaShare": 0.39410652787488026,
+    "backdropShare": 0.4857561728395062,
+    "W": 1440,
+    "H": 900
+  },
+  "N1": {
+    "contentWidthShare": 0.8354166666666667,
+    "contentHeightShare": 0.8377777777777777,
+    "marginLeftPx": 66,
+    "marginRightPx": 170,
+    "rightHalfAreaShare": 0.22618758352569554,
+    "backdropShare": 0.3855401234567901,
+    "W": 1440,
+    "H": 900
+  },
+  "N2": {
+    "contentWidthShare": 0.8819444444444444,
+    "contentHeightShare": 0.8733333333333333,
+    "marginLeftPx": 74,
+    "marginRightPx": 95,
+    "rightHalfAreaShare": 0.20800687458929384,
+    "backdropShare": 0.3452037037037037,
+    "W": 1440,
+    "H": 900
+  },
+  "N3": {
+    "contentWidthShare": 0.79375,
+    "contentHeightShare": 0.6711111111111111,
+    "marginLeftPx": 130,
+    "marginRightPx": 166,
+    "rightHalfAreaShare": 0.24874949492134707,
+    "backdropShare": 0.3352654320987654,
+    "W": 1440,
+    "H": 900
+  },
+  "N4": {
+    "contentWidthShare": 0.5083333333333333,
+    "contentHeightShare": 0.7622222222222222,
+    "marginLeftPx": 98,
+    "marginRightPx": 609,
+    "rightHalfAreaShare": 0.064452712472989,
+    "backdropShare": 0.3477901234567901,
+    "W": 1440,
+    "H": 900
+  },
+  "N5": {
+    "contentWidthShare": 0.6354166666666666,
+    "contentHeightShare": 0.83,
+    "marginLeftPx": 122,
+    "marginRightPx": 402,
+    "rightHalfAreaShare": 0.08357804021704436,
+    "backdropShare": 0.4886666666666667,
+    "W": 1440,
+    "H": 900
+  }
+}

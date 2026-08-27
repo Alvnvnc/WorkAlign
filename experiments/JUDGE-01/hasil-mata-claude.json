@@ -1,0 +1,139 @@
+{
+ "_note": "Nul PERSIS atas 5040 permutasi, bukan hampiran.",
+ "penilai": "mata-claude",
+ "urutanButa": [
+  "F",
+  "B",
+  "A",
+  "G",
+  "D",
+  "C",
+  "E"
+ ],
+ "urutanTerbuka": [
+  "BR5",
+  "CC2",
+  "BT3",
+  "FR1",
+  "HN4",
+  "CW2",
+  "FT5"
+ ],
+ "peringkatMata": {
+  "BR5": 1,
+  "CC2": 2,
+  "BT3": 3,
+  "FR1": 4,
+  "HN4": 5,
+  "CW2": 6,
+  "FT5": 7
+ },
+ "mdeRho": 0.7857,
+ "saluran": [
+  {
+   "saluran": "density",
+   "status": "primer",
+   "arah": 1,
+   "sumber": "density-tujuh.json",
+   "rho": -0.1786,
+   "pRho": 0.7131,
+   "tau": -0.1429,
+   "pTau": 0.7726,
+   "rhoKritis": 0.7857,
+   "peringkatInstrumen": {
+    "BR5": 3.0,
+    "CC2": 7.0,
+    "BT3": 4.0,
+    "FR1": 5.0,
+    "HN4": 2.0,
+    "CW2": 1.0,
+    "FT5": 6.0
+   },
+   "vonis": "tak terbedakan dari acak"
+  },
+  {
+   "saluran": "persistence",
+   "status": "sekunder",
+   "arah": 1,
+   "sumber": "density-tujuh.json",
+   "rho": -0.3571,
+   "pRho": 0.4444,
+   "tau": -0.2381,
+   "pTau": 0.5619,
+   "rhoKritis": 0.7857,
+   "peringkatInstrumen": {
+    "BR5": 3.0,
+    "CC2": 7.0,
+    "BT3": 4.0,
+    "FR1": 5.0,
+    "HN4": 2.0,
+    "CW2": 6.0,
+    "FT5": 1.0
+   },
+   "vonis": "tak terbedakan dari acak"
+  },
+  {
+   "saluran": "coverage",
+   "status": "sekunder",
+   "arah": 1,
+   "sumber": "density-tujuh.json",
+   "rho": 0.2162,
+   "pRho": 0.6357,
+   "tau": 0.1952,
+   "pTau": 0.6611,
+   "rhoKritis": 0.7928,
+   "peringkatInstrumen": {
+    "BR5": 2.0,
+    "CC2": 4.0,
+    "BT3": 6.5,
+    "FR1": 3.0,
+    "HN4": 5.0,
+    "CW2": 1.0,
+    "FT5": 6.5
+   },
+   "vonis": "tak terbedakan dari acak"
+  },
+  {
+   "saluran": "gini",
+   "status": "sekunder",
+   "arah": -1,
+   "sumber": "density-tujuh.json",
+   "rho": -0.0357,
+   "pRho": 0.9635,
+   "tau": -0.0476,
+   "pTau": 1.0,
+   "rhoKritis": 0.7857,
+   "peringkatInstrumen": {
+    "BR5": 2.0,
+    "CC2": 7.0,
+    "BT3": 5.0,
+    "FR1": 3.0,
+    "HN4": 4.0,
+    "CW2": 1.0,
+    "FT5": 6.0
+   },
+   "vonis": "tak terbedakan dari acak"
+  },
+  {
+   "saluran": "split",
+   "status": "sekunder",
+   "arah": 0,
+   "sumber": "shape-tujuh.json",
+   "rho": -0.3214,
+   "pRho": 0.4976,
+   "tau": -0.2381,
+   "pTau": 0.5619,
+   "rhoKritis": 0.7857,
+   "peringkatInstrumen": {
+    "BR5": 4.0,
+    "CC2": 5.0,
+    "BT3": 6.0,
+    "FR1": 3.0,
+    "HN4": 2.0,
+    "CW2": 7.0,
+    "FT5": 1.0
+   },
+   "vonis": "tak terbedakan dari acak"
+  }
+ ]
+}

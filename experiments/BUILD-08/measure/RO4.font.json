@@ -1,0 +1,31 @@
+{
+  "display": {
+    "family": "C059",
+    "stack": "C059, serif",
+    "generic": "serif",
+    "size": 52,
+    "widthDeclared": 1636.08,
+    "widthGeneric": 1336.88,
+    "deltaPx": 299.2,
+    "distinct": true,
+    "sample": "Tanah kebun Anda menyimpan karbon. Kini "
+  },
+  "body": {
+    "family": "Adwaita Sans",
+    "stack": "\"Adwaita Sans\", sans-serif",
+    "generic": "sans-serif",
+    "size": 17,
+    "widthDeclared": 540.22,
+    "widthGeneric": 511.27,
+    "deltaPx": 28.95,
+    "distinct": true,
+    "sample": "Rimbun memasang sensor tanah dan model p"
+  },
+  "displayNamed": true,
+  "displayChosen": true,
+  "bodyNamed": true,
+  "bodyChosen": true,
+  "distinctAreaShare": 0.9789,
+  "textElements": 16,
+  "label": "RO4"
+}

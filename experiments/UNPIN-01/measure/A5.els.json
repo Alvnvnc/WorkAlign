@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(21, 32, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(21, 32, 26)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · PERKEBUNAN RAKYAT Karbon tanah kebun rakyat, terukur petak demi petak. Rimbun menyatukan inti "
+  },
+  "container": {
+    "box": {
+      "x": 78,
+      "y": 30,
+      "width": 1284,
+      "height": 840
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(21, 32, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(21, 32, 26)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · PERKEBUNAN RAKYAT Karbon tanah kebun rakyat, terukur petak demi petak. Rimbun menyatukan inti "
+  },
+  "eyebrow": {
+    "box": {
+      "x": 78,
+      "y": 30,
+      "width": 520,
+      "height": 20
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "19.5px",
+      "color": "rgb(31, 77, 51)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(31, 77, 51)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · PERKEBUNAN RAKYAT"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 209,
+      "width": 640,
+      "height": 112
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "400",
+      "lineHeight": "56.16px",
+      "color": "rgb(21, 32, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(21, 32, 26)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah kebun rakyat, terukur petak demi petak."
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 345,
+      "width": 420,
+      "height": 105
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(76, 90, 81)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(76, 90, 81)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun menyatukan inti tanah, citra satelit, dan catatan pekebun menjadi satu angka stok karbon yang bisa diaudit — samp"
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 474,
+      "width": 459,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(21, 32, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(21, 32, 26)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan uji petak Baca metodologi"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 474,
+      "width": 250,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "17px",
+      "color": "rgb(242, 239, 231)",
+      "backgroundColor": "rgb(31, 77, 51)",
+      "borderRadius": "5px",
+      "border": "1px solid rgba(0, 0, 0, 0)",
+      "textAlign": "start"
+    },
+    "text": "Jadwalkan uji petak"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 340,
+      "y": 474,
+      "width": 197,
+      "height": 55
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "17px",
+      "color": "rgb(21, 32, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "5px",
+      "border": "1px solid rgba(21, 32, 26, 0.28)",
+      "textAlign": "start"
+    },
+    "text": "Baca metodologi"
+  },
+  "metadata": {
+    "box": {
+      "x": 78,
+      "y": 742,
+      "width": 660,
+      "height": 128
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(21, 32, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "DIAUDIT ULANG TIAP MUSIM PANEN · VERIFIKASI PIHAK KETIGA TERAKHIR MEI 2026 18.402 HA LAHAN TERPANTAU 2.140 KK PEKEBUN TE"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

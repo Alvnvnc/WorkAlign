@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "locked_on": "2026-08-11",
+  "note": "Sumber tunggal ambang COLOR-06. Dibaca lewat kunci bertitik; menyalin angkanya sebagai konstanta ke skrip atau prosa dilarang (F169). TIDAK ADA ambang lulus/gagal baru di COLOR-06 — seluruh ambang mengikat diwarisi. Yang baru hanya tiga konstanta INSTRUMEN, dan ketiganya dinyatakan bukan ambang lulus/gagal serta disamakan dengan nilai yang sudah dipakai COLOR-04 supaya tidak ada angka baru dipilih diam-diam.",
+
+  "inherits": {
+    "file": "experiments/COLOR-04/thresholds.json",
+    "keys": [
+      "wcag.text_normal_minimum",
+      "wcag.text_large_minimum",
+      "wcag.non_text_minimum",
+      "wcag.colour_only_distinction_minimum",
+      "project.text_primary_target",
+      "engineering.depth_separation_minimum_L",
+      "engineering.border_subtle_separation_minimum_L",
+      "instrument.probe_window_px",
+      "instrument.text_probe_minimum_pixel_support",
+      "instrument.capture_replicates",
+      "instrument.quantization_step_per_channel",
+      "instrument.mark_minimum_pixel_support"
+    ],
+    "also_inherits": {
+      "file": "experiments/COLOR-03/thresholds.json",
+      "keys": [
+        "engineering.series_pairwise_oklab_normal_minimum",
+        "engineering.series_pairwise_oklab_cvd_minimum"
+      ],
+      "reason": "aturan mark_set memakai kedua nilai ini sebagai RUJUKAN PEMBACA pada diagnostic; keduanya tidak ada di berkas COLOR-04 karena COLOR-04 tidak punya aturan seri"
+    },
+    "enforcement": "analyze-graph2.py MEMBACA kedua berkas sumber saat dijalankan dan gagal keras bila salah satu kunci di atas berbeda nilainya.",
+    "reason": "COLOR-06 mengaudit ulang lengan yang sama pada graph yang diperluas dan pada halaman kedua; ambang yang menyimpang akan membuat selisih lahir dari ambang, bukan dari aturan atau dari halaman"
+  },
+
+  "wcag": {
+    "text_normal_minimum": 4.5,
+    "text_large_minimum": 3.0,
+    "non_text_minimum": 3.0,
+    "colour_only_distinction_minimum": 3.0,
+    "provenance": "standar",
+    "source": [
+      "https://www.w3.org/TR/WCAG22/#contrast-minimum",
+      "https://www.w3.org/TR/WCAG22/#non-text-contrast",
+      "https://www.w3.org/TR/WCAG22/#use-of-color",
+      "https://www.w3.org/WAI/WCAG22/Techniques/general/G183"
+    ],
+    "colour_only_distinction_note": "Dipakai PERTAMA KALI sebagai ambang mengikat turunan di COLOR-06, lewat aturan text_flow. Di COLOR-03 kunci ini ada tetapi pasangannya ditulis tangan; di COLOR-04 ia tidak dipakai sama sekali karena tidak ada aturan penurunan yang menghasilkan pasangan teks-lawan-teks."
+  },
+
+  "project": {
+    "text_primary_target": 7.0,
+    "provenance": "turunan COLOR-01",
+    "note": "TIDAK dipakai sebagai ambang mengikat. Diagnostic saja, seperti di COLOR-04."
+  },
+
+  "engineering": {
+    "depth_separation_minimum_L": 0.02,
+    "border_subtle_separation_minimum_L": 0.06,
+    "series_pairwise_oklab_normal_minimum": 0.15,
+    "series_pairwise_oklab_cvd_minimum": 0.1,
+    "provenance": "keputusan engineering COLOR-02, diwarisi utuh lewat COLOR-03/COLOR-04",
+    "note": "dipakai HANYA sebagai rujukan pembaca pada diagnostic containment/sibling/mark_set; bukan gerbang di COLOR-06"
+  },
+
+  "instrument": {
+    "probe_window_px": 24,
+    "text_probe_minimum_pixel_support": 24,
+    "capture_replicates": 2,
+    "quantization_step_per_channel": 0.00392156862745098,
+    "mark_minimum_pixel_support": 24,
+
+    "flush_epsilon_px": 1.0,
+    "ancestor_walk_maximum": 6,
+    "text_flow_weight_cue_minimum_delta": 100,
+
+    "provenance": "diwarisi COLOR-04 kecuali tiga kunci terakhir",
+    "new_keys_note": {
+      "flush_epsilon_px": "BUKAN ambang lulus/gagal. Toleransi geometris untuk menyebut dua tepi berimpit. Nilainya DISAMAKAN dengan toleransi `touching` yang sudah dipakai deriver COLOR-04 (<= 1 px) supaya tidak ada angka baru dipilih diam-diam.",
+      "ancestor_walk_maximum": "BUKAN ambang lulus/gagal. Batas kedalaman penelusuran nenek moyang pada aturan containment_flush. Nilainya DISAMAKAN dengan konstanta DEPTH deriver COLOR-04.",
+      "text_flow_weight_cue_minimum_delta": "BUKAN ambang lulus/gagal. Selisih bobot font minimum yang dihitung sebagai ISYARAT NON-WARNA pada aturan text_flow; 100 adalah satu langkah bobot CSS penuh. Pilihan ini menentukan pasangan mana yang MENGIKAT, jadi sensitivitasnya WAJIB dilaporkan: jumlah pasangan yang berbalik status bila selisih bobot TIDAK dihitung sebagai isyarat dilaporkan di samping angka utama."
+    }
+  }
+}

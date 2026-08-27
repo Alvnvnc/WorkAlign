@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<title>Ciwaru — di mana garis sempadan jatuh di atas petak Anda</title>
+<style>
+ *{box-sizing:border-box} html,body{margin:0;padding:0}
+ body{width:1440px;height:900px;overflow:hidden;background:#050B0E;color:#CFFCFA;
+      font:16px/1.6 system-ui,-apple-system,"Liberation Sans",sans-serif;position:relative}
+ .panggung{position:absolute;inset:0;display:grid;
+          grid-template-rows:repeat(6,auto);justify-items:center;
+          align-content:start;padding:22px 60px 8px;row-gap:0}
+ .bayangan{position:absolute;left:50%;top:604px;transform:translateX(-50%);width:820px;height:120px;
+          background:radial-gradient(ellipse at center,rgba(95,227,224,.20),rgba(95,227,224,0) 70%)}
+ .benda{position:relative;width:520px;height:250px;margin:8px 0 14px;
+        transform:perspective(1400px) rotateY(-17deg) rotateX(7deg);transform-style:preserve-3d;
+        filter:drop-shadow(0 0 14px rgba(95,227,224,.55)) drop-shadow(0 0 42px rgba(95,227,224,.28))}
+ .benda svg{display:block}
+ .benda .kisi,.benda .pindai,.benda .iri{position:absolute;inset:0;pointer-events:none}
+ .kisi{background:
+    repeating-linear-gradient(to right,rgba(95,227,224,.16) 0 1px,transparent 1px 38px),
+    repeating-linear-gradient(to bottom,rgba(95,227,224,.16) 0 1px,transparent 1px 38px);
+   mask-image:radial-gradient(ellipse at center,#000 55%,transparent 92%)}
+ .pindai{background:repeating-linear-gradient(to bottom,rgba(207,252,250,.10) 0 2px,transparent 2px 7px)}
+ .iri{background:linear-gradient(114deg,rgba(122,93,255,.30),rgba(95,227,224,.06) 38%,
+      rgba(255,122,196,.26) 68%,rgba(95,227,224,.30));mix-blend-mode:screen;opacity:.55}
+ h1{font-size:44px;line-height:1.12;margin:0 0 14px;font-weight:700;letter-spacing:-.02em;
+    text-align:center;max-width:22ch}
+ .sub{margin:0 0 20px;color:#8FD8D8;text-align:center;max-width:70ch;font-size:16px}
+ .aksi{display:flex;gap:12px;justify-content:center;margin-bottom:22px}
+ .aksi a{text-decoration:none;font-size:14px;font-weight:600;padding:11px 22px;border-radius:6px;
+        background:linear-gradient(180deg,#5FE3E0,#2FB3B6);color:#04222A}
+ .aksi a.b{background:transparent;border:1px solid rgba(95,227,224,.45);color:#CFFCFA;font-weight:500}
+ .fakta{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;font-size:11.5px;
+       color:#8FD8D8;width:1240px;margin:0 auto;line-height:1.5;text-align:left}
+ .fakta b{color:#CFFCFA;font-weight:600}
+ .kaki{text-align:center;font-size:10.5px;color:#5FB6B8;max-width:1340px;
+       line-height:1.45;margin-top:12px}
+ svg text{font-family:system-ui,"Liberation Sans",sans-serif}
+</style></head><body>
+<div class="panggung">
+ <h1>Garis sempadan diukur dari tepi palung, bukan dari air yang Anda lihat.</h1>
+ <p class="sub">Kami menetapkan letak garis di atas petak Anda dengan mengukur dari tepi palung sungai — lalu memeriksa apakah ruas itu bertanggul, di dalam kawasan perkotaan, atau terpengaruh pasang air laut, karena ketiganya memindahkan titik nol pengukurannya.</p>
+ <div class="aksi"><a href="#">Minta penetapan untuk satu petak</a><a class="b" href="#">Lihat cara pengukuran</a></div>
+ <div class="bayangan"></div>
+ <div class="benda">
+  <svg width="520" height="250" viewBox="0 0 520 250" role="img" aria-label="Penampang melintang sungai: selubung sempadan 10, 15, dan 30 meter diukur dari tepi palung, serta 3 meter dari tepi luar kaki tanggul">
+<rect x="80.0" y="155.0" width="90.0" height="11" fill="#8AF0E8" opacity="0.34"/>
+<rect x="350.0" y="155.0" width="90.0" height="11" fill="#8AF0E8" opacity="0.34"/>
+<rect x="125.0" y="155.0" width="45.0" height="11" fill="#8AF0E8" opacity="0.58"/>
+<rect x="350.0" y="155.0" width="45.0" height="11" fill="#8AF0E8" opacity="0.58"/>
+<rect x="140.0" y="155.0" width="30.0" height="11" fill="#8AF0E8" opacity="0.82"/>
+<rect x="350.0" y="155.0" width="30.0" height="11" fill="#8AF0E8" opacity="0.82"/>
+<path d="M0 155.0 H170.0 L207.2 215.0 H312.8 L350.0 155.0 H520 V250 H0 Z" fill="#0B2630"/>
+<path d="M190.5 188.0 H329.5 L312.8 215.0 H207.2 Z" fill="#0F3A47"/>
+<line x1="190.5" y1="188.0" x2="329.5" y2="188.0" stroke="#7BF0EC" stroke-width="1.5"/>
+<line x1="0.0" y1="155.0" x2="170.0" y2="155.0" stroke="#5FE3E0" stroke-width="1.5"/>
+<line x1="350.0" y1="155.0" x2="520.0" y2="155.0" stroke="#5FE3E0" stroke-width="1.5"/>
+<line x1="170.0" y1="58.0" x2="170.0" y2="215.0" stroke="#CFFCFA" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="170.0" y="50.0" text-anchor="middle" font-size="11.5" fill="#CFFCFA">tepi palung — titik nol</text>
+<line x1="350.0" y1="58.0" x2="350.0" y2="215.0" stroke="#CFFCFA" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="350.0" y="50.0" text-anchor="middle" font-size="11.5" fill="#CFFCFA">tepi palung — titik nol</text>
+<line x1="140.0" y1="126.0" x2="170.0" y2="126.0" stroke="#CFFCFA" stroke-width="1"/>
+<line x1="140.0" y1="126.0" x2="140.0" y2="166.0" stroke="#CFFCFA" stroke-width="1"/>
+<text x="164.0" y="120.0" text-anchor="end" font-size="12" fill="#CFFCFA">10 m · kedalaman ≤ 3 m</text>
+<line x1="350.0" y1="126.0" x2="380.0" y2="126.0" stroke="#CFFCFA" stroke-width="1"/>
+<line x1="380.0" y1="126.0" x2="380.0" y2="166.0" stroke="#CFFCFA" stroke-width="1"/>
+<text x="356.0" y="120.0" font-size="12" fill="#63BEC0">Pasal 9 huruf a</text>
+<line x1="125.0" y1="105.0" x2="170.0" y2="105.0" stroke="#CFFCFA" stroke-width="1"/>
+<line x1="125.0" y1="105.0" x2="125.0" y2="166.0" stroke="#CFFCFA" stroke-width="1"/>
+<text x="164.0" y="99.0" text-anchor="end" font-size="12" fill="#CFFCFA">15 m · kedalaman > 3 m s.d. 20 m</text>
+<line x1="350.0" y1="105.0" x2="395.0" y2="105.0" stroke="#CFFCFA" stroke-width="1"/>
+<line x1="395.0" y1="105.0" x2="395.0" y2="166.0" stroke="#CFFCFA" stroke-width="1"/>
+<text x="356.0" y="99.0" font-size="12" fill="#63BEC0">Pasal 9 huruf b</text>
+<line x1="80.0" y1="84.0" x2="170.0" y2="84.0" stroke="#CFFCFA" stroke-width="1"/>
+<line x1="80.0" y1="84.0" x2="80.0" y2="166.0" stroke="#CFFCFA" stroke-width="1"/>
+<text x="164.0" y="78.0" text-anchor="end" font-size="12" fill="#CFFCFA">30 m · kedalaman > 20 m</text>
+<line x1="350.0" y1="84.0" x2="440.0" y2="84.0" stroke="#CFFCFA" stroke-width="1"/>
+<line x1="440.0" y1="84.0" x2="440.0" y2="166.0" stroke="#CFFCFA" stroke-width="1"/>
+<text x="356.0" y="78.0" font-size="12" fill="#63BEC0">Pasal 9 huruf c</text>
+<text x="260.0" y="179.0" text-anchor="middle" font-size="11.5" fill="#7BF0EC">muka air pada hari survei · demonstrasi</text>
+<text x="260.0" y="235.0" text-anchor="middle" font-size="11.5" fill="#63BEC0">palung sungai</text>
+<g transform="translate(320.0,202.0)">
+<path d="M0 0 L22 -25 L52 -25 L74 0 Z" fill="#103039"/>
+<line x1="74" y1="0" x2="83.0" y2="0" stroke="#CFFCFA" stroke-width="2.4"/>
+<text x="37" y="-32" text-anchor="middle" font-size="11.5" fill="#CFFCFA">tanggul</text>
+<text x="0" y="22" font-size="11.5" fill="#CFFCFA">3 m dari tepi luar kaki tanggul</text>
+<text x="0" y="39" font-size="11.5" fill="#63BEC0">Pasal 11 · di luar kota 5 m, Pasal 12</text>
+</g>
+<text x="16" y="14" font-size="11.5" fill="#63BEC0">Skala mendatar 1 m = 3.0 px · kedalaman dilebihkan untuk keterbacaan · geometri petak demonstrasi</text>
+</svg>
+  <div class="kisi"></div><div class="pindai"></div><div class="iri"></div>
+ </div>
+ <div class="fakta">
+  <span><b>Kelasnya melangkah, tidak menanjak halus.</b> Kedalaman 3,0 m dan 3,1 m berbeda satu kelas penuh: 10 m menjadi 15 m. Satu survei kedalaman dapat memindahkan garis di petak Anda sejauh lima meter.</span>
+  <span>Di luar kawasan perkotaan dan tidak bertanggul: 100 m untuk sungai besar dengan luas DAS lebih dari 500 km², dan 50 m untuk sungai kecil dengan DAS 500 km² atau kurang — Pasal 10.</span>
+  <span>Ruas yang terpengaruh pasang air laut diukur dengan cara yang sama, tetapi dari tepi muka air pasang rata-rata — Pasal 13.</span>
+  <span>Pasal 22 ayat (2): di badan tanggul dilarang menanam tanaman selain rumput, mendirikan bangunan, dan mengurangi dimensi tanggul.</span>
+ </div>
+ <div class="kaki">Tahu di mana garis sempadan jatuh di atas petak Anda sebelum rencana bangunan digambar. · ENTITAS FIKTIF · Balai Wilayah Sungai Ciwaru · Unit Penetapan Sempadan — entitas
+  fiktif untuk keperluan peragaan. Seluruh angka pasal nyata, dibaca dari PP No. 38 Tahun 2011 tentang Sungai, Pasal 9, 10, 11, 12, 13, dan 22. Seluruh pasal berbunyi “paling sedikit”: angkanya lantai, bukan angka akhir. Garis sempadan tetap ditetapkan oleh Menteri, gubernur, atau bupati/walikota melalui kajian penetapan. Nama balai, nomor ruas, dan seluruh angka operasional adalah nilai demonstrasi.</div>
+</div>
+</body></html>

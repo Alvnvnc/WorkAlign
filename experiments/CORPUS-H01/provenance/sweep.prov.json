@@ -1,0 +1,38 @@
+{
+  "_note": "Bukti provenans MENTAH. Alat ini tidak memvonis; aturan pelabelan dipraregistrasi terpisah.",
+  "nama": "sweep",
+  "url": "https://www.sweep.net/",
+  "finalUrl": "https://www.sweep.net/",
+  "galat": null,
+  "ringkasBukti": "KERANGKA-SAJA",
+  "bukti": [
+    {
+      "kelas": "kerangka",
+      "builder": "astro",
+      "nilai": "astro"
+    },
+    {
+      "kelas": "meta",
+      "builder": "meta-generator",
+      "nilai": "Astro v7.1.3"
+    }
+  ],
+  "meta": {
+    "generator": "Astro v7.1.3",
+    "title": "Software helping companies track and act on their ESG and carbon emissions",
+    "htmlAttrs": [
+      "lang",
+      "class",
+      "data-astro-cid-ju4pidww"
+    ],
+    "bodyClass": "flex min-h-screen flex-col font-maison-neue antialiased"
+  },
+  "respHeaders": {
+    "server": "Vercel",
+    "x-powered-by": null,
+    "status": "200"
+  },
+  "htmlBytes": 154658,
+  "htmlPath": "sweep.html",
+  "dilabeliUlang": true
+}

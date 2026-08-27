@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "baseline_css": "experiments/COLOR-03/arm-b.css",
+  "system": "experiments/COLOR-03/system.json",
+  "role_spec": "experiments/COLOR-03/role-spec-v1-resolved.json",
+  "threshold_source": "experiments/COLOR-03/thresholds.json",
+  "training_graph": "experiments/COLOR-05/graph-a.json",
+  "candidate_pool": "every emitted 8-bit sRGB step in the role's existing ramp family; no interpolation and no new colour",
+  "mutable_roles": [
+    "text-primary",
+    "text-secondary",
+    "text-on-action",
+    "success-text",
+    "warning-text",
+    "danger-text",
+    "link",
+    "border-subtle",
+    "border-strong",
+    "focus",
+    "success-solid",
+    "warning-solid",
+    "danger-solid",
+    "tab-active-indicator",
+    "series-1",
+    "series-2",
+    "series-3"
+  ],
+  "optimization_edges": {
+    "included": ["text", "text_pair", "graphic_fill", "graphic_stroke", "border", "outline"],
+    "binding_only": true,
+    "resolvable_token_to_token_only": true,
+    "endpoint": {
+      "text": "a",
+      "text_pair": "link endpoint when present, otherwise a",
+      "graphic_fill": "a",
+      "graphic_stroke": "a",
+      "border": "a",
+      "outline": "a"
+    },
+    "backdrops": "held at baseline colours even when the same role is mutable in another edge"
+  },
+  "role_objective_order": [
+    "fewest failed training constraints for that role",
+    "smallest summed normalized deficit below each referenced threshold",
+    "fewest collisions on frozen required_distinct_pairs",
+    "smallest OKLab distance from baseline role colour",
+    "lowest ramp step index"
+  ],
+  "unsolved_rule": "If no ramp step satisfies every training constraint, keep the best lexicographic candidate and report the role unsolved; never add a role or relax a threshold.",
+  "capacity_guards": {
+    "role_count_must_remain_identical": true,
+    "required_distinct_collisions_must_not_increase": true,
+    "distinct_rgba_declarations_must_not_decrease": true
+  },
+  "forbidden_inputs": [
+    "experiments/COLOR-05/page-b.html",
+    "experiments/COLOR-05/page-b-author.json",
+    "experiments/COLOR-05/page-b-check.json",
+    "experiments/COLOR-05/graph-b.json",
+    "experiments/COLOR-05/eval-receipt.json"
+  ],
+  "outputs": ["experiments/COLOR-05/arm-g.css", "experiments/COLOR-05/train-receipt.json"]
+}

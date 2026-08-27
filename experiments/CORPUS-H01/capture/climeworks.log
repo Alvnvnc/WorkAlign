@@ -1,0 +1,15 @@
+node:internal/process/promises:332
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+page.goto: Target page, context or browser has been closed
+Call log:
+[2m  - navigating to "https://climeworks.com/", waiting until "networkidle"[22m
+
+    at /home/alvn/Documents/Riset/Workalign/experiments/tools/shot.js:88:11 {
+  log: [
+    '  - navigating to "https://climeworks.com/", waiting until "networkidle"'
+  ]
+}
+
+Node.js v25.4.0

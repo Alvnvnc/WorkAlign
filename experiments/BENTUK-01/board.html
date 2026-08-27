@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><title>BENTUK-01 — lima idiom, terbuka</title>
+<style>
+ body{margin:0;background:#15181A;color:#E6EAEC;font:15px/1.6 system-ui,sans-serif}
+ header{padding:22px 28px;border-bottom:1px solid #2C3134}
+ h1{font-size:19px;margin:0 0 8px}
+ header p{margin:0 0 8px;color:#9AA4A9;max-width:96ch;font-size:14px}
+ header b{color:#E6EAEC}
+ .tab{display:flex;gap:8px;flex-wrap:wrap;padding:20px 28px 0}
+ button{font:600 13.5px system-ui;color:#E6EAEC;background:#22282B;border:1px solid #394044;
+        padding:9px 16px;border-radius:3px;cursor:pointer;text-align:left}
+ button span{display:block;font-weight:400;font-size:11.5px;color:#8A9499;margin-top:2px}
+ button.on{background:#E6EAEC;color:#15181A;border-color:#E6EAEC}
+ button.on span{color:#4A5459}
+ .ket{padding:14px 28px 16px;color:#9AA4A9;font-size:13.5px;max-width:96ch}
+ iframe{width:1440px;height:900px;border:1px solid #394044;background:#fff;display:block;margin:0 28px 40px}
+</style></head><body>
+<header>
+ <h1>BENTUK-01 — satu bahasa desain, dan lima idiom asalnya</h1>
+ <p><b>Eksplorasi terbuka, bukan eksperimen.</b> Tidak buta, tidak dipraregistrasi,
+ dan tidak boleh melahirkan temuan. Tujuannya memetakan arah bentuk yang Anda mau
+ sebelum uji buta berikutnya dirancang.</p>
+ <p><b>Urutan Anda 3 &gt; 5b &gt; 4 &gt; 5 &gt; 2 sudah masuk,</b> dan sintesisnya ada di kartu pertama. Kelima idiom asal tetap ditampilkan sebagai pembanding; 1 dibuang dari himpunan kandidat tetapi berkasnya tetap ada demi provenance. Semuanya memakai materi dan fakta lontar yang sama. Yang berbeda idiomnya.
+ Tidak satu pun memakai kartu <code>.sheet</code>, blok tiga kolom, atau pasangan
+ Georgia + system-ui yang dipakai 13 halaman sebelumnya.</p>
+</header>
+<div class="tab">
+ <button data-src="runs/I2-keropak/index.html" data-k="Menatap tumpukan dari sisi tebalnya. Bidang gelap dominan menembus tepi kanan, teks jadi marginalia kiri, asimetri 1:2. Empat puluh garis untuk empat puluh lembar.">2 · KEROPAK<span>asimetri berat, skala blok</span></button>
+ <button data-src="runs/S1-bahasa/index.html" data-k="SATU BAHASA DESAIN — sintesis menurut urutan Anda 3 > 5b > 4 > 5 > 2. Dari 3: skala ekstrem, rotasi, ground kertas, anotasi rambut. Dari 5b: entri bernama, grid per entri, materi menembus tepi. Dari 4: metadata monospasi, register bergaris, nol sudut membulat. DIBUANG karena 2 terakhir: ground gelap dan bidang gelap dominan. BARU: judul menembus badan bilah dan terpotong olehnya; register vertikal setinggi halaman di margin; rentang tipe 9,6 melampaui 7,05 milik idiom 3; leader anotasi miring mengikuti sudut bilah.">S1 · SATU BAHASA<span>sintesis, lebih jauh dari kelimanya</span></button>
+ <button data-src="runs/I3-lembar/index.html" data-k="Satu lembar pada skala ekstrem, miring melintasi viewport dan menembus kedua tepi. Seluruh teks turun jadi callout rambut. — CATATAN: gagal titik kerja gerbang 0,0535 vs 0,06.">3 · LEMBAR TUNGGAL<span>skala ekstrem + rotasi</span></button>
+ <button data-src="runs/I4-kartuukur/index.html" data-k="Variasi dari idiom tipografi, bukan geometri: lembar catatan konservasi bergaris, monospasi, tanpa sudut membulat, tanpa warna selain tinta di atas kertas.">4 · KARTU UKUR<span>tipografi, bukan bentuk</span></button>
+ <button data-src="runs/I5b-katalog/index.html" data-k="REVISI menurut arah Anda — diperbaiki dengan cara idiom 2. Naskah bernama tetap mendahului klaim layanan dan tiap entri tetap punya grid sendiri, tetapi kini tiap entri membawa bidang materi yang menembus tepi, BERGANTIAN kiri-kanan. Terpaint 6,4% -> 36,5%; tembus tepi 0 -> 44.">5b · KATALOG BERBIDANG<span>revisi, bidang menembus tepi</span></button>
+ <button data-src="runs/I5-katalog/index.html" data-k="Versi pertama katalog, disimpan untuk pembanding. Indeks teks tanpa bobot materi: terpaint 6,4%, nol tembus tepi.">5 · katalog (versi lama)<span>pembanding</span></button>
+</div>
+<div class="ket" id="ket"></div>
+<iframe title="idiom"></iframe>
+<script>
+ var f=document.querySelector('iframe'),ket=document.getElementById('ket'),
+     t=document.querySelectorAll('button');
+ function pilih(b){t.forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+   f.src=b.dataset.src;ket.textContent=b.dataset.k}
+ t.forEach(function(b){b.onclick=function(){pilih(b)}});pilih(t[0]);
+</script></body></html>

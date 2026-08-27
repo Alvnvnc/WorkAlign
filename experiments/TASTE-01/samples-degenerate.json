@@ -1,0 +1,54 @@
+{
+ "_note": "Kasus degenerat, seed 20260807.",
+ "samples": [
+  {
+   "label": "D-catur-1px",
+   "png": "degenerate/catur-1px.png"
+  },
+  {
+   "label": "D-catur-40px",
+   "png": "degenerate/catur-40px.png"
+  },
+  {
+   "label": "D-derau-samar-10",
+   "png": "degenerate/derau-samar-10.png"
+  },
+  {
+   "label": "D-derau-samar-3",
+   "png": "degenerate/derau-samar-3.png"
+  },
+  {
+   "label": "D-derau-samar-6",
+   "png": "degenerate/derau-samar-6.png"
+  },
+  {
+   "label": "D-derau-seragam",
+   "png": "degenerate/derau-seragam.png"
+  },
+  {
+   "label": "D-garam-merica",
+   "png": "degenerate/garam-merica.png"
+  },
+  {
+   "label": "D-gradien-halus",
+   "png": "degenerate/gradien-halus.png"
+  },
+  {
+   "label": "D-kosong",
+   "png": "degenerate/kosong.png"
+  }
+ ],
+ "groups": {
+  "D": [
+   "D-catur-1px",
+   "D-catur-40px",
+   "D-derau-samar-10",
+   "D-derau-samar-3",
+   "D-derau-samar-6",
+   "D-derau-seragam",
+   "D-garam-merica",
+   "D-gradien-halus",
+   "D-kosong"
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+  "_note": "Bukti provenans MENTAH. Alat ini tidak memvonis; aturan pelabelan dipraregistrasi terpisah.",
+  "nama": "pachama",
+  "url": "https://pachama.com",
+  "finalUrl": "https://www.carbon-direct.com/",
+  "galat": null,
+  "ringkasBukti": "ALAT-BANGUN-SAJA",
+  "bukti": [
+    {
+      "kelas": "alat-bangun",
+      "builder": "framer",
+      "nilai": "framer"
+    },
+    {
+      "kelas": "meta",
+      "builder": "meta-generator",
+      "nilai": "Framer 40f5bc6"
+    }
+  ],
+  "meta": {
+    "generator": "Framer 40f5bc6",
+    "title": "Carbon Direct | Science-Backed Carbon Management Solutions",
+    "htmlAttrs": [
+      "lang"
+    ],
+    "bodyClass": ""
+  },
+  "respHeaders": {
+    "server": null,
+    "x-powered-by": null,
+    "status": "200"
+  },
+  "htmlBytes": 616944,
+  "htmlPath": "pachama.html",
+  "dilabeliUlang": true
+}

@@ -1,0 +1,52 @@
+{
+ "_apa": "kuitansi board LANTAI-01 — sengaja TANPA pemetaan kode ke pasangan",
+ "_benih_rumus": "sha256(\"LANTAI-01|\" + sha256(protocol.md))",
+ "_benih": "d69e637f607b4354680ad5419949c8954a62d51969cc0c5d60c90cf2f9553ace",
+ "jumlah_perbandingan": 10,
+ "kode": [
+  [
+   "1A",
+   "1B"
+  ],
+  [
+   "2A",
+   "2B"
+  ],
+  [
+   "3A",
+   "3B"
+  ],
+  [
+   "4A",
+   "4B"
+  ],
+  [
+   "5A",
+   "5B"
+  ],
+  [
+   "6A",
+   "6B"
+  ],
+  [
+   "7A",
+   "7B"
+  ],
+  [
+   "8A",
+   "8B"
+  ],
+  [
+   "9A",
+   "9B"
+  ],
+  [
+   "10A",
+   "10B"
+  ]
+ ],
+ "ukuran_kartu_seragam_bita": 16000,
+ "protocol_sha256": "d6b2a76bb1a576abf4bb041ad540482d139896ade7e20d4cb2492c4641adc672",
+ "board_sha256": "a38e3dd859d3a1edecec4013b02afa8f9cccaaafaf0d5b26976ec31cbdad4d27",
+ "_catatan": "Pasangan mana yang identik, jauh, atau dekat DISENGAJA tidak ada di berkas ini."
+}

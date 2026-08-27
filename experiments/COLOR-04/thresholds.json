@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "locked_on": "2026-08-10",
+  "note": "Sumber tunggal ambang COLOR-04. Dibaca lewat kunci bertitik; menyalin angkanya sebagai konstanta ke skrip atau prosa dilarang (F169). TIDAK ADA ambang baru di COLOR-04 — seluruhnya diwarisi.",
+
+  "inherits": {
+    "file": "experiments/COLOR-03/thresholds.json",
+    "keys": [
+      "wcag.text_normal_minimum",
+      "wcag.text_large_minimum",
+      "wcag.non_text_minimum",
+      "wcag.colour_only_distinction_minimum",
+      "project.text_primary_target",
+      "engineering.depth_separation_minimum_L",
+      "engineering.border_subtle_separation_minimum_L",
+      "instrument.probe_window_px",
+      "instrument.text_probe_minimum_pixel_support",
+      "instrument.capture_replicates",
+      "instrument.quantization_step_per_channel"
+    ],
+    "enforcement": "analyze-graph.py MEMBACA berkas COLOR-03 saat dijalankan dan gagal keras bila salah satu kunci di atas berbeda nilainya.",
+    "reason": "COLOR-04 mengaudit ulang lengan-lengan COLOR-03; ambang yang menyimpang akan membuat selisih lahir dari ambang, bukan dari graph"
+  },
+
+  "wcag": {
+    "text_normal_minimum": 4.5,
+    "text_large_minimum": 3.0,
+    "non_text_minimum": 3.0,
+    "colour_only_distinction_minimum": 3.0,
+    "provenance": "standar",
+    "source": [
+      "https://www.w3.org/TR/WCAG22/#contrast-minimum",
+      "https://www.w3.org/TR/WCAG22/#non-text-contrast",
+      "https://www.w3.org/WAI/WCAG22/Techniques/general/G183"
+    ]
+  },
+
+  "project": {
+    "text_primary_target": 7.0,
+    "provenance": "turunan COLOR-01",
+    "note": "TIDAK dipakai sebagai ambang mengikat di COLOR-04. Kebijakan jenis-pasangan hanya memakai ambang berdasar standar; target internal 7:1 dilaporkan sebagai diagnostic saja supaya laporan tidak mencampur tuntutan standar dengan target proyek."
+  },
+
+  "engineering": {
+    "depth_separation_minimum_L": 0.02,
+    "border_subtle_separation_minimum_L": 0.06,
+    "provenance": "keputusan engineering COLOR-02, diwarisi",
+    "note": "dipakai HANYA sebagai rujukan pembaca pada diagnostic containment/sibling; bukan gerbang di COLOR-04"
+  },
+
+  "instrument": {
+    "probe_window_px": 24,
+    "text_probe_minimum_pixel_support": 24,
+    "capture_replicates": 2,
+    "quantization_step_per_channel": 0.00392156862745098,
+    "mark_minimum_pixel_support": 24,
+    "provenance": "pilihan, diwarisi COLOR-03 kecuali mark_minimum_pixel_support",
+    "mark_note": "mark_minimum_pixel_support adalah syarat verifikasi BARU di COLOR-04, bukan ambang lulus/gagal: sebuah warna penanda (border, outline, stroke) hanya diterima sebagai benar-benar tercat bila muncul sebagai piksel eksak sekurangnya sebanyak itu di dalam kotak elemennya. Nilainya disamakan dengan text_probe_minimum_pixel_support supaya tidak ada angka baru yang dipilih diam-diam."
+  }
+}

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah untuk Perkebunan Rakyat</title>
+<style>
+  :root {
+    --ground: rgb(243, 240, 233);
+    --ink: rgb(28, 35, 30);
+    --muted: rgb(106, 112, 102);
+    --accent: rgb(176, 74, 30);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    background: var(--ground);
+    width: 100%;
+  }
+
+  body {
+    font-family: 'Adwaita Sans', sans-serif;
+    color: var(--ink);
+  }
+
+  [data-el="section"] {
+    min-height: 900px;
+    display: flex;
+    align-items: center;
+    padding: 0 72px;
+    background: var(--ground);
+  }
+
+  [data-el="container"] {
+    width: 100%;
+    height: 840px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 78px;
+  }
+
+  .col-left {
+    flex: 0 0 564px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .col-right {
+    flex: 1 1 auto;
+    align-self: stretch;
+    min-width: 0;
+    position: relative;
+  }
+
+  [data-el="eyebrow"] {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--accent);
+    max-width: 400px;
+    margin: 0 0 18px 0;
+  }
+
+  [data-el="heading"] {
+    font-family: 'C059', serif;
+    font-size: 52px;
+    letter-spacing: -0.035em;
+    line-height: 1.08;
+    font-weight: 700;
+    color: var(--ink);
+    max-width: 620px;
+    margin: 0 0 24px 0;
+  }
+
+  [data-el="description"] {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 17px;
+    letter-spacing: 0;
+    line-height: 1.55;
+    color: var(--muted);
+    max-width: 420px;
+    margin: 0 0 30px 0;
+  }
+
+  [data-el="button-group"] {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin: 0 0 42px 0;
+  }
+
+  [data-el="primary-cta"] {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 17px;
+    letter-spacing: 0;
+    font-weight: 700;
+    color: var(--ground);
+    background: var(--accent);
+    padding: 18px 30px;
+    border-radius: 999px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  [data-el="secondary-cta"] {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 17px;
+    letter-spacing: 0;
+    font-weight: 600;
+    color: var(--ink);
+    background: transparent;
+    border: 1px solid rgba(28, 35, 30, 0.35);
+    padding: 17px 29px;
+    border-radius: 999px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  [data-el="metadata"] {
+    display: flex;
+    gap: 42px;
+  }
+
+  .metric {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-left: 24px;
+    border-left: 1px solid rgba(28, 35, 30, 0.18);
+  }
+
+  .metric:first-child {
+    padding-left: 0;
+    border-left: none;
+  }
+
+  .metric-value {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 26px;
+    letter-spacing: -0.015em;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.1;
+  }
+
+  .metric-label {
+    font-family: 'Adwaita Sans', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  .illustration {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+
+  .illustration text {
+    font-family: 'Adwaita Sans', sans-serif;
+  }
+
+  .cell {
+    stroke: rgba(243, 240, 233, 0.22);
+    stroke-width: 1;
+  }
+
+  .cell-a { fill: rgba(243, 240, 233, 0.10); }
+  .cell-b { fill: rgba(106, 112, 102, 0.42); }
+  .cell-c { fill: rgba(106, 112, 102, 0.72); }
+  .cell-d { fill: rgba(176, 74, 30, 0.62); }
+
+  .t-10 { font-size: 10px; letter-spacing: 0.14em; }
+  .t-11 { font-size: 11px; letter-spacing: 0.12em; }
+  .t-26 { font-size: 26px; letter-spacing: -0.015em; font-weight: 700; }
+
+  .uc { text-transform: uppercase; }
+  .fill-ground { fill: var(--ground); }
+  .fill-ink { fill: var(--ink); }
+  .fill-muted { fill: var(--muted); }
+  .fill-accent { fill: var(--accent); }
+</style>
+</head>
+<body>
+<section data-el="section">
+  <div data-el="container">
+    <div class="col-left">
+      <p data-el="eyebrow">Pemantauan Karbon Tanah</p>
+      <h1 data-el="heading">Karbon tanah kebun rakyat, akhirnya terukur.</h1>
+      <p data-el="description">Rimbun memadukan sensor tanah dan citra satelit untuk mengukur simpanan karbon di kebun rakyat — data terverifikasi, bukan taksiran nasional yang dirata-ratakan.</p>
+      <div data-el="button-group">
+        <a data-el="primary-cta" href="#">Mulai Pemantauan</a>
+        <a data-el="secondary-cta" href="#">Lihat Metodologi</a>
+      </div>
+      <div data-el="metadata">
+        <div class="metric">
+          <span class="metric-value">38.400 ha</span>
+          <span class="metric-label">Lahan Terpantau</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">6.100+</span>
+          <span class="metric-label">Kebun Rakyat Mitra</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">±2,1%</span>
+          <span class="metric-label">Presisi Pengukuran</span>
+        </div>
+      </div>
+    </div>
+    <div class="col-right">
+      <svg class="illustration" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="panelGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="rgb(35,42,37)"/>
+            <stop offset="1" stop-color="rgb(18,23,19)"/>
+          </linearGradient>
+        </defs>
+
+        <rect x="0" y="0" width="600" height="760" rx="5" fill="url(#panelGrad)"/>
+
+        <text x="28" y="36" class="t-11 uc fill-ground" style="opacity:0.85;font-weight:600;">Peta Parsel — Citra Satelit</text>
+
+        <rect x="414" y="17" width="162" height="26" rx="13" fill="rgba(243,240,233,0.07)" stroke="rgba(243,240,233,0.3)" stroke-width="1"/>
+        <circle cx="430" cy="30" r="3" class="fill-accent"/>
+        <text x="444" y="34" class="t-10 uc fill-ground">Terverifikasi</text>
+
+        <g>
+          <rect class="cell cell-b" x="28" y="64" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="120" y="64" width="84" height="78" rx="5"/>
+          <rect class="cell cell-a" x="212" y="64" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="304" y="64" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="396" y="64" width="84" height="78" rx="5"/>
+          <rect class="cell cell-c" x="488" y="64" width="84" height="78" rx="5"/>
+
+          <rect class="cell cell-b" x="28" y="150" width="84" height="78" rx="5"/>
+          <rect class="cell cell-d" x="120" y="150" width="84" height="78" rx="5"/>
+          <rect class="cell cell-d" x="212" y="150" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="304" y="150" width="84" height="78" rx="5"/>
+          <rect class="cell cell-a" x="396" y="150" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="488" y="150" width="84" height="78" rx="5"/>
+
+          <rect class="cell cell-a" x="28" y="236" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="120" y="236" width="84" height="78" rx="5"/>
+          <rect class="cell cell-d" x="212" y="236" width="84" height="78" rx="5"/>
+          <rect class="cell cell-d" x="304" y="236" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="396" y="236" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="488" y="236" width="84" height="78" rx="5"/>
+
+          <rect class="cell cell-b" x="28" y="322" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="120" y="322" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="212" y="322" width="84" height="78" rx="5"/>
+          <rect class="cell cell-d" x="304" y="322" width="84" height="78" rx="5"/>
+          <rect class="cell cell-c" x="396" y="322" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="488" y="322" width="84" height="78" rx="5"/>
+
+          <rect class="cell cell-c" x="28" y="408" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="120" y="408" width="84" height="78" rx="5"/>
+          <rect class="cell cell-a" x="212" y="408" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="304" y="408" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="396" y="408" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="488" y="408" width="84" height="78" rx="5"/>
+
+          <rect class="cell cell-b" x="28" y="494" width="84" height="78" rx="5"/>
+          <rect class="cell cell-a" x="120" y="494" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="212" y="494" width="84" height="78" rx="5"/>
+          <rect class="cell cell-c" x="304" y="494" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="396" y="494" width="84" height="78" rx="5"/>
+          <rect class="cell cell-d" x="488" y="494" width="84" height="78" rx="5"/>
+
+          <rect class="cell cell-b" x="28" y="580" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="120" y="580" width="84" height="78" rx="5"/>
+          <rect class="cell cell-c" x="212" y="580" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="304" y="580" width="84" height="78" rx="5"/>
+          <rect class="cell cell-a" x="396" y="580" width="84" height="78" rx="5"/>
+          <rect class="cell cell-b" x="488" y="580" width="84" height="78" rx="5"/>
+        </g>
+
+        <rect x="170" y="210" width="208" height="78" rx="5" class="fill-ground"/>
+        <text x="188" y="252" class="t-26 fill-ink">18,6 tCO₂/ha</text>
+        <text x="188" y="272" class="t-10 uc fill-muted">Rerata Simpanan Karbon</text>
+
+        <circle cx="530" cy="533" r="10" fill="none" stroke="rgba(243,240,233,0.6)" stroke-width="1"/>
+        <line x1="514" y1="533" x2="546" y2="533" stroke="rgba(243,240,233,0.5)" stroke-width="1"/>
+        <line x1="530" y1="517" x2="530" y2="549" stroke="rgba(243,240,233,0.5)" stroke-width="1"/>
+        <circle cx="530" cy="533" r="2.5" class="fill-accent"/>
+
+        <rect x="500" y="550" width="68" height="20" rx="4" fill="rgb(15,19,16)"/>
+        <text x="507" y="564" class="t-10 uc fill-ground">Titik 07</text>
+
+        <rect x="24" y="660" width="552" height="1" fill="rgba(243,240,233,0.15)"/>
+
+        <text x="24" y="696" class="t-11 uc fill-ground" style="opacity:0.85;font-weight:600;">3.402 Ha Dipantau Real-Time Minggu Ini</text>
+
+        <rect x="24" y="720" width="10" height="10" rx="2" fill="rgb(160,165,150)"/>
+        <text x="42" y="729" class="t-10 uc fill-ground" style="opacity:0.75;">Rendah</text>
+        <rect x="118" y="720" width="10" height="10" rx="2" fill="rgb(106,112,102)"/>
+        <text x="136" y="729" class="t-10 uc fill-ground" style="opacity:0.75;">Sedang</text>
+        <rect x="212" y="720" width="10" height="10" rx="2" fill="rgb(176,74,30)"/>
+        <text x="230" y="729" class="t-10 uc fill-ground" style="opacity:0.75;">Tinggi</text>
+      </svg>
+    </div>
+  </div>
+</section>
+</body>
+</html>

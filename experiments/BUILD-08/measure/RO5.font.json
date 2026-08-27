@@ -1,0 +1,31 @@
+{
+  "display": {
+    "family": "C059",
+    "stack": "C059, serif",
+    "generic": "serif",
+    "size": 52,
+    "widthDeclared": 1049.63,
+    "widthGeneric": 865.7,
+    "deltaPx": 183.92,
+    "distinct": true,
+    "sample": "Karbon tanah kebun rakyat, akhirnya teru"
+  },
+  "body": {
+    "family": "Adwaita Sans",
+    "stack": "\"Adwaita Sans\", sans-serif",
+    "generic": "sans-serif",
+    "size": 17,
+    "widthDeclared": 529.55,
+    "widthGeneric": 500.86,
+    "deltaPx": 28.69,
+    "distinct": true,
+    "sample": "Rimbun memantau kadar karbon tanah perke"
+  },
+  "displayNamed": true,
+  "displayChosen": true,
+  "bodyNamed": true,
+  "bodyChosen": true,
+  "distinctAreaShare": 1,
+  "textElements": 12,
+  "label": "RO5"
+}

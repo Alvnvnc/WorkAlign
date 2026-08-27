@@ -1,0 +1,60 @@
+{
+ "url": "https://www.persefoni.com/",
+ "overlay": [
+  {
+   "tag": "span",
+   "id": "CybotCookiebotDialogBodyLevelButtonsSelectPaneLegend",
+   "cls": "visuallyhidden",
+   "w": 1,
+   "h": 1,
+   "x": 261,
+   "y": 836,
+   "href": "",
+   "teks": "Consent Selection"
+  },
+  {
+   "tag": "span",
+   "id": "",
+   "cls": "CybotCookiebotDialogBodyLevelButtonSlider",
+   "w": 57,
+   "h": 32,
+   "x": 353,
+   "y": 844,
+   "href": "",
+   "teks": ""
+  },
+  {
+   "tag": "span",
+   "id": "",
+   "cls": "CybotCookiebotDialogBodyLevelButtonSlider",
+   "w": 57,
+   "h": 32,
+   "x": 550,
+   "y": 844,
+   "href": "",
+   "teks": ""
+  },
+  {
+   "tag": "span",
+   "id": "",
+   "cls": "CybotCookiebotDialogBodyLevelButtonSlider",
+   "w": 57,
+   "h": 32,
+   "x": 727,
+   "y": 844,
+   "href": "",
+   "teks": ""
+  },
+  {
+   "tag": "span",
+   "id": "",
+   "cls": "CybotCookiebotDialogBodyLevelButtonSlider",
+   "w": 57,
+   "h": 32,
+   "x": 908,
+   "y": 844,
+   "href": "",
+   "teks": ""
+  }
+ ]
+}

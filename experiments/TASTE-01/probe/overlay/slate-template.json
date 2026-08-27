@@ -1,0 +1,93 @@
+{
+ "url": "https://slate-template.framer.website/",
+ "overlay": [
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "framer-1oqiezl",
+   "w": 138,
+   "h": 38,
+   "x": 550,
+   "y": 494,
+   "href": "",
+   "teks": ""
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "framer-1lgyn8",
+   "w": 180,
+   "h": 38,
+   "x": 710,
+   "y": 494,
+   "href": "",
+   "teks": ""
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "framer-16xz717",
+   "w": 40,
+   "h": 40,
+   "x": 1372,
+   "y": 579,
+   "href": "",
+   "teks": ""
+  },
+  {
+   "tag": "svg",
+   "id": "",
+   "cls": "",
+   "w": 12,
+   "h": 12,
+   "x": 1386,
+   "y": 593,
+   "href": "",
+   "teks": ""
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "framer-10cgaxa",
+   "w": 87,
+   "h": 17,
+   "x": 1225,
+   "y": 813,
+   "href": "",
+   "teks": "Get Template"
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "framer-r01kr9",
+   "w": 62,
+   "h": 12,
+   "x": 1237,
+   "y": 845,
+   "href": "",
+   "teks": "Get Template"
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "",
+   "w": 54,
+   "h": 16,
+   "x": 1293,
+   "y": 852,
+   "href": "",
+   "teks": ""
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "",
+   "w": 33,
+   "h": 14,
+   "x": 1359,
+   "y": 854,
+   "href": "",
+   "teks": ""
+  }
+ ]
+}

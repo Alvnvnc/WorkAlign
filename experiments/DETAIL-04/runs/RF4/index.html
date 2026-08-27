@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah</title>
+<style>
+  :root{
+    --ground: rgb(243,240,233);
+    --ink: rgb(28,35,30);
+    --muted: rgb(106,112,102);
+    --accent: rgb(176,74,30);
+  }
+
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; height:100%; }
+  body{
+    background:var(--ground);
+    color:var(--ink);
+    font-family:'Adwaita Sans',sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  a{ text-decoration:none; }
+
+  /* ---------- section / container : computed vertical centering (M1) ---------- */
+  [data-el="section"]{
+    position:relative;
+    width:100%;
+    min-height:900px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:30px 54px;
+    background:var(--ground);
+  }
+
+  [data-el="container"]{
+    width:100%;
+    max-width:1332px;
+    display:flex;
+    align-items:stretch;
+    justify-content:space-between;
+    gap:54px;
+  }
+
+  .content-left{
+    flex:0 0 760px;
+    max-width:760px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+  }
+
+  /* ---------- type scale (ratio 1.15, base 13) ---------- */
+
+  [data-el="eyebrow"]{
+    margin:0;
+    font-size:13px;
+    letter-spacing:0.08em;
+    line-height:1.4;
+    text-transform:uppercase;
+    color:var(--accent);
+    font-weight:600;
+    max-width:420px;
+  }
+
+  [data-el="heading"]{
+    margin:18px 0 0 0;
+    font-family:'C059',serif;
+    font-size:52px;
+    line-height:1.08;
+    letter-spacing:-0.035em;
+    font-weight:400;
+    max-width:760px;
+    color:var(--ink);
+  }
+
+  [data-el="description"]{
+    margin:24px 0 0 0;
+    font-size:17px;
+    line-height:1.55;
+    letter-spacing:0em;
+    max-width:420px;
+    color:var(--ink);
+    font-weight:400;
+  }
+
+  [data-el="button-group"]{
+    margin-top:30px;
+    display:flex;
+    align-items:center;
+    gap:18px;
+    flex-wrap:wrap;
+  }
+
+  [data-el="primary-cta"],
+  [data-el="secondary-cta"]{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    font-size:17px;
+    letter-spacing:0em;
+    line-height:1.2;
+    padding:18px 30px;
+    border-radius:999px;
+    font-weight:600;
+  }
+
+  [data-el="primary-cta"]{
+    background:var(--accent);
+    color:var(--ground);
+    border:1px solid var(--accent);
+  }
+
+  [data-el="secondary-cta"]{
+    background:transparent;
+    color:var(--ink);
+    border:1px solid var(--ink);
+  }
+
+  /* ---------- metadata : credibility numbers, repeated unit group (D2) ---------- */
+
+  [data-el="metadata"]{
+    margin-top:42px;
+    display:flex;
+    align-items:flex-start;
+  }
+
+  .metric{
+    padding:0 24px;
+    border-left:1px solid rgba(28,35,30,0.18);
+  }
+  .metric:first-child{
+    padding-left:0;
+    border-left:none;
+  }
+
+  .metric-value{
+    font-size:26px;
+    letter-spacing:-0.015em;
+    line-height:1.1;
+    font-weight:700;
+    color:var(--ink);
+  }
+
+  .metric-label{
+    margin-top:6px;
+    font-size:13px;
+    letter-spacing:0.08em;
+    line-height:1.3;
+    text-transform:uppercase;
+    color:var(--muted);
+    max-width:130px;
+  }
+
+  /* ---------- visual panel : backdrop with visible internal structure (D1) ---------- */
+
+  .visual-panel{
+    flex:0 0 518px;
+    width:518px;
+    height:840px;
+    position:relative;
+    border-radius:5px;
+    overflow:hidden;
+    background:linear-gradient(180deg, rgb(42,48,38) 0%, rgb(42,48,38) 22%, rgb(107,61,40) 22%, rgb(107,61,40) 62%, rgb(134,131,116) 62%, rgb(134,131,116) 100%);
+  }
+
+  .visual-panel svg{
+    display:block;
+    width:100%;
+    height:100%;
+  }
+
+  .panel-plate-text{
+    font-family:'Adwaita Sans',sans-serif;
+  }
+</style>
+</head>
+<body>
+
+<section data-el="section">
+  <div data-el="container">
+
+    <div class="content-left">
+      <p data-el="eyebrow">Rimbun — pemantauan karbon tanah</p>
+      <h1 data-el="heading">Karbon tanah perkebunan rakyat, terukur di lapangan.</h1>
+      <p data-el="description">Rimbun memasang sensor tanah dan protokol sampling yang bisa diaudit pihak ketiga di kebun rakyat. Setiap klaim karbon tertaut ke petak asalnya.</p>
+
+      <div data-el="button-group">
+        <a data-el="primary-cta" href="#ajukan">Ajukan Pemantauan</a>
+        <a data-el="secondary-cta" href="#metodologi">Lihat Metodologi</a>
+      </div>
+
+      <div data-el="metadata">
+        <div class="metric">
+          <div class="metric-value">52.000</div>
+          <div class="metric-label">Hektare tanah dipantau</div>
+        </div>
+        <div class="metric">
+          <div class="metric-value">3.400+</div>
+          <div class="metric-label">Petani mitra terdaftar</div>
+        </div>
+        <div class="metric">
+          <div class="metric-value">±4%</div>
+          <div class="metric-label">Margin galat pengukuran</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="visual-panel" aria-hidden="true">
+      <svg viewBox="0 0 518 840" preserveAspectRatio="none">
+        <defs>
+          <pattern id="organicTexture" patternUnits="userSpaceOnUse" width="9" height="9" patternTransform="rotate(28)">
+            <line x1="0" y1="0" x2="0" y2="9" stroke="rgba(243,240,233,0.30)" stroke-width="1"/>
+          </pattern>
+          <pattern id="mineralTexture" patternUnits="userSpaceOnUse" width="11" height="11" patternTransform="rotate(-18)">
+            <line x1="0" y1="0" x2="0" y2="11" stroke="rgba(28,35,30,0.22)" stroke-width="1"/>
+          </pattern>
+          <pattern id="grainTexture" patternUnits="userSpaceOnUse" width="13" height="13">
+            <circle cx="3" cy="3" r="1" fill="rgba(243,240,233,0.30)"/>
+            <circle cx="9" cy="8" r="1" fill="rgba(28,35,30,0.20)"/>
+            <circle cx="6" cy="11" r="0.7" fill="rgba(243,240,233,0.20)"/>
+          </pattern>
+        </defs>
+
+        <!-- horizon bands -->
+        <rect x="0" y="0" width="518" height="190" fill="rgb(42,48,38)"/>
+        <rect x="0" y="0" width="518" height="190" fill="url(#organicTexture)"/>
+
+        <rect x="0" y="190" width="518" height="330" fill="rgb(107,61,40)"/>
+        <rect x="0" y="190" width="518" height="330" fill="url(#mineralTexture)"/>
+
+        <rect x="0" y="520" width="518" height="320" fill="rgb(134,131,116)"/>
+        <rect x="0" y="520" width="518" height="320" fill="url(#grainTexture)"/>
+
+        <!-- horizon boundary lines -->
+        <line x1="0" y1="190" x2="518" y2="190" stroke="rgba(243,240,233,0.35)" stroke-width="1"/>
+        <line x1="0" y1="520" x2="518" y2="520" stroke="rgba(243,240,233,0.35)" stroke-width="1"/>
+
+        <!-- depth ticks: repeated small unit group with own plates (D2 + D3) -->
+        <g>
+          <line x1="0" y1="14" x2="18" y2="14" stroke="rgb(243,240,233)" stroke-width="1.5" opacity="0.9"/>
+          <rect x="22" y="3" width="54" height="22" rx="5" fill="rgb(243,240,233)"/>
+          <text class="panel-plate-text" x="49" y="18" text-anchor="middle" font-size="10" letter-spacing="0.14em" fill="rgb(28,35,30)">0 CM</text>
+        </g>
+        <g>
+          <line x1="0" y1="210" x2="18" y2="210" stroke="rgb(243,240,233)" stroke-width="1.5" opacity="0.9"/>
+          <rect x="22" y="199" width="54" height="22" rx="5" fill="rgb(243,240,233)"/>
+          <text class="panel-plate-text" x="49" y="214" text-anchor="middle" font-size="10" letter-spacing="0.14em" fill="rgb(28,35,30)">20 CM</text>
+        </g>
+        <g>
+          <line x1="0" y1="500" x2="18" y2="500" stroke="rgb(243,240,233)" stroke-width="1.5" opacity="0.9"/>
+          <rect x="22" y="489" width="54" height="22" rx="5" fill="rgb(243,240,233)"/>
+          <text class="panel-plate-text" x="49" y="504" text-anchor="middle" font-size="10" letter-spacing="0.14em" fill="rgb(28,35,30)">45 CM</text>
+        </g>
+        <g>
+          <line x1="0" y1="800" x2="18" y2="800" stroke="rgb(243,240,233)" stroke-width="1.5" opacity="0.9"/>
+          <rect x="22" y="789" width="54" height="22" rx="5" fill="rgb(243,240,233)"/>
+          <text class="panel-plate-text" x="49" y="804" text-anchor="middle" font-size="10" letter-spacing="0.14em" fill="rgb(28,35,30)">70 CM</text>
+        </g>
+
+        <!-- sample point marker (accent) -->
+        <g fill="none" stroke="rgb(176,74,30)" stroke-width="1.5">
+          <circle cx="330" cy="430" r="7"/>
+          <line x1="330" y1="410" x2="330" y2="423"/>
+          <line x1="330" y1="437" x2="330" y2="450"/>
+          <line x1="310" y1="430" x2="323" y2="430"/>
+          <line x1="337" y1="430" x2="350" y2="430"/>
+        </g>
+
+        <!-- sample point label: own plate, never on bare texture (D3) -->
+        <rect x="196" y="458" width="200" height="58" rx="5" fill="rgb(243,240,233)"/>
+        <text class="panel-plate-text" x="212" y="480" font-size="11" letter-spacing="0.12em" fill="rgb(106,112,102)">TITIK SAMPEL B-07</text>
+        <text class="panel-plate-text" x="212" y="500" font-size="11" letter-spacing="0.12em" fill="rgb(28,35,30)" font-weight="600">2,8% KARBON ORGANIK</text>
+
+        <!-- panel border -->
+        <rect x="0.5" y="0.5" width="517" height="839" rx="5" fill="none" stroke="rgba(28,35,30,0.15)"/>
+      </svg>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(20, 32, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(20, 32, 26)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun NERACA KARBON NASIONAL 2026 · TERBIT 12 JUNI PEMANTAUAN KARBON TANAH · PERKEBUNAN RAKYAT Karbon di bawah kebun ra"
+  },
+  "container": {
+    "box": {
+      "x": 78,
+      "y": 32,
+      "width": 1284,
+      "height": 836
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(20, 32, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(20, 32, 26)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun NERACA KARBON NASIONAL 2026 · TERBIT 12 JUNI PEMANTAUAN KARBON TANAH · PERKEBUNAN RAKYAT Karbon di bawah kebun ra"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 78,
+      "y": 165,
+      "width": 425,
+      "height": 16
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "lineHeight": "16px",
+      "color": "rgb(46, 107, 76)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(46, 107, 76)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · PERKEBUNAN RAKYAT"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 205,
+      "width": 589,
+      "height": 168
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "400",
+      "lineHeight": "56px",
+      "color": "rgb(20, 32, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(20, 32, 26)",
+      "textAlign": "start"
+    },
+    "text": "Karbon di bawah kebun rakyat, akhirnya terukur sampai satu meter."
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 397,
+      "width": 420,
+      "height": 104
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26px",
+      "color": "rgb(62, 75, 67)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(62, 75, 67)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun menyatukan pengambilan inti tanah, spektroskopi lapangan, dan verifikasi pihak ketiga menjadi satu alur MRV yang "
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 531,
+      "width": 441,
+      "height": 52
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(20, 32, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(20, 32, 26)",
+      "textAlign": "start"
+    },
+    "text": "Minta laporan contoh Lihat metodologi"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 531,
+      "width": 233,
+      "height": 52
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26px",
+      "color": "rgb(242, 239, 231)",
+      "backgroundColor": "rgb(30, 90, 62)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(30, 90, 62)",
+      "textAlign": "start"
+    },
+    "text": "Minta laporan contoh"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 323,
+      "y": 531,
+      "width": 196,
+      "height": 52
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26px",
+      "color": "rgb(20, 32, 26)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid rgb(185, 178, 160)",
+      "textAlign": "start"
+    },
+    "text": "Lihat metodologi"
+  },
+  "metadata": {
+    "box": {
+      "x": 78,
+      "y": 740,
+      "width": 1284,
+      "height": 128
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(20, 32, 26)",
+      "backgroundColor": "rgb(233, 228, 216)",
+      "borderRadius": "5px",
+      "border": "1px solid rgb(210, 203, 186)",
+      "textAlign": "start"
+    },
+    "text": "LUAS TERPANTAU 18.400 HEKTAR · 13 KABUPATEN RATA-RATA STOK KARBON 42,6 TC/HA PADA 0–100 CM PEKEBUN TERDAFTAR 9.120 TERGA"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

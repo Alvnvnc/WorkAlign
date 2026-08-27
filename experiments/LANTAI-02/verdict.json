@@ -1,0 +1,13 @@
+{
+ "_apa": "Vonis LANTAI-02, disimpan SEBELUM board-key.json dibaca.",
+ "_mentah": "LANTAI-02 — 1: 1A · 2: 2A · 3: 3A · 4: 4B · 5: 5A · 6: 6B · 7: 7A · 8: 8A · 9: 9A · 10: 10A",
+ "_penilai": "Alvn",
+ "_tanggal_pengisian": "2026-08-18",
+ "_tanggal_LANTAI_01": "2026-08-18",
+ "_syarat_hari_berbeda_terpenuhi": false,
+ "_catatan": "Protocol.md §2 menuntut hari kalender berbeda. Tanggal mesin saat vonis disimpan 2026-08-18T20:38:38+07:00, sama dengan hari LANTAI-01. Maka ronde ini BUKAN pengukuran antar-sesi dan wajib dilaporkan begitu. Kode belum didekode saat berkas ini ditulis.",
+ "pilihan": {
+  "1": "1A", "2": "2A", "3": "3A", "4": "4B", "5": "5A",
+  "6": "6B", "7": "7A", "8": "8A", "9": "9A", "10": "10A"
+ }
+}

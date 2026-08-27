@@ -1,0 +1,27 @@
+{
+ "url": "https://alethia.earth",
+ "overlay": [
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "framer-1ipxv5i",
+   "w": 10,
+   "h": 15,
+   "x": 1291,
+   "y": 844,
+   "href": "",
+   "teks": ""
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "framer-1i6g0ft",
+   "w": 4,
+   "h": 4,
+   "x": 1294,
+   "y": 852,
+   "href": "",
+   "teks": ""
+  }
+ ]
+}

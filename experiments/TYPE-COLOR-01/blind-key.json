@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "status": "sealed-until-human-verdict",
+  "mapping": {
+    "Q01": "t0c1",
+    "Q02": "t0c0",
+    "Q03": "t1c1",
+    "Q04": "t1c0"
+  }
+}

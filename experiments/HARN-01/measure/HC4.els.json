@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "25.5px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgb(243, 240, 233)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, akhirnya terukur. Rimbun memadukan sensor tanah dan citra satelit unt"
+  },
+  "container": {
+    "box": {
+      "x": 78,
+      "y": 41,
+      "width": 1284,
+      "height": 819
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "25.5px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH Karbon tanah kebun rakyat, akhirnya terukur. Rimbun memadukan sensor tanah dan citra satelit unt"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 78,
+      "y": 209,
+      "width": 420,
+      "height": 20
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "19.5px",
+      "color": "rgb(176, 74, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(176, 74, 30)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH"
+  },
+  "heading": {
+    "box": {
+      "x": 78,
+      "y": 246,
+      "width": 700,
+      "height": 114
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "600",
+      "lineHeight": "57.2px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Karbon tanah kebun rakyat, akhirnya terukur."
+  },
+  "description": {
+    "box": {
+      "x": 78,
+      "y": 385,
+      "width": 420,
+      "height": 105
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "26.35px",
+      "color": "rgb(106, 112, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(106, 112, 102)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun memadukan sensor tanah dan citra satelit untuk mengukur serta memverifikasi simpanan karbon di kebun rakyat — sia"
+  },
+  "button-group": {
+    "box": {
+      "x": 78,
+      "y": 520,
+      "width": 700,
+      "height": 64
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "25.5px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "Mulai Pemantauan Gratis Lihat cara kerja →"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 78,
+      "y": 521,
+      "width": 266,
+      "height": 62
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "600",
+      "lineHeight": "25.5px",
+      "color": "rgb(243, 240, 233)",
+      "backgroundColor": "rgb(176, 74, 30)",
+      "borderRadius": "999px",
+      "border": "0px none rgb(243, 240, 233)",
+      "textAlign": "center"
+    },
+    "text": "Mulai Pemantauan Gratis"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 362,
+      "y": 520,
+      "width": 207,
+      "height": 64
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "500",
+      "lineHeight": "25.5px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(28, 35, 30, 0.4)",
+      "textAlign": "center"
+    },
+    "text": "Lihat cara kerja →"
+  },
+  "metadata": {
+    "box": {
+      "x": 78,
+      "y": 626,
+      "width": 700,
+      "height": 65
+    },
+    "styles": {
+      "fontSize": "17px",
+      "fontWeight": "400",
+      "lineHeight": "25.5px",
+      "color": "rgb(28, 35, 30)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(28, 35, 30)",
+      "textAlign": "start"
+    },
+    "text": "42.000+ HEKTARE LAHAN TERPANTAU 128 KOPERASI TANI MITRA ±3% MARGIN VERIFIKASI ILMIAH"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

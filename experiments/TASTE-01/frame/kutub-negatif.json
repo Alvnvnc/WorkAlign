@@ -1,0 +1,247 @@
+{
+ "_note": "Bingkai sampel kutub NEGATIF TASTE-01. Dipanen mekanis, bukan diingat. Urutan pengambilan dari sha256 nama host — bukan pilihan saya, dan tak berkorelasi dengan apa pun yang terlihat.",
+ "dipanen": "2026-08-07",
+ "sumber": [
+  "https://www.framer.com/community/marketplace/templates/categories/saas/",
+  "https://www.framer.com/community/marketplace/templates/categories/startup/",
+  "https://www.framer.com/community/marketplace/templates/categories/business/",
+  "https://www.framer.com/community/marketplace/templates/categories/professional-services/"
+ ],
+ "aturanBingkai": "host demo yang muncul di kategori 'saas' DAN 'startup' — irisan, bukan gabungan, supaya vertikalnya rapat dengan korpus positif (SaaS iklim/karbon)",
+ "catatanParser": "Escape \\uXXXX dan entitas HTML dinormalkan sebelum pencocokan. Tanpa itu muncul host hantu 'u003esunbeam' yang juga menduplikasi 'sunbeam'. Bingkai dibangun ulang setelah perbaikan ini, SEBELUM satu pun penangkapan.",
+ "perKategori": {
+  "saas": 98,
+  "startup": 109,
+  "business": 110,
+  "professional-services": 116
+ },
+ "nGabungan": 284,
+ "nBingkai": 60,
+ "aturanUrutan": "sha256('taste01:'+host), menaik; ambil 20 pertama",
+ "bingkaiPenuh": [
+  "agen-ai.framer.website",
+  "agenio.framer.website",
+  "agentixx.framer.website",
+  "agentype.framer.website",
+  "alytics.framer.website",
+  "anchor-gr8r.framer.website",
+  "antaris.framer.website",
+  "applio.framer.website",
+  "appminimal.framer.website",
+  "astracon.framer.website",
+  "calories.framer.website",
+  "corekits.framer.website",
+  "delyx.framer.website",
+  "dispatch.framer.website",
+  "draftly.framer.media",
+  "dreelio.framer.website",
+  "drospecta.framer.website",
+  "finlance.framer.website",
+  "finsaro.framer.website",
+  "fintechx-wbs.framer.website",
+  "finzen.framer.website",
+  "forms-template.framer.website",
+  "hypersonic.framer.website",
+  "jet.framer.website",
+  "kero-ai.framer.website",
+  "lateral.framer.media",
+  "lynai.framer.website",
+  "makro.framer.website",
+  "mobiapp.framer.website",
+  "monoshift.framer.website",
+  "openlist.framer.website",
+  "orchestrix.framer.website",
+  "payer.framer.website",
+  "payflowio.framer.website",
+  "perpetualx.framer.website",
+  "planar-saas-software-template.framer.website",
+  "pocketapp.framer.website",
+  "powder.framer.website",
+  "qarin.framer.website",
+  "qorvia.framer.website",
+  "reelai.framer.website",
+  "reson.framer.website",
+  "saazai.framer.website",
+  "salix.framer.website",
+  "scaleflow.framer.media",
+  "sentinel-security.framer.website",
+  "sermo-ai.framer.website",
+  "slate-template.framer.website",
+  "sola.framer.media",
+  "soundra.framer.website",
+  "spenth.framer.website",
+  "strand.framer.website",
+  "sunbeam.framer.media",
+  "swiper-fintech.framer.website",
+  "syntra-app.framer.website",
+  "verity-template.framer.website",
+  "verseo.framer.website",
+  "vslelevate.framer.website",
+  "waitlistkit.framer.website",
+  "zenvix.framer.website"
+ ],
+ "diambil": [
+  {
+   "nama": "dreelio",
+   "url": "https://dreelio.framer.website/"
+  },
+  {
+   "nama": "sentinel-security",
+   "url": "https://sentinel-security.framer.website/"
+  },
+  {
+   "nama": "finsaro",
+   "url": "https://finsaro.framer.website/"
+  },
+  {
+   "nama": "spenth",
+   "url": "https://spenth.framer.website/"
+  },
+  {
+   "nama": "orchestrix",
+   "url": "https://orchestrix.framer.website/"
+  },
+  {
+   "nama": "makro",
+   "url": "https://makro.framer.website/"
+  },
+  {
+   "nama": "mobiapp",
+   "url": "https://mobiapp.framer.website/"
+  },
+  {
+   "nama": "reson",
+   "url": "https://reson.framer.website/"
+  },
+  {
+   "nama": "payflowio",
+   "url": "https://payflowio.framer.website/"
+  },
+  {
+   "nama": "lynai",
+   "url": "https://lynai.framer.website/"
+  },
+  {
+   "nama": "openlist",
+   "url": "https://openlist.framer.website/"
+  },
+  {
+   "nama": "qorvia",
+   "url": "https://qorvia.framer.website/"
+  },
+  {
+   "nama": "sunbeam",
+   "url": "https://sunbeam.framer.media/"
+  },
+  {
+   "nama": "slate-template",
+   "url": "https://slate-template.framer.website/"
+  },
+  {
+   "nama": "zenvix",
+   "url": "https://zenvix.framer.website/"
+  },
+  {
+   "nama": "appminimal",
+   "url": "https://appminimal.framer.website/"
+  },
+  {
+   "nama": "waitlistkit",
+   "url": "https://waitlistkit.framer.website/"
+  },
+  {
+   "nama": "kero-ai",
+   "url": "https://kero-ai.framer.website/"
+  },
+  {
+   "nama": "qarin",
+   "url": "https://qarin.framer.website/"
+  },
+  {
+   "nama": "astracon",
+   "url": "https://astracon.framer.website/"
+  },
+  {
+   "nama": "hypersonic",
+   "url": "https://hypersonic.framer.website/"
+  },
+  {
+   "nama": "saazai",
+   "url": "https://saazai.framer.website/"
+  },
+  {
+   "nama": "fintechx-wbs",
+   "url": "https://fintechx-wbs.framer.website/"
+  },
+  {
+   "nama": "lateral",
+   "url": "https://lateral.framer.media/"
+  },
+  {
+   "nama": "reelai",
+   "url": "https://reelai.framer.website/"
+  },
+  {
+   "nama": "jet",
+   "url": "https://jet.framer.website/"
+  },
+  {
+   "nama": "corekits",
+   "url": "https://corekits.framer.website/"
+  },
+  {
+   "nama": "antaris",
+   "url": "https://antaris.framer.website/"
+  },
+  {
+   "nama": "agenio",
+   "url": "https://agenio.framer.website/"
+  },
+  {
+   "nama": "swiper-fintech",
+   "url": "https://swiper-fintech.framer.website/"
+  },
+  {
+   "nama": "verseo",
+   "url": "https://verseo.framer.website/"
+  },
+  {
+   "nama": "planar-saas-software-template",
+   "url": "https://planar-saas-software-template.framer.website/"
+  },
+  {
+   "nama": "salix",
+   "url": "https://salix.framer.website/"
+  },
+  {
+   "nama": "scaleflow",
+   "url": "https://scaleflow.framer.media/"
+  },
+  {
+   "nama": "perpetualx",
+   "url": "https://perpetualx.framer.website/"
+  },
+  {
+   "nama": "calories",
+   "url": "https://calories.framer.website/"
+  },
+  {
+   "nama": "drospecta",
+   "url": "https://drospecta.framer.website/"
+  },
+  {
+   "nama": "vslelevate",
+   "url": "https://vslelevate.framer.website/"
+  },
+  {
+   "nama": "strand",
+   "url": "https://strand.framer.website/"
+  },
+  {
+   "nama": "payer",
+   "url": "https://payer.framer.website/"
+  }
+ ],
+ "_amandemen": "Diperbesar 20 -> 40 SETELAH melihat hasil n=20. Dinyatakan terbuka: keputusan memperbesar itu bergantung-data. Yang tidak bergantung-data adalah SIAPA yang masuk — urutan sha256 sudah tetap sejak awal, jadi 20 tambahan ini sudah ditentukan sebelum data ada. Hasil n=20 terpraregistrasi tetap dilaporkan berdampingan, tidak diganti.",
+ "nDiambil": 40
+}

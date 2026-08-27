@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(243, 238, 224)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(243, 238, 224)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · PERKEBUNAN RAKYAT Karbon di bawah kebun Anda, akhirnya bisa diukur dan dijual Rimbun memadukan"
+  },
+  "container": {
+    "box": {
+      "x": 80,
+      "y": 0,
+      "width": 1280,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(243, 238, 224)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(243, 238, 224)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · PERKEBUNAN RAKYAT Karbon di bawah kebun Anda, akhirnya bisa diukur dan dijual Rimbun memadukan"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 128,
+      "y": 164,
+      "width": 438,
+      "height": 14
+    },
+    "styles": {
+      "fontSize": "12.5px",
+      "fontWeight": "700",
+      "lineHeight": "normal",
+      "color": "rgb(200, 230, 102)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(200, 230, 102)",
+      "textAlign": "start"
+    },
+    "text": "PEMANTAUAN KARBON TANAH · PERKEBUNAN RAKYAT"
+  },
+  "heading": {
+    "box": {
+      "x": 128,
+      "y": 200,
+      "width": 588,
+      "height": 168
+    },
+    "styles": {
+      "fontSize": "52px",
+      "fontWeight": "650",
+      "lineHeight": "56.16px",
+      "color": "rgb(243, 238, 224)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(243, 238, 224)",
+      "textAlign": "start"
+    },
+    "text": "Karbon di bawah kebun Anda, akhirnya bisa diukur dan dijual"
+  },
+  "description": {
+    "box": {
+      "x": 128,
+      "y": 390,
+      "width": 520,
+      "height": 113
+    },
+    "styles": {
+      "fontSize": "17.5px",
+      "fontWeight": "400",
+      "lineHeight": "28.35px",
+      "color": "rgba(243, 238, 224, 0.72)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgba(243, 238, 224, 0.72)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun memadukan sensor tanah, citra satelit, dan sampel laboratorium untuk menghitung stok karbon organik di kebun sawi"
+  },
+  "button-group": {
+    "box": {
+      "x": 128,
+      "y": 537,
+      "width": 588,
+      "height": 49
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(243, 238, 224)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(243, 238, 224)",
+      "textAlign": "start"
+    },
+    "text": "Daftarkan Kebun Anda Lihat Metodologi Pengukuran"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 128,
+      "y": 538,
+      "width": 216,
+      "height": 47
+    },
+    "styles": {
+      "fontSize": "15px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(18, 38, 17)",
+      "backgroundColor": "rgb(200, 230, 102)",
+      "borderRadius": "9px",
+      "border": "0px none rgb(18, 38, 17)",
+      "textAlign": "start"
+    },
+    "text": "Daftarkan Kebun Anda"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 360,
+      "y": 537,
+      "width": 269,
+      "height": 49
+    },
+    "styles": {
+      "fontSize": "15px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(243, 238, 224)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "9px",
+      "border": "1px solid rgba(243, 238, 224, 0.3)",
+      "textAlign": "start"
+    },
+    "text": "Lihat Metodologi Pengukuran"
+  },
+  "metadata": {
+    "box": {
+      "x": 128,
+      "y": 630,
+      "width": 588,
+      "height": 149
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(243, 238, 224)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "18.240ha kebun rakyat terpantau 6.114 petani di 4 provinsi ±0,4tCO2e/ha akurasi, 1.240 titik sampel lab Kerangka penguku"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

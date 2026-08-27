@@ -1,0 +1,176 @@
+{
+ "_note": "TASTE-01. Kedua kutub, instrumen v2 (hero2 + nobadge). H- = bespoke produksi, T- = demo templat pasar Framer. Tangkapan v1 di CORPUS-H01/capture/ tidak disentuh.",
+ "samples": [
+  {
+   "label": "H-regrow",
+   "png": "capture-v2/pos/regrow.png"
+  },
+  {
+   "label": "H-boomitra",
+   "png": "capture-v2/pos/boomitra.png"
+  },
+  {
+   "label": "H-varaha",
+   "png": "capture-v2/pos/varaha.png"
+  },
+  {
+   "label": "H-sylvera",
+   "png": "capture-v2/pos/sylvera.png"
+  },
+  {
+   "label": "H-patch",
+   "png": "capture-v2/pos/patch.png"
+  },
+  {
+   "label": "H-cur8",
+   "png": "capture-v2/pos/cur8.png"
+  },
+  {
+   "label": "H-persefoni",
+   "png": "capture-v2/pos/persefoni.png"
+  },
+  {
+   "label": "H-sweep",
+   "png": "capture-v2/pos/sweep.png"
+  },
+  {
+   "label": "H-greenly",
+   "png": "capture-v2/pos/greenly.png"
+  },
+  {
+   "label": "H-terraformation",
+   "png": "capture-v2/pos/terraformation.png"
+  },
+  {
+   "label": "H-alethia",
+   "png": "capture-v2/pos/alethia.png"
+  },
+  {
+   "label": "H-pachama",
+   "png": "capture-v2/pos/pachama.png"
+  },
+  {
+   "label": "H-watershed",
+   "png": "capture-v2/pos/watershed.png"
+  },
+  {
+   "label": "T-dreelio",
+   "png": "capture-v2/neg/dreelio.png"
+  },
+  {
+   "label": "T-sentinel-security",
+   "png": "capture-v2/neg/sentinel-security.png"
+  },
+  {
+   "label": "T-finsaro",
+   "png": "capture-v2/neg/finsaro.png"
+  },
+  {
+   "label": "T-spenth",
+   "png": "capture-v2/neg/spenth.png"
+  },
+  {
+   "label": "T-orchestrix",
+   "png": "capture-v2/neg/orchestrix.png"
+  },
+  {
+   "label": "T-makro",
+   "png": "capture-v2/neg/makro.png"
+  },
+  {
+   "label": "T-mobiapp",
+   "png": "capture-v2/neg/mobiapp.png"
+  },
+  {
+   "label": "T-reson",
+   "png": "capture-v2/neg/reson.png"
+  },
+  {
+   "label": "T-payflowio",
+   "png": "capture-v2/neg/payflowio.png"
+  },
+  {
+   "label": "T-lynai",
+   "png": "capture-v2/neg/lynai.png"
+  },
+  {
+   "label": "T-openlist",
+   "png": "capture-v2/neg/openlist.png"
+  },
+  {
+   "label": "T-qorvia",
+   "png": "capture-v2/neg/qorvia.png"
+  },
+  {
+   "label": "T-sunbeam",
+   "png": "capture-v2/neg/sunbeam.png"
+  },
+  {
+   "label": "T-slate-template",
+   "png": "capture-v2/neg/slate-template.png"
+  },
+  {
+   "label": "T-zenvix",
+   "png": "capture-v2/neg/zenvix.png"
+  },
+  {
+   "label": "T-appminimal",
+   "png": "capture-v2/neg/appminimal.png"
+  },
+  {
+   "label": "T-waitlistkit",
+   "png": "capture-v2/neg/waitlistkit.png"
+  },
+  {
+   "label": "T-kero-ai",
+   "png": "capture-v2/neg/kero-ai.png"
+  },
+  {
+   "label": "T-qarin",
+   "png": "capture-v2/neg/qarin.png"
+  },
+  {
+   "label": "T-astracon",
+   "png": "capture-v2/neg/astracon.png"
+  }
+ ],
+ "groups": {
+  "H": [
+   "H-regrow",
+   "H-boomitra",
+   "H-varaha",
+   "H-sylvera",
+   "H-patch",
+   "H-cur8",
+   "H-persefoni",
+   "H-sweep",
+   "H-greenly",
+   "H-terraformation",
+   "H-alethia",
+   "H-pachama",
+   "H-watershed"
+  ],
+  "T": [
+   "T-dreelio",
+   "T-sentinel-security",
+   "T-finsaro",
+   "T-spenth",
+   "T-orchestrix",
+   "T-makro",
+   "T-mobiapp",
+   "T-reson",
+   "T-payflowio",
+   "T-lynai",
+   "T-openlist",
+   "T-qorvia",
+   "T-sunbeam",
+   "T-slate-template",
+   "T-zenvix",
+   "T-appminimal",
+   "T-waitlistkit",
+   "T-kero-ai",
+   "T-qarin",
+   "T-astracon"
+  ]
+ }
+}

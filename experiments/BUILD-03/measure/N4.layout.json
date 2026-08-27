@@ -1,0 +1,177 @@
+{
+  "section": {
+    "box": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(244, 239, 226)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(244, 239, 226)",
+      "textAlign": "start"
+    },
+    "text": "VERIFIKASI KARBON TANAH · PERKEBUNAN RAKYAT Petakan karbon tanah kebun rakyat, dari akar hingga sertifikat. Rimbun memas"
+  },
+  "container": {
+    "box": {
+      "x": 0,
+      "y": 104,
+      "width": 1440,
+      "height": 692
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(244, 239, 226)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(244, 239, 226)",
+      "textAlign": "start"
+    },
+    "text": "VERIFIKASI KARBON TANAH · PERKEBUNAN RAKYAT Petakan karbon tanah kebun rakyat, dari akar hingga sertifikat. Rimbun memas"
+  },
+  "eyebrow": {
+    "box": {
+      "x": 96,
+      "y": 104,
+      "width": 515,
+      "height": 35
+    },
+    "styles": {
+      "fontSize": "13px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(142, 201, 143)",
+      "backgroundColor": "rgba(89, 165, 99, 0.08)",
+      "borderRadius": "999px",
+      "border": "1px solid rgba(142, 201, 143, 0.32)",
+      "textAlign": "start"
+    },
+    "text": "VERIFIKASI KARBON TANAH · PERKEBUNAN RAKYAT"
+  },
+  "heading": {
+    "box": {
+      "x": 96,
+      "y": 167,
+      "width": 820,
+      "height": 216
+    },
+    "styles": {
+      "fontSize": "68px",
+      "fontWeight": "500",
+      "lineHeight": "72.08px",
+      "color": "rgb(250, 247, 238)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(250, 247, 238)",
+      "textAlign": "start"
+    },
+    "text": "Petakan karbon tanah kebun rakyat, dari akar hingga sertifikat."
+  },
+  "description": {
+    "box": {
+      "x": 96,
+      "y": 411,
+      "width": 600,
+      "height": 119
+    },
+    "styles": {
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "29.7px",
+      "color": "rgba(244, 239, 226, 0.66)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgba(244, 239, 226, 0.66)",
+      "textAlign": "start"
+    },
+    "text": "Rimbun memasangkan sensor tanah murah dan citra satelit dengan validasi lapangan petugas lokal, sehingga koperasi dan sm"
+  },
+  "button-group": {
+    "box": {
+      "x": 96,
+      "y": 568,
+      "width": 521,
+      "height": 52
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(244, 239, 226)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "0px none rgb(244, 239, 226)",
+      "textAlign": "start"
+    },
+    "text": "Mulai Pemantauan Kebun Lihat Studi Kasus"
+  },
+  "primary-cta": {
+    "box": {
+      "x": 96,
+      "y": 569,
+      "width": 286,
+      "height": 50
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(27, 20, 16)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "10px",
+      "border": "0px none rgb(27, 20, 16)",
+      "textAlign": "center"
+    },
+    "text": "Mulai Pemantauan Kebun"
+  },
+  "secondary-cta": {
+    "box": {
+      "x": 400,
+      "y": 568,
+      "width": 217,
+      "height": 52
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "600",
+      "lineHeight": "normal",
+      "color": "rgb(244, 239, 226)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "10px",
+      "border": "1px solid rgba(244, 239, 226, 0.14)",
+      "textAlign": "center"
+    },
+    "text": "Lihat Studi Kasus"
+  },
+  "metadata": {
+    "box": {
+      "x": 96,
+      "y": 692,
+      "width": 760,
+      "height": 104
+    },
+    "styles": {
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "normal",
+      "color": "rgb(244, 239, 226)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "border": "",
+      "textAlign": "start"
+    },
+    "text": "18.400ha luas kebun rakyat terpantau di 6 provinsi 312 koperasi & kelompok tani mitra aktif 96,4% akurasi validasi lapan"
+  },
+  "__page__": {
+    "scrollWidth": 1440,
+    "hasHorizontalOverflow": false
+  }
+}

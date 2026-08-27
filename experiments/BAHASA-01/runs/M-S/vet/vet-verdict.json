@@ -1,0 +1,45 @@
+{
+ "_alat": "vet.js",
+ "target": "experiments/BAHASA-01/runs/M-S/index.html",
+ "waktu": null,
+ "sha256Masukan": "4071ed6712ffd66b8e86623186ecac90594401fed702f4b11f1ca76097b6d7cf",
+ "tangkapan": {
+  "galat": [],
+  "deltaReplikat": 0,
+  "ambangDelta": 0.04523,
+  "sumberAmbangDelta": "REF-01/replicate-guard.json",
+  "stabil": true,
+  "rep1": {
+   "density": 0.06432,
+   "gini": 0.6066
+  },
+  "rep2": {
+   "density": 0.06432,
+   "gini": 0.6066
+  },
+  "catatan": "vonis gerbang dihitung pada rep1, konsisten dengan cara korpus diukur; rep2 = bukti stabilitas"
+ },
+ "aturan": {
+  "kelayakan": {
+   "nilai": 0.06432,
+   "ambang": 0.00859,
+   "lolos": true,
+   "sumber": "TASTE-01/gate-g6-v3.json # kelayakan"
+  },
+  "derau": {
+   "nilai": 0.6066,
+   "ambang": 0.1887,
+   "lolos": true,
+   "sumber": "TASTE-01/gate-g6-v3.json # penjagaDerau"
+  },
+  "titikKerja": {
+   "nilai": 0.06432,
+   "ambang": 0.06,
+   "lolos": true,
+   "sumber": "TASTE-01/gate-g6-v3.json # titikKerjaKegenerikan (keputusan biaya Alvn, F216)"
+  }
+ },
+ "statusTaste": "BELUM TERUJI. Lolos gerbang BUKAN bukti mutu: pada titik kerja 0,06 gerbang meloloskan 85% keluaran agent dan 62% templat pasar (F216). DILARANG memakai gerbang sebagai pemilih best-of-n. Kriterium taste menunggu JUDGE-02.",
+ "kodeKeluar": 0,
+ "lolos": true
+}

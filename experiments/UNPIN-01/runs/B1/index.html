@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rimbun — Pemantauan Karbon Tanah untuk Perkebunan Rakyat</title>
+<style>
+/* ============================================================
+   RIMBUN — hero
+   Tangga tipe: rasio 1,15 dari basis 13
+   10 (13/1,15²) · 11 (13/1,15) · 13 · 17 · 26 · 52
+   Tangga ruang: kelipatan 6 — 6 12 18 24 30 42 54 78
+   ============================================================ */
+
+:root{
+  /* ground — cokelat-krem tanah kering yang dijemur; dipilih karena halaman ini
+     berbicara tentang tanah, dan latar putih murni akan membuat profil tanah di
+     kanan tampak ditempel di atas layar, bukan tercetak di atas kertas lapangan. */
+  --ground:#EAE4D8;
+  /* ink — cokelat-hitam humus rgb(36,31,25): gelap tak-jenuh yang warnanya sudah
+     ada di dalam subjeknya sendiri, sehingga teks, garis ukur, dan arsiran tanah
+     terbaca sebagai satu keluarga dan bukan sebagai teks hitam di atas gambar. */
+  --ink:#241F19;
+  /* muted — abu tanah lembap rgb(95,87,73): cukup gelap agar label 10–11px masih
+     terbaca di atas ground (kontras ±5,6:1), cukup redup untuk mundur dari ink. */
+  --muted:#5F5749;
+  /* accent — oksida besi lateritik, warna subsoil yang tersingkap di lereng kebun;
+     dipakai HANYA untuk ajakan bertindak dan penanda kedalaman yang sedang diukur,
+     supaya "merah tanah" di halaman ini selalu berarti "di sini sampel diambil". */
+  --accent:#9E4520;
+
+  /* turunan alfa dari --ink, bukan warna kelima */
+  --line:rgba(36,31,25,.22);
+  --line-strong:rgba(36,31,25,.34);
+  --tint:rgba(36,31,25,.10);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+html{background:var(--ground)}
+
+body{
+  background:var(--ground);
+  color:var(--ink);
+  font-family:'Adwaita Sans',sans-serif;
+  font-size:17px;
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ---------- rangka: pemusatan vertikal DIHITUNG (M1) ------------------ */
+
+[data-el="section"]{
+  position:relative;
+  overflow:hidden;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:42px 78px;              /* simetris — bukan offset penempatan */
+}
+
+[data-el="container"]{
+  position:relative;
+  z-index:1;
+  align-self:stretch;             /* isi = tinggi viewport dikurangi padding simetris */
+  width:100%;
+  max-width:1284px;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:54px;
+}
+
+/* ---------- backdrop: profil tanah, dekorasi (M3) --------------------- */
+
+.backdrop{
+  position:absolute;
+  inset:0 0 0 50%;
+  z-index:0;
+  pointer-events:none;
+  border-left:1px solid var(--line);
+}
+.backdrop svg{display:block;width:100%;height:100%}
+.ax-num{
+  font-family:'Adwaita Sans',sans-serif;
+  font-size:10px;
+  letter-spacing:.14em;
+  fill:#5F5749;
+}
+
+/* ---------- kolom kiri ------------------------------------------------ */
+
+.lead{
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:42px;
+}
+
+.lead-top{display:flex;flex-direction:column;gap:18px}
+.lead-mid{display:flex;flex-direction:column;gap:24px}
+
+[data-el="eyebrow"]{
+  max-width:420px;
+  font-size:13px;
+  line-height:1.3;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--muted);
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.pip{
+  width:6px;height:6px;border-radius:999px;
+  background:var(--accent);
+  flex:none;
+}
+.hairline{height:1px;background:var(--line-strong)}
+
+[data-el="heading"]{
+  max-width:600px;                /* pita heading sendiri (≤760px), tanpa <br> */
+  font-family:'C059',serif;
+  font-weight:400;
+  font-size:52px;
+  line-height:1.06;
+  letter-spacing:-.035em;
+  color:var(--ink);
+}
+
+[data-el="description"]{
+  max-width:420px;                /* ±46 karakter per baris */
+  font-size:17px;
+  line-height:1.55;
+  letter-spacing:0;
+  color:var(--muted);
+}
+
+[data-el="button-group"]{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:18px;
+  max-width:600px;
+}
+
+[data-el="primary-cta"],[data-el="secondary-cta"]{
+  font-family:'Adwaita Sans',sans-serif;
+  font-size:17px;
+  line-height:1.2;
+  letter-spacing:0;
+  text-decoration:none;
+  padding:18px 30px;
+  border-radius:5px;
+  border:1px solid transparent;
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  transition:background-color .18s ease,color .18s ease,border-color .18s ease;
+}
+[data-el="primary-cta"]{
+  background:var(--accent);
+  color:var(--ground);
+}
+[data-el="primary-cta"]:hover{background:var(--ink)}
+[data-el="secondary-cta"]{
+  color:var(--ink);
+  border-color:var(--line-strong);
+}
+[data-el="secondary-cta"]:hover{border-color:var(--ink);background:var(--tint)}
+[data-el="primary-cta"]:focus-visible,
+[data-el="secondary-cta"]:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:3px;
+}
+.arrow{width:18px;height:1px;background:currentColor;flex:none}
+
+/* ---------- metadata: kolom metrik berpembatas (D2) ------------------- */
+
+[data-el="metadata"]{
+  max-width:618px;
+  border-top:1px solid var(--line-strong);
+  padding-top:24px;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+.metric{
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  border-left:1px solid var(--line);
+  padding-left:18px;
+}
+.metric:first-child{border-left:0;padding-left:0}
+.m-label{
+  font-size:13px;line-height:1.3;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--muted);
+}
+.m-value{
+  font-size:26px;line-height:1.1;letter-spacing:-.015em;color:var(--ink);
+  display:flex;align-items:baseline;gap:6px;
+}
+.m-unit{
+  font-size:10px;line-height:1.3;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--muted);
+}
+.m-note{font-size:11px;line-height:1.35;letter-spacing:.12em;color:var(--muted)}
+
+/* ---------- kolom kanan: pelat pembacaan di atas ilustrasi (D3) ------- */
+
+.readout{
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:30px;
+}
+.plate{
+  width:100%;
+  max-width:348px;
+  background:var(--ground);       /* bidang RATA di belakang tiap label mikro */
+  border:1px solid var(--line-strong);
+  border-radius:5px;
+}
+.head{
+  padding:12px 18px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+.tag{
+  font-size:10px;line-height:1.3;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink);
+}
+.tag.dim{color:var(--muted)}
+
+.summary{padding:18px;display:flex;flex-direction:column;gap:6px}
+.cap{font-size:11px;line-height:1.35;letter-spacing:.12em;color:var(--ink)}
+.cap.dim{color:var(--muted)}
+.big{
+  font-size:26px;line-height:1.1;letter-spacing:-.015em;
+  display:flex;align-items:baseline;gap:6px;
+}
+.big .u{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+.cores{padding:0}
+.core-head,.core{
+  display:grid;
+  grid-template-columns:78px minmax(0,1fr) 66px;
+  gap:18px;
+  align-items:center;
+  padding:12px 18px;
+}
+.core-head{
+  border-bottom:1px solid var(--line-strong);
+  background:var(--tint);
+  border-radius:5px 5px 0 0;
+}
+.core{border-top:1px solid var(--line)}
+.core:first-of-type{border-top:0}
+.ch{font-size:11px;line-height:1.35;letter-spacing:.12em;color:var(--muted)}
+.ch.r{text-align:right}
+.depth{
+  font-size:11px;line-height:1.35;letter-spacing:.12em;color:var(--ink);
+  display:flex;align-items:baseline;gap:6px;
+}
+.u{font-size:10px;line-height:1.3;letter-spacing:.14em;color:var(--muted)}
+.bar{
+  height:6px;
+  border-radius:999px;
+  background:var(--tint);
+  border:1px solid var(--line);
+  overflow:hidden;
+}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:999px}
+.w1{width:92%}.w2{width:60%}.w3{width:36%}.w4{width:22%}.w5{width:14%}
+.val{
+  font-size:13px;line-height:1.3;letter-spacing:.08em;color:var(--ink);
+  display:flex;align-items:baseline;justify-content:flex-end;gap:6px;
+}
+
+.certs{padding:18px;display:flex;flex-direction:column;gap:12px}
+.caps{display:flex;flex-wrap:wrap;gap:6px}
+.cap-pill{
+  font-size:10px;line-height:1.3;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--muted);
+  border:1px solid var(--line-strong);
+  border-radius:999px;
+  padding:6px 12px;
+}
+
+/* ---------- layar sempit: teks tetap di bidang rata ------------------- */
+
+@media (max-width:1080px){
+  [data-el="section"]{padding:42px 30px}
+  [data-el="container"]{grid-template-columns:minmax(0,1fr);gap:42px}
+  .backdrop{inset:auto 0 0 0;height:42%;border-left:0;border-top:1px solid var(--line)}
+  .readout{align-items:flex-start}
+  [data-el="heading"]{font-size:52px}
+}
+</style>
+</head>
+<body>
+
+<section data-el="section">
+
+  <div class="backdrop" aria-hidden="true">
+    <svg viewBox="0 0 720 900" preserveAspectRatio="xMidYMid slice" role="presentation" focusable="false">
+      <defs>
+        <pattern id="rb-stipple" width="12" height="12" patternUnits="userSpaceOnUse">
+          <circle cx="2.5" cy="3" r="1.3" fill="#241F19" fill-opacity=".42"/>
+          <circle cx="8.5" cy="8" r="1" fill="#241F19" fill-opacity=".32"/>
+          <circle cx="5" cy="10.5" r=".7" fill="#241F19" fill-opacity=".26"/>
+        </pattern>
+        <pattern id="rb-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(34)">
+          <line x1="0" y1="0" x2="0" y2="10" stroke="#241F19" stroke-opacity=".30" stroke-width="1.2"/>
+          <line x1="5" y1="0" x2="5" y2="10" stroke="#241F19" stroke-opacity=".15" stroke-width="1"/>
+        </pattern>
+        <pattern id="rb-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+          <path d="M16 0H0v16" fill="none" stroke="#241F19" stroke-opacity=".26" stroke-width="1"/>
+          <circle cx="0" cy="0" r="1.4" fill="#241F19" fill-opacity=".30"/>
+          <circle cx="16" cy="16" r="1.4" fill="#241F19" fill-opacity=".30"/>
+        </pattern>
+        <pattern id="rb-gravel" width="34" height="34" patternUnits="userSpaceOnUse">
+          <circle cx="8" cy="9" r="3.4" fill="none" stroke="#241F19" stroke-opacity=".34" stroke-width="1.2"/>
+          <circle cx="24" cy="21" r="4.6" fill="none" stroke="#241F19" stroke-opacity=".30" stroke-width="1.2"/>
+          <path d="M25 4l6 3.5-2.5 6-6-1.4z" fill="none" stroke="#241F19" stroke-opacity=".30" stroke-width="1.1"/>
+          <path d="M4 24l5.5 1 .5 5.5-5.5-1z" fill="none" stroke="#241F19" stroke-opacity=".26" stroke-width="1.1"/>
+          <circle cx="16" cy="30" r="1.2" fill="#241F19" fill-opacity=".30"/>
+        </pattern>
+        <pattern id="rb-frag" width="42" height="42" patternUnits="userSpaceOnUse">
+          <path d="M2 6l14-4 9 9-11 8-12-6z" fill="none" stroke="#241F19" stroke-opacity=".32" stroke-width="1.2"/>
+          <path d="M26 20l14 3-3 13-13-4z" fill="none" stroke="#241F19" stroke-opacity=".28" stroke-width="1.2"/>
+          <path d="M4 26l12 5-4 10-10-4z" fill="none" stroke="#241F19" stroke-opacity=".26" stroke-width="1.2"/>
+          <path d="M30 0l10 6-4 8" fill="none" stroke="#241F19" stroke-opacity=".22" stroke-width="1.1"/>
+        </pattern>
+      </defs>
+
+      <!-- horizon: isian bertingkat + pola, bukan wash rata (D1) -->
+      <g>
+        <path d="M0 0 H720 V150 C660 156 600 142 528 152 C432 166 360 140 264 150 C168 160 96 132 0 146 Z" fill="#241F19" fill-opacity=".045"/>
+        <path d="M0 0 H720 V150 C660 156 600 142 528 152 C432 166 360 140 264 150 C168 160 96 132 0 146 Z" fill="url(#rb-stipple)"/>
+
+        <path d="M0 146 C96 132 168 160 264 150 C360 140 432 166 528 152 C600 142 660 156 720 150 V342 C672 348 624 334 552 344 C456 358 384 330 288 340 C180 352 108 322 0 336 Z" fill="#241F19" fill-opacity=".115"/>
+        <path d="M0 146 C96 132 168 160 264 150 C360 140 432 166 528 152 C600 142 660 156 720 150 V342 C672 348 624 334 552 344 C456 358 384 330 288 340 C180 352 108 322 0 336 Z" fill="url(#rb-hatch)"/>
+
+        <path d="M0 336 C108 322 180 352 288 340 C384 330 456 358 552 344 C624 334 672 348 720 342 V514 C678 520 624 508 552 518 C456 530 372 504 276 516 C180 528 96 500 0 512 Z" fill="#241F19" fill-opacity=".065"/>
+        <path d="M0 336 C108 322 180 352 288 340 C384 330 456 358 552 344 C624 334 672 348 720 342 V514 C678 520 624 508 552 518 C456 530 372 504 276 516 C180 528 96 500 0 512 Z" fill="url(#rb-grid)"/>
+
+        <path d="M0 512 C96 500 180 528 276 516 C372 504 456 530 552 518 C624 508 678 520 720 514 V690 C684 696 636 684 564 692 C456 704 384 678 276 690 C180 702 84 674 0 688 Z" fill="#241F19" fill-opacity=".14"/>
+        <path d="M0 512 C96 500 180 528 276 516 C372 504 456 530 552 518 C624 508 678 520 720 514 V690 C684 696 636 684 564 692 C456 704 384 678 276 690 C180 702 84 674 0 688 Z" fill="url(#rb-gravel)"/>
+
+        <path d="M0 688 C84 674 180 702 276 690 C384 678 456 704 564 692 C636 684 684 696 720 690 V900 H0 Z" fill="#241F19" fill-opacity=".185"/>
+        <path d="M0 688 C84 674 180 702 276 690 C384 678 456 704 564 692 C636 684 684 696 720 690 V900 H0 Z" fill="url(#rb-frag)"/>
+      </g>
+
+      <!-- batas horizon -->
+      <g fill="none" stroke="#241F19" stroke-opacity=".42" stroke-width="1.4">
+        <path d="M0 146 C96 132 168 160 264 150 C360 140 432 166 528 152 C600 142 660 156 720 150"/>
+        <path d="M0 336 C108 322 180 352 288 340 C384 330 456 358 552 344 C624 334 672 348 720 342"/>
+        <path d="M0 512 C96 500 180 528 276 516 C372 504 456 530 552 518 C624 508 678 520 720 514"/>
+        <path d="M0 688 C84 674 180 702 276 690 C384 678 456 704 564 692 C636 684 684 696 720 690"/>
+      </g>
+
+      <!-- akar: struktur kecil berulang di bidang bawah -->
+      <g fill="none" stroke="#241F19" stroke-opacity=".46" stroke-linecap="round">
+        <path d="M596 104 C602 168 584 206 592 266 C598 322 578 360 588 420 C594 462 582 486 586 516" stroke-width="2.4"/>
+        <path d="M593 160 C616 178 638 168 664 186" stroke-width="1.6"/>
+        <path d="M588 232 C562 248 548 240 522 258" stroke-width="1.6"/>
+        <path d="M591 304 C614 324 630 316 656 338" stroke-width="1.6"/>
+        <path d="M584 372 C560 392 548 386 528 404" stroke-width="1.4"/>
+        <path d="M587 444 C608 460 620 456 642 470" stroke-width="1.4"/>
+        <path d="M664 186 C674 192 680 200 683 211" stroke-width="1"/>
+        <path d="M522 258 C514 264 510 272 508 283" stroke-width="1"/>
+        <path d="M656 338 C665 345 669 353 671 363" stroke-width="1"/>
+        <path d="M528 404 C521 410 518 417 517 426" stroke-width="1"/>
+      </g>
+      <g fill="#241F19" fill-opacity=".46">
+        <circle cx="683" cy="211" r="2"/>
+        <circle cx="508" cy="283" r="2"/>
+        <circle cx="671" cy="363" r="2"/>
+        <circle cx="517" cy="426" r="2"/>
+        <circle cx="642" cy="470" r="2"/>
+        <circle cx="586" cy="516" r="2.4"/>
+      </g>
+
+      <!-- kolom pengambilan inti -->
+      <line x1="132" y1="96" x2="132" y2="810" stroke="#241F19" stroke-opacity=".38" stroke-width="1.2" stroke-dasharray="6 6"/>
+      <g stroke-width="1.3">
+        <rect x="127" y="147" width="10" height="10" fill="#EAE4D8" stroke="#241F19" stroke-opacity=".55"/>
+        <rect x="127" y="332" width="10" height="10" fill="#EAE4D8" stroke="#241F19" stroke-opacity=".55"/>
+        <rect x="127" y="509" width="10" height="10" fill="#9E4520" stroke="#9E4520"/>
+        <rect x="127" y="684" width="10" height="10" fill="#EAE4D8" stroke="#241F19" stroke-opacity=".55"/>
+      </g>
+      <line x1="104" y1="514" x2="125" y2="514" stroke="#9E4520" stroke-width="1.6"/>
+
+      <!-- titik ambil contoh -->
+      <g stroke="#241F19" stroke-opacity=".4" stroke-width="1.2">
+        <path d="M118 596v10M113 601h10"/>
+        <path d="M150 764v10M145 769h10"/>
+        <path d="M628 700v10M623 705h10"/>
+        <path d="M556 836v10M551 841h10"/>
+        <path d="M676 862v10M671 867h10"/>
+      </g>
+
+      <!-- pelat sumbu kedalaman: bidang RATA untuk label mikro (D3) -->
+      <rect x="36" y="54" width="66" height="792" rx="5" fill="#EAE4D8" stroke="#241F19" stroke-opacity=".34" stroke-width="1"/>
+      <g stroke="#241F19" stroke-opacity=".38" stroke-width="1.2">
+        <path d="M40 96h11M40 239h11M40 382h11M40 524h11M40 667h11M40 810h11"/>
+      </g>
+      <g class="ax-num" text-anchor="middle">
+        <text x="73" y="78">cm</text>
+        <text x="73" y="100">0</text>
+        <text x="73" y="243">20</text>
+        <text x="73" y="386">40</text>
+        <text x="73" y="528">60</text>
+        <text x="73" y="671">80</text>
+        <text x="73" y="814">100</text>
+      </g>
+    </svg>
+  </div>
+
+  <div data-el="container">
+
+    <div class="lead">
+
+      <div class="lead-top">
+        <p data-el="eyebrow"><span class="pip"></span>Pemantauan karbon tanah untuk perkebunan rakyat</p>
+        <div class="hairline"></div>
+      </div>
+
+      <div class="lead-mid">
+        <h1 data-el="heading">Karbon tanah kebun rakyat, terukur sampai lapisan ketiga.</h1>
+        <p data-el="description">Rimbun mengambil inti tanah 0–100 cm di tiap blok kebun, membacanya dengan spektrometer lapangan, lalu menguji ulang satu dari delapan contoh di laboratorium terakreditasi.</p>
+        <div data-el="button-group">
+          <a data-el="primary-cta" href="#survei">Jadwalkan survei blok<span class="arrow"></span></a>
+          <a data-el="secondary-cta" href="#protokol">Baca protokol pengukuran</a>
+        </div>
+      </div>
+
+      <div data-el="metadata">
+        <div class="metric">
+          <span class="m-label">Lahan terpantau</span>
+          <span class="m-value">14.280<span class="m-unit">ha</span></span>
+          <span class="m-note">248 desa · 9 provinsi</span>
+        </div>
+        <div class="metric">
+          <span class="m-label">Selisih uji lab</span>
+          <span class="m-value">±0,11<span class="m-unit">%C</span></span>
+          <span class="m-note">1.904 contoh ulang</span>
+        </div>
+        <div class="metric">
+          <span class="m-label">Berjalan sejak</span>
+          <span class="m-value">2019<span class="m-unit">6 musim</span></span>
+          <span class="m-note">Audit tahunan pihak ketiga</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="readout">
+
+      <div class="plate head">
+        <span class="tag">Profil inti tanah</span>
+        <span class="tag dim">Blok TJ-07 · Solok</span>
+      </div>
+
+      <div class="plate summary">
+        <span class="cap">Simpanan karbon blok</span>
+        <span class="big">128,4<span class="u">tC/ha</span></span>
+        <span class="cap dim">Inti ke-4 dari 6 · diukur 12 Juli 2026</span>
+      </div>
+
+      <div class="plate cores">
+        <div class="core-head">
+          <span class="ch">Kedalaman</span>
+          <span class="ch">Karbon organik</span>
+          <span class="ch r">Kadar</span>
+        </div>
+        <div class="core">
+          <span class="depth">0–15<span class="u">cm</span></span>
+          <span class="bar"><i class="w1"></i></span>
+          <span class="val">3,84<span class="u">%C</span></span>
+        </div>
+        <div class="core">
+          <span class="depth">15–30<span class="u">cm</span></span>
+          <span class="bar"><i class="w2"></i></span>
+          <span class="val">2,51<span class="u">%C</span></span>
+        </div>
+        <div class="core">
+          <span class="depth">30–50<span class="u">cm</span></span>
+          <span class="bar"><i class="w3"></i></span>
+          <span class="val">1,47<span class="u">%C</span></span>
+        </div>
+        <div class="core">
+          <span class="depth">50–75<span class="u">cm</span></span>
+          <span class="bar"><i class="w4"></i></span>
+          <span class="val">0,92<span class="u">%C</span></span>
+        </div>
+        <div class="core">
+          <span class="depth">75–100<span class="u">cm</span></span>
+          <span class="bar"><i class="w5"></i></span>
+          <span class="val">0,58<span class="u">%C</span></span>
+        </div>
+      </div>
+
+      <div class="plate certs">
+        <span class="cap dim">Metode terverifikasi</span>
+        <div class="caps">
+          <span class="cap-pill">ISO 14064-2</span>
+          <span class="cap-pill">Verra VM0042</span>
+          <span class="cap-pill">IPCC Tier 2</span>
+          <span class="cap-pill">SNI 7724</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

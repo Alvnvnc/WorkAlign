@@ -1,0 +1,264 @@
+{
+ "_apa": "Kunci buta JUDGE-04. DIKUNCI SEBELUM satu vonis pun masuk. JANGAN DIBUKA sebelum 16/16 sortir tersimpan.",
+ "_benih": "JUDGE-04-sortir-palet-buta-20260810",
+ "_aturan": "urutan tampil = sha256(id+benih); ulangan = 4 pertama sha256(id+benih+\"-ulang\"); sisipan d=5+hash%5 slot setelah kemunculan pertama, ke kiri bila melewati ujung; jarak akhir wajib >= 5",
+ "_sumber": {
+  "registry": "experiments/COLOR-01/themes.json",
+  "registry_sha256": "b17ce88016a10a23631e56475b7c3e8fc8bc14d289951b8863e609d31fa5f206",
+  "registry_algorithm_version": "color-01-theme-search-v3-guard",
+  "stimulus_sha256": "9b55c25b776609c6f19d85cdb7fd1555932060ce0e388464a4e6ae0da2aa333d",
+  "generator_sha256": "350670d84d8e692e526b505e8845d00ae40fc782a9c4752281f99ec64bd7f45b"
+ },
+ "jumlahKartu": 16,
+ "jumlahPalet": 12,
+ "ulangan": [
+  "mineral-1",
+  "tide-3",
+  "mineral-2",
+  "mineral-3"
+ ],
+ "jarakUlangan": [
+  {
+   "id": "mineral-1",
+   "indeks": [
+    0,
+    9
+   ],
+   "jarak": 9
+  },
+  {
+   "id": "tide-3",
+   "indeks": [
+    7,
+    15
+   ],
+   "jarak": 8
+  },
+  {
+   "id": "mineral-2",
+   "indeks": [
+    3,
+    12
+   ],
+   "jarak": 9
+  },
+  {
+   "id": "mineral-3",
+   "indeks": [
+    2,
+    11
+   ],
+   "jarak": 9
+  }
+ ],
+ "kunci": {
+  "P01": {
+   "palette": "mineral-1",
+   "theme": "mineral",
+   "salinanKe": 1,
+   "tokens": {
+    "accent": "#e45937",
+    "ground": "#fbf1dc",
+    "ink": "#050e1a",
+    "muted": "#515f6e",
+    "support": "#8d73f0",
+    "surface": "#e3d5c2"
+   }
+  },
+  "P02": {
+   "palette": "orchid-2",
+   "theme": "orchid",
+   "salinanKe": 1,
+   "tokens": {
+    "accent": "#8d73f0",
+    "ground": "#f2f2f2",
+    "ink": "#120916",
+    "muted": "#655868",
+    "support": "#298c01",
+    "surface": "#dfd2e5"
+   }
+  },
+  "P03": {
+   "palette": "mineral-3",
+   "theme": "mineral",
+   "salinanKe": 1,
+   "tokens": {
+    "accent": "#e15f0a",
+    "ground": "#fbf1dc",
+    "ink": "#050e1a",
+    "muted": "#515f6e",
+    "support": "#8d73f0",
+    "surface": "#e3d5c2"
+   }
+  },
+  "P04": {
+   "palette": "mineral-2",
+   "theme": "mineral",
+   "salinanKe": 1,
+   "tokens": {
+    "accent": "#e25273",
+    "ground": "#faf1dc",
+    "ink": "#020108",
+    "muted": "#515f6e",
+    "support": "#297ab6",
+    "surface": "#e3d5c2"
+   }
+  },
+  "P05": {
+   "palette": "tide-2",
+   "theme": "tide",
+   "salinanKe": 1,
+   "tokens": {
+    "accent": "#197cb3",
+    "ground": "#dcf9f8",
+    "ink": "#020108",
+    "muted": "#515f6e",
+    "support": "#d26c28",
+    "surface": "#c2dde4"
+   }
+  },
+  "P06": {
+   "palette": "orchid-1",
+   "theme": "orchid",
+   "salinanKe": 1,
+   "tokens": {
+    "accent": "#a66ae2",
+    "ground": "#fbecff",
+    "ink": "#120916",
+    "muted": "#655868",
+    "support": "#0e8c41",
+    "surface": "#dfd2e5"
+   }
+  },
+  "P07": {
+   "palette": "grove-2",
+   "theme": "grove",
+   "salinanKe": 1,
+   "tokens": {
+    "accent": "#568502",
+    "ground": "#eff5df",
+    "ink": "#020202",
+    "muted": "#536253",
+    "support": "#a86fcf",
+    "surface": "#d6dac4"
+   }
+  },
+  "P08": {
+   "palette": "tide-3",
+   "theme": "tide",
+   "salinanKe": 1,
+   "tokens": {
+    "accent": "#8477f3",
+    "ground": "#dcf9f8",
+    "ink": "#020108",
+    "muted": "#515f6e",
+    "support": "#797a08",
+    "surface": "#c2dde4"
+   }
+  },
+  "P09": {
+   "palette": "orchid-3",
+   "theme": "orchid",
+   "salinanKe": 1,
+   "tokens": {
+    "accent": "#c15fc7",
+    "ground": "#fbecff",
+    "ink": "#120916",
+    "muted": "#655868",
+    "support": "#0e8c41",
+    "surface": "#dfd2e5"
+   }
+  },
+  "P10": {
+   "palette": "mineral-1",
+   "theme": "mineral",
+   "salinanKe": 2,
+   "tokens": {
+    "accent": "#e45937",
+    "ground": "#fbf1dc",
+    "ink": "#050e1a",
+    "muted": "#515f6e",
+    "support": "#8d73f0",
+    "surface": "#e3d5c2"
+   }
+  },
+  "P11": {
+   "palette": "tide-1",
+   "theme": "tide",
+   "salinanKe": 1,
+   "tokens": {
+    "accent": "#297ab6",
+    "ground": "#dcf9f8",
+    "ink": "#020108",
+    "muted": "#515f6e",
+    "support": "#d26c28",
+    "surface": "#c2dde4"
+   }
+  },
+  "P12": {
+   "palette": "mineral-3",
+   "theme": "mineral",
+   "salinanKe": 2,
+   "tokens": {
+    "accent": "#e15f0a",
+    "ground": "#fbf1dc",
+    "ink": "#050e1a",
+    "muted": "#515f6e",
+    "support": "#8d73f0",
+    "surface": "#e3d5c2"
+   }
+  },
+  "P13": {
+   "palette": "mineral-2",
+   "theme": "mineral",
+   "salinanKe": 2,
+   "tokens": {
+    "accent": "#e25273",
+    "ground": "#faf1dc",
+    "ink": "#020108",
+    "muted": "#515f6e",
+    "support": "#297ab6",
+    "surface": "#e3d5c2"
+   }
+  },
+  "P14": {
+   "palette": "grove-3",
+   "theme": "grove",
+   "salinanKe": 1,
+   "tokens": {
+    "accent": "#2b8a36",
+    "ground": "#eff5df",
+    "ink": "#020202",
+    "muted": "#536253",
+    "support": "#d46080",
+    "surface": "#d6dac4"
+   }
+  },
+  "P15": {
+   "palette": "grove-1",
+   "theme": "grove",
+   "salinanKe": 1,
+   "tokens": {
+    "accent": "#298c01",
+    "ground": "#eff5df",
+    "ink": "#020202",
+    "muted": "#536253",
+    "support": "#c265b0",
+    "surface": "#d6dac4"
+   }
+  },
+  "P16": {
+   "palette": "tide-3",
+   "theme": "tide",
+   "salinanKe": 2,
+   "tokens": {
+    "accent": "#8477f3",
+    "ground": "#dcf9f8",
+    "ink": "#020108",
+    "muted": "#515f6e",
+    "support": "#797a08",
+    "surface": "#c2dde4"
+   }
+  }
+ }
+}

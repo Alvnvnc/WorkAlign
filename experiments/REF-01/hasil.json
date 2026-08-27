@@ -1,0 +1,70 @@
+{
+ "_apa": "REF-01 — empat situs yang disebut Alvn sebagai referensi, 9 Agustus 2026. Diukur dengan instrumen IDENTIK TASTE-01 v3 (hero3, dcl, nobadge, nocmp, 1440x900, tunggu 4000ms). Tidak satu flag pun diubah.",
+ "_status": "PROBE. n=4, tanpa praregistrasi. Bukan klaim konfirmatori.",
+ "_labelnyaApa": "Alvn menyebut keempatnya 'referensi' pada 9 Agustus 2026. Ditafsirkan sebagai: situs yang ia nilai bagus. Tafsir ini dinyatakan supaya bisa dikoreksi.",
+
+ "lantaiEkstraksi": 0,
+
+ "validitasTangkapan": {
+  "_caraMenilai": "error-screen.py DIJALANKAN LEBIH DULU, lalu kedelapan tangkapan DILIHAT MATA. Yang kedua ternyata wajib — lihat kegagalanSaringan.",
+  "sah": 1,
+  "ragu": 1,
+  "gagal": 2,
+  "perSitus": {
+   "wembi": {"vonis": "SAH", "isi": "hero asli — logotype besar, bola kaca, teks minimal. Lencana 'Site of the Day' terlihat di margin kanan tangkapan."},
+   "21hrs": {"vonis": "RAGU", "isi": "bidang nyaris hitam dengan satu glif pendarat bulan kecil dan busur tipis. Bisa jadi hero asli (situsnya memang gelap), bisa jadi keadaan muat. Tidak bisa dipastikan dari piksel saja."},
+   "2xa": {"vonis": "GAGAL", "isi": "rep1 = DINDING KATA 'LOADING' berulang ratusan kali (layar muat situsnya). rep2 = halaman putih dengan pita warna di puncak (keadaan transisi). Tak satu pun adalah situsnya."},
+   "podium": {"vonis": "GAGAL", "isi": "100% satu warna, 52 warna unik, kedua replikat."}}
+ },
+
+ "kegagalanSaringan": {
+  "tertangkap": ["podium.png", "podium-rep2.png"],
+  "TERLEWAT": "2xa.png — dinding kata 'LOADING', dominan 28,2%, 6745->256 warna unik, divonis 'ok'.",
+  "kenapaTerlewat": "error-screen.py dikalibrasi (F213) untuk halaman galat SERVER: dominan tinggi DAN warna sedikit. Layar muat yang DIDESAIN tidak punya sifat itu — dinding teks berulang punya dominan rendah dan tepi banyak. Saringan itu benar untuk tugas yang dikalibrasikan kepadanya, dan buta terhadap kelas ini.",
+  "kenapaIniBerbahaya": "Kegagalannya menghasilkan bacaan density TINGGI, bukan rendah. Dinding teks berulang adalah kepadatan tepi maksimal. Jadi tangkapan yang gagal tidak terbuang — ia naik ke puncak peringkat."
+ },
+
+ "perSampel": {
+  "REF-wembi":    {"density": 0.0302, "gini": 0.5002, "persistence": 0.7106, "gerbangV3": "GAGAL", "validitas": "sah"},
+  "REF-wembi#2":  {"density": 0.0340, "gini": 0.4597, "persistence": 0.6403, "gerbangV3": "GAGAL", "validitas": "sah"},
+  "REF-21hrs":    {"density": 0.0006, "gini": 0.9720, "persistence": 0.8571, "gerbangV3": "GAGAL", "validitas": "ragu"},
+  "REF-21hrs#2":  {"density": 0.0004, "gini": 0.9635, "persistence": 1.0000, "gerbangV3": "GAGAL", "validitas": "ragu"},
+  "REF-2xa":      {"density": 0.2947, "gini": 0.2020, "persistence": 0.5944, "gerbangV3": "lolos", "validitas": "GAGAL — layar muat"},
+  "REF-2xa#2":    {"density": 0.0437, "gini": 0.7735, "persistence": 0.3504, "gerbangV3": "GAGAL", "validitas": "GAGAL — transisi"},
+  "REF-podium":   {"density": 0.0002, "gini": 0.9792, "persistence": 1.0000, "gerbangV3": "GAGAL", "validitas": "GAGAL"},
+  "REF-podium#2": {"density": 0.0002, "gini": 0.9792, "persistence": 1.0000, "gerbangV3": "GAGAL", "validitas": "GAGAL"}
+ },
+
+ "ketidakstabilanReplikat": {
+  "2xa": {"rep1": 0.2947, "rep2": 0.0437, "rasio": 6.74,
+          "artinya": "URL sama, instrumen sama, dua kali jalan — density berbeda 6,7 kali. Lantai tangkapan yang diukur di F207 (H 0,01178) diukur pada situs yang tidak beranimasi masuk. Pada situs beranimasi, lantai itu tidak berlaku sama sekali."},
+  "wembi": {"rep1": 0.0302, "rep2": 0.0340, "selisih": 0.0038,
+            "artinya": "Stabil — sebanding lantai tangkapan korpus H."}
+ },
+
+ "vonisTerhadapGerbang": {
+  "sumberAmbang": "TASTE-01/gate-g6-v3.json — dibaca, tidak disalin",
+  "titikKerja": 0.06,
+  "wembi": {
+   "density": 0.0302,
+   "situsHDiBawahnya": "0 dari 17",
+   "templatTDiBawahnya": "3 dari 40",
+   "vonis": "GAGAL titik kerja",
+   "artinya": "Referensi Alvn yang SATU-SATUNYA tertangkap sah punya density LEBIH RENDAH daripada seluruh 17 situs korpus positif kita, dan lebih rendah daripada 37 dari 40 templat pasar. Gerbang kita menyebutnya terlalu generik. Ia lolos kelayakan (0,0302 > 0,00859) dan lolos penjaga derau (0,5002 > 0,1887) — satu-satunya aturan yang ia langgar adalah titik kerja kegenerikan."},
+  "layarMuat2xa": {
+   "density": 0.2947,
+   "situsHDiBawahnya": "15 dari 17",
+   "templatTDiBawahnya": "40 dari 40",
+   "vonis": "LOLOS ketiga aturan",
+   "artinya": "Layar muat — bukan halaman — mengalahkan 15 dari 17 situs produksi nyata dan SELURUH 40 templat, dan lolos gerbang."},
+  "ringkas": "Gerbang G6 v3 MENOLAK referensi Alvn dan MENERIMA sebuah layar muat."
+ },
+
+ "batasKejujuran": [
+  "n=4, dan hanya 1 tangkapan yang sah. Ini probe, bukan bukti.",
+  "density 0,0302 untuk wembi adalah pengukuran piksel yang BENAR — heronya memang lapang (satu logotype, satu bola). Yang dibantah bukan alat ukurnya melainkan TAFSIRNYA, yaitu anggapan density = mutu.",
+  "Sebaliknya, kasus 2xa MEMANG kegagalan alat: tangkapan tak sah yang lolos saringan dan naik ke puncak.",
+  "Genre keempatnya campur: wembi & podium situs produk, 21hrs & 2xa situs pengalaman/agensi. Perbandingan langsung dengan korpus H (semuanya B2B iklim) membawa confound genre yang sudah dinamai di F217.",
+  "Tafsir 'referensi = dinilai bagus' belum dikonfirmasi Alvn."
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "_note": "Bukti provenans MENTAH. Alat ini tidak memvonis; aturan pelabelan dipraregistrasi terpisah.",
+  "nama": "cur8",
+  "url": "https://cur8.earth/",
+  "finalUrl": "https://cur8.earth/",
+  "galat": null,
+  "ringkasBukti": "ALAT-BANGUN-SAJA",
+  "bukti": [
+    {
+      "kelas": "alat-bangun",
+      "builder": "webflow",
+      "nilai": "webflow"
+    }
+  ],
+  "meta": {
+    "generator": null,
+    "title": "CUR8 | Carbon Removal Intelligence Platform",
+    "htmlAttrs": [
+      "data-wf-domain",
+      "data-wf-page",
+      "data-wf-site",
+      "lang",
+      "class"
+    ],
+    "bodyClass": ""
+  },
+  "respHeaders": {
+    "server": "cloudflare",
+    "x-powered-by": null,
+    "status": "200"
+  },
+  "htmlBytes": 189230,
+  "htmlPath": "cur8.html",
+  "dilabeliUlang": true
+}

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keropak — studio konservasi naskah lontar</title>
+<!--
+  IDIOM 4 — KARTU UKUR.
+  Sengaja BUKAN idiom geometris: variasinya datang dari idiom tipografi dan
+  material kertas kerja, bukan dari bentuk. Yang dilahirkan materi di sini bukan
+  bilahnya melainkan APA YANG DILAKUKAN padanya — lembar catatan konservasi yang
+  diisi tangan di meja kaca, bergaris, bernomor, monospasi, tanpa satu pun sudut
+  membulat dan tanpa warna selain tinta di atas kertas. Halaman ini adalah
+  formulirnya, bukan iklan tentang formulirnya.
+  Tanpa kartu, tanpa sudut membulat, tanpa tiga kolom, tanpa Georgia+system-ui.
+-->
+<style>
+  :root{
+    --kertas:#F4F1E8; --garis:#C9C3B2; --garis-t:#DFD9C9; --tinta:#171410;
+    --tinta-2:#4E4738; --merah:#8E3B22;
+  }
+  *{box-sizing:border-box;margin:0;border-radius:0!important}
+  body{background:var(--kertas);color:var(--tinta);
+       font:14px/1.9 "JetBrains Mono","DejaVu Sans Mono",monospace;
+       -webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .lbr{max-width:1040px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
+
+  /* kertas bergaris: garis dasar sungguhan, bukan hiasan */
+  .bergaris{background-image:repeating-linear-gradient(
+      to bottom,transparent 0,transparent 33px,var(--garis-t) 33px,var(--garis-t) 34px);
+      background-position:0 4px}
+
+  .kop{border-bottom:2px solid var(--tinta);padding:34px 0 12px;
+       display:flex;align-items:flex-end;gap:20px;flex-wrap:wrap}
+  .kop h1{font-size:15px;font-weight:700;letter-spacing:.3em;line-height:1.4}
+  .kop .sub{font-size:11.5px;color:var(--tinta-2);letter-spacing:.05em}
+  .kop .no{margin-left:auto;font-size:11.5px;color:var(--merah);
+           border:1px solid var(--merah);padding:4px 9px;letter-spacing:.12em}
+
+  .isian{border-bottom:1px solid var(--garis);padding:16px 0;
+         display:grid;grid-template-columns:190px 1fr;gap:18px;align-items:baseline}
+  .isian .label{font-size:11px;letter-spacing:.14em;color:var(--tinta-2)}
+  .isian .nilai{font-size:15px}
+  .isian .nilai.besar{font-size:19px;letter-spacing:-.01em}
+  .isian .nilai em{font-style:normal;color:var(--merah)}
+  .isian .ket{font-size:11.5px;color:var(--tinta-2);margin-top:5px;line-height:1.7;
+              max-width:70ch}
+
+  .judul-blok{margin-top:46px;padding-bottom:7px;border-bottom:2px solid var(--tinta);
+              font-size:11.5px;letter-spacing:.24em}
+
+  table{width:100%;border-collapse:collapse;margin-top:2px}
+  th,td{text-align:left;padding:9px 12px 9px 0;font-size:13.5px;
+        border-bottom:1px solid var(--garis-t);vertical-align:top}
+  th{font-size:10.5px;letter-spacing:.14em;color:var(--tinta-2);
+     border-bottom:1px solid var(--garis);padding-top:12px}
+  td.no{width:78px;color:var(--tinta-2)}
+  td.tind{width:220px}
+  tr.tandai td{color:var(--merah)}
+
+  .catatan{margin-top:40px;padding:22px 0 0;border-top:1px solid var(--garis)}
+  .catatan p{font-size:13.5px;line-height:1.95;max-width:76ch;color:var(--tinta-2)}
+  .catatan p b{color:var(--tinta);font-weight:700}
+
+  .ttd{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:40px;
+       border-top:2px solid var(--tinta);padding-top:16px}
+  .ttd div{font-size:11px;letter-spacing:.13em;color:var(--tinta-2)}
+  .ttd b{display:block;font-weight:400;font-size:15px;color:var(--tinta);
+         letter-spacing:0;margin-top:26px;border-bottom:1px solid var(--tinta);
+         padding-bottom:6px}
+  .ajak{display:inline-block;margin-top:40px;border:2px solid var(--tinta);
+        padding:12px 20px;font-size:12px;letter-spacing:.16em}
+  footer{padding:34px 0 72px;font-size:10.5px;line-height:1.9;color:#7C7566;
+         max-width:88ch}
+</style>
+</head>
+<body>
+
+<div class="lbr">
+
+  <div class="kop">
+    <div>
+      <h1>KEROPAK</h1>
+      <div class="sub">LEMBAR PEMERIKSAAN KONDISI NASKAH LONTAR</div>
+    </div>
+    <div class="no">SPECIMEN · DATA DEMONSTRASI</div>
+  </div>
+
+  <div class="bergaris">
+    <div class="isian">
+      <div class="label">NASKAH DITERIMA</div>
+      <div><div class="nilai besar">2 Agustus · 40 lembar · dibungkus kain</div></div>
+    </div>
+    <div class="isian">
+      <div class="label">PEKERJAAN ENAM HARI PERTAMA</div>
+      <div><div class="nilai besar"><em>tidak ada tindakan.</em> Hanya dicatat.</div>
+        <div class="ket">Lembar yang terlanjur dipisahkan dengan keliru tidak bisa
+        dikembalikan, jadi pemeriksaan selesai lebih dulu sebelum satu hal pun
+        dikerjakan.</div></div>
+    </div>
+    <div class="isian">
+      <div class="label">RUANG SIMPAN</div>
+      <div><div class="nilai besar">20–24 °C · 40–50 % RH</div>
+        <div class="ket">Rentang anjuran literatur preservasi lontar, bukan
+        standar nasional. Dicatat pagi dan sore di buku ruang simpan.</div></div>
+    </div>
+    <div class="isian">
+      <div class="label">WADAH</div>
+      <div><div class="nilai besar">keropak, lalu lemari kayu</div>
+        <div class="ket">Plastik tidak pernah dipakai: kedap udara, memicu
+        penguapan dan pertumbuhan bakteri.</div></div>
+    </div>
+  </div>
+
+  <div class="judul-blok">II. KONDISI PER LEMBAR — RINGKASAN</div>
+  <table>
+    <thead><tr><th class="no">LEMBAR</th><th>KONDISI TERCATAT</th><th class="tind">TINDAKAN</th></tr></thead>
+    <tbody>
+      <tr><td class="no">01–15</td><td>utuh, tinta terbaca penuh</td><td class="tind">tidak ada</td></tr>
+      <tr class="tandai"><td class="no">16</td><td>gerek rayap, tembus dua sisi</td><td class="tind">stabilisasi tepi</td></tr>
+      <tr><td class="no">17–25</td><td>rapuh di tepi, serat terangkat</td><td class="tind">penopang, tanpa perekat</td></tr>
+      <tr class="tandai"><td class="no">26 &amp; 27</td><td>menempel satu sama lain</td><td class="tind">TIDAK dipisah</td></tr>
+      <tr><td class="no">28–36</td><td>tinta pudar, teks masih terbaca</td><td class="tind">tidak ada</td></tr>
+      <tr class="tandai"><td class="no">37</td><td>tidak ada saat naskah diterima</td><td class="tind">tidak diganti</td></tr>
+      <tr><td class="no">38–40</td><td>utuh, tepi berdebu</td><td class="tind">pembersihan kering</td></tr>
+    </tbody>
+  </table>
+
+  <div class="catatan">
+    <p><b>Batas kemampuan, dinyatakan di lembar ini dan bukan di tempat lain.</b>
+    Pusat Preservasi Perpustakaan Nasional mencatat kesalahan teknik konservasi
+    dan penjilidan ulang di daerah karena tenaga terlatih sangat sedikit. Kami
+    termasuk yang tidak punya keahlian melepas lembar menempel tanpa risiko
+    sobek. Maka lembar 26 dan 27 pulang dalam keadaan yang sama seperti saat
+    datang, disertai nama orang yang mungkin bisa mengerjakannya. Itu kami
+    anggap hasil yang sah, bukan pekerjaan yang belum selesai.</p>
+  </div>
+
+  <div class="ttd">
+    <div>DIPERIKSA OLEH<b>I Wayan Sudarma</b></div>
+    <div>DISETUJUI PEMILIK NASKAH<b>&nbsp;</b></div>
+  </div>
+
+  <a href="#" class="ajak">TITIPKAN NASKAH UNTUK DIPERIKSA</a>
+
+  <footer>Keropak adalah entitas fiktif yang dibuat untuk percobaan desain; nama
+  orang, tanggal, jumlah lembar, dan sebaran kondisi pada lembar ini adalah data
+  demonstrasi. Rentang suhu 20–24 °C dan kelembapan relatif 40–50 %, larangan
+  membungkus dengan plastik, serta penyimpanan dalam keropak lalu lemari kayu
+  berasal dari literatur preservasi lontar dan bukan dari standar nasional;
+  catatan kesalahan teknik konservasi dan penjilidan ulang di daerah berasal
+  dari Pusat Preservasi Perpustakaan Nasional RI.</footer>
+
+</div>
+</body>
+</html>

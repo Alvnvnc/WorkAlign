@@ -1,0 +1,17 @@
+{
+  "_note": "Bukti provenans MENTAH. Alat ini tidak memvonis; aturan pelabelan dipraregistrasi terpisah.",
+  "nama": "wf-business",
+  "url": "https://webflow.com/templates/category/business-websites",
+  "finalUrl": null,
+  "galat": "page.goto: Timeout 90000ms exceeded.",
+  "ringkasBukti": "TANPA-JEJAK",
+  "bukti": [],
+  "meta": {},
+  "respHeaders": {
+    "server": null,
+    "x-powered-by": null,
+    "status": null
+  },
+  "htmlBytes": 0,
+  "htmlPath": "wf-business.html"
+}
