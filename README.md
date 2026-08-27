@@ -294,6 +294,11 @@ and the harness has no gate for the latter two.
 
 ## 10. License
 
-Not yet chosen. Absent a license file, default copyright applies in full: the
-material may be read, but not reused. Fixing this is a pending decision by the
-repository owner.
+[MIT](LICENSE). This covers everything in this repository authored by the
+project: instruments, analysis scripts, protocols, journals, findings, verdicts,
+and provenance metadata.
+
+It does **not** and cannot extend to third-party material referenced from here.
+The `*.prov.json` files record the URL, sha256, and capture date of pages
+belonging to their respective owners; those pages are not redistributed in this
+repository (§8) and remain under their own rights.
